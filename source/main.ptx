@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Oliver Dimon Kellogg, Foundations of potential theory, Berlin, Julius Springer, 1929. -->
+<!-- Catalog record: books/kellogg-foundations-potential-theory-1929.yml.  Scan: internet-archive foundationsofpot033485mbp. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-kellogg-foundations-potential-theory-1929">
+        <title>Foundations of potential theory</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Preface, printed pages v -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. The Force of Gravity, printed pages 1-28 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Fields of Force, printed pages 28-48 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. The Potential, printed pages 48-84 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. The Divergence Theorem, printed pages 84-121 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Properties of Newtonian Potentials at Points of Free Space, printed pages 121-146 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Properties of Newtonian Potentials at Points Occupied by Masses, printed pages 146-175 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Potentials as Solutions of Laplace's Equation; Electrostatics, printed pages 175-211 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. Harmonic Functions, printed pages 211-228 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. Electric Images; Green's Function, printed pages 228-248 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. Sequences of Harmonic Functions, printed pages 248-277 -->
+        <xi:include href="entries/ch10.ptx"/>
+        <!-- Original: XI. Fundamental Existence Theorems, printed pages 277-338 -->
+        <xi:include href="entries/ch11.ptx"/>
+        <!-- Original: XII. The Logarithmic Potential, printed pages 338-376 -->
+        <xi:include href="entries/ch12.ptx"/>
+
+        <backmatter>
+            <!-- Original: Bibliographical Notes, printed pages 377-378 -->
+            <xi:include href="entries/bibliographical-notes.ptx"/>
+            <!-- Original: Index, printed pages 379-384 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
