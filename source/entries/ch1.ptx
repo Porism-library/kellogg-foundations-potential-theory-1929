@@ -2,7 +2,1187 @@
 <!-- Original: I. The Force of Gravity -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Force of Gravity</title>
-    <p>
-        Not yet transcribed (printed pages 1-28).
-    </p>
+
+    <!-- page 1 (PDF 15) -->
+    <!-- Original: 1. The Subject Matter of Potential Theory -->
+    <section xml:id="ch1-subject-matter">
+        <title>The Subject Matter of Potential Theory</title>
+        <p>
+            While the theory of Newtonian potentials has various aspects, it is best introduced as a body of results on the properties of forces which are characterized by <em>Newtons Law of Universal Gravitation</em><!-- Original: footnote 1, page 1 --><fn><pubtitle>Philosophiae Naturalis Principia Mathematica</pubtitle>, Book III, Propositions I<ndash/>VII. Formulated as above in Thomson and Tait, <pubtitle>Natural Philosophy</pubtitle>, Pt. II, p. 9.</fn>:
+        </p>
+        <!-- Original: unlabelled statement of the law, set as its own italic paragraph, page 1 -->
+        <principle xml:id="ch1-principle-gravitation">
+            <statement>
+                <p>
+                    Every particle of matter in the universe attracts every other particle, with a force whose direction is that of the line joining the two, and whose magnitude is directly as the product of their masses, and inversely as the square of their distance from each other.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            If, however, potential theory were restricted in its applications to problems in gravitation alone, it could not hold the important place which it does, not only in mathematical physics, but in pure mathematics as well. In the physical world, we meet with forces of the same character acting between electric charges, and between the poles of magnets.
+        </p>
+        <p>
+            But as we proceed, it will become evident that potential theory may also be regarded as the theory of a certain differential equation, known as Laplace's. This differential equation characterizes the steady flow of heat in homogeneous media, it characterizes the steady flow of ideal fluids, of steady electric currents, and it occurs fundamentally in the study of the equilibrium of elastic solids.
+        </p>
+        <p>
+            The same differential equation in two dimensions is satisfied by the real and imaginary parts of analytic functions of a complex variable, and Riemann founded his theory of these functions on potential theory. Differential geometry, conformal mapping, with its applications to geographical maps, as well as other branches of mathematics, find important uses for Laplace's equation. Finally, the methods devised for the solution of problems of potential theory have been found to be of far wider applicability, and have exerted a profound influence on the theory of the differential equations of mathematical physics, both ordinary and partial, and on other branches of analysis<!-- Original: footnote 2, page 1 --><fn>Indications on the literature will be found at the end of the book.</fn>.
+        </p>
+    </section>
+
+    <!-- page 2 (PDF 16) -->
+    <!-- Original: 2. Newton's Law -->
+    <section xml:id="ch1-newtons-law">
+        <title>Newton's Law</title>
+        <p>
+            It is our experience that in order to set bodies in motion, or to stop or otherwise change their motion, we must exert forces. Accordingly, when we see changes in the motion of a body, we seek a cause of the character of a force. As bodies about us, when free to do so, fall toward the earth, we are accustomed to attribute to the earth an attracting power which we call the force of gravity. It is not at all obvious that the smaller bodies on the earth attract each other; if they do, the forces must be exceedingly minute. But we do see the effects of forces on the moon and planets, since they do not move in the straight lines we are accustomed to associate with undisturbed motion. To Newton it occurred that this deviation from straight line motion might be regarded as a continual falling, toward the earth in the case of the moon, and toward the sun in the case of the planets; this continual falling could then be explained as due to an attraction by the earth or sun, exactly like the attraction of the earth for bodies near it. His examination of the highly precise description of planetary motion which Kepler had embodied in three empirical laws led, not only to the verification of this conjecture, but to the generalization stated at the beginning of the first section. The statement that all bodies attract each other according to this law has been abundantly verified, not only for heavenly bodies, but also for masses which are unequally distributed over the earth, like the equatorial bulge due to the ellipticity of the earth, and mountains, and finally for bodies small enough to be investigated in the laboratory.
+        </p>
+        <p>
+            The magnitude of the force between two particles, one of mass <m>m_1</m>, situated at a point <m>P</m>, and one of mass <m>m_2</m>, situated at <m>Q</m>, is given by Newton's law as
+            <md>
+                F = \gamma \frac{m_1 m_2}{r^2},
+            </md>
+            where <m>r</m> is the distance between <m>P</m> and <m>Q</m>. The constant of proportionality <m>\gamma</m> depends solely on the units used. These being given, its determination is purely a matter of measuring the force between two bodies of known mass at a known distance apart. Careful experiments have been made for this purpose, an account of which may be found in the <pubtitle>Encyclopedia Britannica</pubtitle> under the heading <em>Gravitation</em><!-- Original: footnote 1, page 2.  The footnote prints a second paragraph ("The value of γ there given ..."); a PreTeXt fn holds no p, so the two are joined here. --><fn>See also Zenneck: <pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, Vol. V, pp. 25<ndash/>67. Recently, measurements of a high degree of refinement have been made by Dr. P. R. Heyl, of the U. S.<!-- The page shows "U S." with no visible point after U (faint print). --> Bureau of Standards. See <pubtitle>A Redetermination of the Constant of Gravitation</pubtitle>, <pubtitle>Proceedings of the National Academy of Sciences</pubtitle>, Vol. 13 (1927), pp.<!-- The point after "pp" is not visible on the page. --> 601<ndash/>605. The value of <m>\gamma</m> there given has been adopted here, although it should be noted that further experiments by Dr. Heyl are still in progress.</fn>. If the unit of mass is the gramme, of length, the centimetre, of time, the second, and
+            <!-- page 3 (PDF 17) -->
+            of force, the dyne, it is found that <m>\gamma = 6.664 \times 10^{-8}</m>. If we borrow the result (<xref ref="ch1-solid-sphere" text="custom">p. 7</xref>) that a homogeneous sphere attracts as if concentrated at its center, we see that this means that two spheres of mass one gramme each, with centers one centimetre apart, will attract eachother with a force of <m>.00000006664</m> dynes.
+        </p>
+        <p>
+            In order to avoid this inconvenient value of <m>\gamma</m>, it is customary in potential theory to choose the unit of force so that <m>\gamma = 1</m>. This unit of force is called the <em>attraction unit</em>.
+        </p>
+        <exercises xml:id="ch1-exercises-2">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 2 -->
+            <exercise xml:id="ch1-ex-2-1">
+                <statement>
+                    <p>
+                        If the unit of mass is the pound, of length, the foot, of time, the second, and of force, the poundal, show that <m>\gamma</m> has the value <m>1.070 \times 10^{-9}</m>. One foot contains 30.46 cm., and one pound, 453.6 gm.
+                        <!-- The decimal points (raised points in the print) of 1·070, 30·46 and 453·6 are faint on the page; the exercise number "1" also shows no point. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 2 -->
+            <exercise xml:id="ch1-ex-2-2">
+                <statement>
+                    <p>
+                        Two homogeneous lead spheres, of diameter 1 ft are placed in contact with each other. Compute the force with which they attract each other. A cubic foot of lead weights 710 pounds. Answer, about .0000046 lb.<!-- The leading decimal point of ·0000046 and the point after "lb" are faint or lost on the page. --> This is approximately the weight of a square of medium weight bond paper, of side <m>1/4</m> in.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 2 -->
+            <exercise xml:id="ch1-ex-2-3">
+                <statement>
+                    <p>
+                        Compute the mass of the earth, knowing the force with which it attracts a given mass on its surface, taking its radius to be 3955 miles. Hence show that the earth's mean density is about 5.5<!-- The decimal point of 5·5 is faint. --> times that of water. Newton inferred that the mean density lies between 5 and 6 times that of water.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 2 -->
+            <exercise xml:id="ch1-ex-2-4">
+                <statement>
+                    <p>
+                        Find the mass of the sun, it being given that the sun's attraction on the earth is approximately in equilibrium with the centrifugal force due to the earth's motion around the sun in a circle of <m>4.90 \times 10^{11}</m> feet. Answer, about 330,000 times the mass of the earth.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 3. Interpretation of Newton's Law for Continuously Distributed Bodies -->
+    <section xml:id="ch1-continuous-bodies">
+        <title>Interpretation of Newton's Law for Continuously Distributed Bodies</title>
+        <p>
+            Newton's law was stated in terms of particles. We usually have to deal, not with particles, but with continuously distributed matter. We then naturally think of dividing the body into small parts by the method of the integral calculus, adding the vector forces corresponding to the parts, and passing to the limit as the maximum chord of the parts approaches 0. This, in fact, is exactly what we shall do. But it should be pointed out that such a process involves an additional assumption. For no matter how fine the division, the parts are still not particles, Newton's law as stated is not applicable to them, and we have no means of determining the forces due to the parts.
+        </p>
+        <p xml:id="ch1-amplified-statement">
+            The physical law which we shall adopt, and which may well be regarded simply as an amplified statement of Newton's law, is the following: <em>Given two bodies, let them be divided into elements after the manner of the integral calculus, and let the mass of each element be regarded as concentrated at some point of the element. Then the attraction which one body exerts on the other is the limit of the attraction which the corresponding system of particles exerts on the second system of particles, as the maximum chord of the elements approaches</em> 0. We shall revert to this assumption, and consider its legitimacy, on <xref ref="ch1-legitimacy" text="custom">p. 22</xref>.
+        </p>
+    </section>
+
+    <!-- page 4 (PDF 18) -->
+    <!-- Original: 4. Forces Due to Special Bodies -->
+    <section xml:id="ch1-special-bodies">
+        <title>Forces Due to Special Bodies</title>
+        <p>
+            Because of their use in other problems of potential theory, because of the generalizations which they illustrate, and because of the practice which they give in dealing with Newtonian forces, the attractions due to special bodies are well worth study.
+        </p>
+        <p>
+            While each of two bodies attracts the other, the forces exerted are not equal vectors. Their magnitudes are equal, but they are oppositely directed. In order to avoid ambiguity it will be convenient to speak of one body as the attracting, and the other as the attracted body. This merely means that we are specifying the body the force on which we are determining. We shall also confine ourselves for the present to the case in which the attracted body is a unit particle. It will appear in <xref ref="ch1-centrobaric"/> (<xref ref="ch1-specific-force-defined" text="custom">page 27</xref>) that the results are of wider significance than is at first evident. This section will be devoted to some illustrative examples.
+        </p>
+        <paragraphs xml:id="ch1-straight-segment">
+            <title>Straight homogeneous segment</title>
+            <p>
+                Let us consider a straight line segment, which we regard as having mass, so distributed that the mass on any interval is proportional to the length of the interval. The constant factor of proportionality <m>\lambda</m> is called the <em>linear density</em>. We have here an idealization of a straight wire, which is a better approximation the smaller the diameter of the wire relatively to its length and the distance away of the attracted particle.
+            </p>
+            <p>
+                Let axes be chosen so that the ends of the wire are the points <m>(0, 0, 0)</m> and <m>(l, 0, 0)</m>. As a first case, let the attracted particle be in line with the wire, at <m>(x, 0, 0)</m>, <m>x \gt l</m>. Let the wire be divided into intervals by the points <m>\xi_0 = 0, \xi_1, \xi_2, \dots \xi_n = l</m> (<xref ref="ch1-figure-1" text="custom">fig. 1</xref>). Then the interval <m>(\xi_k, \xi_{k+1})</m> carries a mass <m>\lambda \Delta \xi_k</m>, which, by our physical law, is to be regarded as concentrated at some point <m>\xi_k'</m> of the interval. The force due to the particle thus constructed will lie along the <m>x</m>-axis, and will be given, in attraction units, by
+                <md>
+                    <mrow>\Delta X_k = -\frac{\lambda \Delta \xi_k}{|x - \xi_k'|^2},</mrow>
+                    <mrow>\Delta Y_k = 0, \quad \Delta Z_k = 0.</mrow>
+                </md>
+            </p>
+            <!-- Original: Fig. 1, page 4 -->
+            <figure xml:id="ch1-figure-1">
+                <caption/>
+                <image source="ch1-figure-1" width="39%">
+                    <description>
+                        <p>A horizontal segment drawn as a solid line from the point marked 0 to the point marked <m>l</m>, continued beyond <m>l</m> as a dashed line to the point <m>x</m>, which is labelled <m>P</m> above. Between 0 and <m>l</m> two division points are marked <m>\xi_k</m> and <m>\xi_{k+1}</m>, with a point <m>\xi_k'</m> marked above the segment between them.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                The force due to the whole segment will be the limit of the sum of the forces due to the system of particles, or
+                <md>
+                    X = -\int_0^l \frac{\lambda\, d\xi}{(x - \xi)^2}, \quad Y = 0, \quad Z = 0,
+                </md>
+                or
+                <md>
+                    X = -\frac{\lambda l}{x(x - l)}, \quad Y = 0, \quad Z = 0.
+                </md>
+            </p>
+            <p>
+                The result may be given a more suggestive form by introducing the total mass <m>M = \lambda l</m>, and considering at what point of the segment a
+                <!-- page 5 (PDF 19) -->
+                particle of that mass should be placed in order to yield the same attraction on a unit particle at <m>P (x, 0, 0)</m>. If <m>c</m> is the coördinate of this point,
+                <md>
+                    X = -\frac{\lambda l}{x(x - l)} = -\frac{M}{c^2} \quad\text{and}\quad c = \sqrt{x(l - x)}.
+                </md>
+                <!-- The radical is printed short (bar over "x (l − x)" faint); it is read as covering x(l − x), the only reading that makes c the geometric mean the next sentence names. -->
+            </p>
+            <p>
+                <em>Thus the wire attracts a unit particle at <m>P</m> as if the mass of the wire were concentrated at a point of the wire whose distance from <m>P</m> is the geometric mean of the distances from <m>P</m> of the ends of the wire.</em>
+            </p>
+            <p>
+                As <m>P</m> approaches the nearer end of the wire, the force becomes infinite, but only like the inverse first power of the distance of <m>P</m> from this end, although a particle would produce a force which became infinite like the inverse square of the distance. The difference is that in the case of the particle, <m>P</m> draws near to the whole mass, whereas in the case of the wire the mass is distributed over a segment to only one of whose points does <m>P</m> draw arbitrarily near.
+            </p>
+            <p>
+                As <m>P</m> recedes farther and farther away, the <em>equivalent particle</em> (as we shall call the particle with the same mass as the wire, and with the same attraction on a unit particle at <m>P</m>) moves toward the mid-point of the wire, and the attraction of the wire becomes more and more nearly that of a fixed particle at its mid-point. An examination of such characteristics of the attraction frequently gives a satisfactory check on the computation of the force.
+            </p>
+            <p>
+                Let us now consider a second position of the attracted particle, namely a point <m>P \left(\frac{l}{2}, y, 0\right)</m> on the perpendicular bisector of the material segment (<xref ref="ch1-figure-2" text="custom">fig. 2</xref>). The distance <m>r</m> of the attracted particle from a point <m>(\xi_k', 0, 0)</m> of the interval <m>(\xi_k, \xi_{k+1})</m> is given by
+                <md>
+                    r^2 = \left(\xi_k' - \frac{l}{2}\right)^2 + y^2,
+                </md>
+                and the magnitude of the force at <m>P</m>, due to a particle at this point, whose mass is that on the interval <m>(\xi_k, \xi_{k+1})</m> is
+                <md>
+                    \Delta F_k = \frac{\lambda \Delta \xi_k}{\left(\xi_k' - \frac{l}{2}\right)^2 + y^2}.
+                </md>
+                This force has the direction cosines
+                <md>
+                    \frac{\xi_k' - \frac{l}{2}}{r}, \quad \frac{-y}{r}, \quad 0,
+                </md>
+                and therefore the components
+                <md>
+                    \Delta X_k = \frac{\lambda\left(\xi_k' - \frac{l}{2}\right)\Delta \xi_k}{\left[\left(\xi_k' - \frac{l}{2}\right)^2 + y^2\right]^{\frac{3}{2}}}, \quad \Delta Y_k = \frac{-\lambda y \Delta \xi_k}{\left[\left(\xi_k' - \frac{l}{2}\right)^2 + y^2\right]^{\frac{3}{2}}}, \quad \Delta Z_k = 0.
+                </md>
+            </p>
+            <!-- Original: Fig. 2, page 5 -->
+            <figure xml:id="ch1-figure-2">
+                <caption/>
+                <image source="ch1-figure-2" width="45%">
+                    <description>
+                        <p>A horizontal segment from 0 to <m>l</m> with division points <m>\xi_k</m> and <m>\xi_{k+1}</m> marked on it. Above the middle of the segment is the point <m>P</m>, labelled <m>\left(\frac{l}{2}, y\right)</m>, joined to the segment by a dashed vertical line. A dashed line labelled <m>r</m> runs from <m>P</m> down to a point between <m>\xi_k</m> and <m>\xi_{k+1}</m>, and an arrow labelled <m>\Delta F_k</m> points from <m>P</m> along it, toward the segment.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                <!-- page 6 (PDF 20) -->
+                The limits of the sums of these components give the components of the attraction of the segment
+                <md>
+                    X = \lambda \int_0^l \frac{\left(\xi - \frac{l}{2}\right) d\xi}{\left[\left(\xi - \frac{l}{2}\right)^2 + y^2\right]^{\frac{3}{2}}}, \quad Y = -y\lambda \int_0^l \frac{d\xi}{\left[\left(\xi - \frac{l}{2}\right)^2 + y^2\right]^{\frac{3}{2}}}, \quad Z = 0.
+                </md>
+            </p>
+            <p>
+                The first integral vanishes, since the integrand has equal and opposite values at points equidistant from <m>\xi = \frac{l}{2}</m>. The second integral is easily evaluated, and gives
+                <md>
+                    Y = -\frac{\lambda l}{y\sqrt{\left(\frac{l}{2}\right)^2 + y^2}} = -\frac{M}{c^2},
+                </md>
+                if <m>c</m> is the geometric mean of the distances from <m>P</m> of the nearest and farthest points of the wire. The equivalent particle, is thus seen to lie <em>beyond</em> the wire as viewed from <m>P</m>. This fact is significant, as it shows that there does not always exist <em>in</em> a body a point at which its mass can be concentrated without altering its attraction for a second body. Our physical law does not assert that such a point exists, but only that if one be assumed in each of the parts into which a body is divided, the errors thereby introduced vanish as the maximum chord of the parts approaches 0.
+            </p>
+        </paragraphs>
+        <paragraphs xml:id="ch1-spherical-shell">
+            <title>Spherical shell</title>
+            <p>
+                Let us take as a second illustration the surface of a sphere with center at <m>O</m> and radius <m>a</m>, regarding it as spread with mass such that the mass on any part of the surface is proportional to the area of that part. The constant factor of proportionality <m>\sigma</m> is called the <em>surface density</em>. We have here the situation usually assumed for a charge of electricity in equilibrium on the surface of a spherical conductor<!-- Original: footnote 1, page 6 --><fn>See <xref ref="ch7" text="custom">Chapter VII</xref> (page 176)<!-- XREF: ch7, § 1, page 176 (PDF 190), the paragraph Conductors -->.</fn>. Let the attracted particle be at <m>P(0, 0, z)</m>, <m>z \neq a</m> (<xref ref="ch1-figure-3" text="custom">fig. 3</xref>). Let <m>\Delta S_k</m> denote a typical element of the surface, containing a point <m>Q_k</m> with spherical coördinates <m>(a, \varphi_k', \vartheta_k')</m>. Then the magnitude of the element of the force at <m>P</m> due to the mass <m>\sigma \Delta S_k</m> of the element of surface <m>\Delta S_k</m>, regarded as concentrated at <m>Q_k</m> is
+                <!-- The sign between z and a is the old not-equal sign, = with a vertical stroke; written \neq. -->
+                <md>
+                    \Delta F_k = \frac{\sigma \Delta S_k}{r_k^2} + \frac{\sigma \Delta S_k}{a^2 + z^2 - 2az\cos\vartheta_k'}.
+                </md>
+                <!-- As printed: the sign between the two fractions is a plus sign (checked at 600 dpi), where the sense calls for =. -->
+            </p>
+            <!-- Original: Fig. 3, page 6 -->
+            <figure xml:id="ch1-figure-3">
+                <caption/>
+                <image source="ch1-figure-3" width="26%">
+                    <description>
+                        <p>A circle representing the sphere, with a vertical dashed diameter and a second curved line, the edge of a meridian section, drawn inside the circle on the right. On the diameter the center <m>O</m> and, above it, the point <m>P</m> are marked, with <m>z</m> between them. A small shaded element <m>\Delta S_k</m> lies on the curved line to the right; a dashed line labelled <m>a</m> joins <m>O</m> to it, and an arrow labelled <m>\Delta F_k</m> points from <m>P</m> toward it.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                By symmetry, the force due to the spherical shell will have no component perpendicular to the <m>z</m>-axis, so that we may confine ourselves
+                <!-- page 7 (PDF 21) -->
+                to the components of the elements of force in the direction of the <m>z</m>-axis. The cosine of the angle between the element of force and this axis is
+                <md>
+                    \frac{a\cos\vartheta_k' - z}{r},
+                </md>
+                so that
+                <md>
+                    \Delta Z_k = \frac{\sigma(a\cos\vartheta_k' - z)\Delta S_k}{[a^2 + z^2 - 2az\cos\vartheta_k']^{\frac{3}{2}}},
+                </md>
+                and the total force is given by the double integral over the surface of the sphere
+                <md>
+                    Z = \sigma \iint_S \frac{(a\cos\vartheta - z)\, dS}{[a^2 + z^2 - 2az\cos\vartheta]^{\frac{3}{2}}}.
+                </md>
+                This is equivalent to the iterated integral
+                <md>
+                    <mrow>Z \amp = \sigma a^2 \int_0^{\pi}\int_0^{2\pi} \frac{(a\cos\vartheta - z)\, d\varphi \sin\vartheta\, d\vartheta}{[a^2 + z^2 - 2az\cos\vartheta]^{\frac{3}{2}}},</mrow>
+                    <mrow>\amp = 2\pi\sigma a^2 \int_0^{\pi} \frac{(a\cos\vartheta - z)\sin\vartheta\, d\vartheta}{[a^2 + z^2 - 2az\cos\vartheta]^{\frac{3}{2}}}.</mrow>
+                </md>
+            </p>
+            <p>
+                In evaluating this last integral (which may be done by introducing <m>r</m> as the variable of integration), it must be kept in mind that
+                <md>
+                    r = \sqrt{a^2 + z^2 - 2az\cos\vartheta}
+                </md>
+                is a distance, and so essentially positive. Thus, its value for <m>\vartheta = 0</m> is <m>|a - z|</m>, that is <m>a - z</m> or <m>z - a</m> according as <m>a \gt z</m> or <m>z \gt a</m>. The result is
+                <md>
+                    <mrow>Z \amp = -\frac{4\pi a^2\sigma}{z^2} = -\frac{M}{z^2} \amp \amp \text{for } z \gt a,</mrow>
+                    <mrow>Z \amp = 0 \amp \amp \text{for } 0 \leqq z \lt a.</mrow>
+                </md>
+            </p>
+            <p>
+                That is, <em>a homogeneous spherical shell attracts a particle at an exterior point as if the mass of the shell were concentrated at its center, and exercises no force on a particle in its interior.</em>
+            </p>
+        </paragraphs>
+        <paragraphs xml:id="ch1-solid-sphere">
+            <title>Homogeneous solid sphere</title>
+            <p>
+                If a homogeneous solid sphere be thought of as made up of concentric spherical shells, it is a plausible inference that the whole attracts a particle as if the sphere were concentrated at its center. That this is so, we verify by setting up the integral for the attraction. Let <m>\varkappa</m> denote the constant ratio of the mass of any part of the sphere to the volume of the part, that is, the <em>density</em>. The mass <m>\varkappa \Delta V</m> in the element <m>\Delta V</m>, regarded as concentrated at the point
+                <!-- page 8 (PDF 22) -->
+                <m>Q (\varrho, \varphi, \vartheta)</m> will exert on a unit particle at <m>P (z, 0, 0)</m>, a force whose magnitude is
+                <!-- As printed: P (z, 0, 0). -->
+                <md>
+                    \Delta F = \frac{\varkappa \Delta V}{\varrho^2 + z^2 - 2\varrho z\cos\vartheta}
+                </md>
+                and whose component in the direction of the <m>z</m>-axis is therefore
+                <md>
+                    \Delta Z = \frac{\varkappa(\varrho\cos\vartheta - z)\Delta V}{[\varrho^2 + z^2 - 2\varrho z\cos\vartheta]^{\frac{3}{2}}}.
+                </md>
+                Hence, for the total force,
+                <md>
+                    Z = \varkappa \int_0^a\int_0^{\pi}\int_0^{2\pi} \frac{(\varrho\cos\vartheta - z)\, d\varphi \sin\vartheta\, d\vartheta\, \varrho^2\, d\varrho}{[\varrho^2 + z^2 - 2\varrho z\cos\vartheta]^{\frac{3}{2}}}.
+                </md>
+                The two inner integrals have been evaluated in the previous example. We have only to replace <m>a</m> by <m>\varrho</m> and evaluate the integral with respect to <m>\varrho</m>. The result is
+                <md>
+                    Z = -\frac{4\pi\varkappa}{z^2}\int_0^a \varrho^2\, d\varrho = -\frac{4\pi\varkappa a^3}{3z^2} = -\frac{M}{z^2},
+                </md>
+                as was anticipated.
+            </p>
+            <p>
+                Further examples will be left as exercises to the reader in the following sections. We take them up in the order of multiplicity of the integrals expressing the components of the force.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 5. Material Curves, or Wires -->
+    <section xml:id="ch1-material-curves">
+        <title>Material Curves, or Wires</title>
+        <p>
+            We take up first the case in which the attracting body is a material curve. Consider a wire, of circular cross-section, the centers of the circles lying on a smooth curve <m>C</m>. If we think of the mass between any pair of planes perpendicular to <m>C</m> as concentrated on <m>C</m> between these planes, we have the concept of a <em>material curve</em>. By the <em>linear density</em> <m>\lambda</m> of the material curve, or where misunderstanding is precluded, by the density, at a point <m>Q</m>, we mean the limit of the ratio of the mass of a segment containing <m>Q</m> to the length of the segment, as this length approaches 0.
+        </p>
+        <p>
+            Our problem is now to formulate the integrals giving the force exerted by a material curve <m>C</m> on a particle at <m>P</m>. Let the density of <m>C</m> be given as a function <m>\lambda</m> of the length of arc <m>s</m> of <m>C</m> measured from one end. We assume that <m>\lambda</m> is continuous. Let <m>C</m> be divided in the usual way into pieces by the points <m>s_0 = 0, s_1, s_2, \dots, s_n = l</m>, and let us consider the attraction of a typical piece <m>\Delta s_k</m>. The mass of this piece will lie between the products of the least and greatest value of <m>\lambda</m> on the piece by the length of the piece, and therefore it will be equal to <m>\lambda_k' \Delta s_k</m>, where <m>\lambda_k'</m> is a properly chosen mean value of <m>\lambda</m>. A particle with this mass,
+            <!-- page 9 (PDF 23) -->
+            situated at a point <m>Q_k</m> of the piece, will exert on a unit particle at <m>P (x, y, z)</m> a force whose magnitude is
+            <md>
+                \Delta F = \frac{\lambda_k' \Delta S_k}{r_k^2}, \quad r_k = \overline{PQ_k}.
+            </md>
+            <!-- As printed: capital S in ΔS_k here, where the text has Δs_k before and after. -->
+            If <m>\xi_k, \eta_k, \zeta_k</m> are the coördinates of <m>Q_k</m>, the direction cosines of this force are
+            <md>
+                \cos\alpha = \frac{\xi_k - x}{r_k}, \quad \cos\beta = \frac{\eta_k - y}{r_k}, \quad \cos\gamma = \frac{\zeta_k - z}{r_k},
+            </md>
+            so that the components of the force due to the typical piece are
+            <md>
+                \Delta X_k = \frac{\lambda_k'(\xi_k - x)\Delta s_k}{r_k^3}, \quad \Delta Y_k = \frac{\lambda_k'(\eta_k - y)\Delta s_k}{r_k^3}, \quad \Delta Z_k = \frac{\lambda_k'(\zeta_k - z)\Delta s_k}{r_k^3}
+            </md>
+        </p>
+        <p>
+            The components in each of the three directions of the axes corresponding to all the pieces of the wire are now to be added, and the limits taken as the lengths of the pieces approach 0. The results will be the the components of the force on the unit particle at <m>P</m> due to the curve:
+            <md>
+                <mrow>X \amp = \int_C \frac{\lambda(\xi - x)}{r^3}\, ds,</mrow>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch1-eq-1" number="yes">Y \amp = \int_C \frac{\lambda(\eta - y)}{r^3}\, ds,</mrow>
+                <mrow>Z \amp = \int_C \frac{\lambda(\zeta - z)}{r^3}\, ds.</mrow>
+            </md>
+        </p>
+        <p>
+            We shall sometimes speak of a material curve as a <em>wire</em>. We shall also speak of the attraction on a unit particle at <m>P</m> simply as the <em>attraction at <m>P</m></em>. An illustration of the attraction of a wire was given in the last section. Further examples are found in the following exercises, which should be worked and accompanied by figures.
+        </p>
+        <exercises xml:id="ch1-exercises-5">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 5 -->
+            <exercise xml:id="ch1-ex-5-1">
+                <statement>
+                    <p>
+                        Find the attraction of a wire of constant density having the form of an arc of a circle, at the center of the circle. Show that the equivalent particle is distant <m>\sqrt{\frac{\alpha}{\sin\alpha}}</m> from the center, where <m>a</m> is the radius of the arc and <m>2\alpha</m> is the angle it subtends at the center. The equivalent particle is thus not in the body. But there is a point on the wire such that if the total mass were concentrated there, the <em>component</em> of its attraction along the line of symmetry of the arc would be the actual attraction. Find this point.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 5 -->
+            <exercise xml:id="ch1-ex-5-2">
+                <statement>
+                    <p>
+                        Find the attraction of a straight homogeneous piece of wire, at any point <m>P</m> of space, not on the wire. Show that the equivalent particle lies on the bisector of the angle <m>APB</m>, <m>A</m> and <m>B</m> being the ends of the wire, and that its distance <m>c</m> from <m>P</m> is the geometric mean of the two quantities: the length of the bisector between <m>P</m> and the wire, and the arithmetic mean of the distances <m>\overline{PA}</m> and <m>\overline{PB}</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 10 (PDF 24) -->
+            <!-- Original: Exercise 3, § 5 -->
+            <exercise xml:id="ch1-ex-5-3">
+                <statement>
+                    <p>
+                        Show, by comparing the attraction of corresponding elements, that a straight homogeneous wire exercises the same force at <m>P</m> as a tangent circular wire with center at <m>P</m>, terminated by the same rays from <m>P</m>, and having the same linear density as the straight wire.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 5 -->
+            <exercise xml:id="ch1-ex-5-4">
+                <statement>
+                    <p>
+                        Find the attraction of a homogeneous circular wire at a point <m>P</m> on the axis of the wire. Show that the distance <m>c</m> of the equivalent particle is given by <m>c = d\sqrt{\frac{d}{d'}}</m>, where <m>d</m> is the distance of <m>P</m> from the wire, and <m>d'</m> its distance from the plane of the wire.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 5 -->
+            <exercise xml:id="ch1-ex-5-5">
+                <statement>
+                    <p>
+                        In Exercise <xref ref="ch1-ex-5-2" text="custom">2</xref>, show that if the wire be indefinitely lengthened in both directions, the force approaches a limit in direction and magnitude (by definition, the force due to the infinite wire), that this limiting force is perpendicular to the wire, toward it, and of magnitude <m>\frac{2\lambda}{r}</m>, where <m>\lambda</m> is the linear density of the wire, and <m>r</m> the distance of <m>P</m> from it.<!-- The final point is not visible on the page. -->
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 6. Material Surfaces, or Laminas -->
+    <section xml:id="ch1-material-surfaces">
+        <title>Material Surfaces, or Laminas</title>
+        <p>
+            Consider a thin metallic plate, or shell, whose faces may be thought of as the loci formed by measuring off equal constant distances to either side of a smooth surface <m>S</m> on the normals to <m>S</m>. We arrive at the notion of a <em>material surface</em> or <em>lamina</em> by imagining the mass of the shell concentrated on <m>S</m> in the following way: given any simple closed curve on <m>S</m>, we draw the normals to <m>S</m> through this curve; the mass included within the surface generated by these normals we regard as belonging to the portion of <m>S</m> within the curve, and this for every such curve. The <em>surface density</em>, or if misunderstanding is precluded, the density, of the lamina at <m>Q</m> is defined as the limit of the ratio of the mass of a piece of <m>S</m> containing <m>Q</m> to the area of the piece, as the maximum chord of the piece approaches 0. In addition to the terms material surface and lamina, the expressions <em>surface distribution</em>, and <em>surface spread</em>, are used.
+        </p>
+        <p>
+            As we have noted in studying the attraction of a material spherical surface, the notion of surface distribution is particularly useful in electrostatics, for a charge in equilibrium on a conductor distributes itself over the surface.
+        </p>
+        <p>
+            Now, according to Couloumb's law, two point charges of electricity in the same homogeneous medium, exert forces on each other which are given by Newton's law with the word mass replaced by charge, except that if the charges have like signs, they repel each other, and if opposite signs, they attract each other. A constant of proportionality will be determined by the units used and by the medium in which the charges are situated. Because of the mathematical identity, except for sign, between the laws governing gravitational and electric forces, any problem in attraction may be interpreted either in terms of gravitation or in terms of electrostatics. Thus, in the case of an electrostatic charge
+            <!-- page 11 (PDF 25) -->
+            on a conductor, the force at any point will be that due to a surface distribution.
+        </p>
+        <p>
+            As an illustration of the determination of the attraction due to a material surface, let us take a homogeneous circular disk, and a particle at a point <m>P</m> of its axis. Let the <m>(y, x)</m>-plane coincide with that of the disk, the origin being at the center. Then <m>Y</m> and <m>Z</m> vanish, by symmetry. Instead of the coördinates <m>\eta</m> and <m>\zeta</m>, let us use polar coördinates, <m>\varrho</m> and <m>\varphi</m>. If <m>\sigma</m> denotes the constant density, the element <m>\Delta S_k</m> of the disk, containing the point <m>Q_k (\varrho_k, \varphi_k)</m> will have a mass <m>\sigma \Delta S_k</m>; if this mass be regarded as concentrated at <m>Q_k</m>, it will exert on a unit particle at <m>P (x, 0, 0)</m> a force whose magnitude is
+            <!-- As printed: "(y, x)-plane". -->
+            <md>
+                \Delta F_k = \frac{\sigma \Delta S_k}{r_k^2} \quad \left(r_k = \overline{PQ_k} = \sqrt{\varrho_k^2 + x^2}\right),
+            </md>
+            and which makes with the <m>x</m>-axis an angle whose cosine is
+            <md>
+                \frac{-x}{r_k}
+            </md>
+            Hence
+            <md>
+                <mrow>X \amp = \lim \sum_k \Delta X_k = \lim \sum_k \frac{-\sigma x \Delta S_k}{r_k^3} = -\sigma x \iint_S \frac{dS}{r^3}</mrow>
+                <mrow>\amp = -\sigma x \int_0^{2\pi}\int_0^a \frac{\varrho\, d\varrho\, d\varphi}{[\varrho^2 + x^2]^{\frac{3}{2}}}.</mrow>
+            </md>
+            The integral is easily evaluated, and yields
+            <md>
+                X = -2\pi\sigma x\left[\frac{1}{|x|} - \frac{1}{\sqrt{a^2 + x^2}}\right].
+            </md>
+            The absolute value sign is important, for <m>\sqrt{x^2}</m> is not necessarily <m>x</m>.
+        </p>
+        <p>
+            As <m>x</m> becomes infinite, the ratio of the force to <m>\frac{-M}{x^2}</m> approaches 1, as the reader may verify. At any two points on the axis and equidistant from the disk, the forces are equal and opposite. As <m>P</m> approaches the disk, the force does not become infinite, as it does in the cases of particle and wire. We can account for this, at least qualitatively, by noticing that a given amount of mass is no longer concentrated at a point, or on a segment of a curve, but over an area. The force does, however, have a sudden reversal of direction on passing through the disk; the component of the force in the direction of the <m>x</m>-axis has a sudden decrease of <m>4\pi\sigma</m> as <m>P</m> passes through the disk in the direction of increasing <m>x</m>.
+        </p>
+        <exercises xml:id="ch1-exercises-6">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 6 -->
+            <exercise xml:id="ch1-ex-6-1">
+                <statement>
+                    <p>
+                        Write as a simple integral the expression for the force, at a point of its axis, due to a disk whose density is any continuous function <m>\sigma = f(\varrho)</m> of the distance
+                        <!-- page 12 (PDF 26) -->
+                        from the center. Examine the behavior of the force, as is done in the illustration in the text, if <m>f(\varrho) = a + b\varrho^2</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 6 -->
+            <exercise xml:id="ch1-ex-6-2">
+                <statement>
+                    <p>
+                        The <em>solid angle</em> subtended at <m>P</m> by a piece of surface, which is always cut at an angle greater than 0 by a variable ray from <m>P</m>, may be defined as the area of that part of the surface of the sphere with unit radius and center at <m>P</m> which is pierced by the rays from <m>P</m> to the given surface. Show that the component of the attraction at <m>P</m>, of a plane homogeneous lamina, in the direction of the normal to the lamina, is equal to the density times the solid angle which the lamina subtends at <m>P</m>. Verify the result of the example of the text by this theorem.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 6 -->
+            <exercise xml:id="ch1-ex-6-3">
+                <statement>
+                    <p>
+                        Find the attraction of a homogeneous plane rectangular lamina at a point on the normal to the plane of the lamina through one corner. The answer can be obtained by specialization of the results of the next exercise.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 6 -->
+            <exercise xml:id="ch1-ex-6-4">
+                <statement>
+                    <p>
+                        Find the attraction of a homogeneous plane rectangular lamina at any point not on the rectangle, by decomposing the rectangle into sums or differences of the rectangles obtained by drawing parallels to the sides of the given rectangle through the foot of the normal from <m>P</m>. The answer may be given as follows. Take <m>y</m>- and <m>z</m>-axes parallel to the sides of the rectangle, with origin at the foot of the perpendicular from <m>P</m>. Let the corners of the rectangle referred to these axes be <m>(b, c)</m>, <m>(b', c)</m>, <m>(b', c')</m> and <m>(b, c')</m>, in order, and let the distances from <m>P (x, 0, 0)</m> of these four points be <m>d_1</m>, <m>d_2</m>, <m>d_3</m>, and <m>d_4</m>, respectively. Then
+                        <md>
+                            <mrow>X = -\sigma\left[\tan^{-1}\frac{bc}{xd_1} - \tan^{-1}\frac{b'c}{xd_2} + \tan^{-1}\frac{b'c'}{xd_3} - \tan^{-1}\frac{bc'}{xd_4}\right],</mrow>
+                            <mrow>Y = \sigma\log\left[\frac{d_2 + c}{d_1 + c}\cdot\frac{d_4 + c'}{d_3 + c'}\right], \quad Z = \sigma\log\left[\frac{d_4 + b}{d_1 + b}\cdot\frac{d_2 + b'}{d_3 + b'}\right].</mrow>
+                        </md>
+                        <!-- The numerator subscript of the first fraction in Z is the font's 4 (as in d_4 + c' of Y), not the 1 of the denominator; checked at 600 dpi. -->
+                        It should be kept in mind that the numbers <m>b</m>, <m>c</m>, <m>b'</m>, <m>c'</m> may have either sign, or vanish.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 6 -->
+            <exercise xml:id="ch1-ex-6-5">
+                <statement>
+                    <p>
+                        Show that if the dimensions of the lamina of the last exercise become infinite, the force will not, in general, approach a limit. Show, on the other hand, that if the ratios of the distances of the sides of the rectangle from the origin approach 1 as these distances become infinite, the force does approach a limit, and investigate the character of this limiting force.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 6 -->
+            <exercise xml:id="ch1-ex-6-6">
+                <statement>
+                    <p>
+                        If, in working Exercise <xref ref="ch1-ex-6-1" text="custom">1</xref>, polar coördinates are used and the integration with respect to the angle is carried out first, the integrand of the remaining integral may be interpreted as the force due to a circular wire (see Exercise <xref ref="ch1-ex-5-4" text="custom">4</xref>, <xref ref="ch1-ex-5-4" text="custom">p. 10</xref>). What is the significance of this fact? Does it illustrate any principle which can be of use in other problems?
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 7. Curved Laminas -->
+    <section xml:id="ch1-curved-laminas">
+        <title>Curved Laminas</title>
+        <p>
+            So far, the surface distributions considered have been on flat surfaces. There is no difficulty in setting up the integrals for the force on a unit particle due to distributions on any smooth surfaces. We shall keep to the notation <m>P (x, y, z)</m> for the position of the attracted particle, and to <m>Q (\xi, \eta, \zeta)</m> for the point of the distribution whose coördinates are the variables of integration. The distance between these two points will be denoted by <m>r</m>. If <m>\sigma</m> is the density, we have
+            <!-- page 13 (PDF 27) -->
+            <md>
+                <mrow>X \amp = \iint_S \frac{\sigma(\xi - x)}{r^3}\, dS,</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch1-eq-2" number="yes">Y \amp = \iint_S \frac{\sigma(\eta - y)}{r^3}\, dS,</mrow>
+                <mrow>Z \amp = \iint_S \frac{\sigma(\zeta - z)}{r^3}\, dS,</mrow>
+            </md>
+            for the components of the attraction. The derivation of these formulas follows lines already marked out, and is commended as an exercise to the reader.
+        </p>
+        <p>
+            A particular type of surface distribution may receive special mention. It is that in which the surface is one of revolution, and the density is independent of the angle which fixes the meridian planes. Let us suppose that the surface is given by the meridian curve in the <m>(x, y)</m>-plane, in parametric form, <m>\xi = \xi(s)</m>, <m>\eta = \eta(s)</m>, <m>s</m> being the length of arc (<xref ref="ch1-figure-4" text="custom">fig. 4</xref>). Then the position of a point <m>Q</m> on the surface <m>S</m> is determined by a value of <m>s</m> and by the angle <m>\varphi</m> which the meridian plane through <m>Q</m> makes with a fixed meridian plane. We need to know the area of an element <m>\Delta S</m> of <m>S</m>, bounded by two meridian planes corresponding to an increment <m>\Delta\varphi</m> of <m>\varphi</m>, and by two parallel circles corresponding to an increment <m>\Delta s</m> of <m>s</m>. A complete strip of <m>S</m>, bounded by parallel circles, has an area given by the formula from the calculus
+            <md>
+                A = 2\pi\int_s^{s + \Delta s} \eta\, ds = 2\pi\eta'\Delta s
+            </md>
+            where <m>\eta'</m> is a properly chosen mean value. The portion of the strip between the two meridian planes is the fraction <m>\frac{\Delta\varphi}{2\pi}</m> of this amount. Hence <m>\Delta S = \eta'\Delta\varphi\Delta s</m>. Recalling the sum of which the integral is the limit, we see, then, that the first of the formulas <xref ref="ch1-eq-2"/> becomes
+            <md>
+                X = \int_{s_1}^{s_2}\int_0^{2\pi} \frac{\sigma(\xi - x)\eta}{r^3}\, d\varphi\, ds.
+            </md>
+        </p>
+        <!-- Original: Fig. 4, page 13 -->
+        <figure xml:id="ch1-figure-4">
+            <caption/>
+            <image source="ch1-figure-4" width="57%">
+                <description>
+                    <p>A piece of a surface of revolution, drawn in perspective as a solid widening from left to right, cut off by two planes perpendicular to its axis and by two meridian planes. Its upper meridian curve is labelled <m>s</m>. A dashed line along the axis meets, at a point of a meridian plane, a dashed vertical line labelled <m>\eta(s)</m> and a dashed horizontal line labelled <m>\xi(s)</m>. At the top of that meridian section a small shaded element is labelled <m>\Delta S</m>, its width along the parallel circle <m>\eta\Delta\varphi</m>; dashed lines from the axis to the element mark the angle <m>\Delta\varphi</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            If the attracted particle is on the axis, at <m>P (x, 0, 0)</m>, we need only this component of the force, for the perpendicular components vanish. Moreover, in this case, the integrand is independent of <m>\varphi</m>, so that the
+            <!-- page 14 (PDF 28) -->
+            formula becomes
+            <!-- Original: (3) -->
+            <md xml:id="ch1-eq-3" number="yes">
+                X = 2\pi\int_{s_1}^{s_2} \frac{\sigma(\xi - x)\eta}{[(\xi - x)^2 + \eta^2]^{\frac{3}{2}}}\, ds.
+            </md>
+        </p>
+        <p>
+            As an illustration of the attraction of spreads on curved surfaces, let us consider that due to a homogeneous hemispherical lamina at its center. In order to give an example of different methods, we shall employ first the general formulas <xref ref="ch1-eq-2"/>. If we take the <m>z</m>-axis along the axis of the hemisphere, <m>X = Y = 0</m>. Let us change the field of integration from the surface <m>S</m> itself, to its projection <m>S'</m> on the <m>(x, y)</m>-plane. Then for two corresponding elements of these fields, we have <m>\Delta S = \sec\gamma'\Delta S'</m>, where <m>\gamma'</m> is a suitable mean value of the angle between the normal to <m>S</m> and the <m>z</m>-axis. If <m>a</m> is the radius of the sphere, the third formula <xref ref="ch1-eq-2"/> becomes
+            <md>
+                Z = \sigma\iint_{S'} \frac{\zeta}{a^3}\sec\gamma\, dS'.
+            </md>
+            Since <m>\cos\gamma = \frac{\zeta}{a}</m>, this reduces to
+            <md>
+                Z = \frac{\sigma}{a^2}\iint_{S'} dS' = \frac{\sigma}{a^2}\cdot\pi a^2 = \pi\sigma.
+            </md>
+        </p>
+        <p>
+            The formula <xref ref="ch1-eq-3"/> also is applicable to this problem, if we take the <m>x</m>-axis along the axis of the hemisphere. We take the origin at the center, and write <m>s = a\varphi</m>, <m>\xi = a\cos\varphi</m>, <m>\eta = a\sin\varphi</m>. Then the formula becomes
+            <md>
+                X = 2\pi\sigma\int_0^{\frac{\pi}{2}} \cos\varphi\sin\varphi\, d\varphi = \pi\sigma.
+            </md>
+            as before.
+        </p>
+        <exercises xml:id="ch1-exercises-7">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 7 -->
+            <exercise xml:id="ch1-ex-7-1">
+                <statement>
+                    <p>
+                        Find the attraction of a lune of a homogeneous sphere, bounded by two great circles whose planes make an angle <m>2\alpha</m> with each other, at the center. Check for <m>\alpha = \frac{\pi}{2}</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 7 -->
+            <exercise xml:id="ch1-ex-7-2">
+                <statement>
+                    <p>
+                        Show that the <m>z</m>-component of the attraction at the center due to any portion of the upper half of a homogeneous spherical surface, is <m>Z = \frac{\sigma A}{a^2}</m>, where <m>a</m> is the radius of the sphere, <m>\sigma</m> the density, and <m>A</m> the area of the projection of the portion in question on the <m>(x, y)</m>-plane. Check the result of the example of the text by this result.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 7 -->
+            <exercise xml:id="ch1-ex-7-3">
+                <statement>
+                    <p>
+                        Determine the attraction at the center due to the portion of the upper half of the homogeneous spherical surface <m>x^2 + y^2 + z^2 = a^2</m> which is cut out by the cone
+                        <md>
+                            z^2 = \frac{x^2}{\alpha^2} + \frac{y^2}{\beta^2}.
+                        </md>
+                        Answer, <m>X = Y = 0</m>, <m>Z = \frac{\pi\sigma\alpha^2\beta^2}{(1 + \alpha^2)(1 + \beta^2)}</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 15 (PDF 29) -->
+            <!-- Original: Exercise 4, § 7 -->
+            <exercise xml:id="ch1-ex-7-4">
+                <statement>
+                    <p>
+                        Find the attraction due to a homogeneous right circular cylindrical surface, at a point <m>P</m> of its axis. Check the result a) by taking <m>P</m> at the center, b) by taking <m>P</m> at a great distance, and c) by allowing the radius of the cylinder to approach 0, <m>P</m> being on the axis extended. Compare with the attraction of a straight wire, studied in <xref ref="ch1-special-bodies"/> (<xref ref="ch1-special-bodies" text="custom">page 4</xref>).
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 7 -->
+            <exercise xml:id="ch1-ex-7-5">
+                <statement>
+                    <p>
+                        Study the attraction due to a homogeneous spherical shell by means of the formula <xref ref="ch1-eq-3"/>. Determine the break in the radial component of the force at the surface.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 7 -->
+            <exercise xml:id="ch1-ex-7-6">
+                <statement>
+                    <p>
+                        Obtain the formula <xref ref="ch1-eq-3"/> on the assumption that the attraction is correctly given by regarding the surface as the limiting form of a large number of circular wires.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 7 -->
+            <exercise xml:id="ch1-ex-7-7">
+                <statement>
+                    <p>
+                        Find the attraction of a homogeneous spherical cap, at a point of its axis. Check your result by allowing the cap to spread over the whole sphere. Draw a curve representing in magnitude and sign the component of the force in the direction of the axis as a function of the position of <m>P</m> when the cap comprises nearly the whole sphere. Compare it with the curve for the complete sphere.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 7 -->
+            <exercise xml:id="ch1-ex-7-8">
+                <statement>
+                    <p>
+                        Change the variable of integration in <xref ref="ch1-eq-3"/> to the abscissa <m>\xi</m>. Find the attraction at the focus of that portion of the homogeneous surface which is the paraboloid of revolution whose meridian curve is <m>\eta^2 = 2m\xi</m>, cut off by the plane <m>\xi = h</m>, the density being constant.<!-- The point after "constant" is not visible on the page. --> Check by allowing <m>h</m> to approach zero, the total mass remaining constant. Find the value of <m>h</m> for which the force vanishes. Answers,
+                        <md>
+                            X = \frac{8}{3}\pi\sigma\left[1 - \frac{(m + 6h)\sqrt{m}}{(m + 2h)^{\frac{3}{2}}}\right], \qquad h = \frac{m}{2}(3 + 2\sqrt{3}).
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 9, § 7 -->
+            <exercise xml:id="ch1-ex-7-9">
+                <statement>
+                    <p>
+                        Find the attraction, at the cusp, of that portion of the homogeneous lamina whose meridian curve is <m>\varrho = a(1 - \cos\varphi)</m>, <m>0 \lt \alpha \leqq \varphi \leqq \beta</m>. Show that this force remains finite as <m>\alpha</m> approaches 0, and find, in particular, the force due to the whole closed surface.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 8. Ordinary Bodies, or Volume Distributions -->
+    <section xml:id="ch1-volume-distributions">
+        <title>Ordinary Bodies, or Volume Distributions</title>
+        <p>
+            Suppose we have a body occupying a portion <m>V</m> of space. By the <em>density</em> <m>\varkappa</m> (or the volume density), of the body, at <m>Q</m>, we mean the limit of the ratio of the mass of a portion of the body containing <m>Q</m> to the volume of that portion, as its maximum chord approaches 0. It is customary to regard this limit as not existing unless the ratio approaches a limit independent of the shape of the portion for which it is calculated, and it is similar also with surface and linear densities. We shall assume, as usual, that the density exists and is continuous. The only physically important cases in which the densities are discontinuous may be treated by regarding the body as composed of several partial bodies in each of which the density is continuous.
+        </p>
+        <p>
+            The setting up of the integrals for the force due to volume distributions is so like the corresponding process for the distributions already treated that we may confine ourselves to setting down the results:
+            <!-- Original: (4) -->
+            <md xml:id="ch1-eq-4" number="yes">
+                X = \iiint_V \frac{\varkappa(\xi - x)}{r^3}\, dV, \quad Y = \iiint_V \frac{\varkappa(\eta - y)}{r^3}\, dV, \quad Z = \iiint_V \frac{\varkappa(\zeta - z)}{r^3}\, dV.
+            </md>
+        </p>
+        <p>
+            <!-- page 16 (PDF 30) -->
+            An illustration of the determination of the attraction of a volume distribution has been given in <xref ref="ch1-special-bodies"/> (<xref ref="ch1-solid-sphere" text="custom">p. 7</xref>). As a second example, let us consider the attraction of a homogeneous right circular cylinder, at a point of its axis, extended. Let us take the <m>z</m>-axis along that of the cylinder, with the origin at the point <m>P</m> the attraction at which is to be found. Cylindrical coördinates are most appropriate, that is, the coördinate <m>\zeta</m> of <m>Q</m>, and the polar coördinates <m>\varrho</m> and <m>\varphi</m> of the projection of <m>Q</m> on the <m>(x, y)</m>-plane. The element of volume is then given by <m>\Delta V = \varrho'\Delta\varrho\Delta\varphi\Delta\zeta</m>, where <m>\varrho'</m> is a suitable mean value. Then, if <m>a</m> is the radius of the cylinder, and <m>\zeta = b</m> and <m>\zeta = c</m> the equations of the bounding planes <m>(0 \lt b \lt c)</m>, the third equation <xref ref="ch1-eq-4"/> becomes
+            <md>
+                Z = \varkappa\int_b^c\int_0^{2\pi}\int_0^a \frac{\zeta\varrho}{[\zeta^2 + \varrho^2]^{\frac{3}{2}}}\, d\varrho\, d\varphi\, d\zeta.
+            </md>
+            The integral is easily evaluated. The result can be given the form
+            <md>
+                Z = \frac{2M}{a^2 h}[h + d_1 - d_2],
+            </md>
+            where <m>M</m> is the total mass, <m>h</m> the altitude and <m>d_1</m> and <m>d_2</m> the distances from <m>P</m> of the nearest and farthest points of the curved surface of the cylinder, respectively. It can be checked as was Exercise <xref ref="ch1-ex-7-4" text="custom">4</xref> of the last section. It will be observed that the force remains finite as <m>P</m> approaches the cylinder.
+        </p>
+        <exercises xml:id="ch1-exercises-8">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 8 -->
+            <exercise xml:id="ch1-ex-8-1">
+                <statement>
+                    <p>
+                        Find the attraction due to a homogeneous hollow sphere, bounded by concentric spheres, at points outside the outer and within the inner sphere.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 8 -->
+            <exercise xml:id="ch1-ex-8-2">
+                <statement>
+                    <p>
+                        Show that if the above hollow sphere, instead of being homogeneous, has a density which is any continuous function of the distance from the center, the attraction at any exterior point will be the same as that due to a particle of the same mass at the center, and that the attraction at any interior point will vanish.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 8 -->
+            <exercise xml:id="ch1-ex-8-3">
+                <statement>
+                    <p>
+                        Derive the following formula for the attraction of a body of revolution whose density is independent of the meridian angle <m>\varphi</m>, at a point of its axis:
+                        <md>
+                            X = 2\pi\int_{\xi_1}^{\xi_2}\int_0^{f(\xi)} \frac{\varkappa(\xi - x)\varrho}{[(\xi - x)^2 + \varrho^2]^{\frac{3}{2}}}\, d\varrho\, d\xi,
+                        </md>
+                        where <m>\varrho</m> is the distance of the point <m>Q</m> from the axis, <m>\xi</m> its distance from the <m>(y, z)</m>-plane, and <m>\varrho = f(\xi)</m> the equation of a meridian curve of the bounding surface.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 8 -->
+            <exercise xml:id="ch1-ex-8-4">
+                <statement>
+                    <p>
+                        Show that if <m>\varkappa</m> depends only on <m>\xi</m>, the formula of the last exercise becomes
+                        <md>
+                            X = 2\pi\int_{\xi_1}^{\xi_2} \varkappa\left[\frac{\xi - x}{|\xi - x|} - \frac{\xi - x}{\sqrt{(\xi - x)^2 + f^2(\xi)}}\right] d\xi.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 17 (PDF 31) -->
+            <!-- Original: Exercise 5, § 8 -->
+            <exercise xml:id="ch1-ex-8-5">
+                <statement>
+                    <p>
+                        A certain text book contains the following problem. <lq/>Show that the attraction at the focus of a segment of a paraboloid of revolution bounded by a plane perpendicular to the axis at a distance <m>b</m> from the vertex is of the form
+                        <md>
+                            4\pi a\varkappa\log\frac{a + b}{a}
+                        </md><rq/>.
+                        <!-- The quotation runs into the display, and its closing marks and the full stop are printed after the formula on the display's line; a q cannot hold a display, so the marks are lq and rq. -->
+                    </p>
+                    <p>
+                        Show that this result must be wrong because it does not give a proper limiting form as <m>b</m> approaches 0, the total mass remaining constant. Determine the correct answer. The latus rectum of the meridian curve is supposed to be <m>4a</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 8 -->
+            <exercise xml:id="ch1-ex-8-6">
+                <statement>
+                    <p>
+                        Show that there exists in any body whose density is nowhere negative, corresponding to a given direction and a given exterior point <m>P</m>, a point <m>Q</m>, such that the component in the given direction of the force at <m>P</m> is unchanged if the body is concentrated at <m>Q</m>. Why does not this show that there is always an equivalent particle located <em>in</em> the body?
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 9. The Force at Points of the Attracting Masses -->
+    <section xml:id="ch1-interior-points">
+        <title>The Force at Points of the Attracting Masses</title>
+        <p>
+            So far, we have been considering the force at points outside the attracting body. But the parts of a body must attract each other. At first sight, it would seem that since the force varies inversely with the square of the distance, it must become infinite as the attracted particle approaches or enters the region occupied by masses, and so it is, with particles or material curves. We have seen, however, that surface and volume distributions are possible, for which this does not occur. This is less surprising if we think of the situation as follows. If <m>P</m> lies on the boundary of, or within, the attracting body, the matter whose distance from <m>P</m> lies between <m>r</m> and <m>2r</m>, say, has a mass not greater than some constant times <m>r^3</m>, and since its distance from <m>P</m> is not less than <m>r</m>, the magnitude of its attraction at <m>P</m> cannot exceed a constant times <m>r</m>. Thus the nearer masses exercise not more, but less attraction than the remoter.
+        </p>
+        <p>
+            Let us turn to the question of the calculation of the force at an interior or boundary point. The integrals <xref ref="ch1-eq-4"/> are then meaningless, in the ordinary sense, since the integrands become infinite. If, however, the integrals are extended, not over the whole of <m>V</m>, but over what is left after the removal of a small volume <m>v</m> containing <m>P</m> in its interior, they yield definite values. If these values approach limits as the maximum chord of <m>v</m> approaches 0 <em>these limits are regarded as the components of the force at <m>P</m> due to the whole body.</em> This amounts to a new assumption, or to an extension of Newton's law. It is found to be entirely satisfactory from the standpoint of physics. We may state it more briefly as follows: the formulas <xref ref="ch1-eq-4"/> still give the force at <m>P</m>, even though <m>P</m> is interior to, or on the boundary of <m>V</m>, provided the integrals, which are now improper integrals, converge.
+        </p>
+        <p>
+            We shall now show that in all cases in which the volume density is continuous<mdash/>or even if it is merely integrable and bounded<mdash/>the integrals always converge. Let us consider the <m>z</m>-component. The others admit of
+            <!-- page 18 (PDF 32) -->
+            the same treatment. We may also confine ourselves to the case in which <m>P</m> is interior to the body, for we may regard the body as part of a larger one in which the density is 0 outside the given body. Let <m>v</m> be a small region, containing <m>P</m> in its interior. We have to show that
+            <md>
+                Z' = \iiint_{V - v} \frac{\varkappa(\zeta - z)}{r^3}\, dV
+            </md>
+            approaches a limit as <m>v</m> shrinks down on <m>P</m>, <m>v</m> having any shape<!-- Original: footnote 1, page 18 --><fn>The limit is not regarded as existing if it is necessary to restrict the shape of <m>v</m> in order to obtain a limit. The only restrictions on <m>v</m> are that it shall have a boundary of a certain degree of smoothness (be a regular region in the sense of Chapter IV, § 8, p. 100<!-- XREF: ch4, § 8, page 100 (PDF 114), regular regions -->), that it shall contain <m>P</m> in its interior, and that its maximum chord shall approach 0.</fn>.
+        </p>
+        <p>
+            But how can we show that <m>Z'</m> approaches a limit unless we know what the limit is? If a variable approaches a limit, its various values draw indefinitely near each other. It is the converse of this fact that we need, and which may be stated as follows<!-- Original: footnote 2, page 18 --><fn>This test for the existence of a limit was used by Cauchy, and is sometimes referred to as the Cauchy test. A proof of its sufficiency for the case of a function of a single variable is to be found in Osgood: <pubtitle>Funktionentheorie</pubtitle>, 4th ed., Leipzig, 1923, Chap. I, § 7, pp. 33<ndash/>35; 5th ed. (1928), pp. 30<ndash/>32. See also Fine, <pubtitle>College Algebra</pubtitle>, Boston, 1901, pp. 60<ndash/>63. A modification of the proof to suit the present case involves only formal changes.</fn>: a necessary and sufficient condition that <m>Z'</m> approach a limit is that to any positive test number <m>\varepsilon</m> there corresponds a number <m>\delta \gt 0</m> such that if <m>v</m> and <m>v'</m> are any two regions containing <m>P</m> and contained in the sphere of radius <m>\delta</m> about <m>P</m>,
+            <md>
+                \left|\iiint_{V - v} \frac{\varkappa(\zeta - z)}{r^3}\, dV - \iiint_{V - v'} \frac{\varkappa(\zeta - z)}{r^3}\, dV\right| \lt \varepsilon.
+            </md>
+        </p>
+        <p>
+            Let us examine this inequality. If we take away from both regions of integration that part of <m>V</m> which lies outside the sphere <m>\sigma</m> of radius <m>\delta</m> about <m>P</m>, the difference of the two integrals is unaltered. Our aim will then be attained if we can show that each of the resulting integrals can be made less in absolute value than <m>\frac{\varepsilon}{2}</m> by proper choice of <m>\delta</m>. The following treatment will hold for either.
+            <md>
+                I = \left|\iiint_{\sigma - v} \frac{\varkappa(\zeta - z)}{r^3}\, dV\right| \leqq B\iiint_{\sigma - v} \frac{|\zeta - z|}{r^3}\, dV,
+            </md>
+            <!-- The left bar of |ζ − z| is faint and barely visible on the page; the right bar is printed. -->
+            where <m>B</m> is an upper bound for <m>|\varkappa|</m>. We can easily obtain a bound for the last integral by replacing it by an iterated integral in spherical coördinates, with <m>P</m> as pole, and <m>z</m>-axis as axis. It then ceases to be improper, even when extended over the whole of <m>\sigma</m>, and as the integrand is nowhere
+            <!-- page 19 (PDF 33) -->
+            negative, this extension of the field cannot decrease its value. Hence
+            <md>
+                I \lt B\int_0^{\pi}\int_0^{2\pi}\int_0^{\delta} \left|\frac{\varrho\cos\vartheta}{\varrho^3}\right| \varrho^2\, d\varrho\, d\varphi \sin\vartheta\, d\vartheta \lt B\int_0^{\pi}\int_0^{2\pi}\int_0^{\delta} d\varrho\, d\varphi\, d\vartheta = 2B\pi^2\delta.
+            </md>
+            Hence <m>I</m> can be made less than <m>\frac{\varepsilon}{2}</m> by taking <m>\delta \lt \frac{\varepsilon}{4B\pi^2}</m>. The condition that <m>Z'</m> approach a limit is thus fulfilled, and the integrals <xref ref="ch1-eq-4"/> are convergent, as was to be proved.
+        </p>
+        <p>
+            When we come to the computation of the attraction at interior points of special bodies, we see the advantage of being unrestricted as to the shapes of the volumes <m>v</m> removed. For we may use any convenient system of coördinates, and remove volumes conveniently described in terms of these coördinates.
+        </p>
+        <p>
+            As an illustration, let us find the attraction of a homogeneous sphere <m>S</m> at the interior point <m>P</m>. We cut out <m>P</m> by means of two spheres <m>S'</m> and <m>S''</m>, concentric with <m>S</m>. The hollow sphere bounded by <m>S''</m> and <m>S</m> then exercises no force at <m>P</m>, while the sphere bounded by <m>S'</m> attracts at <m>P</m> as if concentrated at the center. As the region cut out, between the two spheres <m>S'</m> and <m>S''</m>, shrinks down, the attraction at <m>P</m> approaches as limit the attraction of a particle at the center whose mass is that of the concentric sphere through <m>P</m>. In symbols,
+            <md>
+                Z = -\frac{4}{3}\pi\varkappa z.
+            </md>
+            The attraction of a homogeneous sphere at an interior point is thus toward the center, and varies as the distance from the center.
+        </p>
+        <p>
+            It will be observed that the region <m>v</m> cut out in these considerations, did not shrink to 0 in its maximum chord. However, its volume did shrink to 0, and if an integral is convergent, the limit thus obtained is the same as if the maximum chord shrinks to 0. Indications as to the proof of this statement will be given in connection with Exercise <xref ref="ch1-ex-9-18" text="custom">18</xref>, below.
+        </p>
+        <exercises xml:id="ch1-exercises-9">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 9 -->
+            <exercise xml:id="ch1-ex-9-1">
+                <statement>
+                    <p>
+                        Find the attraction, at an interior point on the axis, due to a homogeneous right circular cylinder. Answer,
+                        <md>
+                            F = 2\pi\varkappa(h_2 - h_1 + d_2 - d_1),
+                        </md>
+                        where <m>h_1</m>, <m>h_2</m> are distances of <m>P</m> from the centers, and <m>d_1</m>, <m>d_2</m>, from the circumferences of the bases.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 9 -->
+            <exercise xml:id="ch1-ex-9-2">
+                <statement>
+                    <p>
+                        Show that in Exercise <xref ref="ch1-ex-8-5" text="custom">5</xref>, <xref ref="ch1-volume-distributions"/>, the quoted result must be wrong because it is incompatible with the fact that for <m>b \lt a</m> the force must be to the left, while for <m>b \gt 2a</m> it must be to the right, and so vanish at some intermediate point. This involves the justifiable assumption that the force varies continuously with <m>b</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 9 -->
+            <exercise xml:id="ch1-ex-9-3">
+                <statement>
+                    <p>
+                        Show that the formula of Exercise <xref ref="ch1-ex-8-4" text="custom">4</xref> (<xref ref="ch1-ex-8-4" text="custom">page 16</xref>) holds when <m>P</m> is an interior point on the axis of the body. Are there any precautions to be observed in applying it?
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 20 (PDF 34) -->
+            <!-- Original: Exercise 4, § 9 -->
+            <exercise xml:id="ch1-ex-9-4">
+                <statement>
+                    <p>
+                        Lack of homogeneity in the earth's crust produces variations in gravity. This fact has been used with some success in prospecting for hidden ore and oil deposits. An instrument used is the Eotvos<!-- Original: footnote 1, page 20 --><fn>For an account of this sensitive instrument, see F. R. Helmert, in the <pubtitle>Encyklopädie der mathematischen Wissenschaften</pubtitle>, Vol. VI, I, 7, p. 166; L. Oertling, Ltd., <pubtitle>The Eotvös Torsion Balance</pubtitle>, London 1925; or Stephen Rybar, in <pubtitle>Economic Geology</pubtitle>, Vol. 18 (1923), pp. 639<ndash/>662.</fn> gravity variometer or torsion balance. A body of matter heavier than the surrounding material will change the field of force by the attraction of a body of the same size, shape, and position whose density is the difference between that of the actual body and the surrounding material. Investigate the order of magnitude of the change in the force produced by a sphere of density <m>1/2</m>, of radius 200 feet, imbedded in material of density <m>1/3</m> and tangent to the earth's surface, the average density of the earth being taken as unity.
+                    </p>
+                    <p>
+                        Answer, at the highest point of the sphere, gravity is increased by about <m>1.6 \times 10^{-4}</m> percent, and it falls off per foot of horizontal distance by about <m>4 \times 10^{-9}</m> percent.<!-- The decimal point of 1·6 and the final point are faint or lost on the page. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 9 -->
+            <exercise xml:id="ch1-ex-9-5">
+                <statement>
+                    <p>
+                        Show that within a spherical cavity in a homogeneous sphere, not concentric with it, the force is constant in magnitude and direction. This should be done without further integrations, simply making use of the result of the example of the text.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 9 -->
+            <exercise xml:id="ch1-ex-9-6">
+                <statement>
+                    <p>
+                        Determine the attraction at interior points due to a sphere whose density is a function of the distance from the center.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 9 -->
+            <exercise xml:id="ch1-ex-9-7">
+                <statement>
+                    <p>
+                        Find the attraction of the homogeneous paraboloid of revolution whose meridian curve is <m>\eta^2 = 4a\xi</m>, cut off by the plane <m>\xi = h</m>, at any point of the axis. Answers,
+                        <md>
+                            <mrow>X \amp = 2\pi\varkappa\left[h - x - d + 2a\log\frac{h - x + 2a + d}{2a(x - a)}\right], \amp \amp \text{if } x \leqq 0,</mrow>
+                            <mrow>X \amp = 2\pi\varkappa\left[x - h - d + 2a\log\frac{h - x + 2a + d}{2a}\right], \amp \amp \text{if } x \geqq 0,</mrow>
+                        </md>
+                        <!-- UNREADABLE: PDF page 34, the first letter inside the bracket of the second line is broken; only its right half shows. Read as x (x − h), the counterpart of h − x in the first line. -->
+                        where <m>d</m> is the distance of the attracted point <m>P (x, 0, 0)</m> from the edge of the solid.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 9 -->
+            <exercise xml:id="ch1-ex-9-8">
+                <statement>
+                    <p>
+                        Verify that the force changes continuously as the attracted particle moves into and through the masses in Exercises <xref ref="ch1-ex-9-1" text="custom">1</xref>, <xref ref="ch1-ex-9-5" text="custom">5</xref> and <xref ref="ch1-ex-9-6" text="custom">6</xref>.<!-- The final point is not visible on the page. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 9, § 9 -->
+            <exercise xml:id="ch1-ex-9-9">
+                <statement>
+                    <p>
+                        Verify that the derivative of the axial component of the force in the direction of the axis experiences a break of <m>4\pi\varkappa</m> as <m>P</m> enters or leaves the masses, in Exercises <xref ref="ch1-ex-9-1" text="custom">1</xref>, <xref ref="ch1-ex-9-5" text="custom">5</xref> and <xref ref="ch1-ex-9-6" text="custom">6</xref>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 10, § 9 -->
+            <exercise xml:id="ch1-ex-9-10">
+                <statement>
+                    <p>
+                        Determine the attraction of a homogeneous spheroid, at a pole. Answers, for an oblate spheroid of equatorial radius <m>b</m>, the magnitude of the force is
+                        <md>
+                            F = \frac{3M}{b^2 e^3}\left(e - \sqrt{1 - e^2}\sin^{-1} e\right),
+                        </md>
+                        and for a prolate spheroid of polar radius <m>a</m>,
+                        <md>
+                            F = \frac{3M}{a^2 e^3}\left[\log\sqrt{\frac{1 + e}{1 - e}} - e\right],
+                        </md>
+                        <m>e</m> being the eccentricity of the meridian curve.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 11, § 9 -->
+            <exercise xml:id="ch1-ex-9-11">
+                <statement>
+                    <p>
+                        A body is bounded by a) a conical surface which cuts from the surface of the unit sphere about the vertex <m>P</m> of the conical surface, a region <m>\Omega</m>, and by b) a surface whose equation in spherical coördinates with <m>P</m> as pole is <m>\varrho = f(\varphi, \vartheta)</m>.
+                        <!-- page 21 (PDF 35) -->
+                        Show that the component of the attraction at <m>P</m> in the direction of the polar axis is
+                        <md>
+                            Z = \iint_{\Omega}\left[\int_0^{f(\varphi, \vartheta)} \varkappa\, d\varrho\right]\cos\vartheta\, d\Omega,
+                        </md>
+                        or, if the density is constant,
+                        <md>
+                            Z = \varkappa\iint_{\Omega} f(\varphi, \vartheta)\cos\vartheta\, d\Omega.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 12, § 9 -->
+            <exercise xml:id="ch1-ex-9-12">
+                <statement>
+                    <p>
+                        Show that the attractions, at the center of similitude, of two similar and similarly placed bodies, have the same line of action, and are in magnitude as the linear dimensions of the bodies.<!-- The final point is not visible on the page. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 13, § 9 -->
+            <exercise xml:id="ch1-ex-9-13">
+                <statement>
+                    <p>
+                        Find the attraction at the vertex due to a right circular cone of constant density. Answer, <m>2\pi\varkappa h(1 - \cos\alpha)</m>.<!-- The final point is not visible on the page. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 14, § 9 -->
+            <exercise xml:id="ch1-ex-9-14">
+                <statement>
+                    <p>
+                        The same for a spherical sector, bounded by a right circular conical surface and a sphere with center at the vertex of the cone. Answer, <m>\pi a\varkappa\sin^2\alpha</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 15, § 9 -->
+            <exercise xml:id="ch1-ex-9-15">
+                <statement>
+                    <p>
+                        By subtracting the results of the last two exercises, find the attraction at the center due to a spherical cap.<!-- The final point is not visible on the page. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 16, § 9 -->
+            <exercise xml:id="ch1-ex-9-16">
+                <statement>
+                    <p>
+                        Find the attraction due to a homogeneous hemisphere at a point of the edge.<!-- The point after "edge" is not visible on the page. --> Answer,
+                        <md>
+                            \frac{2}{3}\pi a\varkappa, \qquad \frac{4}{3}a\varkappa, \qquad 0.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 17, § 9 -->
+            <exercise xml:id="ch1-ex-9-17">
+                <statement>
+                    <p>
+                        A mountain has approximately the form of a hemisphere of radius <m>a</m>, and its density is <m>\varkappa'</m>. If higher powers of <m>\frac{a}{R}</m> are neglected, show that the difference in latitude at the northern and southern edges of the mountain, as observed by the direction of gravity, is
+                        <md>
+                            \frac{a}{R}\left(2 + \frac{\varkappa'}{\varkappa}\right),
+                        </md>
+                        where <m>R</m> and <m>\varkappa</m> are the radius and mean density of the earth.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 18, § 9, with parts (a) and (b) -->
+            <exercise xml:id="ch1-ex-9-18">
+                <task>
+                    <statement>
+                        <p>
+                            Show that if <m>f(Q)</m> is an integrable function of the coordinates <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> of <m>Q</m>, and bounded in any portion of <m>V</m> which does not contain <m>P</m>, and if
+                            <md>
+                                \iiint_V f(Q)\, dV
+                            </md>
+                            is convergent, then
+                            <md>
+                                \iiint_v f(Q)\, dV
+                            </md>
+                            approaches 0 with the maximum chord of <m>v</m>, where <m>v</m> is any portion of <m>V</m> with <m>P</m> in its interior.
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            On the same hypothesis, show that
+                            <md>
+                                \iiint_V f(Q)\, dV = \lim\iiint_{V - u} f(Q)\, dV
+                            </md>
+                            as the <em>volume</em> of <m>u</m> approaches 0, whether the maximum chord of <m>u</m> does, or does not, approach 0. Suggestion. It is required to show that
+                            <md>
+                                \iiint_u f(Q)\, dV \rightarrow 0
+                            </md>
+                            with the volume of <m>u</m>. Consider the portions <m>u_1</m> and <m>u_2</m> of <m>u</m>, inside and outside a sphere of radius <m>\delta</m>. Show first how the integral over <m>u_1</m> can be made less than <m>\frac{\varepsilon}{2}</m> in absolute value by properly choosing <m>\delta</m>, and then how, with <m>\delta</m> fixed, the integral over <m>u_2</m> can be made less than <m>\frac{\varepsilon}{2}</m> in absolute value.
+                        </p>
+                    </statement>
+                </task>
+            </exercise>
+            <!-- page 22 (PDF 36) -->
+            <!-- The original continues § 9 after its exercises with this passage, under the italic run-in head "Ellipsoidal Homoeoid."  PreTeXt allows nothing in a section after its exercises division but other specialized divisions, so the passage is held in the conclusion of the exercises division, titled with the run-in head.  It is text of § 9, not an exercise. -->
+            <conclusion xml:id="ch1-ellipsoidal-homoeoid">
+                <title>Ellipsoidal Homoeoid</title>
+                <p>
+                    We have seen that a homogeneous body bounded by concentric spheres exercises no attraction in the cavity. Newton showed that the same is true for an ellipsoidal homoeoid, or body bounded by two similar ellipsoids having their axes in the same lines. To prove it, we first establish a lemma: let <m>P</m> be any point within the cavity; draw any line through <m>P</m>, and let <m>A</m>, <m>A'</m>, <m>B'</m>, <m>B</m> be its intersections with the ellipsoids, in order; then <m>AA' = B'B</m> (<xref ref="ch1-figure-5" text="custom">fig. 5</xref>). The problem is reduced to the similar problem for two similar coaxial ellipses if we pass the plane through the center <m>O</m> of the ellipsoids and the line <m>AB</m>. In this plane, we take axes through <m>O</m>, with <m>x</m>-axis parallel to <m>AB</m>. The equations of the ellipses may then be written
+                    <md>
+                        <mrow>Ax^2 + 2Hxy + By^2 - a = 0,</mrow>
+                        <mrow>Ax^2 + 2Hxy + By^2 - b = 0,</mrow>
+                    </md>
+                    and the equation of <m>AB</m> will be <m>y = c</m>. The abscissas of <m>A</m> and <m>B</m> are then the roots of the equation obtained by eliminating <m>y</m> between <m>y = c</m> and the equation of the first ellipse:
+                    <md>
+                        Ax^2 + 2Hcx + (Bc^2 - a) = 0,
+                    </md>
+                    so that the midpoint of the chord <m>AB</m> has the abscissa <m>\frac{-Hc}{A}</m>. But this value is independent of <m>a</m>, and therefore the midpoints of the chords <m>AB</m> and <m>A'B'</m> coincide. Hence <m>AA' = B'B</m>, as we wished to prove.
+                </p>
+                <!-- Original: Fig. 5, page 22 -->
+                <figure xml:id="ch1-figure-5">
+                    <caption/>
+                    <image source="ch1-figure-5" width="35%">
+                        <description>
+                            <p>Two similar, similarly placed ellipses, one inside the other, tilted with their long axes rising to the right, crossed by a vertical axis and by two horizontal lines. The upper horizontal line meets the outer ellipse at <m>A</m> on the left and <m>B</m> on the right, and the inner ellipse at <m>A'</m> and <m>B'</m>; the point <m>P</m> is marked on it inside the inner ellipse.</p>
+                        </description>
+                    </image>
+                </figure>
+                <p>
+                    Now by Exercise <xref ref="ch1-ex-9-11" text="custom">11</xref>, the <m>z</m>-component of the attraction at <m>P</m> may be written
+                    <md>
+                        Z = \varkappa\iint_{\Omega}[F(\varphi, \vartheta) - f(\varphi, \vartheta)]\cos\vartheta\, d\Omega,
+                    </md>
+                    where <m>\varrho = F(\varphi, \vartheta)</m> and <m>\varrho = f(\varphi, \vartheta)</m> are the equations of the ellipsoids in spherical coördinates with <m>P</m> as pole, and where <m>\Omega</m> denotes the entire surface of the unit sphere about <m>P</m>. By the lemma, <m>F(\varphi, \vartheta) - f(\varphi, \vartheta)</m> remains unchanged when the direction of a ray is reversed, <em>i. e.</em>, when <m>\varphi</m> is replaced by <m>\varphi + \pi</m> and <m>\vartheta</m> by <m>\pi - \vartheta</m>. On the other hand, <m>\cos\vartheta</m> is replaced by its negative by this substitution. Thus the integral consists of pairs of equal and opposite elements, and so vanishes. As the <m>z</m>-axis may have any direction, it follows that the force in the cavity vanishes, as was to be proved.
+                </p>
+            </conclusion>
+        </exercises>
+    </section>
+
+    <!-- Original: 10. Legitimacy of the Amplified Statement of Newton's Law; Attraction between Bodies -->
+    <section xml:id="ch1-legitimacy">
+        <title>Legitimacy of the Amplified Statement of Newton's Law; Attraction between Bodies</title>
+        <p>
+            We revert now to the amplified statement of Newton's law given in <xref ref="ch1-continuous-bodies"/> (<xref ref="ch1-amplified-statement" text="custom">page 3</xref>), and to a study of the attraction between bodies neither of
+            <!-- page 23 (PDF 37) -->
+            which is a particle. The justification of the amplified statement must rest on the consistency of its consequences with observation and experiment. At the same time, it is hardly fair to call our physical assumption an amplified statement of Newton's law, unless it is consistent with this law. Our test of consistency will be this. As the dimensions of two bodies approach 0 in comparison with their distance apart, does their attraction, determined on the basis of the amplified statement, approach that given by Newton's law for particles? We shall see that this is indeed the case. Incidentally, we shall gain a deeper insight into the nature of the force between two bodies, and our inquiry will clothe the notion of particle with a broader significance.
+        </p>
+        <p>
+            The first point to be noticed is that a body does not, in general, exert a single force on another, but exerts forces on the parts of that body. In the case of a deformable body, these forces cannot, as a rule, be combined to form a system of even a finite number of forces. We shall therefore confine ourselves to rigid bodies, for present purposes. It is shown in works on statics<!-- Original: footnote 1, page 23 --><fn>See, for instance, Appell: <pubtitle>Traité de mécanique rationelle</pubtitle>, Paris 1902, Vol. I, Chap. IV.</fn> that the forces on a rigid body are equivalent to a single force at an arbitrarily selected point <m>O</m> of the body <em>and</em> a couple. The single force is the resultant of all the forces acting on the body, thought of as concurrent. The couple depends on the position of <m>O</m>, and its moment is the vector sum of the moments with respect to <m>O</m> of the forces acting on the body. If the forces acting are <m>(X_i, Y_i, Z_i)</m>, applied at <m>(x_i, y_i, z_i)</m>, <m>i = 1, 2, \dots n</m>, we have for the single resultant force,
+            <!-- Original: (5) -->
+            <md xml:id="ch1-eq-5" number="yes">
+                X = \sum_i X_i, \quad Y = \sum_i Y_i, \quad Z = \sum_i Z_i,
+            </md>
+            and if the point <m>O</m> at which this force is assumed to act is the origin of coördinates, we have for the moment of the couple
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch1-eq-6" number="yes">L = \sum_i (y_i Z_i - z_i Y_i), \quad M = \sum_i (z_i X_i - x_i Z_i),</mrow>
+                <mrow>N = \sum_i (x_i Y_i - y_i X_i).</mrow>
+            </md>
+            If the forces, instead of being finite in number, are continuously distributed, the summation signs are to be replaced by integrals. For the sake of simplicity, we continue for the present, with a finite number.
+        </p>
+        <p>
+            We are particularly interested in the case in which the couple is absent, so that the system reduces to a single force. Since the couple depends on the position of the point of application of the resultant force, it may be possible to choose <m>O</m> so that the moment of the couple vanishes. If we shift the point of application to the point <m>(h, k, l)</m>, then in <xref ref="ch1-eq-6"/> <m>x_i</m>, <m>y_i</m>, <m>z_i</m>, must be replaced by <m>x_i - h</m>, <m>y_i - k</m>, <m>z_i - l</m>. This amounts
+            <!-- page 24 (PDF 38) -->
+            to adding to the couple <xref ref="ch1-eq-6"/> the couple
+            <md>
+                -(kZ - lY), \quad -(lX - hZ), \quad -(hY - kX).
+            </md>
+            The question is, can <m>h</m>, <m>k</m>, <m>l</m> be so chosen that the couple thus altered vanishes? That is, so that the following equations are satisfied?
+            <md alignment="alignat" alignat-columns="4">
+                <mrow>\amp \amp kZ \amp \amp {}- lY \amp \amp {}= L,</mrow>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch1-eq-7" number="yes">-hZ \amp \amp \amp \amp {}+ lX \amp \amp {}= M,</mrow>
+                <mrow>hY \amp \amp {}- kX \amp \amp \amp \amp {}= N.</mrow>
+            </md>
+            It will be seen that if we eliminate two of the quantities <m>h</m>, <m>k</m> and <m>l</m>, the third disappears also, and we arrive at the following necessary condition
+            <!-- Original: (8) -->
+            <md xml:id="ch1-eq-8" number="yes">
+                LX + MY + NZ = 0,
+            </md>
+            that is, the resultant <m>(X, Y, Z)</m> and the moment with respect to the origin <m>(L, M, N)</m> must be at right angles, or else one of them must vanish. In Newtonian fields, the force vanishes only at exceptional points, and if we assume now that the force is not 0, it will be found that two of the equations <xref ref="ch1-eq-7"/> can be solved for <m>h</m>, <m>k</m>, <m>l</m> (giving, in fact, a whole line of points), and that the solution will also satisfy the third equation if the condition <xref ref="ch1-eq-8"/> is fulfilled. <em>The equation <xref ref="ch1-eq-8"/> is therefore a necessary and sufficient condition that the forces acting on the body reduce to a single force, when the point of application is properly chosen.</em> One such point having been found, it will be seen that any other point on the line of action of the force will also serve.
+        </p>
+        <p>
+            With these preliminaries, we may proceed to the consideration of the attraction on a body <m>B_1</m> due to a body <m>B_2</m>, the bodies occupying regions <m>V_1</m> and <m>V_2</m> of space. The first step is to divide the bodies into elements, concentrate each element at one of its points, and consider the attraction of the system of particles thus arising. Let <m>\Delta V_1</m> denote a typical element of <m>V_1</m>, containing the point <m>P (x, y, z)</m>, and <m>\Delta V_2</m>, a typical element of <m>V_2</m> containing <m>Q (\xi, \eta, \zeta)</m>. Let <m>\varkappa_1</m> and <m>\varkappa_2</m> be suitably chosen mean values of the densities in these elements. Then the particle in <m>\Delta V_2</m> exerts on the particle in <m>\Delta V_1</m> a force whose <m>x</m>-component is
+            <md>
+                \Delta X = \varkappa_1\varkappa_2\Delta V_1\Delta V_2\frac{\xi - x}{r^3},
+            </md>
+            and whose point of application is <m>P</m>. The <m>x</m>-component of the moment with respect to the origin of this force is
+            <md>
+                \Delta L = \varkappa_1\varkappa_2\left[y\frac{\zeta - z}{r^3} - z\frac{\eta - y}{r^3}\right]\Delta V_1\Delta V_2 = \varkappa_1\varkappa_2\frac{y\zeta - z\eta}{r^3}\Delta V_1\Delta V_2.
+            </md>
+            These components, due to a pair of particles, are now to be summed over all pairs, one in each volume, and the limits are to be taken as the
+            <!-- page 25 (PDF 39) -->
+            maximum chord of the elements of volume approaches 0. We arrive at the result:
+        </p>
+        <!-- Original: unlabelled result, set as its own italic paragraph with equations (9) and (10), page 25 -->
+        <theorem xml:id="ch1-theorem-amplified-law">
+            <statement>
+                <p>
+                    In accordance with the amplified statement of Newton's law, the attraction exerted by the body <m>B_2</m> on the body <m>B_1</m>, consists of a force
+                    <md>
+                        <mrow>X \amp = \iiint_{V_1}\iiint_{V_2} \frac{\varkappa_1\varkappa_2(\xi - x)}{r^3}\, dV_1\, dV_2,</mrow>
+                        <!-- Original: (9) -->
+                        <mrow xml:id="ch1-eq-9" number="yes">Y \amp = \iiint_{V_1}\iiint_{V_2} \frac{\varkappa_1\varkappa_2(\eta - y)}{r^3}\, dV_1\, dV_2,</mrow>
+                        <mrow>Z \amp = \iiint_{V_1}\iiint_{V_2} \frac{\varkappa_1\varkappa_2(\zeta - z)}{r^3}\, dV_1\, dV_2,</mrow>
+                    </md>
+                    applied at the origin of coördinates, and of a couple whose moment is
+                    <md>
+                        <mrow>L \amp = \iiint_{V_1}\iiint_{V_2} \frac{\varkappa_1\varkappa_2(y\zeta - z\eta)}{r^3}\, dV_1\, dV_2,</mrow>
+                        <!-- Original: (10) -->
+                        <mrow xml:id="ch1-eq-10" number="yes">M \amp = \iiint_{V_1}\iiint_{V_2} \frac{\varkappa_1\varkappa_2(z\xi - x\zeta)}{r^3}\, dV_1\, dV_2,</mrow>
+                        <mrow>N \amp = \iiint_{V_1}\iiint_{V_2} \frac{\varkappa_1\varkappa_2(x\eta - y\xi)}{r^3}\, dV_1\, dV_2,</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            or, of course, any equivalent system. The above constitutes the analytical formulation of Newton's law in its amplified form. It is satisfactory from the standpoint of precision, and is, in fact, the actual, if usually the tacit, basis of all treatments of gravitation.
+        </p>
+        <p>
+            We are now in a position to consider the consistency of this statement with Newton's law for particles. Let the maximum chord of the bodies shrink toward 0, <m>B_1</m> always containing the origin of coördinates, and <m>B_2</m> always containing a fixed point <m>Q_0 (\xi_0, \eta_0, \zeta_0)</m>. Taking first the moment, and fixing our attention on the component <m>L</m> as typical, we may apply the law of the mean, on the hypothesis that the densities are never negative, and write
+            <md>
+                L = \frac{y'\zeta' - z'\eta'}{r^3}\iiint_{V_1}\iiint_{V_2} \varkappa_1\varkappa_2\, dV_1\, dV_2 = \frac{y'\zeta' - z'\eta'}{r^3}m_1 m_2
+            </md>
+            where <m>P' (x', y', z')</m> is a point in <m>V_1</m> and <m>Q' (\xi', \eta', \zeta')</m> in <m>V_2</m>. As the dimensions of the bodies<mdash/>or even if the dimensions of <m>B_1</m> alone<mdash/>approach 0, <m>x'</m>, <m>y'</m>, <m>z'</m> approach 0, and <m>L</m>, and similarly, <m>M</m> and <m>N</m>, approach 0. Hence <em>the forces exerted by a body on a particle reduce to a single resultant force, applied at the particle.</em>
+        </p>
+        <p>
+            <!-- page 26 (PDF 40) -->
+            Treating the components of the force in a similar way, we find that when the bodies shrink down toward points, the origin and <m>Q_0</m>, the force approaches
+            <md>
+                X = \frac{\xi_0}{r_0^3}m_1 m_2, \quad Y = \frac{\eta_0}{r_0^3}m_1 m_2, \quad Z = \frac{\zeta_0}{r_0^3}m_1 m_2,
+            </md>
+            and this constitutes the statement of Newton's law for particles. Thus the consistency of the law in its broader form with the law for particles is established.
+        </p>
+    </section>
+
+    <!-- Original: 11. Presence of the Couple; Centrobaric Bodies; Specific Force -->
+    <section xml:id="ch1-centrobaric">
+        <title>Presence of the Couple; Centrobaric Bodies; Specific Force</title>
+        <p>
+            We have seen that the gravitational effect of a body <m>B_2</m> on a body <m>B_1</m> is a force and a couple. In certain cases, if the force is applied at the right point, the couple disappears. This happens always when <m>B_1</m> is a particle, also when it is a sphere, and the very name center of gravity implies that it happens in the case of any body <m>B_1</m> when the attracting body is the earth, regarded as exerting a force constant in direction and proportional to the mass acted on. There are, indeed, many bodies such that the attraction of other bodies on them reduces in each case to a single force passing through a fixed point in the body. They are called <em>centrobaric bodies</em><!-- Original: footnote 1, page 26 --><fn>See Thomson and Tait: <pubtitle>Natural Philosophy</pubtitle>. Vol. I, Part II, §§ 534<ndash/>535.</fn> and have interesting properties. But centrobaric bodies are to be regarded as exceptional, for in general the attraction cannot be reduced to a single force. An illustration of this is provided in Exercise <xref ref="ch1-ex-11-3" text="custom">3</xref>, below.
+        </p>
+        <p>
+            It would be disconcerting if, in the application of Newton's law as stated in the equations <xref ref="ch1-eq-9"/> and <xref ref="ch1-eq-10"/>, we had to face sextuple integrals at every turn. Fortunately this is not the case. Moreover, it is only infrequently that we need consider the couple. The reason is that we usually confine ourselves to the study of the influence of a body <m>B_2</m>, abstracting from the shape and density of the body <m>B_1</m> acted on. This is made possible by the notion of <em>specific</em> force, or force per unit of mass at a point.
+        </p>
+        <p>
+            Let us consider a small part of the body <m>B_1</m> contained in a volume <m>\Delta V_1</m>, and containing a fixed point <m>P_0 (x_0, y_0, z_0)</m>. We compute the force on this part due to <m>B_2</m>. The component <m>\Delta X</m> of this force is given by the first of the equations <xref ref="ch1-eq-9"/>, where the region of integration <m>V_1</m> is replaced by <m>\Delta V_1</m>. We are assuming continuous densities and simple regions of integration, so that the multiple integral can be replaced by an iterated integral. Accordingly,
+            <md>
+                \Delta X = \iiint_{\Delta V_1} \varkappa_1\left[\iiint_{V_2} \frac{\varkappa_2(\xi - x)}{r^3}\, dV_2\right] dV_1.
+            </md>
+        </p>
+        <p>
+            <!-- page 27 (PDF 41) -->
+            The inner integral is a function of <m>x</m>, <m>y</m>, <m>z</m> only, and if <m>\varkappa_1</m> does not change signs, this integral may be removed from under the outer signs of integration by the law of the mean:
+            <md>
+                \Delta X = \iiint_{V_2} \frac{\varkappa_2(\xi - x')}{r'^3}\, dV_2 \iiint_{\Delta V_1} \varkappa_1\, dV_1 = \iiint_{V_2} \frac{\varkappa_2(\xi - x')}{r'^3}\, dV_2\cdot\Delta m
+            </md>
+            where <m>P' (x', y', z')</m> is some point in <m>\Delta V_1</m>, <m>r'</m> its distance from the variable point <m>Q (\xi, \eta, \zeta)</m> in <m>V_2</m>, and <m>\Delta m</m> the mass in <m>\Delta V_1</m>. If now, we divide this force component by <m>\Delta m</m> and allow the maximum chord of <m>\Delta V_1</m> to approach 0 in such a way that <m>P_0</m> remains within <m>\Delta V_1</m>, we arrive at the limit
+            <md>
+                X_0 = \lim\frac{\Delta X}{\Delta m} = \iiint_{V_2} \frac{\varkappa_2(\xi - x_0)}{r_0^3}\, dV_2, \quad r_0 = P_0 Q.
+            </md>
+        </p>
+        <p xml:id="ch1-specific-force-defined">
+            This, with two other components, defines the <em>specific force</em> at <m>P_0</m> due to the body <m>B_2</m>. But the components thus obtained are exactly those given by equations <xref ref="ch1-eq-4"/>, <xref ref="ch1-volume-distributions"/> for the attraction of a body <m>B</m> on a particle at <m>P</m>, except for the notation. We see thus that the expressions <em>force on a unit particle</em>, <em>specific force</em>, and <em>force at a point</em> are entirely synonymous.
+        </p>
+        <p>
+            The importance of the specific force lies in the fact that when it has been determined, we may find the force on a body <m>B_1</m> by simply multiplying the components of the specific force at <m>P</m> by the density of <m>B_1</m> at <m>P</m> and integrating the products over the volume occupied by <m>B_1</m>. For we then arrive at the integrals <xref ref="ch1-eq-9"/>. In a similar manner we can construct the components <xref ref="ch1-eq-10"/> of the moment of the couple. It is for this reason that the knowledge of the force on a particle is so significant.
+        </p>
+        <p>
+            Should we care to define in a similar manner the <em>specific force per unit of attracting mass</em>, Newton's law could be stated: <em>the specific force at a point <m>P</m> of a body, per unit of mass at a point <m>Q</m> of a second body, is directed from <m>P</m> toward <m>Q</m>, and is equal in attraction units to the inverse square of the distance between <m>P</m> and <m>Q</m>.</em> This statement is very nearly of the form given in <xref ref="ch1-subject-matter"/>, yet it implies, without further physical assumptions, the amplified statement of Newton's law given in <xref ref="ch1-continuous-bodies"/>.
+        </p>
+        <exercises xml:id="ch1-exercises-11">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 11 -->
+            <exercise xml:id="ch1-ex-11-1">
+                <statement>
+                    <p>
+                        Determine the attraction due to a homogeneous straight wire, of unit linear density, terminating in the points <m>(0, 0)</m>, <m>(0, 12)</m> of the <m>(x, y)</m>-plane, on a similar wire terminating in the points <m>(5, 0)</m>, <m>(9, 0)</m>. Show that the couple vanishes when the point of application of the force is properly taken, and find such a point, on the wire. Draw the wires and the force vector.<!-- The point after "vector" is not visible on the page. --> Answer,
+                        <md>
+                            X = \log\left(\frac{3}{5}\right), \quad Y = \log\left(\frac{27}{20}\right), \quad x = \frac{2}{Y}, \quad y = 0.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 11 -->
+            <exercise xml:id="ch1-ex-11-2">
+                <statement>
+                    <p>
+                        Show that if two plane laminas lie in the same plane, the attraction on either due to the other may always be given by a single force.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 28 (PDF 42) -->
+            <!-- Original: Exercise 3, § 11, with parts a), b), c) -->
+            <exercise xml:id="ch1-ex-11-3">
+                <introduction>
+                    <p>
+                        Let the <q>body</q> <m>B_1</m> consist of a unit particle at <m>(0, 0, 1)</m> and a unit particle at <m>(0, 0, -1)</m>; let the <q>body</q> <m>B_2</m> consist of unit particles at <m>(0, a, 0)</m> and <m>(1, a, 1)</m>.
+                    </p>
+                </introduction>
+                <task>
+                    <statement>
+                        <p>
+                            Determine, for <m>a = 1</m>, the resultant force, regarded as acting at the origin, and the moment of the couple, which constitute the attraction of <m>B_2</m> on <m>B_1</m>. Answer,
+                            <md>
+                                <mrow>\frac{1 + 3\sqrt{3}}{6\sqrt{6}}, \quad \frac{1 + 9\sqrt{3}}{6\sqrt{6}}, \quad \frac{2}{6\sqrt{6}},</mrow>
+                                <mrow>\frac{-3\sqrt{3} + 1}{6\sqrt{6}}, \quad \frac{3\sqrt{3} - 1}{6\sqrt{6}}, \quad 0.</mrow>
+                            </md>
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Show, for <m>a = 1</m>, that the attraction is not equivalent to a single force.
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Show that when <m>a</m> becomes great, the moment of the attraction, relative to the origin, is approximately <m>\left(-\frac{6}{a^4}, \frac{6}{a^5}, 0\right)</m>, so that the moment falls off with the fourth power of the ratio of the dimensions of the bodies to their distance apart, while the force falls off only with the second power of this ratio.
+                        </p>
+                    </statement>
+                </task>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>
