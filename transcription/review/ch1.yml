@@ -1,0 +1,10 @@
+entry: ch1
+decisions:
+  - pdf_page: 34
+    where: "§ 9, Exercise 4, footnote 1 (Helmert reference), first line"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi: no dots show over the a, but the i-dots on the same line (\"Encyklopadie\", \"sensitive\") are missing too, so the dots simply failed to ink; this is not a missing umlaut. The title is printed with ä on page 2. Kept ä and added a comment saying what the page shows."
+summary: "The one finding (a missing umlaut in a footnote on PDF 34) is rejected: the i-dots on the same line are also missing from the print, so ä is kept, with a comment. No other changes."
