@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: kellogg-foundations-potential-theory-1929
+scan: {provider: internet-archive, provider_id: "foundationsofpot033485mbp", sha256: 768d900d95132a5308f31acbd688a29b99beb2f4cf3cc7ce843943c9f521db87}
