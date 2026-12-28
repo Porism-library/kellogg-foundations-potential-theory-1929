@@ -8,7 +8,7 @@
     <section xml:id="ch7-homogeneous-media">
         <title>Electrostatics in Homogeneous Media</title>
         <p>
-            The fundamental law of electrostatics was discovered by Couloumb<!-- As printed: "Couloumb", here and on page 176; the physicist's name is Coulomb. --><!-- Original: footnote 1, page 175 --><fn><pubtitle>Histoire et mémoires de l'Académie royale de sciences</pubtitle>, Paris, 1785, pp. 569<ndash/>577.</fn>, and states that <em>the force between two small charged bodies is proportional in magnitude to the product of the charges and inversely proportional to the square of their distance apart,</em>
+            The fundamental law of electrostatics was discovered by Coulomb<fn xml:id="ch7-corrected-1">The original prints <q>Couloumb</q>, an apparent typo.</fn><!-- Original: footnote 1, page 175 --><fn><pubtitle>Histoire et mémoires de l'Académie royale de sciences</pubtitle>, Paris, 1785, pp. 569<ndash/>577.</fn>, and states that <em>the force between two small charged bodies is proportional in magnitude to the product of the charges and inversely proportional to the square of their distance apart,</em>
             <md>
                 F = c\frac{e_1 e_2}{r^2},
             </md>
@@ -20,7 +20,7 @@
             the charges are situated in air, with all different dielectric media at a considerable distance from the charges compared with their distances from each other.
         </p>
         <p>
-            Couloumb's law then agrees with Newton's law, except for a reversal of the sense of the force. We shall have electrostatic potentials of the same form as the gravitational potentials. The reversal of sense in the force will be accounted for by agreeing that the force shall be the <em>negative</em> of the gradient of the potential (see <xref ref="ch3" text="custom">Chapter III</xref>, p. 53<!-- XREF: ch3, § 1, page 53 (PDF 67), the conventions on the sign of the potential in Newtonian fields -->).
+            Coulomb's<fn xml:id="ch7-corrected-2">The original prints <q>Couloumb's</q>, an apparent typo.</fn> law then agrees with Newton's law, except for a reversal of the sense of the force. We shall have electrostatic potentials of the same form as the gravitational potentials. The reversal of sense in the force will be accounted for by agreeing that the force shall be the <em>negative</em> of the gradient of the potential (see <xref ref="ch3" text="custom">Chapter III</xref>, p. 53<!-- XREF: ch3, § 1, page 53 (PDF 67), the conventions on the sign of the potential in Newtonian fields -->).
         </p>
         <!-- Original: italic run-in head "Conductors." -->
         <paragraphs xml:id="ch7-conductors">
@@ -29,7 +29,7 @@
                 Materials differ in the resistance they offer to the motion of charges placed on them. A charge on a <em>non-conductor</em>, such as a piece of glass, will not change in distribution perceptibly, even when subjected to electric forces. On the other hand, charges on conductors, among which are metals, move under any changes in the field of force in which the conductors are placed. A <em>conductor</em> may be defined as a body, a charge on which cannot be in equilibrium, if there is any electric force at any point of the body. The charge will be so distributed as to produce a field exactly neutralizing that in which the conductor is placed.
             </p>
             <p>
-                If the conductor was initially uncharged, it nevertheless appears to possess charges when introduced into a field of force. This is accounted for by the assumption that the conductor originally had equal and opposite charges, distributed with equal and opposite densities, so that they produced no effect. The production of a field of force in the conductor, by changing its position to one where there are forces, or by bringing charges into the neighborhood of the conductor, separates these charges, and produces the distribution which annihilates the field in the conductor in the manner indicated. The charges which appear because of the field are called <em>induced</em> charges, and their total amount is <m>0</m>. If the conductor was originally charged, the induced charges are superposed, and the total charge remains unchanged by the addition of the induced charges. Since there is no force in a conductor when equilibrium is established, Gauss' theorem (<xref ref="ch2-eq-11" text="custom">p. 43</xref>) indicates that there are no charges in the interior. This is born out experimentally. We recapitulate:
+                If the conductor was initially uncharged, it nevertheless appears to possess charges when introduced into a field of force. This is accounted for by the assumption that the conductor originally had equal and opposite charges, distributed with equal and opposite densities, so that they produced no effect. The production of a field of force in the conductor, by changing its position to one where there are forces, or by bringing charges into the neighborhood of the conductor, separates these charges, and produces the distribution which annihilates the field in the conductor in the manner indicated. The charges which appear because of the field are called <em>induced</em> charges, and their total amount is <m>0</m>. If the conductor was originally charged, the induced charges are superposed, and the total charge remains unchanged by the addition of the induced charges. Since there is no force in a conductor when equilibrium is established, Gauss' theorem (<xref ref="ch2-eq-11" text="custom">p. 43</xref>) indicates that there are no charges in the interior. This is borne out<fn xml:id="ch7-corrected-3">The original prints <q>born out</q>, an apparent typo.</fn> experimentally. We recapitulate:
             </p>
             <!-- Original: an italic paragraph, without a heading, summing up physical facts; kept as an italic paragraph. -->
             <p>
@@ -128,7 +128,7 @@
             For the treatment of special problems, suitable coördinate systems are well nigh indispensable. The fact that the surface of the sphere, in the last section, is given by setting <m>\varrho</m> equal to a constant, was a great help. We shall be justified if we devote some attention to coördinate systems in general, with the main object of finding a means of expressing <m>\nabla^2 U</m> in terms of any given coördinates in a simple manner.
         </p>
         <p>
-            Unless the reader is already somewhat familiar with the subject, he may find it helpful to illustrate for himself the following developments in the case of spherical coördinates, of which the simplest analytic description is given by the equations
+            Unless the reader is already somewhat familiar with the subject, he may find it helpful to illustrate for himself the following developments in the case of spherical coördinates, of which the simplest analytic description is given by the equations<fn xml:id="ch7-reading-1">Display (1) is printed with <m>x = \varrho\sin\varphi\cos\vartheta</m>, <m>y = \varrho\sin\varphi\sin\vartheta</m>, <m>z = \varrho\cos\vartheta</m>, which is inconsistent. The later formulas (for instance <m>ds^2 = d\varrho^2 + \varrho^2\sin^2\vartheta\, d\varphi^2 + \varrho^2 d\vartheta^2</m>) make <m>\vartheta</m> the polar angle, so <m>x = \varrho\sin\vartheta\cos\varphi</m>, <m>y = \varrho\sin\vartheta\sin\varphi</m> is presumably meant. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/26" visual="the question on GitHub">See the question on GitHub</url></fn>
             <!-- Original: (1) -->
             <md>
                 <mrow xml:id="ch7-eq-1" number="yes">x = \varrho\sin\varphi\cos\vartheta, \qquad y = \varrho\sin\varphi\sin\vartheta, \qquad z = \varrho\cos\vartheta.</mrow>
@@ -323,7 +323,7 @@
                 in which the variables <m>q_1</m>, <m>q_2</m>, <m>q_3</m> have mean values corresponding to some point in <m>R</m>.
             </p>
             <p>
-                If we now add the corresponding expressions for the other pairs of faces in the <m>q_2</m>-surfaces and the <m>q_3</m>-surfaces<!-- As printed: "q2-surfaces and the q3-surfaces" (clear on the page); the faces q3 = const. have just been treated, so the other pairs are rather in the q1-surfaces and the q2-surfaces. -->, divide by the expression <m>\Delta V = \sqrt{Q_1 Q_2 Q_3}\, \Delta a_1\, \Delta a_2\, \Delta a_3</m> obtained above, for the volume of <m>R</m>, and pass to the limit as <m>\Delta a_1</m>, <m>\Delta a_2</m>, <m>\Delta a_3</m> approach <m>0</m>, we find
+                If we now add the corresponding expressions for the other pairs of faces in the <m>q_1</m>-surfaces and the <m>q_2</m>-surfaces<fn xml:id="ch7-corrected-4">The original prints "faces in the <m>q_2</m>-surfaces and the <m>q_3</m>-surfaces", an apparent misprint. The faces in the <m>q_3</m>-surfaces have just been treated; the other two pairs, whose terms appear in display <xref ref="ch7-eq-12"/>, lie in the <m>q_1</m>- and <m>q_2</m>-surfaces.</fn>, divide by the expression <m>\Delta V = \sqrt{Q_1 Q_2 Q_3}\, \Delta a_1\, \Delta a_2\, \Delta a_3</m> obtained above, for the volume of <m>R</m>, and pass to the limit as <m>\Delta a_1</m>, <m>\Delta a_2</m>, <m>\Delta a_3</m> approach <m>0</m>, we find
                 <md>
                     <!-- Original: (12), at the left of the first line, one number for the two lines -->
                     <mrow xml:id="ch7-eq-12" number="yes">\operatorname{div}\mathbf{W} \amp = \nabla\cdot\mathbf{W}</mrow>
@@ -486,7 +486,7 @@
                 <mrow xml:id="ch7-eq-20" number="yes">x^2 = \frac{(a^2 + \lambda)(a^2 + \mu)(a^2 + \nu)}{(a^2 - b^2)(a^2 - c^2)}, \qquad y^2 = -\frac{(b^2 + \lambda)(b^2 + \mu)(b^2 + \nu)}{(a^2 - b^2)(b^2 - c^2)},</mrow>
                 <mrow>z^2 = \frac{(c^2 + \lambda)(c^2 + \mu)(c^2 + \nu)}{(a^2 - c^2)(b^2 - c^2)}.</mrow>
             </md>
-            Each set of values of <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> determines thus, not one, but eight points, symmetrically situated with respect to the <m>(x, y, z)</m>-planes. This difficulty can be avoided by an introduction of new coördinates, like those given by the equations <m>q_1^2 = a^2 + \lambda</m>, <m>q_2^2 = b^2 + \mu</m>, <m>q_3^2 = c_2 + \nu</m><!-- As printed: "c₂ + ν" (read at 600 dpi); by the pattern of the other two, c² + ν. -->, with the understanding that <m>q_1</m> shall have the same sign as <m>x</m>, etc., or also by the introduction of elliptic functions. However, we shall not do this at this point, for our application will deal only with functions which are symmetric in the <m>(x, y, z)</m> planes, and it will not be necessary to distinguish between symmetric points.
+            Each set of values of <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> determines thus, not one, but eight points, symmetrically situated with respect to the <m>(x, y, z)</m>-planes. This difficulty can be avoided by an introduction of new coördinates, like those given by the equations <m>q_1^2 = a^2 + \lambda</m>, <m>q_2^2 = b^2 + \mu</m>, <m>q_3^2 = c^2 + \nu</m><fn xml:id="ch7-corrected-5">The original prints <m>q_3^2 = c_2 + \nu</m>, an apparent misprint. The companion equations are <m>q_1^2 = a^2 + \lambda</m>, <m>q_2^2 = b^2 + \mu</m>, and <m>c^2 + \nu</m> is the factor of <m>\varphi</m> belonging to <m>\nu</m>.</fn>, with the understanding that <m>q_1</m> shall have the same sign as <m>x</m>, etc., or also by the introduction of elliptic functions. However, we shall not do this at this point, for our application will deal only with functions which are symmetric in the <m>(x, y, z)</m> planes, and it will not be necessary to distinguish between symmetric points.
         </p>
         <p>
             The coördinates <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> are known as <em>ellipsoidal</em> coördinates. We shall now show that the system is orthogonal. The components of the gradient of <m>\lambda</m> are its partial derivatives with respect to <m>x</m>, <m>y</m> and <m>z</m>. We find these by differentiating the equation defining <m>\lambda</m>, <m>f(\lambda) = 0</m>:
@@ -545,7 +545,7 @@
             </md>
         </p>
         <p>
-            Such a change of coördinates does not affect the system of coördinate surfaces, since each of the coördinates is a function of but one of the old. We shall employ the following solutions of the differential equations <xref ref="ch7-eq-23"/>:
+            Such a change of coördinates does not affect the system of coördinate surfaces, since each of the coördinates is a function of but one of the old. We shall employ the following solutions of the differential equations <xref ref="ch7-eq-23"/>:<fn xml:id="ch7-reading-2">In display (25) the lower limit of the integral for <m>\zeta</m> is printed <m>-c^2</m>. Since <m>\nu</m> lies between <m>-a^2</m> and <m>-b^2</m> and <m>\varphi(s) &lt; 0</m> between <m>-b^2</m> and <m>-c^2</m>, this integral is not real as printed; a lower limit <m>-a^2</m> or <m>-b^2</m> is presumably intended. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/26" visual="the question on GitHub">See the question on GitHub</url></fn>
             <!-- Original: (25) -->
             <md>
                 <mrow xml:id="ch7-eq-25" number="yes">\xi = \frac{1}{2}\int_\lambda^\infty \frac{ds}{\sqrt{\varphi(s)}}, \qquad \eta = \frac{1}{2}\int_{-b^2}^\mu \frac{ds}{\sqrt{-\varphi(s)}}, \qquad \zeta = \frac{1}{2}\int_{-c^2}^\nu \frac{ds}{\sqrt{\varphi(s)}}.</mrow>
@@ -617,7 +617,7 @@
             <md>
                 \frac{d^2 U}{d\xi^2} = 0, \quad\text{whence}\quad U = A\xi + B.
             </md>
-            The constants are now determined by (d). Comparing the coefficients of <m>s</m> in the identity <xref ref="ch7-eq-19"/>, we find
+            The constants are now determined by (d). Comparing the coefficients of <m>s^2</m><fn xml:id="ch7-corrected-6">The original prints "the coefficients of <m>s</m>", an apparent misprint. In identity <xref ref="ch7-eq-19"/> the coefficients of <m>s^2</m> give <m>\lambda + \mu + \nu = \varrho^2 - (a^2 + b^2 + c^2)</m>; those of <m>s</m> give <m>\mu\nu + \nu\lambda + \lambda\mu</m>, as used on the next page.</fn> in the identity <xref ref="ch7-eq-19"/>, we find
             <md>
                 \lambda + \mu + \nu = \varrho^2 - (a^2 + b^2 + c^2).
             </md>
@@ -660,7 +660,7 @@
             <md>
                 <mrow xml:id="ch7-eq-28" number="yes">\sigma = \frac{E}{4\pi\sqrt{\mu\nu}}.</mrow>
             </md>
-            The problem is completely solved, if we are content with a formula! But here curiosity should be encouraged rather than the reverse, and discontent is in order. How does the charge distribute itself? The product <m>\mu\nu</m> is the value, for <m>\lambda = 0</m>, of one of the symmetric functions of the roots of the equation determining the ellipsoidal coördinates. Let us find its value in terms of the coefficients. We compare the coefficients of <m>s</m> in the identy<!-- As printed: "identy", for "identity". --> <xref ref="ch7-eq-19"/>:
+            The problem is completely solved, if we are content with a formula! But here curiosity should be encouraged rather than the reverse, and discontent is in order. How does the charge distribute itself? The product <m>\mu\nu</m> is the value, for <m>\lambda = 0</m>, of one of the symmetric functions of the roots of the equation determining the ellipsoidal coördinates. Let us find its value in terms of the coefficients. We compare the coefficients of <m>s</m> in the identity<fn xml:id="ch7-corrected-7">The original prints <q>identy</q>, an apparent typo.</fn> <xref ref="ch7-eq-19"/>:
             <md>
                 <mrow>\amp -(\mu\nu + \nu\lambda + \lambda\mu)</mrow>
                 <mrow>\amp = x^2(b^2 + c^2) + y^2(c^2 + a^2) + z^2(a^2 + b^2) - (b^2 c^2 + c^2 a^2 + a^2 b^2)</mrow>
@@ -708,11 +708,10 @@
             <exercise xml:id="ch7-ex-5-2">
                 <statement>
                     <p>
-                        On the assumption that the density varies continuously with the form of the ellipsoid, show that the density of a static charge on a circular lamina of radius <m>a</m> at a distance <m>\varrho</m> from the center is given by
+                        On the assumption that the density varies continuously with the form of the ellipsoid, show that the density of a static charge on a circular lamina of radius <m>a</m> at a distance <m>\varrho</m> from the center is given by<fn xml:id="ch7-corrected-8">The original prints <m>= \frac{E}{4\pi a}\cdot\frac{1}{\sqrt{a^2 - \varrho^2}}</m>, with nothing before the equals sign, an apparent misprint. The sentence asks for the density, denoted <m>\sigma</m> throughout the section, and the left member is missing.</fn>
                         <md>
-                            = \frac{E}{4\pi a}\cdot\frac{1}{\sqrt{a^2 - \varrho^2}}.
+                            \sigma = \frac{E}{4\pi a}\cdot\frac{1}{\sqrt{a^2 - \varrho^2}}.
                         </md>
-                        <!-- As printed: nothing stands before the equals sign (read at 450 dpi); σ is expected there. -->
                     </p>
                 </statement>
             </exercise>
@@ -820,13 +819,12 @@
             <md>
                 U_i = 2\pi abc\varkappa\left[\int_0^{u_0} u\int_v^\infty \frac{dt}{\sqrt{\varphi(t)}}\, du + \int_{u_0}^1 u\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}}\, du\right].
             </md>
-            In the first integral, we carry out an integration by parts. In the second, the inner integral is a constant. We note that when <m>v = 0</m>, <m>u = u_0</m>, by <xref ref="ch7-eq-32"/>, since <m>P(x, y, z)</m> lies on the ellipsoid <m>u = u_0</m>. We have, then,
+            In the first integral, we carry out an integration by parts. In the second, the inner integral is a constant. We note that when <m>v = 0</m>, <m>u = u_0</m>, by <xref ref="ch7-eq-32"/>, since <m>P(x, y, z)</m> lies on the ellipsoid <m>u = u_0</m>. We have, then,<fn xml:id="ch7-corrected-9">The original prints <m>\frac{dv}{\sqrt{\varphi(t)}}</m>, an apparent misprint. The variable of integration is <m>v</m>, and the first line has <m>\frac{1}{\sqrt{\varphi(v)}}\frac{dv}{du}</m>, as does the exterior case on the same page.</fn>
             <md>
                 <mrow>U_i \amp = 2\pi abc\varkappa\left[\frac{u^2}{2}\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}}\,\Bigg|_0^{u_0} + \frac{1}{2}\int_0^{u_0} u^2\frac{1}{\sqrt{\varphi(v)}}\frac{dv}{du}\, du + \frac{1 - u_0^2}{2}\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}}\right]</mrow>
-                <mrow>\amp = \pi abc\varkappa\left\{u_0^2\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}} - \int_0^\infty \left[\frac{x^2}{a^2 + v} + \frac{y^2}{b^2 + v} + \frac{z^2}{c^2 + v}\right]\frac{dv}{\sqrt{\varphi(t)}}\right.</mrow>
+                <mrow>\amp = \pi abc\varkappa\left\{u_0^2\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}} - \int_0^\infty \left[\frac{x^2}{a^2 + v} + \frac{y^2}{b^2 + v} + \frac{z^2}{c^2 + v}\right]\frac{dv}{\sqrt{\varphi(v)}}\right.</mrow>
                 <mrow>\amp \qquad \left. + (1 - u_0^2)\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}}\right\},</mrow>
             </md>
-            <!-- As printed: dv/√φ(t) in the second line (read at 600 dpi); by the pattern of the exterior case, dv/√φ(v). -->
             <!-- In the first line the vertical bar after the first integral has no lower limit; the limits 0 and u₀ stand at the bar. -->
             that is,
             <!-- Original: (34) -->
@@ -868,7 +866,7 @@
         <exercise xml:id="ch7-ex-6-3">
             <statement>
                 <p>
-                    Obtain from the potential the components of force at interior and exterior points of a homogeneous ellipsoid. Verify directly that the formulas <xref ref="ch7-eq-33"/> and <xref ref="ch7-eq-35"/> define a potential for which <m>\nabla^2 U_e = 0</m>, <m>\nabla^2 U_i = -2(A + B + C) = -4\pi\varkappa</m>. Verify that the potential and force are everywhere continuous, and that <m>\varrho U_e</m> approaches the total mass as <m>\varrho</m> become infinite.<!-- "become" as printed. -->
+                    Obtain from the potential the components of force at interior and exterior points of a homogeneous ellipsoid. Verify directly that the formulas <xref ref="ch7-eq-33"/> and <xref ref="ch7-eq-35"/> define a potential for which <m>\nabla^2 U_e = 0</m>, <m>\nabla^2 U_i = -2(A + B + C) = -4\pi\varkappa</m>. Verify that the potential and force are everywhere continuous, and that <m>\varrho U_e</m> approaches the total mass as <m>\varrho</m> becomes<fn xml:id="ch7-corrected-10">The original prints <q>become</q>, an apparent typo.</fn> infinite.
                 </p>
             </statement>
         </exercise>
@@ -915,7 +913,7 @@
             <p>
                 The computation of the potential and of the forces due to the distributions considered above, involves, in general, the solution of cubics and the evaluation of certain elliptic integrals. The approximate solution of the cubics in numerical cases will give no difficulty, but the usual approximation methods for the integrals do not work well on account of the slow convergence of the integrals. They are
                 <!-- page 196 (PDF 210) -->
-                probably best handled by reducing them to normal forms and having recourse to tables<!-- Original: footnote 1, page 196 --><fn>The definitions of the Legendre normal forms, and brief tables of their values may be found in B. O. Pierce<!-- As printed: "Pierce"; the author of A Short Table of Integrals is B. O. Peirce. -->, <pubtitle>A Short Table of Integrals</pubtitle>, Boston. A discussion of elliptic integrals may be found in the ninth chapter of Osgood's <pubtitle>Advanced Calculus</pubtitle>.</fn>.
+                probably best handled by reducing them to normal forms and having recourse to tables<!-- Original: footnote 1, page 196 --><fn>The definitions of the Legendre normal forms, and brief tables of their values may be found in B. O. Peirce, <pubtitle>A Short Table of Integrals</pubtitle>, Boston. A discussion of elliptic integrals may be found in the ninth chapter of Osgood's <pubtitle>Advanced Calculus</pubtitle>.</fn><fn xml:id="ch7-corrected-11">The original prints <q>Pierce</q>, an apparent typo.</fn>.
             </p>
         </paragraphs>
         <!-- Original: bold italic head "Exercises.", Exercises 7 to 9 in small type, ending the section; the numbering continues from Exercises 1 to 6 above. -->
@@ -935,14 +933,14 @@
                             <mrow>k = \sqrt{\frac{a^2 - b^2}{a^2 - c^2}}, \quad k' = \sqrt{1 - k^2} = \sqrt{\frac{b^2 - c^2}{a^2 - c^2}},</mrow>
                         </md>
                         <!-- The first sign in 0 ≦ ϑ ≦ π/2 is broken, showing as a dot; read as ≦, like the second. -->
-                        show that
+                        show that<fn xml:id="ch7-reading-3">The original prints <m>D(\lambda) = -\frac{2}{(a^2 - c^2)^{1/2}} F(k, \vartheta)</m>, perhaps a misprint for <m>D(\lambda) = \frac{2}{(a^2 - c^2)^{1/2}} F(k, \vartheta)</m>. The given substitution turns <m>D(\lambda) = \int_\lambda^\infty ds/\sqrt{\varphi(s)}</m> into <m>\frac{2}{\sqrt{a^2 - c^2}}\int_0^\vartheta d\varphi/\sqrt{1 - k^2\sin^2\varphi}</m>, a positive quantity, just as it gives <m>A(\lambda)</m> with the printed positive sign. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/26" visual="the question on GitHub">See the question on GitHub</url></fn>
                         <md>
                             <mrow>A(\lambda) \amp = \frac{2}{(a^2 - c^2)^{\frac{3}{2}} k^2}[F(k, \vartheta) - E(k, \vartheta)],</mrow>
                             <mrow>B(\lambda) \amp = \frac{2}{(a^2 - c^2)^{\frac{3}{2}} k^2 k'^2}\left[E(k, \vartheta) - k'^2 F(k, \vartheta) - k^2\frac{\sin\vartheta\cos\vartheta}{\sqrt{1 - k^2\sin^2\vartheta}}\right],</mrow>
                             <mrow>C(\lambda) \amp = \frac{2}{(a^2 - c^2)^{\frac{3}{2}} k'^2}\left[\frac{\sin\vartheta\sqrt{1 - k^2\sin^2\vartheta}}{\cos\vartheta} - E(k, \vartheta)\right],</mrow>
                             <mrow>D(\lambda) \amp = -\frac{2}{(a^2 - c^2)^{\frac{1}{2}}} F(k, \vartheta).</mrow>
                         </md>
-                        <!-- In D(λ) the page shows an equals sign followed by a separate minus sign, read at 500 dpi; kept as printed. D(λ) is a positive integral, so the minus sign may be a misprint. The minus sign inside (a² - c²) of D(λ) has not printed; supplied as in A, B and C. The minus signs in the brackets of A and B are faint. -->
+                        <!-- The minus sign inside (a² - c²) of D(λ) has not printed; supplied as in A, B and C. The minus signs in the brackets of A and B are faint. -->
                     </p>
                     <p>
                         In the derivation of the above values for <m>B(\lambda)</m> and <m>C(\lambda)</m>, reduction formulas are needed. These may be obtained by differentiating
@@ -995,9 +993,9 @@
             <exercise xml:id="ch7-ex-7">
                 <statement>
                     <p>
-                        Specialize the result <xref ref="ch7-eq-27"/> to the case of a charge on an oblate spheroid, and evaluate the integral. Show that
+                        Specialize the result <xref ref="ch7-eq-27"/> to the case of a charge on an oblate spheroid, and evaluate the integral. Show that<fn xml:id="ch7-corrected-12">The original prints <m>\lambda = \frac{(r_1 + r_2)^2}{2} - a^2</m>, an apparent misprint. The equatorial semi-axis <m>\sqrt{a^2 + \lambda}</m> of the confocal spheroid through <m>P</m> is half the sum <m>r_1 + r_2</m> of the focal distances, and only then does the stated <m>U_e = \frac{E}{a}\sin^{-1}\frac{2a}{r_1 + r_2}</m> follow from (27).</fn>
                         <md>
-                            \lambda = \frac{(r_1 + r_2)^2}{2} - a^2,
+                            \lambda = \frac{(r_1 + r_2)^2}{4} - a^2,
                         </md>
                         <!-- The denominator 2 is clear on the page. -->
                         where <m>r_1</m> and <m>r_2</m> are the extreme distances from <m>P</m> to the circumference of the limiting circular lamina. Thus obtain the result in the form
@@ -1034,7 +1032,7 @@
                 </md>
             </p>
             <p>
-                We follow a method used by Daniel Bernouilli<!-- As printed: "Bernouilli", here, in "Bernouilli's principle" and on page 202; the name is Bernoulli. --><!-- Original: footnote 1, page 198 --><fn><pubtitle>Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae</pubtitle>, Vol. 19, (1775), p. 239.</fn> in a discussion of the vibrating string, and called by Euler <em>Bernouilli's principle</em>. It consists in finding particular solutions of the differential equation, and building up the desired solution as a linear combination of the particular solutions with constant coefficients, a process here rendered feasible by the linear homogeneous character of Laplace's equation. For, because of this character, a constant times a solution is a solution, and a sum of solutions is a solution.
+                We follow a method used by Daniel Bernoulli<fn xml:id="ch7-corrected-13">The original prints <q>Bernouilli</q>, an apparent typo.</fn><!-- Original: footnote 1, page 198 --><fn><pubtitle>Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae</pubtitle>, Vol. 19, (1775), p. 239.</fn> in a discussion of the vibrating string, and called by Euler <em>Bernoulli's principle</em><fn xml:id="ch7-corrected-14">The original prints <q>Bernouilli's</q>, an apparent typo.</fn>. It consists in finding particular solutions of the differential equation, and building up the desired solution as a linear combination of the particular solutions with constant coefficients, a process here rendered feasible by the linear homogeneous character of Laplace's equation. For, because of this character, a constant times a solution is a solution, and a sum of solutions is a solution.
             </p>
             <!-- page 199 (PDF 213) -->
             <p>
@@ -1056,7 +1054,7 @@
                 </md>
             </p>
             <p>
-                The first and third are not bounded in <m>R</m>, and we therefore reject them. The first does not vanish for <m>x = 0</m>.<!-- As printed: "The first" (clear on the page); the first has just been rejected, and it is the second, e^{-cy} cos cx, that does not vanish for x = 0. --> But the fourth does. The fourth will also vanish for <m>x = \pi</m>, for all values of <m>y</m>, provided <m>\sin\pi c = 0</m>. This equation is satisfied for <m>c = 1, 2, 3, \dots</m>. Thus we have an infinity of solutions of Laplace's equation, all satisfying all but the third of the conditions to be met.
+                The first and third are not bounded in <m>R</m>, and we therefore reject them. The first<fn xml:id="ch7-reading-4">The original prints <q>The first does not vanish</q>, perhaps a misprint for <q>The second does not vanish</q>. The first and third solutions have just been rejected; of the remaining two it is the second, <m>e^{-cy}\cos cx</m>, that does not vanish for <m>x = 0</m>, while the fourth does. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/26" visual="the question on GitHub">See the question on GitHub</url></fn> does not vanish for <m>x = 0</m>. But the fourth does. The fourth will also vanish for <m>x = \pi</m>, for all values of <m>y</m>, provided <m>\sin\pi c = 0</m>. This equation is satisfied for <m>c = 1, 2, 3, \dots</m>. Thus we have an infinity of solutions of Laplace's equation, all satisfying all but the third of the conditions to be met.
             </p>
             <p>
                 The question is now, can we build up the desired solution, fulfilling the third condition, in the form
@@ -1173,7 +1171,7 @@
                     <mrow xml:id="ch7-eq-39" number="yes">\frac{d^2 R}{dx^2} + \frac{1}{x}\frac{dR}{dx} + \left(1 - \frac{n^2}{x^2}\right)R = 0.</mrow>
                 </md>
                 <!-- page 202 (PDF 216) -->
-                This is known as <em>Bessel's equation</em>, and its solutions, as <em>Bessel functions</em><!-- Original: footnote 1, page 202 --><fn>Bessel, <articletitle>Untersuchungen des Theils der planetarischen Störungen, welcher aus der Bewegung der Sonne entsteht</articletitle>, <pubtitle>Abhandlungen der Königlichen Akademie der Wissenschaften zu Berlin</pubtitle>, mathematische Klasse, 1824, pp. 1<ndash/>52. Special cases of Bessel functions had been considered by D. Bernouilli and by Euler. See Watson, <pubtitle>Treatise on the Theory of Bessel Functions</pubtitle>, Cambridge, 1922, Chapter I.<!-- The word "der" before "Bewegung" is blotted on the page; read as "der", the word the title requires. --></fn>.
+                This is known as <em>Bessel's equation</em>, and its solutions, as <em>Bessel functions</em><!-- Original: footnote 1, page 202 --><fn>Bessel, <articletitle>Untersuchungen des Theils der planetarischen Störungen, welcher aus der Bewegung der Sonne entsteht</articletitle>, <pubtitle>Abhandlungen der Königlichen Akademie der Wissenschaften zu Berlin</pubtitle>, mathematische Klasse, 1824, pp. 1<ndash/>52. Special cases of Bessel functions had been considered by D. Bernoulli and by Euler. See Watson, <pubtitle>Treatise on the Theory of Bessel Functions</pubtitle>, Cambridge, 1922, Chapter I.<!-- The word "der" before "Bewegung" is blotted on the page; read as "der", the word the title requires. --></fn><fn xml:id="ch7-corrected-15">The original prints <q>Bernouilli</q>, an apparent typo.</fn>.
             </p>
             <p>
                 By the power series method, a solution of this differential equation may be found:
@@ -1274,27 +1272,25 @@
                     <mrow>\amp \quad\dots \amp \amp \quad\dots</mrow>
                     <mrow>\amp P_n^n(u)\cos n\varphi, \amp \amp P_n^n(u)\sin n\varphi,</mrow>
                 </md>
-                These functions are clearly independent, and there are <m>2n + 1</m> of them. They therefore comprise a complete list of surface spherical harmonics of degree <m>n</m>, in terms of which any other can be expressed as a linear homogeneous combination. They are orthogonal on the surface of the unit sphere<mdash/>in fact the integral with respect to <m>\varphi</m> of the product of any two of them, from <m>0</m> to <m>2\pi</m> is <m>0</m>. Moreover, it can be shown that
+                These functions are clearly independent, and there are <m>2n + 1</m> of them. They therefore comprise a complete list of surface spherical harmonics of degree <m>n</m>, in terms of which any other can be expressed as a linear homogeneous combination. They are orthogonal on the surface of the unit sphere<mdash/>in fact the integral with respect to <m>\varphi</m> of the product of any two of them, from <m>0</m> to <m>2\pi</m> is <m>0</m>. Moreover, it can be shown that<fn xml:id="ch7-corrected-16">The original prints <m>\int_{-1}^1 [P_n^n(u)]^2\, du</m>, an apparent misprint. The right member <m>\frac{2}{2n + 1}\frac{(n + m)!}{(n - m)!}</m> depends on <m>m</m>; it is the norm of <m>P_n^m</m>.</fn>
                 <md>
-                    \int_{-1}^1 [P_n^n(u)]^2\, du = \frac{2}{2n + 1}\frac{(n + m)!}{(n - m)!}.
+                    \int_{-1}^1 [P_n^m(u)]^2\, du = \frac{2}{2n + 1}\frac{(n + m)!}{(n - m)!}.
                 </md>
-                <!-- As printed: P with superscript n (read at 600 dpi; the narrow letter of the subscript, not the wider m of P_n^m above); the right member suggests P_n^m. -->
             </p>
             <!-- page 205 (PDF 219) -->
             <p>
-                The above special surface spherical harmonics vanish on equally spaced meridians, and on parallel circles, dividing the surface of the sphere into curvelinear rectangles. They are sometimes called <em>Tesseral Harmonics</em>. These, and related functions in which <m>n</m> and <m>m</m> are not both integers are adapted for use in problems connected with regions bounded by spherical surfaces, meridian planes, and cones through parallel circles.
+                The above special surface spherical harmonics vanish on equally spaced meridians, and on parallel circles, dividing the surface of the sphere into curvilinear<fn xml:id="ch7-corrected-17">The original prints <q>curvelinear</q>, an apparent typo.</fn> rectangles. They are sometimes called <em>Tesseral Harmonics</em>. These, and related functions in which <m>n</m> and <m>m</m> are not both integers are adapted for use in problems connected with regions bounded by spherical surfaces, meridian planes, and cones through parallel circles.
             </p>
         </paragraphs>
         <!-- Original: italic run-in head "Lamé Functions." -->
         <paragraphs xml:id="ch7-lame-functions">
             <title>Lamé Functions</title>
             <p>
-                Laplace's equation in ellipsoidal coördinates may be written
+                Laplace's equation in ellipsoidal coördinates may be written<fn xml:id="ch7-reading-5">The original prints <m>\sqrt{\varphi(-\mu)}</m>, perhaps a misprint for <m>\sqrt{-\varphi(\mu)}</m>. By <xref ref="ch7-eq-23"/>, <m>\partial/\partial\eta = 2\sqrt{-\varphi(\mu)}\,\partial/\partial\mu</m>, so display <xref ref="ch7-eq-26"/> gives <m>\sqrt{-\varphi(\mu)}</m> in the <m>\mu</m>-term; <m>\varphi(-\mu)</m> is a different function. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/26" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <md>
                     <mrow>(\mu - \nu)\sqrt{\varphi(\lambda)}\frac{\partial}{\partial\lambda}\sqrt{\varphi(\lambda)}\frac{\partial U}{\partial\lambda} + (\lambda - \nu)\sqrt{\varphi(-\mu)}\frac{\partial}{\partial\mu}\sqrt{\varphi(-\mu)}\frac{\partial U}{\partial\mu} \amp</mrow>
                     <mrow>\amp + (\lambda - \mu)\sqrt{\varphi(\nu)}\frac{\partial}{\partial\nu}\sqrt{\varphi(\nu)}\frac{\partial U}{\partial\nu} = 0.</mrow>
                 </md>
-                <!-- As printed: φ(-μ), with the minus sign inside the parentheses (read at 600 dpi), twice; by (22) and (25), √(-φ(μ)) is expected. -->
                 Assuming the product form <m>U = LMN</m> for the solution, we find
                 <md>
                     (\mu - \nu)L^* + (\lambda - \nu)M^* + (\lambda - \mu)N^* = 0,
