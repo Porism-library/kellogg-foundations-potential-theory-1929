@@ -2,7 +2,754 @@
 <!-- Original: II. Fields of Force -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Fields of Force</title>
-    <p>
-        Not yet transcribed (printed pages 28-48).
-    </p>
+
+    <!-- page 28 (PDF 42): the chapter begins below the last exercise of Chapter I. -->
+    <!-- Original: 1. Fields of Force and Other Vector Fields -->
+    <section xml:id="ch2-vector-fields">
+        <title>Fields of Force and Other Vector Fields</title>
+        <p>
+            The next step in gaining an insight into the character of Newtonian attraction will be to think of the forces at all points of space as a whole, rather than to fix attention on the forces at isolated points. When a force is defined at every point of space, or at every point of a portion of space, we have what is known as a <em>field of force</em>. Thus, an attracting body determines a field of force. Analytically, a force field amounts to three functions (the components of the force) of three variables (the coördinates of the point).
+        </p>
+        <p>
+            But in the analytical formulation, the particular idea of force has ceased to be essential. We have rather something which can stand for any <em>vector field</em>. The result is that any knowledge gained about fields of force is knowledge about any vector field, such as the velocity fields of moving matter, of heat flow, or the flow of electric currents in conductors. All these are simply interpretations of vector fields, or vector functions of a point in space.
+        </p>
+    </section>
+
+    <!-- Original: 2. Lines of Force -->
+    <section xml:id="ch2-lines-of-force">
+        <title>Lines of Force</title>
+        <p>
+            We may picture a field of force by imagining needles placed at various points of space, each needle pointing in the direction of the force at the eye of the needle, and having a length proportional to the magnitude of the force. Thus, for a single particle, the needles would all point toward the particle, and their lengths would increase as they
+            <!-- page 29 (PDF 43) -->
+            got nearer the particle. Indeed, the nearer needles would have to run way through the particle. The picture can be improved in many respects by the introduction of the idea of <em>lines of force</em>, a concept so fertile in suggestion that it led Faraday to many of his important discoveries in electricity and magnetism.
+        </p>
+        <p>
+            <!-- Pencil underlining in this sentence on the page is a reader's mark, not the print; the sentence is set in roman type. -->
+            A line of force is a curve which has at each of its points the direction of the field at that point. Thus the lines of force of a single particle are the straight lines through the particle. Another example is provided in Exercise <xref ref="ch1-ex-5-2" text="custom">2</xref>, <xref ref="ch1-ex-5-2" text="custom">page 9</xref>, where it was found that the force at <m>P</m> due to a homogeneous straight wire bisects the angle subtended by the wire at <m>P</m>. Now we know that the tangent to a hyperbola bisects the angle between the focal radii. Hence in this case, the lines of force are hyperbolas with the ends of the wire as foci.
+        </p>
+        <p>
+            We are all familiar with the lines of force exhibited by the curves into which iron filings group themselves under the influence of a magnet. If the field, instead of being a field of force, is a velocity field, the lines are called <em>lines of flow</em>. A general term applicable in any vector field is <em>field lines</em>.
+        </p>
+        <p>
+            The determination of the lines of force, although in a few simple cases a matter of easy geometric reasoning, amounts essentially to the integration of a pair of ordinary differential equations. A tangent vector to a curve is <m>(dx, dy, dz)</m>. If the curve is to be a line of force, this vector must have the direction of the force. Hence the differential equations of the lines of force are
+            <!-- Original: (1) -->
+            <md xml:id="ch2-eq-1" number="yes">
+                \frac{dx}{X} = \frac{dy}{Y} = \frac{dz}{Z}.
+            </md>
+            Instead of the components of the force, we may, of course, use any quantities proportional to them. Thus, for a single particle at the origin of coördinates, we may take <m>x, y, z</m> as direction ratios of the force. The differential equations are
+            <md>
+                \frac{dx}{x} = \frac{dy}{y} = \frac{dz}{z},
+            </md>
+            which yield at once the integrals
+            <md>
+                \log y = \log x + \log c_1, \quad \log z = \log x + \log c_2,
+            </md>
+            or
+            <md>
+                y = c_1 x, \quad z = c_2 x.
+            </md>
+            We thus find as the lines of force, the straight lines through the origin. The lines in the <m>(y, z)</m>-plane are not given by the integrals written down. If it is desired, all the lines of force can be given by the parametric equations obtained by integrating the equations above with the equal ratios set equal, say, to <m>\frac{dt}{t}</m>.
+        </p>
+        <p>
+            <!-- page 30 (PDF 44) -->
+            The lines of force become more complicated, and more interesting, when more than one particle acts. Let us consider the case of two, with masses <m>m_1</m> and <m>m_2</m>, located at the points <m>(-a, 0, 0)</m> and <m>(a, 0, 0)</m>. The differential equations <xref ref="ch2-eq-1"/> become
+            <md>
+                \frac{dx}{m_1\frac{-a-x}{r_1^3} + m_2\frac{a-x}{r_2^3}} = \frac{dy}{-m_1\frac{y}{r_1^3} - m_2\frac{y}{r_2^3}} = \frac{dz}{-m_1\frac{z}{r_1^3} - m_2\frac{z}{r_2^3}}.
+            </md>
+            The equation involving <m>dy</m> and <m>dz</m> reduces at once to
+            <md>
+                \frac{dy}{y} = \frac{dz}{z},
+            </md>
+            the integral of which tells us that <m>y</m> and <m>z</m> are in a constant ratio. In other words, the lines of force lie in planes through the two particles, as we should expect from the symmetry of the field. Also, because of the symmetry of the field about the line through the particles, the lines of force lie on surfaces of revolution with this line as axis. This too is reflected in the differential equations. For, if the numerators and denominators in the second and third ratios are multiplied by <m>y</m> and <m>z</m>, respectively, the two numerators added, and the two denominators added, the equality of the resulting ratio with the first ratio in the differential equations constitutes a differential equation in <m>x</m> and <m>y^2 + z^2</m>, <m>y</m> and <m>z</m> entering only in this combination. The solution is therefore a relation between <m>x</m>, <m>y^2 + z^2</m>, and a constant, and thus represents a family of surfaces of revolution.
+        </p>
+        <p>
+            We may therefore confine ourselves to a meridian plane, say the <m>(x, y)</m>-plane. The differential equation involving <m>dx</m> and <m>dy</m> may then be integrated by collecting the terms in <m>\frac{1}{r_1^3}</m> and <m>\frac{1}{r_2^3}</m>:
+            <md>
+                m_1\frac{y\, dx - (x + a)\, dy}{r_1^3} + m_2\frac{y\, dx - (x - a)\, dy}{r_2^3} = 0.
+            </md>
+            Since <m>z = 0</m>,
+            <md>
+                r_1^2 = (x + a)^2 + y^2, \quad\text{and}\quad r_2^2 = (x - a)^2 + y^2,
+            </md>
+            and the differential equation may be written
+            <md>
+                m_1\frac{d\left(\frac{x + a}{y}\right)}{\left[1 + \left(\frac{x + a}{y}\right)^2\right]^{\frac{3}{2}}} + m_2\frac{d\left(\frac{x - a}{y}\right)}{\left[1 + \left(\frac{x - a}{y}\right)^2\right]^{\frac{3}{2}}} = 0.
+            </md>
+            The integral is
+            <md>
+                m_1\frac{x + a}{r_1} + m_2\frac{x - a}{r_2} = C.
+            </md>
+        </p>
+        <p>
+            This equation can be expressed in still simpler form by introducing the angles <m>\vartheta_1</m> and <m>\vartheta_2</m> which the vectors from the particles to the point
+            <!-- page 31 (PDF 45) -->
+            <m>(x, y)</m> make with the positive <m>x</m>-axis. It then becomes
+            <md>
+                m_1\cos\vartheta_1 + m_2\cos\vartheta_2 = C.
+            </md>
+            The curves may be conveniently plotted by first drawing a set of rays, <m>u = \cos\vartheta_1</m> corresponding to <m>u = -1, -.9, \dots -.1, 0, .1, \dots, .9, 1</m>,<!-- The decimal points are raised points in the print (−·9, ·1). --> drawing a similar set of rays for <m>v = \cos\vartheta_2</m>, and numbering these rays with the corresponding values of <m>u</m> and <m>v</m>. It is then a simple matter to plot the linear equation <m>m_1 u + m_2 v = C</m>, for various values of <m>C</m>, on the coördinate paper thus prepared. It may be found necessary to interpolate intermediate values of <m>u</m> and <m>v</m> and draw the corresponding lines in parts of the paper where those already drawn are sparse. Such coördinate paper being once prepared, curves corresponding to different values of <m>m_1</m>, <m>m_2</m> and <m>C</m> can be drawn on thin paper laid over and attached to it by clips. The labor of repeating the ruling can thus be avoided.
+        </p>
+        <exercises xml:id="ch2-exercises-2">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 2 -->
+            <exercise xml:id="ch2-ex-2-1">
+                <statement>
+                    <p>
+                        Find the equations of, and describe, the lines of force of the field given by <m>X = x^2 - y^2</m>, <m>Y = -2xy</m>, <m>Z = 0</m><!-- No final point is visible on the page. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 2 -->
+            <exercise xml:id="ch2-ex-2-2">
+                <statement>
+                    <p>
+                        Find the equations of the lines of force for the field <m>(Ax, By, Cz)</m>. This is the character of the field in the interior of a homogeneous ellipsoid.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 2 (the page shows no point after the numeral) -->
+            <exercise xml:id="ch2-ex-2-3">
+                <statement>
+                    <p>
+                        Draw the lines of force of the field due to two particles of equal mass. Does any point of equilibrium appear? What can be said as to the stability of the equilibrium?
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 2 -->
+            <exercise xml:id="ch2-ex-2-4">
+                <statement>
+                    <p>
+                        The same, when the masses of the particles are as 1 to 4.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 2 -->
+            <exercise xml:id="ch2-ex-2-5">
+                <statement>
+                    <p>
+                        The same, when the masses are equal and opposite. This case illustrates approximately the situation when iron filings are placed on a sheet of paper over the poles of a magnet.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 2 -->
+            <exercise xml:id="ch2-ex-2-6">
+                <statement>
+                    <p>
+                        Find the equations of the lines of force due to <m>n</m> particles in line.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 3. Velocity Fields -->
+    <section xml:id="ch2-velocity-fields">
+        <title>Velocity Fields</title>
+        <p>
+            It has doubtless not escaped the reader that the lines of force do not give back a complete picture of the field, for they give only the direction, not the magnitude, of the force. However, in the case of certain fields, including the fields of Newtonian forces, this defect is only apparent, for it turns out that the spacing of the lines of force enables us to gauge the magnitude of the forces, or the <em>intensity</em> of the field. We shall be led to understand this best by interpreting the vector field as a velocity field. An incidental advantage will be an insight into the nature of the motion of a continuous medium, and into the relation of potential theory to such motions.
+        </p>
+        <p>
+            The motion of a single particle may be described by giving its coördinates as functions of the time:
+            <md>
+                x = x(t), \quad y = y(t), \quad z = z(t).
+            </md>
+            If, however, we have a portion of a gas, liquid, or elastic solid in motion, we must have such a set of equations, or the equivalent, for every particle
+            <!-- page 32 (PDF 46) -->
+            of the medium. To be more specific, let us talk of a fluid. The particles of the fluid may be characterized by their coördinates at any given instant, say <m>t = t_0</m>. Then the equations of all the paths of the particles may be united in a single set of three, dependent on three constants:
+            <!-- Original: (2) -->
+            <md xml:id="ch2-eq-2" number="yes">
+                x = x(x_0, y_0, z_0, t), \quad y = y(x_0, y_0, z_0, t), \quad z = z(x_0, y_0, z_0, t),
+            </md>
+            for these will tell us at any instant <m>t</m> the exact position of the particle of the fluid which at <m>t_0</m> was at <m>(x_0, y_0, z_0)</m>. The functions occuring<!-- As printed: "occuring"; the usual spelling is "occurring". --> in these equations are supposed to satisfy certain requirements as to continuity, and the equations are supposed to be solvable for <m>x_0</m>, <m>y_0</m>, <m>z_0</m>. In particular, <m>x</m> must reduce to <m>x_0</m>, <m>y</m> to <m>y_0</m>, and <m>z</m> to <m>z_0</m> when <m>t = t_0</m>:
+            <!-- Original: (3) -->
+            <md xml:id="ch2-eq-3" number="yes">
+                x_0 = x(x_0, y_0, z_0, t_0), \quad y_0 = y(x_0, y_0, z_0, t_0), \quad z_0 = z(x_0, y_0, z_0, t_0).
+            </md>
+        </p>
+        <p>
+            The velocities of the particles are the vectors whose components are the derivatives of the coördinates with respect to the time:
+            <!-- Original: (4) -->
+            <md xml:id="ch2-eq-4" number="yes">
+                \frac{dx}{dt} = x'(x_0, y_0, z_0, t), \quad \frac{dy}{dt} = y'(x_0, y_0, z_0, t), \quad \frac{dz}{dt} = z'(x_0, y_0, z_0, t).
+            </md>
+            These equations give the velocity at any instant of a particle of the fluid in terms of its position at <m>t = t_0</m>. It is often more desirable to know the velocity at any instant with which the fluid is moving past a given point of space. To answer such a question, it would be necessary to know where the particle was at <m>t = t_0</m> which at the given instant <m>t</m> is passing the given point <m>(x, y, z)</m>. In other words, we should have to solve the equations <xref ref="ch2-eq-2"/> for <m>x_0</m>, <m>y_0</m>, <m>z_0</m>. The equations <xref ref="ch2-eq-4"/> would then give us the desired information. Let us suppose the steps carried out once for all, that is, the equations <xref ref="ch2-eq-2"/> solved for <m>x_0</m>, <m>y_0</m>, <m>z_0</m>, in terms of <m>x</m>, <m>y</m>, <m>z</m> and <m>t</m>, and the results substituted in <xref ref="ch2-eq-4"/>. We obtain a set of equations of the form
+            <!-- Original: (5) -->
+            <md xml:id="ch2-eq-5" number="yes">
+                \frac{dx}{dt} = X(x, y, z, t), \quad \frac{dy}{dt} = Y(x, y, z, t), \quad \frac{dz}{dt} = Z(x, y, z, t).
+            </md>
+        </p>
+        <p>
+            The right hand members of these equations define the velocity field. It differs from the fields of force we have considered so far, in that it varies, in general, with the time. This is not essential, however, for a field of force may also so vary, as for instance, the field of attraction due to a moving body. But what is the effect of the dependence of the field on the time, on the field lines? By definition, they have the direction of the field. As the field is changing, there will be one set of field lines at one instant and another at another. We mean by the field lines, a family of curves depending on the time, which at any instant have the direction of the field at every point at that instant. In other words, they are<!-- The r of "are" is broken on the page (it prints like "a e"). --> the integrals of the differential equations
+            <md>
+                \frac{dx}{X(x, y, z, t)} = \frac{dy}{Y(x, y, z, t)} = \frac{dz}{Z(x, y, z, t)}
+            </md>
+            <!-- page 33 (PDF 47) -->
+            <em>on the assumption that <m>t</m> is constant.</em> On the other hand, the paths of the particles are the integrals of <xref ref="ch2-eq-5"/>, in which <m>t</m> is a variable wherever it occurs. Thus, in general, <em>the lines of flow (field lines) are distinct from the paths of the particles.</em> Evidently they do coincide, however, if the ratios of <m>X</m>, <m>Y</m> and <m>Z</m> are independent of the time, that is, if the direction of the field does not change. This includes the important case of a <em>stationary field</em>, or one in which the field is independent of the time. Thus, <em>in a stationary velocity field, the lines of flow and the paths of the particles coincide.</em>
+        </p>
+        <p>
+            To illustrate the above considerations, let us examine the flow given by
+            <md>
+                x = x_0 e^t, \quad y = y_0 e^{-t}, \quad z = z_0.
+            </md>
+            Here <m>x, y, z</m> reduce to <m>x_0, y_0, z_0</m> for <m>t = t_0 = 0</m>. It will suffice to consider the motion of particles in the <m>(x, y)</m>-plane, since any particle has the same motion as its projection on that plane. The equations of the paths may be obtained by eliminating <m>t</m>. The paths are the hyperbolas
+            <md>
+                xy = x_0 y_0.
+            </md>
+            The velocities of given particles are furnished by
+            <md>
+                \frac{dx}{dt} = x_0 e^t, \quad \frac{dy}{dt} = -y_0 e^{-t},
+            </md>
+            and the differential equations of the flow are obtained from these by eliminating <m>x_0</m> and <m>y_0</m>:
+            <md>
+                \frac{dx}{dt} = x, \quad \frac{dy}{dt} = -y.
+            </md>
+            The field is stationary, since the velocities at given points are independent of the time. The lines of flow are given by
+            <md>
+                \frac{dx}{x} = \frac{dy}{-y},
+            </md>
+            the integral of which is <m>xy = C</m>. The lines of flow thus coincide with the paths, as they should in a stationary field.
+        </p>
+        <p>
+            To take a simple case of a non-stationary flow, consider
+            <md>
+                x = x_0 + t, \quad y = y_0 + t^2, \quad z = z_0.
+            </md>
+            Here
+            <md>
+                \frac{dx}{dt} = 1, \quad \frac{dy}{dt} = 2t.
+            </md>
+            As <m>x_0</m> and <m>y_0</m> do not appear, these are already the differential equations of the motion in the <m>(xy)</m>-plane. The field depends on the time, and so is not stationary. The lines of flow are the integrals of
+            <md>
+                \frac{dx}{1} = \frac{dy}{2t},
+            </md>
+            <!-- page 34 (PDF 48) -->
+            that is, the parallel straight lines <m>y = 2tx + C</m>, which become continually steeper as time goes on. From the equations of the paths, we see that the fluid is moving like a rigid body, keeping its orientation, and its points describing congruent parabolas.
+        </p>
+        <exercises xml:id="ch2-exercises-3">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 3 -->
+            <exercise xml:id="ch2-ex-3-1">
+                <statement>
+                    <p>
+                        Study the motions
+                        <md>
+                            <mrow>\text{a)}\quad x = \frac{x_0 + y_0}{2}e^t + \frac{x_0 - y_0}{2}e^{-t}, \quad y = \frac{x_0 + y_0}{2}e^t - \frac{x_0 - y_0}{2}e^{-t}, \quad z = z_0,</mrow>
+                            <mrow>\text{b)}\quad x = x_0 + \sin t, \quad y = y_0 + (1 - \cos t), \quad z = z_0,</mrow>
+                            <mrow>\text{c)}\quad \frac{dx}{dt} = x, \quad \frac{dy}{dt} = y, \quad \frac{dz}{dt} = z,</mrow>
+                        </md>
+                        determining the nature of the paths, the velocity fields, and the lines of flow.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 3 -->
+            <exercise xml:id="ch2-ex-3-2">
+                <statement>
+                    <p>
+                        Show by a simple example that, in general, the path of a particle, moving under a stationary field of force, will not be a line of force.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 4. Expansion, or Divergence of a Field -->
+    <section xml:id="ch2-divergence">
+        <title>Expansion, or Divergence of a Field</title>
+        <p>
+            An important concept in connection with a fluid in motion is its rate of expansion or contraction. A portion of the fluid occupying a region <m>T_0</m> at time <m>t_0</m>, will, at a later time <m>t</m>, occupy a new region <m>T</m>. For instance, in the steady flow of the last section, a cylinder bounded at <m>t = 0</m> by the planes <m>z_0 = 0</m>, <m>z_0 = 1</m>, and by the surface <m>x_0^2 + y_0^2 = a^2</m>, becomes at the time <m>t</m> the cylinder bounded by the same planes and the surface
+            <md>
+                \frac{x^2}{(ae^t)^2} + \frac{y^2}{(ae^{-t})^2} = 1,
+            </md>
+            as we see by eliminating <m>x_0</m>, <m>y_0</m>, <m>z_0</m> between the equations of the initial boundary and the equations of the paths (<xref ref="ch2-figure-6" text="custom">fig. 6</xref>). Here the volume of the region has not changed, for the area of the elliptical base of the cylinder is <m>\pi a^2</m>, and so, independent of the time.
+        </p>
+        <!-- Original: Fig. 6, page 34 -->
+        <figure xml:id="ch2-figure-6">
+            <caption/>
+            <image source="ch2-figure-6" width="50%">
+                <description>
+                    <p>Coördinate axes crossing at the origin, labelled 0. A circle about the origin, labelled <m>T_0</m>, and a long flat ellipse centred at the origin with its major axis along the horizontal axis, labelled <m>T</m>, which cuts the circle in four points. A path of a particle, a curve of hyperbolic shape descending from upper left toward the right, crosses the circle at a small open point labelled <m>(x_0, y_0)</m> and meets the right end of the ellipse at a second open point labelled <m>(x, y)</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            On the other hand, in the flow
+            <md>
+                x = x_0 + t, \quad y = y_0 e^t,
+            </md>
+            the same cylinder at time <m>t = 0</m>, has at the time <m>t</m> the elliptical boundary
+            <md>
+                \frac{(x - t)^2}{a^2} + \frac{y^2}{(ae^t)^2} = 1,
+            </md>
+            so that the volume has increased to <m>\pi a^2 e^t</m>. The time rate of expansion of this volume is the derivative of this value, also <m>\pi a^2 e^t</m>. If we divide the rate of expansion of the volume by the volume, and find such a quotient for a succession of smaller and smaller volumes containing a given point,
+            <!-- page 35 (PDF 49) -->
+            the limit gives us the time rate of expansion per unit of volume at that point. In the present instance, the quotient is 1, und<!-- As printed: "und"; it should be "and". --> by decreasing <m>a</m>, we may make the original volume as small as we please. Hence the time rate of expansion per unit of volume at the point originally at the origin is always 1. It is not hard to see that this characterizes the rate of expansion of the fluid at all points, for the chords of any portion of the fluid parallel to the <m>x</m>- and <m>z</m>-axes are constant, while those parallel to the <m>y</m>-axis are increasing at the relative rate 1. Thus every cubic centimetre of the fluid is expanding at the rate of a cubic centimetre per second.
+        </p>
+        <p>
+            Let us now consider the rate of expansion in a general flow. The volume at time <m>t</m> is
+            <md>
+                V(t) = \iiint_T dx\, dy\, dz.
+            </md>
+            We must relate this expression to the volume at <m>t_0</m>. By the equations <xref ref="ch2-eq-2"/>, every point <m>(x, y, z)</m> of <m>T</m> corresponds to a point <m>(x_0, y_0, z_0)</m> of <m>T_0</m>. We may therefore, by means of this transformation, in which <m>t</m> is regarded as constant, change the variables of integration to <m>x_0</m>, <m>y_0</m>, <m>z_0</m>. According to the rules of the Integral Calculus<!-- Original: footnote 1, page 35 --><fn>See Osgood: <pubtitle>Advanced Calculus</pubtitle>, New York, 1925, Chap. XII, §§ 4<ndash/>8, or Courant: <pubtitle>Differential- und Integralrechnung</pubtitle>, Berlin, 1927<ndash/>29, Vol. II, pp. 261, 264.</fn>, this gives
+            <md>
+                V(t) = \iiint_T dx\, dy\, dz = \iiint_{T_0} J(x_0, y_0, z_0, t)\, dx_0\, dy_0\, dz_0,
+            </md>
+            where <m>J</m> denotes the Jacobian, or functional determinant
+            <md>
+                J(x_0, y_0, z_0, t) = \begin{vmatrix} \dfrac{\partial x}{\partial x_0}, \amp \dfrac{\partial y}{\partial x_0}, \amp \dfrac{\partial z}{\partial x_0} \\ \dfrac{\partial x}{\partial y_0}, \amp \dfrac{\partial y}{\partial y_0}, \amp \dfrac{\partial z}{\partial y_0} \\ \dfrac{\partial x}{\partial z_0}, \amp \dfrac{\partial y}{\partial z_0}, \amp \dfrac{\partial z}{\partial z_0} \end{vmatrix}
+            </md>
+            of the transformation.
+        </p>
+        <p>
+            We are interested in the time rate of expansion of the volume. This is given, if the Jacobian has a continuous derivative with respect to the time, by
+            <md>
+                \frac{dV}{dt} = \iiint_{T_0} \frac{dJ}{dt}\, dx_0\, dy_0\, dz_0.
+            </md>
+            We can compute the derivative of the Jacobian for <m>t = t_0</m> without difficulty, and as <m>t_0</m> can be taken as any instant, the results will be general. First,
+            <md>
+                \frac{dJ}{dt} = S\begin{vmatrix} \dfrac{\partial^2 x}{\partial t\,\partial x_0}, \amp \dfrac{\partial^2 y}{\partial t\,\partial x_0}, \amp \dfrac{\partial^2 z}{\partial t\,\partial x_0} \\ \dfrac{\partial x}{\partial y_0}, \amp \dfrac{\partial y}{\partial y_0}, \amp \dfrac{\partial z}{\partial y_0} \\ \dfrac{\partial x}{\partial z_0}, \amp \dfrac{\partial y}{\partial z_0}, \amp \dfrac{\partial z}{\partial z_0} \end{vmatrix}
+            </md>
+            <!-- page 36 (PDF 50) -->
+            where the symbol <m>S</m> means that we are to add two more determinants in which the second and third rows of <m>J</m>, instead of the first, have been differentiated with respect to <m>t</m>. Let us assume that all derivatives appearing are continuous. Then, since <m>x</m>, <m>y</m>, <m>z</m> reduce to <m>x_0</m>, <m>y_0</m>, <m>z_0</m>, for <m>t = t_0</m>, at this instant
+            <md>
+                <mrow>\frac{\partial x}{\partial x_0} = \frac{\partial y}{\partial y_0} = \frac{\partial z}{\partial z_0} = 1, \quad \frac{\partial x}{\partial y_0} = \frac{\partial x}{\partial z_0} = \frac{\partial y}{\partial x_0} = \frac{\partial y}{\partial z_0} = \frac{\partial z}{\partial x_0} = \frac{\partial z}{\partial y_0} = 0,</mrow>
+                <mrow>\frac{\partial^2 x}{\partial t\,\partial x_0} = \frac{\partial}{\partial x_0}\left(\frac{\partial x}{\partial t}\right) = \frac{\partial X}{\partial x_0}, \quad \frac{\partial^2 y}{\partial t\,\partial y_0} = \frac{\partial Y}{\partial y_0}, \quad \frac{\partial^2 z}{\partial t\,\partial z_0} = \frac{\partial Z}{\partial z_0}.</mrow>
+            </md>
+            Accordingly
+            <md>
+                \left.\frac{dJ}{dt}\right]_{t = t_0} = \left.\frac{\partial X}{\partial x_0} + \frac{\partial Y}{\partial y_0} + \frac{\partial Z}{\partial z_0}\right]_{t = t_0}.
+            </md>
+            We may now drop the subscripts, since <m>x</m>, <m>y</m>, <m>z</m> coincide with <m>x_0</m>, <m>y_0</m>, <m>z_0</m>, at <m>t = t_0</m>, and <m>t_0</m> may be any time. We then have, for the time rate of expansion of the fluid occupying a region <m>T</m> at time <m>t</m>,
+            <!-- Original: (6) -->
+            <md xml:id="ch2-eq-6" number="yes">
+                \frac{dV}{dt} = \iiint_T \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) dV.
+            </md>
+        </p>
+        <p>
+            From this equation we may derive the relative rate of expansion, or the rate of expansion per unit of volume at a point. We remove the integrand from under the sign of integration, by the law of the mean, and divide by the volume:
+            <md>
+                \frac{\frac{dV}{dt}}{V} = \frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}.
+            </md>
+            If, now, the region <m>T</m> is made to shrink down on the point <m>P(x, y, z)</m>, the limit of the above expression gives us the <em>relative time rate of expansion of the fluid at <m>P</m></em>:
+            <!-- Original: (7) -->
+            <md xml:id="ch2-eq-7" number="yes">
+                \operatorname{div} \mathbf{V} = \frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z},
+            </md>
+            or the <em>divergence</em> of the vector field <m>\mathbf{V}(X, Y, Z)</m>, as it is called. The expression <xref ref="ch2-eq-6"/> is called the <em>total divergence</em> of the field for the region <m>T</m>.
+        </p>
+        <p xml:id="ch2-incompressible">
+            We see at once that if the rate of change of volume <xref ref="ch2-eq-6"/> is everywhere 0, the divergence <xref ref="ch2-eq-7"/> is everywhere 0, and conversely. Thus a fluid whose divergence vanishes everywhere is <em>incompressible</em><!-- Original: footnote 1, page 36 --><fn>See, however, <xref ref="ch2-continuity"/> (<xref ref="ch2-continuity" text="custom">p. 45</xref>).<!-- The point after "p" prints like a comma on the page ("p, 45"). --></fn>.
+        </p>
+        <p>
+            We are now in a position to see how the field lines can give us a picture of the intensity of the field. Consider all the field lines passing through a small closed curve. They generate a tubular surface called a <em>field tube</em>, or, in a field of force, a <em>tube of force</em>. If the flow is stationary,
+            <!-- page 37 (PDF 51) -->
+            the fluid flows in this tube, never crossing its walls. If, in addition, the fluid is incompressible, it must speed up wherever the tube is pinched down, and slow down when the tube broadens out. Interpreting the field as a field of force, we see that <em>in a stationary field of force whose divergence vanishes everywhere, the force at the points of a line of force is greater or less according as the neighboring lines of force approach or recede from it.</em> This qualitative interpretation of the spacing of the lines of force will be made more exact in <xref ref="ch2-flux"/>.
+        </p>
+        <exercises xml:id="ch2-exercises-4">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 4 -->
+            <exercise xml:id="ch2-ex-4-1">
+                <statement>
+                    <p>
+                        Verify that the field of Exercise <xref ref="ch2-ex-2-1" text="custom">1</xref>, <xref ref="ch2-ex-2-1" text="custom">page 31</xref>, has a divergence which vanishes everywhere. Draw the lines of force <m>3x^2 y - y^3 = C</m> for <m>C = -2, -1, 0, 1, 2</m>, and verify the relationship between intensity and spacing of the field lines.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 4 -->
+            <exercise xml:id="ch2-ex-4-2">
+                <statement>
+                    <p>
+                        Verify the fact that the total divergence vanishes for the field of force due to a single particle, for regions not containing the particle, bounded by conical surfaces with the particle as vertex, and by concentric spheres. Show that for spheres with the particle at the centers, the total divergence is <m>-4\pi m</m>, where <m>m</m> is the mass of the particle.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 4 (the page shows no point after the numeral) -->
+            <exercise xml:id="ch2-ex-4-3">
+                <statement>
+                    <p>
+                        A <em>central field of force</em> is one in which the direction of the force is always through a fixed point, and in which the magnitude and sense of the force depends only on the distance from the point. The fixed point is called the <em>center</em> of the field. Show that the only field of force with <m>Q</m> as center, continuous except at <m>Q</m>, whose divergence vanishes everywhere except at <m>Q</m>, is the Newtonian field of a particle at <m>Q</m>. Thus Newton's law acquires a certain geometrical significance.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 4 -->
+            <exercise xml:id="ch2-ex-4-4">
+                <statement>
+                    <p>
+                        An <em>axial field of force</em> is one in which the direction of the force is always through a fixed line, and in which the magnitude and sense of the force depends only on the distance from this line. The line is called the <em>axis</em> of the field. If such a field is continuous, and has a vanishing divergence everywhere except on the axis, find the law of force. Find also the law of force in a field with vanishing divergence in which the force is always perpendicular to a fixed plane and has a magnitude and sense depending only on the distance from this plane.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 4 -->
+            <exercise xml:id="ch2-ex-4-5">
+                <statement>
+                    <p>
+                        Show that the divergence of the sum of two fields (the field obtained by vector addition of the vectors of the two fields) is the sum of the divergences of the two fields. Generalize to any finite sums, and to certain limits of sums, including integrals. Thus show that the divergence of Newtonian fields due to the usual distributions vanishes at all points of free space.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 4 -->
+            <exercise xml:id="ch2-ex-4-6">
+                <statement>
+                    <p>
+                        The definition of the divergence as
+                        <md>
+                            \lim_{V \to 0} \frac{\frac{dV}{dt}}{V}
+                        </md>
+                        involves no coördinate system. Accordingly, the expression <xref ref="ch2-eq-7"/> should be independent of the position of the coördinate axes. Verify that it is invariant under a rigid motion of the axes.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 5. The Divergence Theorem -->
+    <section xml:id="ch2-divergence-theorem">
+        <title>The Divergence Theorem</title>
+        <p>
+            The rate of expansion of a fluid can be computed in a second way, and the identity obtained by equating the new and old expressions will be of great usefulness. Let us think of the fluid occupying the region
+            <!-- page 38 (PDF 52) -->
+            <m>T</m> at a certain instant as stained red. We wish to examine the rate of spread of the red spot. Suppose, for the moment, that <m>T</m> has a plane face, and that the velocity of the fluid is perpendicular to this face, outward, and of constant magnitude <m>V</m>. Then the boundary of the red spot is moving outward at the rate of <m>V</m> centimetres per second, and <m>V\Delta S</m> cubic centimetres per second are being added to the red spot corresponding to an element <m>\Delta S</m> of the plane boundary of <m>T</m>. If the velocity is still constant in magnitude and direction, but no longer perpendicular to the plane face, the red fluid added per second, corresponding to <m>\Delta S</m> will fill a slant cylinder, with base <m>\Delta S</m> and slant height having the direction and magnitude of the velocity. Its volume will therefore be <m>V_n \Delta S</m>, where <m>V_n</m> is the component of the velocity in the direction of the outward normal to the face of <m>T</m>.
+        </p>
+        <p>
+            Giving up, now, any special assumptions as to <m>T</m> or the velocity, we may inscribe in <m>T</m> a polyhedron, and assume for each face a constant velocity which, at some point of the face coincides with the actual velocity of the field, and thus compute an approximate time rate of expansion of the red spot:
+            <md>
+                \left(\frac{dV}{dt}\right)' = \sum V_n \Delta S.
+            </md>
+            If the velocity field is continuous, and if the faces of the polyhedron are diminished so that their maximum chord approaches 0, while the faces approach more and more nearly tangency to the surface bounding <m>T</m>, the error in this approximation should approach 0. We are thus led to the second desired expression for the time rate of expansion, or total divergence
+            <!-- Original: (8) -->
+            <md xml:id="ch2-eq-8" number="yes">
+                \frac{dV}{dt} = \iint_S V_n\, dS = \iint_S (Xl + Ym + Zn)\, dS,
+            </md>
+            where <m>l</m>, <m>m</m>, <m>n</m> are the direction cosines of the normal to <m>S</m>, directed outward, <m>S</m> being the surface bounding <m>T</m>.
+        </p>
+        <!-- The theorem is stated in the running text (display (9) and the italic sentence "or in words ..."), not as a headed block; it is kept as prose. -->
+        <p>
+            The identity of this expression with that given in equation <xref ref="ch2-eq-6"/> gives what is known as the <term>Divergence Theorem</term>, or as <term>Gauss' Theorem</term>, or <term>Green's Theorem</term><!-- Original: footnote 1, page 38 --><fn>A similar reduction of triple integrals to double integrals was employed by Lagrange: <articletitle>Nouvelles recherches sur la nature et la propagation du son</articletitle>, <pubtitle>Miscellanea Taurinensis</pubtitle>, t. II, 1760<ndash/>61, 45; <pubtitle>Oeuvres</pubtitle>, t. I, p. 263. The double integrals are given in more definite form by Gauss, <articletitle>Theoria attractionis corporum sphaeroidicorum ellipticorum homogeneorum methodo novo tractata</articletitle>, <pubtitle>Commentationes societatis regiae scientiarum Gottingensis recentiores</pubtitle>, Vol. II, 1813, 2<ndash/>5; <pubtitle>Werke</pubtitle>, Bd. V, pp. 5<ndash/>7. A systematic use of integral identities equivalent to the divergence theorem was made by George Green in his <pubtitle>Essay on the Application of Mathematical Analysis to the Theory of Electricity and Magnetism</pubtitle>, Nottingham, 1828.</fn>, and may be stated
+            <!-- page 39 (PDF 53) -->
+            <md>
+                <!-- Original: (9), one number for both lines -->
+                <mrow xml:id="ch2-eq-9" number="yes">\iiint_T \operatorname{div} \mathbf{V}\, dV = \iint_S V_n\, dS,</mrow>
+                <mrow>\iiint_T \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) dV = \iint_S (Xl + Ym + Zn)\, dS,</mrow>
+            </md>
+            or in words, <em>the integral of the divergence of a vector field over a region of space is equal to the integral over the surface of that region of the component of the field in the direction of the outward directed normal to the surface.</em>
+        </p>
+        <p>
+            The reasoning by which we have been led to this theorem is heuristic, and the result is so important that we shall devote special attention to it in <xref ref="ch4" text="custom">Chapter IV</xref>. For the present we shall borrow the results there rigorously established, for we do not wish to interrupt our study of vector fields.
+        </p>
+        <exercises xml:id="ch2-exercises-5">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 5 -->
+            <exercise xml:id="ch2-ex-5-1">
+                <statement>
+                    <p>
+                        Verify the divergence theorem for the field <m>X = x</m>, <m>Y = 1</m>, <m>Z = 0</m>, and the regions (a) any cuboid <m>a \leqq x \leqq a'</m>, <m>b \leqq y \leqq b'</m>, <m>c \leqq z \leqq c'</m>, (b) the sphere <m>x^2 + y^2 + z^2 \leqq a^2</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 5 -->
+            <exercise xml:id="ch2-ex-5-2">
+                <statement>
+                    <p>
+                        The same for the field <m>X = x^2</m>, <m>Y = y^2</m>, <m>Z = z^2</m>. For the sphere this may be done without the evaluation of any integrals<!-- No final point is visible on the page. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 5 -->
+            <exercise xml:id="ch2-ex-5-3">
+                <statement>
+                    <p>
+                        Show by applying the divergence theorem to the field <m>(x, y, z)</m> that the volume of any region for which the theorem is valid is given by
+                        <md>
+                            V = \frac{1}{3}\iint_S r\cos(r, n)\, dS
+                        </md>
+                        where <m>S</m> is the boundary of the region, <m>r</m> the distance from a fixed point, and <m>(r, n)</m> the angle between the vector from this point and the outward directed normal to <m>S</m>. Apply the result to find the volume bounded by any conical surface and a plane. Find other surface integrals giving the volumes of solids.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 5 -->
+            <exercise xml:id="ch2-ex-5-4">
+                <statement>
+                    <p>
+                        Show that the projection on a fixed plane of a closed surface is 0, provided the surface bounds a region for which the divergence theorem holds.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 5 -->
+            <exercise xml:id="ch2-ex-5-5">
+                <statement>
+                    <p>
+                        By means of the divergence theorem, show that the divergence may be defined as
+                        <md>
+                            \lim \frac{\iint_S V_n\, dS}{V}
+                        </md>
+                        as the maximum chord of <m>T</m> approaches 0, <m>V</m> being the volume of <m>T</m>. With this definition alone, show that if the divergence exists, it must have the value <xref ref="ch2-eq-7"/>. Suggestion. If the above limit exists, it may be evaluated by the use of regions of any convenient shape. Let <m>T</m> be a cube with edges of length <m>a</m>, parallel to the axes.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 5 -->
+            <exercise xml:id="ch2-ex-5-6">
+                <statement>
+                    <p>
+                        Show in a similar way that in spherical coördinates, the divergence is given by
+                        <md>
+                            \operatorname{div} \mathbf{V} = \frac{1}{\varrho^2}\frac{\partial}{\partial\varrho}\varrho^2 R + \frac{1}{\varrho\sin\vartheta}\frac{\partial\Phi}{\partial\varphi} + \frac{1}{\varrho\sin\vartheta}\frac{\partial}{\partial\vartheta}\sin\vartheta\,\Theta,
+                        </md>
+                        where <m>R</m>, <m>\Phi</m>, <m>\Theta</m>, are the components of the field <m>\mathbf{V}</m> in the directions of increasing <m>\varrho</m>, <m>\varphi</m>, <m>\vartheta</m>, respectively.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 40 (PDF 54) -->
+    <!-- Original: 6. Flux of Force; Solenoidal Fields -->
+    <section xml:id="ch2-flux">
+        <title>Flux of Force; Solenoidal Fields</title>
+        <p>
+            When a vector field is interpreted as a field of force, the integral <m>\iint V_n\, dS</m>, taken over any surface, open or closed, is called the <em>flux of force</em> across the surface. If the flux of force across every<!-- Original: footnote 1, page 40 --><fn>The word <em>every</em> here means without restriction as to size, position, or general shape. Naturally the surface must have a definite normal nearly everywhere, or the integral would fail to have a meaning. The kind of surfaces to be admitted are the regular surfaces of <xref ref="ch4" text="custom">Chapter IV</xref>.</fn> closed surface vanishes, the field is called <em>solenoidal</em>. A necessary and sufficient condition for this is that the divergence vanishes everywhere, provided the derivatives of the components of the field are continuous. For, by the divergence theorem, if the divergence vanishes everywhere, the flux of force across any closed surface vanishes. On the other hand, if the flux across every closed surface vanishes (or even if only the flux across every sphere vanishes), the divergence vanishes. For suppose the divergence were different from 0 at <m>P</m>, say positive. Then there would be a sphere about <m>P</m> within which the divergence was positive at every point, since it is continuous. By the divergence theorem, the flux across the surface of this sphere would be positive, contrary to the assumption.
+        </p>
+        <p xml:id="ch2-newtonian-solenoidal">
+            Newtonian fields are solenoidal at the points of free space. This has been indicated in Exercise <xref ref="ch2-ex-4-5" text="custom">5</xref>, <xref ref="ch2-ex-4-5" text="custom">page 37</xref>. Let us examine the situation for volume distributions. Others may be treated in the same way. If <m>P</m> is a point where no masses are situated, the integrands in the integrals giving the components of the force have continuous derivatives, and we may therefore differentiate under the signs of integration. We find
+            <md>
+                <mrow>\operatorname{div} \mathbf{V} \amp = \iiint_V \varkappa\left[\frac{\partial}{\partial x}\frac{\xi - x}{r^3} + \frac{\partial}{\partial y}\frac{\eta - y}{r^3} + \frac{\partial}{\partial z}\frac{\zeta - z}{r^3}\right] dV</mrow>
+                <mrow>\amp = \iiint_V \varkappa\left[\frac{-3}{r^3} + 3\frac{(\xi - x)^2 + (\eta - y)^2 + (\zeta - z)^2}{r^5}\right] dV</mrow>
+                <mrow>\amp = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Thus Newtonian fields are among those for which the spacing of the lines of force gives an idea of the intensity of the field. We can now state the facts with more precision, as was intimated at the close of <xref ref="ch2-divergence"/>. Consider a region <m>T</m> of the field, bounded by a tube of force of small cross section, and by two surfaces <m>S_1</m> and <m>S_2</m> nearly normal<!-- Original: footnote 2, page 40 --><fn>It may not always be possible (although we shall see that it is in the case of Newtonian fields) to find surfaces everywhere normal to the direction of a field. Picture, for instance, a bundle of fine wires, all parallel, piercing a membrane perpendicular<!-- The first letter of "perpendicular" is damaged on the page. --> to them all. If the bundle be given a twist, so that the wires become helical, the membrane will be torn, and it seems possible that the membrane could not slip into a position where it is perpendicular to all the wires. In fact, the field <m>(-y, x, 1)</m> has no normal surfaces.</fn> to the
+            <!-- page 41 (PDF 55) -->
+            field (<xref ref="ch2-figure-7" text="custom">fig. 7</xref>). The field being solenoidal, the flux of force across the surface bounding this region will be 0. The flux across the walls of the tube vanishes, since the component of the force normal to these walls is 0. Hence the flux across the two surfaces <m>S_1</m> and <m>S_2</m> is 0, or what amounts to the same thing, if the normals to these surfaces have their senses chosen so that on <m>S_1</m> they point into <m>T</m> and on <m>S_2</m> out from <m>T</m>,
+            <!-- Original: (10) -->
+            <md xml:id="ch2-eq-10" number="yes">
+                \iint_{S_1} V_n\, dS = \iint_{S_2} V_n\, dS.
+            </md>
+        </p>
+        <!-- Original: Fig. 7, page 41 -->
+        <figure xml:id="ch2-figure-7">
+            <caption/>
+            <image source="ch2-figure-7" width="40%">
+                <description>
+                    <p>A curved tube of force, narrow at its lower left end and wider at its upper right end, with the region inside it labelled <m>T</m>. The small shaded end section at the left is labelled <m>S_1</m>, with an arrow <m>F_1</m> pointing along the tube; the larger shaded end section at the right is labelled <m>S_2</m>, with an arrow <m>F_2</m> leaving it outward.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            If <m>A_1</m> and <m>A_2</m> denote the areas of <m>S_1</m> and <m>S_2</m>, and <m>F_1</m> and <m>F_2</m> the magnitudes of the forces at a point of each<mdash/>say points where the forces are actually normal to the surfaces<mdash/>we derive from the above an approximate equation,
+            <md>
+                A_1 F_1 = A_2 F_2,
+            </md>
+            in which the relative error approaches 0 with the cross section of the tube. That is, <em>the intensity of the force in a solenoidal field at the points of a tube of force of infinitesimal cross section, varies inversely as the area of the cross section.</em> The equation <xref ref="ch2-eq-10"/>, of course, embodies the exact situation.
+        </p>
+        <p>
+            It is quite customary, in considering electrostatic fields, to speak of the <em>number of lines of force</em> cutting a piece of surface. This number means simply the flux across the surface, and need not be an integer. If a definite sense is attached to the normal to the surface, we speak of lines <em>leaving</em> the surface when the flux is positive, and of lines entering the surface when the flux is negative. The equation <xref ref="ch2-eq-10"/> tells us that in a solenoidal field, the number of lines in a tube of force is constant throughout the tube.
+        </p>
+        <p>
+            Since Newtonian fields are solenoidal in free space, ceasing to be so only at points where masses are situated, it is customary to say that <em>lines of force originate and terminate only at points of the acting masses.</em> But this should be understood in terms of tubes of force. For an individual line may fail to keep its continuity of direction, and even its identity throughout free space. As <m>X</m>, <m>Y</m> and <m>Z</m> are continuous, this may happen only when they vanish simultaneously, that is, at a point of equilibrium. But such points occur, as we have seen in Exercise <xref ref="ch2-ex-2-3" text="custom">3</xref>, <xref ref="ch2-ex-2-3" text="custom">page 31</xref>. The straight line of force starting from one of the two equal particles toward the other (or, more properly, if we think of the lines of force having the sense as well as the direction of the field, arriving at one particle from the direction of the other), encounters the plane which bisects perpendicularly the segment joining the particles, any ray in which from the point of equilibrium may just as well be considered a continuating<!-- As printed: "continuating"; probably "continuation" is meant. --> of the line of force as any other. Clearly any assertion that
+            <!-- page 42 (PDF 56) -->
+            the lines of force continue and keep their identity beyond such a point of equilibrium must be a matter purely of convention. It is, however, always possible to find tubes of force which do continue on, for points of equilibrium can never fill volumes, or even surfaces, in free space, however restricted<!-- Original: footnote 1, page 42 --><fn>See <xref ref="ch10" text="custom">Chapter X</xref>, § 9<!-- XREF: ch10, § 9 -->.</fn>.
+        </p>
+        <exercises xml:id="ch2-exercises-6">
+            <title>Exercise</title>
+            <!-- Original: the single, unnumbered Exercise of § 6 -->
+            <exercise xml:id="ch2-ex-6">
+                <statement>
+                    <p>
+                        Determine which of the following fields are solenoidal, specifying the exceptional points, if such exist<!-- No colon or point is visible after "exist" on the page. -->
+                        <ol marker="a)">
+                            <li xml:id="ch2-ex-6-a">the field <m>(x, y, z)</m>,</li>
+                            <li xml:id="ch2-ex-6-b">the field <m>(x, 0, 0)</m>,</li>
+                            <li xml:id="ch2-ex-6-c">the field <m>\left(\frac{x}{y^2 + z^2}, \frac{1}{z}\cot^{-1}\frac{y}{z}, \frac{1}{\sqrt{x^2 + y^2}}\right)</m>.</li>
+                            <li xml:id="ch2-ex-6-d">the attraction field due to a homogeneous sphere,</li>
+                            <li xml:id="ch2-ex-6-e">the field of the instantaneous velocities of a rigid body <m>(a + qz - ry, b + rx - pz, c + py - qx)</m>,</li>
+                            <li xml:id="ch2-ex-6-f">the field <m>\left(-\frac{y}{\varrho^2}, \frac{x}{\varrho^2}, 0\right)</m>, <m>\varrho = \sqrt{x^2 + y^2}</m>.</li>
+                        </ol>
+                    </p>
+                    <p>
+                        In the cases in which the field is not solenoidal, alter, if possible, the intensity, but not the direction of the field, so that it becomes solenoidal.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 7. Gauss' Integral -->
+    <section xml:id="ch2-gauss-integral">
+        <title>Gauss' Integral</title>
+        <p>
+            In the field of force due to a particle of mass <m>m</m>, the flux of force across the surface of any sphere <m>\sigma</m> with center at the particle, is <m>-4\pi m</m>, the normal being directed outward. For the normal component of the field is the constant <m>\frac{m}{r^2}</m>, and the area of the surface is <m>4\pi r^2</m>. But the flux is the same for any other closed surface <m>S</m> containing the particle, to which the divergence theorem can be applied. For if we take the radius of <m>\sigma</m> so small that it lies within the region bounded by <m>S</m>, then in the region between <m>\sigma</m> and <m>S</m>, the field is solenoidal, and hence the flux across its entire boundary is 0:
+            <md>
+                \iint_\sigma V_n\, dS + \iint_S V_n\, dS = 0,
+            </md>
+            the normal pointing outward from the region. Reversing the sense of the normal on the sphere, so that in both cases it points outward from the surfaces, makes the two integrals equal. Thus the flux of this field across any closed surface containing the particle is <m>-4\pi m</m>.
+        </p>
+        <p>
+            If we have a field containing a number of particles, the flux across any closed surface <m>S</m> containing them all is the sum of the fluxes of the fields due to each singly, and is therefore <m>-4\pi M</m>, where <m>M</m> is the total mass within the surface. This remains true if there are also masses outside <m>S</m>, for since the field due to them is solenoidal within <m>S</m>, they contribute nothing to the flux across <m>S</m>.
+        </p>
+        <p>
+            <!-- page 43 (PDF 57) -->
+            The result may be extended to fields due to continuous distributions which nowhere meet <m>S</m>. The fields due to masses outside <m>S</m> are still solenoidal inside of <m>S</m>, as we saw in <xref ref="ch2-flux"/> (<xref ref="ch2-newtonian-solenoidal" text="custom">p.40</xref>). Let us consider, as typical, the contribution to the flux of a volume distribution within <m>S</m>. It has the form
+            <md>
+                \iint_S V_n\, dS = \iint_S \iiint_V \varkappa\frac{(\xi - x)l + (\eta - y)m + (\zeta - z)n}{r^3}\, dV\, dS,
+            </md>
+            and as <m>S</m> passes through no masses, <m>r</m> is never 0 and the integrand is continuous. So the order of integrations can be reversed, and
+            <md>
+                \iint_S V_n\, dS = \iiint_V \varkappa \iint_S \frac{(\xi - x)l + (\eta - y)m + (\zeta - z)n}{r^3}\, dS\, dV.
+            </md>
+            Here the inner integral is simply the flux of force across <m>S</m> due to a unit particle at <m>Q(\xi, \eta, \zeta)</m>, and so is equal to <m>-4\pi</m>. The iterated integral is therefore equal to <m>-4\pi M</m>, where <m>M</m> is the total mass of the volume distribution. In all cases then, in which <m>S</m> meets no masses,
+            <!-- Original: (11) -->
+            <md xml:id="ch2-eq-11" number="yes">
+                \iint_S V_n\, dS = -4\pi M.
+            </md>
+            <!-- The theorem is stated in the running text, not as a headed block; it is kept as prose. -->
+            The integral giving the flux is know<!-- As printed: "know"; it should be "known". --> as <term>Gauss' integral</term>, and the statement <xref ref="ch2-eq-11"/> is known as <term>Gauss' theorem</term>, or Gauss' integral theorem: <em>the flux outward across the surface bounding a region is equal to <m>-4\pi</m> times the total mass in the region,</em> provided the bounding surface meets no masses.
+        </p>
+        <p>
+            Gauss' theorem may even be extended, under certain conditions, to the case in which <m>S</m> passes through masses. Let us assume, for instance, that the mass within any closed surface sufficiently near <m>S</m> is arbitrarily close in total amount to that within <m>S</m>, as would be the case if the masses belonged to volume distributions with bounded volume density. Let us also assume that the flux of the field due to the masses within <m>S</m>, across any surface <m>S''</m> enclosing <m>S</m>, varies continuously with the position of <m>S''</m>, and similarly, that the flux of forces due to the masses without <m>S</m>, across any surface <m>S'</m> enclosed by <m>S</m>, varies continuously with <m>S'</m>. Then
+            <md>
+                \iint_{S'} V''_n\, dS = 0, \quad\text{and}\quad \iint_{S''} V'_n\, dS = -4\pi M,
+            </md>
+            where <m>V''</m> and <m>V'</m> are the normal components on <m>S'</m> and <m>S''</m> of the fields due to the masses outside of and within <m>S</m> respectively and <m>M</m> is the total mass within <m>S</m>. These equations are valid because the surfaces <m>S'</m> and <m>S''</m> do not meet the masses producing the fields whose fluxes over the surfaces are computed. Now suppose that <m>S'</m> and <m>S''</m> approach <m>S</m>. The
+            <!-- page 44 (PDF 58) -->
+            right hand members of the above equations do not change, while, by hypothesis, the left hand members become the fluxes over <m>S</m> due to the fields of the exterior and interior masses, respectively. The sum of the limiting equations thus gives Gauss' theorem for <m>S</m>.
+        </p>
+        <p>
+            Implicit in the above reasoning is the assumption that <m>S</m> can bound a region for which the divergence theorem is valid (for the first equation of this section is derived from that theorem), and that it is possible to approximate <m>S</m> by surfaces <m>S'</m> and <m>S''</m>, arbitrarily closely, <m>S'</m> and <m>S''</m> having the same character. This is evidently possible for spheres, and for many other simple surfaces. But a general assumption of the validity of Gauss' theorem for surfaces cutting masses is dangerous, and the application of the theorem in such cases, made in many text books, is unwarranted.
+        </p>
+        <exercises xml:id="ch2-exercises-7">
+            <title>Exercise</title>
+            <!-- Original: the single, unnumbered Exercise of § 7 -->
+            <exercise xml:id="ch2-ex-7">
+                <statement>
+                    <p>
+                        Determine the outward flux across the unit sphere about the origin in the fields <xref ref="ch2-ex-6-a" text="custom">(a)</xref>, <xref ref="ch2-ex-6-b" text="custom">(b)</xref>, <xref ref="ch2-ex-6-d" text="custom">(d)</xref>, of the exercise of <xref ref="ch2-flux"/> (<xref ref="ch2-ex-6" text="custom">p. 42</xref>). In <xref ref="ch2-ex-6-d" text="custom">(d)</xref>, the origin is supposed to be the center of the sphere.<!-- The point after "sphere" is not visible on the page. --> For the field <xref ref="ch2-ex-6-d" text="custom">(d)</xref>, verify Gauss' theorem for concentric spheres, with radii both less than, and greater than, that of the given sphere.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 8. Sources and Sinks -->
+    <section xml:id="ch2-sources-sinks">
+        <title>Sources and Sinks</title>
+        <p>
+            It is advantageous to keep before ourselves the various interpretations of vector fields, and the question arises, what is the significance of Gauss' theorem for velocity fields? Let us consider first the field of a single particle at <m>Q</m>, the components of the force now being thought of as components of velocity. The point <m>Q</m> is a point of discontinuity of the field. What is happening there? Everywhere else, the field is solenoidal, that is, incompressible in the sense that any portion keeps its volume unaltered. Yet into any region containing <m>Q</m>, by Gauss' theorem, <m>4\pi m</m> cubic centimetres of fluid are pouring every second. As they are compressed nowhere, what becomes of them? It is customary to regard the fluid as absorbed at <m>Q</m>, and to call <m>Q</m> a <em>sink</em>, of <em>strength</em> <m>4\pi m</m>. If <m>m</m> is negative, so that the senses of the velocities are reversed, <m>Q</m> is called a <em>source</em>, of strength <m>4\pi|m|</m>.
+        </p>
+        <p>
+            The exact physical realization of sinks and sources is quite as impossible as the realization of a particle. For a fluid, we may imagine a small tube introduced into the field, with mouth at <m>Q</m>, through which fluid is pumped out from or into the field. In the case of electric currents, a source corresponds to a positive electrode at a point of a conducting body, and a sink to a negative electrode.
+        </p>
+        <p>
+            Suppose now that we have the Newtonian field due to a volume distribution with continuous density. We have already seen in examples, for instance, the homogeneous sphere, that the field due to such a distribution may be continuous everywhere. If the density is always positive,
+            <!-- page 45 (PDF 59) -->
+            Gauss' theorem tells us that the fluid with the corresponding velocity field pours into the region occupied by the distribution at the rate <m>4\pi M</m> cubic centimetres per second, and, further, that it passes into any portion of this region at the rate <m>4\pi m</m> cubic centimetres per second, where <m>m</m> is the mass in this portion in the corresponding field of force. If the portion is small, <m>m</m> will be small, so that the fluid may be thought of as absorbed continuously throughout the whole region. We then speak of a <em>continuous distribution of sinks</em>. Similarly, we may have a continuous distribution of sources, and we may also have sources and sinks distributed on surfaces. These concepts are useful. Thus, for instance, the heat generated by an electric current in a conductor because of the resistance, may be thought of as due to a continuous distribution of sources in the conductor. In problems in the conduction of heat and in hydrodynamics, flows satisfying preassigned conditions may often be produced by suitable distributions of sources and sinks, usually on bounding surfaces.
+        </p>
+        <exercises xml:id="ch2-exercises-8">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 8 -->
+            <exercise xml:id="ch2-ex-8-1">
+                <statement>
+                    <p>
+                        Show that the field <m>(x, y, z)</m> has continuously distributed sources by forming and evaluating Gauss' integral for cuboids. Show that the <em>source density</em> is 3, that is, that the flux out from any region is 3 times the volume of that region.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 8 -->
+            <exercise xml:id="ch2-ex-8-2">
+                <statement>
+                    <p>
+                        Show that for a field with continuously distributed sources, the <em>source density</em>, or rate of yield of fluid per unit volume at any point is equal to the divergence of the field at that point<!-- No final point is visible on the page. -->
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 9. General Flows of Fluids; Equation of Continuity -->
+    <section xml:id="ch2-continuity">
+        <title>General Flows of Fluids; Equation of Continuity</title>
+        <p>
+            Thus far, we have been considering the kinematics of fluids, that is, purely the motion, the concept of mass of the fluid not having entered. To say that a fluid is incompressible has meant that any portion of the fluid, identified by the particles it contains, occupies a region of constant volume. But if sources are possible, this criterion of incompressibility is inadequate. For if fluid is poured into a region, particularly through continuously distributed sources, it is impossible to identify at a later instant the exact fluid which at a given instant occupies a given volume.
+        </p>
+        <p>
+            What then should be the definition of incompressibility? If a given body of fluid is introduced into a cylinder, and the volume decreased by means of a piston, the ratio of mass to volume increases. The same thing happens if new material is forced into the cylinder, the volume remaining unchanged. In either case, we should say that a compression has taken place. The density has increased. Thus a broader formulation of the notion of incompressibility may be founded on the density. It will not do, however, to say that incompressibility and constant density are synonymous. We might, for instance, have a flow of a layer of oil on a layer of water, both fluids being incompressible. The density would not be constant throughout the fluid. What would be constant is the
+            <!-- page 46 (PDF 60) -->
+            <em>density of the fluid at a particular particle</em>, no matter where it moves, as long, at least, as the motion is continuous. So we must formulate analytically the meaning of this kind of constancy.
+        </p>
+        <p>
+            To say that a function, the density <m>\varrho</m> in the present instance, is constant at a <em>point of space</em>, means that
+            <md>
+                \frac{\partial}{\partial t}\varrho(x, y, z, t) = 0,
+            </md>
+            <em><m>x</m>, <m>y</m> and <m>z</m> being held constant.</em> To say that the density remains constant at a given particle is another matter. We must identify the particle, say by the equations <xref ref="ch2-eq-2"/>. If <m>\varrho</m> were given as a function of <m>x_0</m>, <m>y_0</m>, <m>z_0</m> and <m>t</m>, we should again equate to 0 the partial derivative with respect to the time, <m>x_0</m>, <m>y_0</m>, <m>z_0</m> remaining fixed. But if <m>\varrho</m> is given as a function of <m>x</m>, <m>y</m>, <m>z</m> and <m>t</m>, this derivative must be computed by the rule for a function of several functions:
+            <md>
+                \frac{d\varrho}{dt} = \frac{\partial\varrho}{\partial x}\frac{\partial x}{\partial t} + \frac{\partial\varrho}{\partial y}\frac{\partial y}{\partial t} + \frac{\partial\varrho}{\partial z}\frac{\partial z}{\partial t} + \frac{\partial\varrho}{\partial t}.
+            </md>
+            If we introduce the components of the velocity, this becomes
+            <!-- Original: (12) -->
+            <md xml:id="ch2-eq-12" number="yes">
+                \frac{d\varrho}{dt} = X\frac{\partial\varrho}{\partial x} + Y\frac{\partial\varrho}{\partial y} + Z\frac{\partial\varrho}{\partial z} + \frac{\partial\varrho}{\partial t}.
+            </md>
+            The rate of change of density is thus in part due to the change at the point <m>(x, y, z)</m>, and in part to the rate at which the fluid at this point is flowing to other parts of the field where the density is different. The process of forming this kind of derivative with respect to the time is known as <em>particle differentiation</em>. The symbol for the total derivative is employed to distinguish this time derivative from the time rate of change at a point fixed in space. The notation <m>\frac{D\varrho}{Dt}</m> is also used.
+        </p>
+        <p>
+            The definition of incompressibility is now
+            <md>
+                \frac{d\varrho}{dt} = 0
+            </md>
+            throughout the region considered.
+        </p>
+        <p>
+            We shall see that in case no sources or sinks are present, this concept of incompressibility coincides with that of <xref ref="ch2-divergence"/> (<xref ref="ch2-incompressible" text="custom">p. 36</xref>). This will be a consequence of the equation of continuity, which we now derive. This equation amounts simply to an accounting for all the mass in the field. We shall assume that the components of the velocity and the density have continuous derivatives, and allow for continuously distributed sources, the density of the distribution of sources being denoted by <m>\sigma = \sigma(x, y, z, t)</m>. Thus at any point <m>P</m>, <m>\sigma</m> cubic centimetres of fluid per second per unit of volume at <m>P</m> are accounted for by the sources, as measured by the limit of the rate of efflux from a region containing <m>P</m> to the volume of the
+            <!-- page 47 (PDF 61) -->
+            region, as the region shrinks to a point. More concretely, it means that <m>\varrho\sigma</m> units of mass per second per unit of volume are added by the sources to the fluid. Thus, in the region <m>T</m>,
+            <md>
+                \iiint_T \varrho\sigma\, dV
+            </md>
+            units of mass per second are added by the sources.
+        </p>
+        <p>
+            The same region may gain in mass through the streaming in of fluid through its bounding surface <m>S</m>. Just as in <xref ref="ch2-divergence-theorem"/> (<xref ref="ch2-divergence-theorem" text="custom">p. 37</xref>) we found
+            <md>
+                \iint_S V_n\, dS
+            </md>
+            for the rate at which a given portion of the fluid was expanding, so we may now show the number of units of mass entering <m>T</m> through <m>S</m> per second is
+            <md>
+                -\iint_S \varrho V_n\, dS.
+            </md>
+            Thus the total time rate of increase of mass in <m>T</m> is
+            <md>
+                \iiint_T \varrho\sigma\, dV - \iint_S \varrho V_n\, dS.
+            </md>
+            But the mass in <m>T</m> at any instant is the integral of the density over <m>T</m>, so that the time rate of increase of mass in <m>T</m> is the derivative of this integral, the region <m>T</m> being fixed
+            <md>
+                \frac{\partial}{\partial t}\iiint_T \varrho\, dV = \iiint_T \frac{\partial\varrho}{\partial t}\, dV,
+            </md>
+            differentiation under the integral sign being permitted on the hypothesis that the density has continuous derivatives. Equating the two expressions for the rate of gain in mass, we have
+            <md>
+                \iiint_T \varrho\sigma\, dV - \iint_S \varrho V_n\, dS = \iiint_T \frac{\partial\varrho}{\partial t}\, dV.
+            </md>
+            In order to draw conclusions as to the relation between density, source density and velocity, at a point, we must transform the surface integral to a volume integral. This service will be rendered by the divergence theorem. We replace, in that theorem as stated in the equations <xref ref="ch2-eq-9"/>, <m>X, Y, Z</m> by <m>\varrho X</m>, <m>\varrho Y</m>, <m>\varrho Z</m>. It becomes
+            <md>
+                \iiint_T \left[\frac{\partial}{\partial x}\varrho X + \frac{\partial}{\partial y}\varrho Y + \frac{\partial}{\partial z}\varrho Z\right] dV = \iint_S \varrho V_n\, dS.
+            </md>
+            Accordingly, the preceding equation takes the form
+            <md>
+                \iiint_T \left[\frac{\partial\varrho}{\partial t} + \frac{\partial}{\partial x}\varrho X + \frac{\partial}{\partial y}\varrho Y + \frac{\partial}{\partial z}\varrho Z - \varrho\sigma\right] dV = 0.
+            </md>
+        </p>
+        <p>
+            <!-- page 48 (PDF 62) -->
+            This must hold for any region <m>T</m>. Accordingly, the integrand, being continuous, must vanish everywhere, in accordance with the reasoning at the beginning of <xref ref="ch2-flux"/> (<xref ref="ch2-flux" text="custom">p. 40</xref>). Carrying out the indicated differentiations, we have
+            <md>
+                \frac{\partial\varrho}{\partial t} + X\frac{\partial\varrho}{\partial x} + Y\frac{\partial\varrho}{\partial y} + Z\frac{\partial\varrho}{\partial z} + \varrho\left[\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right] - \varrho\sigma = 0,
+            </md>
+            or, employing the formula <xref ref="ch2-eq-12"/> for the particle derivative, and dividing by <m>\varrho</m>, we may reduce this to
+            <md>
+                \frac{1}{\varrho}\frac{d\varrho}{dt} + \operatorname{div} \mathbf{V} - \sigma = 0.
+            </md>
+            This is the desired <em>equation of continuity</em> of hydrodynamics.
+        </p>
+        <p>
+            We see from the equation of continuity that <em>in the absence of sources (<m>\sigma = 0</m>), the vanishing of the divergence is a necessary and sufficient condition that the fluid be incompressible.</em> Furthermore, we see that <em>in the case of an incompressible fluid, the divergence is equal to the source density.</em>
+        </p>
+    </section>
 </chapter>
