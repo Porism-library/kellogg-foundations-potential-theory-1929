@@ -1,0 +1,197 @@
+entry: ch3
+decisions:
+  - pdf_page: 62
+    where: "§ 1, second paragraph, 'a specific field X, Y, Z)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'field <m>X, Y, Z)</m>'
+    corrected: 'field <m>(X, Y, Z)</m>'
+    prints: '$X, Y, Z)$'
+    means: '$(X, Y, Z)$'
+    reason: 'The closing parenthesis has no opening one; the field is written $(X, Y, Z)$ throughout the chapter.'
+    note: "the page clearly lacks the opening parenthesis; the only repair is to supply it. Old 'As printed' comment removed. Left as printed: a second reviewer is not certain of the correction (The page (full-size photograph) prints 'field X, Y, Z)' with no opening parenthesis at the end of the previous line or the start of this one. The closing parenthesis is unmatched, so something is wrong, but it can be fixed two ways: add '(' (the book's usual notation, e.g. div (X, Y, Z) on p. 57) or drop ')'. It is also only a punctuation slip with no effect on the mathematics, and the conventions keep slips of punctuation as printed, with a comment)."
+    reading: 1
+    reader_note: The original prints $X, Y, Z)$, perhaps a misprint for $(X, Y, Z)$. The closing parenthesis has no opening one; the field is written $(X, Y, Z)$ throughout the chapter.
+  - pdf_page: 64
+    where: "§ 1, 'if Δs_k and and l′, m′, n′'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 's_k</m> and and'
+    corrected: 's_k</m> and'
+    prints: '"and and"'
+    means: '"and"'
+    note: "'and' is repeated across the line end on the page; a doubled word. Old comment removed."
+  - pdf_page: 71
+    where: "§ 3, Exercise 5, Note, last term of the integration formula"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\frac{bx}{x\sqrt{x^2 + b^2 + \zeta^2}}'
+    corrected: '\frac{b\zeta}{x\sqrt{x^2 + b^2 + \zeta^2}}'
+    prints: '$x \tan^{-1}\frac{bx}{x\sqrt{x^2 + b^2 + \zeta^2}}$'
+    means: '$x \tan^{-1}\frac{b\zeta}{x\sqrt{x^2 + b^2 + \zeta^2}}$'
+    reason: 'The note says the formula may be verified by differentiation, and the derivative of the right-hand side equals $\log(b + \sqrt{x^2 + b^2 + \zeta^2})$ only when the numerator is $b\zeta$.'
+    note: "the 300 dpi zoom shows 'b x', the same x as in the denominator. Differentiating: the other terms leave b x²/(R(x²+ζ²)) with R the radical, which is exactly the derivative of x tan⁻¹(bζ/(xR)); with bx the term is x tan⁻¹(b/R), whose derivative is different. The CORRECTED comment stands after 'useful:' before the display; the 'As printed' part of the comment removed, the note on the broken x kept."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 72
+    where: "§ 3, Exercise 14, 'one degree Farenheit'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'Farenheit'
+    corrected: 'Fahrenheit'
+    prints: '"Farenheit"'
+    means: '"Fahrenheit"'
+    note: "the same exercise prints 'Fahrenheit' below. Old comment removed."
+  - pdf_page: 73
+    where: "§ 4, footnote 1, 'A und B are inverse points'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '<m>A</m> und <m>B</m>'
+    corrected: '<m>A</m> and <m>B</m>'
+    prints: '"und"'
+    means: '"and"'
+    note: "German 'und' for 'and'. The slip is in a footnote, so the CORRECTED comment follows the footnote; the old comment inside the footnote removed."
+  - pdf_page: 78
+    where: "§ 5, Exercise 8, second paragraph, 'continous throughout the plane'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'continous throughout'
+    corrected: 'continuous throughout'
+    prints: '"continous"'
+    means: '"continuous"'
+    note: "misspelling; the chapter spells it 'continuous' elsewhere. Old comment removed. Left as printed: the printed text stands 0 times in the entry."
+  - pdf_page: 79
+    where: "§ 6, first paragraph, 'Couloumb'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'Couloumb'
+    corrected: 'Coulomb'
+    prints: '"Couloumb"'
+    means: '"Coulomb"'
+    note: "zoomed: the small capitals read COULOUMB; the physicist's name is Coulomb. Old comment removed."
+  - pdf_page: 79
+    where: "§ 6, second paragraph, 'counterbalance eachother'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'eachother'
+    corrected: 'each other'
+    prints: '"eachother"'
+    means: '"each other"'
+    note: "zoomed: printed as one word (the first page line has 'each other' correctly); a dropped space. Old comment removed."
+  - pdf_page: 80
+    where: "§ 7, first paragraph, 'a set magnetic particles'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: 'form of a set'
+    corrected: 'form of a set of'
+    prints: '"a set magnetic particles"'
+    means: '"a set of magnetic particles"'
+    note: "zoomed: 'of' is missing; only that word restores the sentence. Old comment removed."
+  - pdf_page: 82
+    where: "§ 7, display after 'On the sphere,'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: '= -\frac{\partial}{\partial\nu}\frac{1}{r} = \frac{1}{r^2}'
+    corrected: '= -\frac{\partial}{\partial r}\frac{1}{r} = \frac{1}{r^2}'
+    prints: '$\frac{\partial}{\partial\nu}\frac{1}{r} = -\frac{\partial}{\partial\nu}\frac{1}{r}$'
+    means: '$\frac{\partial}{\partial\nu}\frac{1}{r} = -\frac{\partial}{\partial r}\frac{1}{r}$'
+    reason: 'On the small sphere the normal outward from $T$ points toward $P$, against increasing $r$, so the derivative along it is $-\partial/\partial r$, and $-\frac{\partial}{\partial r}\frac{1}{r} = \frac{1}{r^2}$; as printed the equation sets a quantity equal to its own negative.'
+    note: "300 dpi zoom: both denominators print ∂ν. The next display (∬ over Δσ of dS/r²) uses the value 1/r², which only ∂/∂r gives. CORRECTED comment after 'On the sphere,'; old 'As printed' comment after the display removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 83
+    where: "§ 7, Exercise 4, 'everywhere continous'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'everywhere continous'
+    corrected: 'everywhere continuous'
+    prints: '"continous"'
+    means: '"continuous"'
+    note: "misspelling, a second place. Old comment removed."
+  - pdf_page: 84
+    where: "§ 8, sentence after the display of the three conditions, 'but is has'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 12
+    source: page
+    printed: 'but is'
+    corrected: 'but it'
+    prints: '"but is has"'
+    means: '"but it has"'
+    note: "zoomed: 'but is has not yet appeared'; 'it' is the only reading. Old comment removed."
+  - pdf_page: 86
+    where: "§ 9, first paragraph, 'multiplied by tha area'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 13
+    source: page
+    printed: 'multiplied by tha'
+    corrected: 'multiplied by the'
+    prints: '"tha"'
+    means: '"the"'
+    note: "zoomed: 'tha' clearly printed. Old comment removed."
+  - pdf_page: 86
+    where: "§ 9, first paragraph, mark after 'area of the element' before 'For the equation (12)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "300 dpi zoom: a printed comma (dot with a down-left tail, like the other commas on the page), with a separate pencil stroke running up-right from it. The transcription had silently made it a full stop; conventions.md keeps slips of punctuation as printed, so the comma is restored with an 'As printed' comment."
+  - pdf_page: 87
+    where: "§ 9, paragraph after display (14), 'curvelinear integral'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "'curvelinear' is an attested older variant of 'curvilinear', not a printer's slip; old spellings stay as printed. The existing comment is kept."
+  - pdf_page: 89
+    where: "§ 9, Multiply connected regions, last paragraph, 'is multiple value with two moduli'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "zoomed: 'multiple value' is printed. More than one repair fits ('multiple valued', 'multiply valued' as on PDF 83, 'many valued'), so it fails the one-correction rule, and the sense is clear either way. Kept as printed with its comment."
+  - pdf_page: 90
+    where: "§ 9, Exercise 8, 'in a similiar fashion'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 14
+    source: page
+    printed: 'similiar'
+    corrected: 'similar'
+    prints: '"similiar"'
+    means: '"similar"'
+    note: "misspelling. Old comment removed."
+summary: "One transcription error fixed: the comma the page prints after 'element' on PDF 86 had been changed silently to a full stop, and is now restored with an 'As printed' comment. Fourteen slips of the original are marked for correction: two in formulas (bx for bζ on PDF 71, confirmed by differentiating; ∂/∂ν for ∂/∂r on PDF 82) and twelve in words or punctuation. 'curvelinear' (an old variant) and 'multiple value' (more than one repair fits) are kept as printed."
