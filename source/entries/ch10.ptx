@@ -2,7 +2,1186 @@
 <!-- Original: X. Sequences of Harmonic Functions -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sequences of Harmonic Functions</title>
-    <p>
-        Not yet transcribed (printed pages 248-277).
-    </p>
+
+    <!-- page 248 (PDF 262) -->
+    <!-- The chapter begins below the end of Chapter IX (its Exercises on the Logarithmic Potential) on this page. -->
+    <!-- Original: 1. Harnack's First Theorem on Convergence -->
+    <section xml:id="ch10-harnack-first">
+        <title>Harnack's First Theorem on Convergence</title>
+        <p>
+            We have already found need of the fact that certain infinite series of harmonic functions converge to limiting functions which are harmonic. We are now in a position to study questions of this sort more systematically. Among the most useful is the following theorem due to Harnack<!-- Original: footnote 1, page 248 --><fn><pubtitle>Grundlagen der Theorie des logarithmischen Potentials</pubtitle>, Leipzig, 1887, p. 66.</fn>.
+        </p>
+        <!-- Original: Theorem I -->
+        <theorem xml:id="ch10-theorem-1">
+            <statement>
+                <p>
+                    Let <m>R</m> be any closed region of space, and let <m>U_1, U_2, U_3, \dots</m> be an<!-- The word "an" is blotted on the page: an "a" and a smudge show before "infinite". --> infinite sequence of functions harmonic in <m>R</m>. If the sequence converges
+                    <!-- page 249 (PDF 263) -->
+                    uniformly on the boundary <m>S</m> of <m>R</m>, it converges uniformly throughout <m>R</m>, and its limit <m>U</m> is harmonic in <m>R</m>. Furthermore, in any closed region <m>R'</m>, entirely interior to <m>R</m>, the sequence of derivatives
+                    <md>
+                        \left[\frac{\partial^{i+j+k}}{\partial x^i\,\partial y^j\,\partial z^k} U_n\right], \qquad n = 1, 2, 3, \dots,
+                    </md>
+                    <m>i</m>, <m>j</m>, <m>k</m> being fixed, converges uniformly to the corresponding derivative of <m>U</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            First, the sequence converges uniformly in <m>R</m>. For the difference <m>(U_{n+p} - U_n)</m> is harmonic in <m>R</m>, and so by Theorem X<!-- XREF: ch8, Theorem X -->, <xref ref="ch8" text="custom">Chapter VIII</xref> (p. 223<!-- XREF: ch8, Theorem X, page 223 (PDF 237) -->), is either constant, or attains its extremes on <m>S</m>. Hence its absolute value is never greater in the interior of <m>R</m> than on <m>S</m>, and since the sequence converges uniformly on <m>S</m>, it must converge uniformly in <m>R</m>. Also, a uniformly convergent sequence of continuous functions has a continuous function as limit<!-- Original: footnote 1, page 249 --><fn>See, for instance, Osgood, <pubtitle>Funktionentheorie</pubtitle>, I, Chap. III, § 3.</fn> and hence the limit <m>U</m> of the sequence is continuous in <m>R</m>.
+        </p>
+        <p>
+            Secondly, <m>U</m> is harmonic in the interior of <m>R</m>, by the converse of Gauss' theorem on the arithmetic mean (Theorem XI<!-- XREF: ch8, Theorem XI -->, <xref ref="ch8" text="custom">Chapter VIII</xref>, p. 227<!-- XREF: ch8, Theorem XI, page 227 (PDF 241) -->). For each term of the sequence is its own arithmetic mean on spheres in <m>R</m>, and since a uniformly convergent sequence of continuous functions may be integrated termwise, that is, since the limit of the integral of <m>U_n</m> is the integral of the limit <m>U</m>, it follows that <m>U</m> also is its own arithmetic mean on spheres in <m>R</m>. Hence, by the theorem cited, <m>U</m> is harmonic in the interior of <m>R</m>, and as it is continuous in <m>R</m>, it is harmonic in <m>R</m>.
+        </p>
+        <p>
+            Finally, the sequence of derivatives converges uniformly to the corresponding derivative of <m>U</m>. Consider first the partial derivatives of the first order with respect to <m>x</m>. By Theorem XII<!-- XREF: ch8, Theorem XII -->, <xref ref="ch8" text="custom">Chapter VIII</xref> (p. 227<!-- XREF: ch8, Theorem XII, page 227 (PDF 241) -->), if <m>a</m> is the minimum distance of any point of <m>R'</m> from the boundary of <m>R</m>,
+            <md>
+                \left|\frac{\partial}{\partial x}(U_n - U)\right| \leqq \frac{4}{3a}\, 2 \max |U_n - U|,
+            </md>
+            <!-- As printed: the factor is 4/(3a), checked at 500 dpi. Theorem XII of Chapter VIII (p. 227) bounds the derivative by "three fourths the oscillation ... divided by the distance", and the same bound is printed 3/(4a) on p. 267 (PDF 281); it should probably be 3/(4a). -->
+            the quantity on the left being taken at any point of <m>R'</m>, and that on the right being the maximum in <m>R</m>. Since the right hand member approaches 0 as <m>n</m> becomes infinite, the left hand member approaches 0 uniformly, and the convergence of the sequence of the derivatives to <m>\frac{\partial U}{\partial x}</m> is established. To extend the result to a partial derivative of any order, we need only to apply the same reasoning to the successive derivatives, in a nest of regions, each interior to the preceding and all in <m>R</m>. This can always be done so that <m>R'</m> will be the innermost region (see <xref ref="ch11" text="custom">Chapter XI</xref>, § 14<!-- XREF: ch11, § 14 -->, p. 317<!-- XREF: ch11, § 14, page 317 (PDF 331) -->).
+        </p>
+
+        <!-- page 250 (PDF 264) -->
+        <!-- Original: italic run-in head "Remarks." -->
+        <paragraphs xml:id="ch10-remarks">
+            <title>Remarks</title>
+            <p>
+                The theorem has been enunciated for sequences rather than for series, but there is no essential difference. For the convergence of an infinite series means nothing other than the convergence of the sequence whose terms are the sums of the first <m>n</m> terms of the series. And the convergence of a sequence <m>S_1, S_2, S_3, \dots</m> can always be expressed as the convergence of the series
+                <md>
+                    S_1 + (S_2 - S_1) + (S_3 - S_2) + \dots.
+                </md>
+            </p>
+            <p>
+                But there are cases in which we have neither a sequence nor a series before us where the same principle as that expressed in the theorem is useful. Suppose, for instance, that it has been established that
+                <md>
+                    \frac{\partial}{\partial \nu} G(Q, P)
+                </md>
+                is harmonic in the coördinates of <m>P</m> in a region <m>R'</m>, interior to the region <m>R</m> for which <m>G(Q, P)</m> is Green's function. Can we infer that the function given by Green's integral (equation (5), page 237<!-- XREF: ch9, equation (5), page 237 (PDF 251) -->) is harmonic in <m>R'</m>? Recalling the definition of integral, we note that any of the sums of which the integral is the limit, being a finite sum of functions which are harmonic in <m>R'</m>, is also harmonic in <m>R'</m>. If these sums approach the integral uniformly in <m>R'</m>, the reasoning used in the theorem shows that the limit is harmonic in <m>R'</m>. This can easily be shown to be the case in the present instance.
+            </p>
+            <p>
+                In order to express the extension of the theorem in a suitable way, let us remark that if <m>\delta</m> is supposed given, the sum
+                <md>
+                    \sum_k f(Q_k)\, \Delta S_k,
+                </md>
+                in which the maximum chord of the divisions <m>\Delta S_k</m> of <m>S</m> is restricted to be not greater than <m>\delta</m>, is a function of <m>\delta</m>. It is infinitely many valued, to be sure, but its values are still determined by the value of <m>\delta</m>, and its bounds are uniquely determined. If <m>f(Q_k)</m> depends also on parameters, like the coördinates of a point <m>P</m>, the sum will also depend on these parameters. What are we to understand by the statement that a many-valued function is harmonic in <m>R</m>? We shall say that a function <m>U(P, \delta)</m> is harmonic in <m>R</m> if to any of its values at any point <m>P_0</m> of <m>R</m> there corresponds a one-valued function having the same value at <m>P_0</m>, whose value at any other point <m>P</m> of <m>R</m> is among those of <m>U(P, \delta)</m> at <m>P</m>, and that this one-valued function is harmonic in <m>R</m>. Such a one-valued function we call a <em>branch</em> of <m>U(P, \delta)</m>. To say that <m>U(P, \delta)</m> converges uniformly to a limit as <m>\delta</m> approaches 0, shall mean that there is a one-valued function <m>U</m> such that <m>\varepsilon > 0</m> being given, <m>\delta</m> can be so restricted that
+                <md>
+                    | U(P, \delta) - U | \lt \varepsilon
+                </md>
+                for all points <m>P</m> in the set of points for which the convergence is uniform, and for all branches of the many valued function <m>U(P, \delta)</m>.
+            </p>
+            <!-- page 251 (PDF 265) -->
+            <p>
+                With these preliminaries, we may state the theorem as follows:
+            </p>
+        </paragraphs>
+        <!-- Original: unnumbered statement in italic, introduced by "we may state the theorem as follows:", page 251 -->
+        <theorem xml:id="ch10-theorem-many-valued">
+            <statement>
+                <p>
+                    let <m>R</m> be any closed region in space, and let <m>U(P, \delta)</m> be continuous in <m>R</m> and harmonic in the interior of <m>R</m>. Then if <m>U(P, \delta)</m> converges uniformly to a limit on the boundary of <m>R</m>, it converges uniformly throughout <m>R</m> to a one-valued function <m>U</m>, which is harmonic in <m>R</m>. Any given derivative of <m>U(P, \delta)</m> converges uniformly in any closed region <m>R'</m> interior to <m>R</m> to the corresponding derivative of <m>U</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By a derivative of <m>U(P, \delta)</m>, if <m>U(P, \delta)</m> is many valued, we mean the many valued function whose values at any point are those of the corresponding derivative of the branches of <m>U(P, \delta)</m> at that point.
+        </p>
+        <p>
+            It follows that if <m>f(Q, P)</m> is continuous in the coördinates of <m>P</m> and <m>Q</m>, when <m>Q</m> is on the boundary <m>S</m> of the regular region <m>R</m>, and <m>P</m> is in a region <m>R'</m> interior to <m>R</m>, and if <m>f(Q, P)</m> is harmonic in <m>P</m> for <m>P</m> in <m>R'</m>, for every fixed <m>Q</m> on <m>S</m>, then
+            <md>
+                F(P) = \iint_S f(Q, P)\, dS
+            </md>
+            is harmonic in <m>R'</m>.
+        </p>
+    </section>
+
+    <!-- Original: 2. Expansions in Spherical Harmonics -->
+    <section xml:id="ch10-spherical-expansions">
+        <title>Expansions in Spherical Harmonics</title>
+        <p>
+            We have seen that Newtonian potentials can be expanded in series of spherical harmonics, and that harmonic functions are Newtonian potentials. It follows that harmonic functions can be so expanded. We are now concerned with the determination of the expansion when the harmonic function is not given in terms of Newtonian distributions.
+        </p>
+        <p>
+            We take as point of departure, Poisson's integral
+            <!-- Original: (1) -->
+            <md xml:id="ch10-eq-1" number="yes">
+                U(\varrho, \varphi, \vartheta) = \frac{a^2 - \varrho^2}{4\pi a} \iint_S \frac{U(a, \varphi', \vartheta')}{r^3}\, dS, \quad r^2 = \varrho^2 + a^2 - 2a\varrho\cos\gamma
+            </md>
+            where <m>S</m> is the surface of the sphere of radius <m>a</m> about the origin, and where <m>U</m> is harmonic in the closed region bounded by <m>S</m>. We have seen equation (9), (p. 241<!-- XREF: ch9, equation (9), page 241 (PDF 255) -->) that
+            <!-- Original: (2) -->
+            <md xml:id="ch10-eq-2" number="yes">
+                \frac{a^2 - \varrho^2}{r^3} = -\frac{1}{r} - 2a \frac{\partial}{\partial \nu} \frac{1}{r},
+            </md>
+            and that (equation (18), page 135<!-- XREF: ch5, equation (18), page 135 (PDF 149) -->)
+            <!-- Original: (3) -->
+            <md xml:id="ch10-eq-3" number="yes">
+                \frac{1}{r} = P_0(u) \frac{1}{\varrho'} + P_1(u) \frac{\varrho}{\varrho'^2} + P_2(u) \frac{\varrho^2}{\varrho'^3} + \cdots, \qquad u = \cos\gamma,
+            </md>
+            valid for <m>\varrho \lt \varrho'</m>. If we differentiate this series termwise with respect to <m>\varrho'</m>, and set <m>\varrho' = a</m>, we have
+            <!-- Original: (4) -->
+            <md xml:id="ch10-eq-4" number="yes">
+                \frac{\partial}{\partial \nu} \frac{1}{r} = -P_0(u) \frac{1}{a^2} - 2P_1(u) \frac{\varrho}{a^3} - 3P_2(u) \frac{\varrho^2}{a^4} \cdots.
+            </md>
+            Setting <m>\varrho' = a</m> in <xref ref="ch10-eq-3"/> and using this and <xref ref="ch10-eq-4"/>, we find for the function <xref ref="ch10-eq-2"/>
+            <!-- page 252 (PDF 266) -->
+            the expression
+            <md>
+                <mrow>\frac{a^2 - \varrho^2}{r^3} = \frac{1}{a} \biggl[P_0(u) + 3P_1(u) \frac{\varrho}{a} \amp</mrow>
+                <mrow>\amp + 5P_2(u) \frac{\varrho^2}{a^2} + \cdots + (2k + 1) P_k(u) \frac{\varrho^k}{a^k} + \cdots\biggr],</mrow>
+            </md>
+            the series being uniformly convergent for <m>\varrho \leqq \lambda a</m>, <m>0 \lt \lambda \lt 1</m>. This function may therefore be used in <xref ref="ch10-eq-1"/>, and the integration carried out termwise, so that we have
+            <!-- Original: (5) -->
+            <md xml:id="ch10-eq-5" number="yes">
+                U(\varrho, \varphi, \vartheta) = \sum_0^\infty (2k + 1) \left[\frac{1}{4\pi a^2} \iint_S U(a, \varphi', \vartheta') P_k(u)\, dS\right] \frac{\varrho^k}{a^k}.
+            </md>
+        </p>
+        <p>
+            Since <m>\varrho^k P_k(u)</m> is a spherical harmonic of order <m>k</m>, we have here a development of <m>U</m> in spherical harmonics, determined by the boundary values of <m>U</m>, the series being convergent for <m>\varrho \lt a</m>, and uniformly convergent in any region <m>R'</m> interior to the sphere. We shall discuss later the question of convergence on the sphere itself.
+        </p>
+        <p>
+            Let us apply this development to the spherical harmonic
+            <md>
+                H_n(\varrho, \varphi, \vartheta) = \varrho^n S_n(\varphi, \vartheta)
+            </md>
+            We find
+            <md>
+                \varrho^n S_n(\varphi, \vartheta) = \sum_0^\infty (2k + 1) \left[\frac{1}{4\pi a^2} \iint_S a^n S_n(\varphi', \vartheta') P_k(u)\, dS\right] \frac{\varrho^k}{a^k}.
+            </md>
+            The coefficients of the powers of <m>\varrho</m> on both sides of this equation must be identical, and we conclude that
+            <!-- Original: (6), three lines grouped by a brace on the left, with the number at the left of the brace -->
+            <md xml:id="ch10-eq-6" number="yes">
+                \left\{
+                \begin{aligned}
+                \amp \iint_S S_n(\varphi', \vartheta') P_k(u)\, dS = 0, \qquad k \neq n,\\
+                \amp S_n(\varphi, \vartheta) = \frac{2n + 1}{4\pi a^2} \iint_S S_n(\varphi', \vartheta') P_n(u)\, dS,\\
+                \text{or }\amp \int_0^\pi \int_0^{2\pi} S_n(\varphi', \vartheta') P_n(\cos\gamma) \sin\vartheta'\, d\varphi'\, d\vartheta' = \frac{4\pi}{2n + 1} S_n(\varphi, \vartheta).
+                \end{aligned}
+                \right.
+            </md>
+            <!-- The sign k ≠ n is the old form (= with a vertical stroke), written \neq. The rule of the fraction (2n+1)/(4πa²) is not visible on the page. -->
+        </p>
+        <p>
+            The spherical harmonics <m>\varrho^k P_k(u)</m> are often called <em>zonal harmonics</em>, as the surfaces on which they vanish divide the surface of the sphere into zones. If the factor <m>\varrho^k</m> be suppressed, we have what is known as a <em>surface zonal harmonic</em>. This is therefore another name for Legendre polynomials, although the term is often used in the wider sense of any solution of the differential equation (11) (page 127<!-- XREF: ch5, equation (11), page 127 (PDF 141) -->), for Legendre polynomials, whether <m>n</m> is integral or not. The ray <m>(\varphi, \vartheta)</m> from which the angle <m>\gamma</m> is measured is called the <em>axis</em> of the zonal harmonic. The first equation <xref ref="ch10-eq-6"/> states for an apparently particular case, that <em>two spherical harmonics of different orders are orthogonal on the surface of the unit sphere</em>, a result found in Exercise 2<!-- XREF: ch8, Exercise 2, § 2 -->, § 2<!-- XREF: ch8, § 2 -->, <xref ref="ch8" text="custom">Chapter VIII</xref>, (p. 216<!-- XREF: ch8, § 2, page 216 (PDF 230), Exercise 2 -->). The last equation <xref ref="ch10-eq-6"/>
+            <!-- page 253 (PDF 267) -->
+            states that <em>the integral over the unit sphere of the product of any spherical harmonic of order <m>n</m> by the surface zonal harmonic of the same order is the value of the spherical harmonic on the axis of the zonal harmonic, multiplied by <m>4\pi</m> and divided by <m>2n + 1</m></em>.
+        </p>
+        <p>
+            Thus, if <m>U</m> is harmonic in a neighborhood of the origin and hence has a uniformly convergent development in terms of spherical harmonics
+            <md>
+                U = S_0 + S_1 \varrho + S_2 \varrho^2 + \cdots,
+            </md>
+            the terms of this series may be obtained by multiplying both sides of the equation by <m>P_k(u)</m> and integrating over the surface of a sphere lying in the region in which the development is uniformly convergent. The result is nothing other than the development <xref ref="ch10-eq-5"/>, where <m>a</m> is the radius of this sphere. Of course in deriving the development <xref ref="ch10-eq-5"/> we did not need to know that the series converges for <m>P</m> on the sphere itself.
+        </p>
+        <p>
+            The development of a harmonic function in a series of spherical harmonics is a special case of developments of harmonic functions in given regions in series of polynomials characteristic of those regions<!-- Original: footnote 1, page 253 --><fn>See J. L. Walsh, <pubtitle>Proceedings of the National Academy of Sciences, Washington</pubtitle>, Vol. XIII (1927), pp. 175<ndash/>180.</fn>.
+        </p>
+        <exercises xml:id="ch10-exercises-2">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 2 -->
+            <exercise xml:id="ch10-ex-2-1">
+                <statement>
+                    <p>
+                        Check the equations <xref ref="ch10-eq-6"/> for simple cases, for instance <m>S_0 = 1</m>, <m>S_1 = \cos\vartheta</m>, <m>S_2 = \cos 2\varphi \sin\vartheta</m>, with <m>P_0(u)</m>, <m>P_1(u)</m>, <m>P_2(u)</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 2 -->
+            <exercise xml:id="ch10-ex-2-2">
+                <statement>
+                    <p>
+                        Derive Gauss' theorem on the arithmetic mean from <xref ref="ch10-eq-5"/>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 2 -->
+            <exercise xml:id="ch10-ex-2-3">
+                <statement>
+                    <p>
+                        Derive the expansion in terms of spherical harmonics divided by powers of <m>\varrho</m>, valid outside a sphere.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 2 -->
+            <exercise xml:id="ch10-ex-2-4">
+                <statement>
+                    <p>
+                        If <m>U</m> is harmonic in the region between two concentric spheres, show that it can be expanded in a series.
+                        <md>
+                            U = \sum_{-\infty}^{\infty} \varrho^k S_k(\varphi, \vartheta),
+                        </md>
+                        where <m>S_{-k}(\varphi, \vartheta)</m> <m>(k > 0)</m> is a surface spherical harmonic of order <m>k - 1</m>, the series being uniformly convergent in any region lying between the two spheres, and having no points in common with their surfaces. Show how the spherical harmonics of the development are to be determined.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 2 -->
+            <exercise xml:id="ch10-ex-2-5">
+                <statement>
+                    <p>
+                        Show that any function, harmonic in the region bounded by two concentric spheres is the sum of a function which is harmonic in the interior of the outer sphere, and a function which is harmonic outside the inner sphere.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 2 -->
+            <exercise xml:id="ch10-ex-2-6">
+                <statement>
+                    <p>
+                        Show that there are no two different developments in spherical harmonics of a harmonic function, the developments having the same origin.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 2 -->
+            <exercise xml:id="ch10-ex-2-7">
+                <statement>
+                    <p>
+                        Show that
+                        <md>
+                            \frac{1}{a^k} \iint_S U(a, \varphi', \vartheta') P_k(u) \sin\vartheta'\, d\varphi'\, d\vartheta'
+                        </md>
+                        is independent of <m>a</m> for all <m>a \leqq a_1</m>, where <m>a_1</m> is the radius of a sphere about the origin in which <m>U</m> is harmonic.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 2 -->
+            <exercise xml:id="ch10-ex-2-8">
+                <statement>
+                    <p>
+                        Show by means of the equation <xref ref="ch10-eq-6" text="custom">(<m>6_2</m>)</xref> that any surface spherical harmonic of degree <m>n</m> is a linear combination with constant coefficients of functions obtained by giving to the axis of the surface zonal harmonic <m>P_n(u)</m> at most <m>2n + 1</m> distinct directions.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 254 (PDF 268) -->
+            <!-- Original: Exercise 9, § 2 -->
+            <exercise xml:id="ch10-ex-2-9">
+                <statement>
+                    <p>
+                        Show that
+                        <md>
+                            <mrow>I \amp = \frac{1}{2\pi} \int_0^{2\pi} P_k(\cos\vartheta \cos\vartheta' + \sin\vartheta \sin\vartheta' \cos\varphi')\, d\varphi'</mrow>
+                            <mrow>\amp = P_k(\cos\vartheta) P_k(\cos\vartheta').</mrow>
+                        </md>
+                        Suggestion. The integral is a polynomial of order <m>k</m> in <m>\cos\vartheta</m>, since the integral of any odd power of <m>\cos\varphi'</m> is 0. Hence we may write
+                        <md>
+                            I = \sum_0^k c_r(\vartheta') P_r(\cos\vartheta),
+                        </md>
+                        and the problem is reduced to the determination of the coefficients <m>c_r(\vartheta')</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 3. Series of Zonal Harmonics -->
+    <section xml:id="ch10-zonal-series">
+        <title>Series of Zonal Harmonics</title>
+        <p>
+            Suppose that <m>U</m> is harmonic in the neighborhood of a point, which we take as origin, and that it is symmetric about some line through that point; in other words, if we take the axis of spherical coördinates along that line, <m>U</m> is independent of the longitude <m>\varphi</m>. Then the development <xref ref="ch10-eq-5"/> takes the form
+            <md>
+                <mrow>U(\varrho, \vartheta) = \sum_0^\infty (2k + 1) \biggl[\frac{1}{4\pi a^2} \iint_S U(a, \vartheta') P_k(\cos\vartheta \cos\vartheta' \amp</mrow>
+                <mrow>\amp + \sin\vartheta \sin\vartheta' \cos(\varphi - \varphi'))\, dS\biggr] \frac{\varrho^k}{a^k}.</mrow>
+            </md>
+            As <m>U</m> is independent of <m>\varphi</m>, we may set <m>\varphi = 0</m> in the integrals, and carry out the integration with respect to <m>\varphi'</m>, with the result (see <xref ref="ch10-ex-2-9" text="custom">Exercise 9</xref>, above):
+            <md>
+                U(\varrho, \vartheta) = \sum_0^\infty \frac{2k + 1}{2} \left[\int_0^\pi U(a, \vartheta') P_k(\cos\vartheta') \sin\vartheta'\, d\vartheta'\right] P_k(\cos\vartheta) \frac{\varrho^k}{a^k}.
+            </md>
+            Hence the function <m>U(\varrho, \vartheta)</m>, harmonic within the sphere of radius <m>a</m> about the origin, and continuous within and on the surface, is developable in a series of zonal harmonics,
+            <md>
+                <!-- Original: (7), the number on the first of the two lines -->
+                <mrow xml:id="ch10-eq-7" number="yes">U(\varrho, \vartheta) \amp = \sum_0^\infty c_k P_k(\cos\vartheta) \varrho^k,</mrow>
+                <mrow>c_k \amp = \frac{2k + 1}{2a^k} \int_{-1}^1 U(a, \cos^{-1} u) P_k(u)\, du,</mrow>
+            </md>
+            uniformly convergent in any region interior to the sphere<!-- Original: footnote 1, page 254 --><fn>Attention should be called to the distinction between this type of development and that considered in <xref ref="ch5" text="custom">Chapter V</xref>, § 3<!-- XREF: ch5, § 3 -->, (page 129<!-- XREF: ch5, § 3, page 129 (PDF 143) -->), and in <xref ref="ch10-theorem-3"/>, <xref ref="ch10-corollary-legendre" text="custom">Corollary</xref>, of the next section. Here it is a question of developing a harmonic function in a region of space; there it is a question of developing an arbitrary function of one variable <mdash/> yet the developments leading to <xref ref="ch10-theorem-3"/> really connect the two.</fn>.
+        </p>
+        <!-- page 255 (PDF 269) -->
+        <p>
+            For <m>\vartheta = 0</m>, this series reduces to
+            <md>
+                U(\varrho, 0) = \sum_0^\infty c_k \varrho^k,
+            </md>
+            and the coefficients are seen to be simply those of the power series in <m>\varrho</m> for the values of <m>U</m> on the axis. We see thus that <em>a function, harmonic in a neighborhood of a point, and symmetric about an axis through that point, is uniquely determined by its values on the axis.</em> For the function <m>U(\varrho, 0)</m> has a unique development as a power series, so that the coefficients are uniquely determined, and these in turn, uniquely determine <m>U</m>. With this theorem goes the corresponding existence theorem:
+        </p>
+        <!-- Original: Theorem II -->
+        <theorem xml:id="ch10-theorem-2">
+            <statement>
+                <p>
+                    Let <m>f(\varrho)</m> be developable in a series of powers of <m>\varrho</m>, convergent for <m>\varrho \lt a</m>. Then there is one and only one function <m>U(\varrho, \vartheta)</m>, symmetric about the axis of <m>\vartheta</m>, harmonic in the interior of the sphere about the origin of radius <m>a</m>, and reducing for <m>\vartheta = 0</m> to <m>f(\varrho)</m>, and for <m>\vartheta = \pi</m> to <m>f(-\varrho)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We have just seen that there is not more than one such function. Let the development of <m>f(\varrho)</m> be
+            <md>
+                f(\varrho) = \sum_0^\infty c_k \varrho^k.
+            </md>
+            As this series is convergent for <m>\varrho = \lambda a</m>, <m>0 \lt \lambda \lt 1</m>, it follows that its terms are bounded in absolute value for <m>\varrho = \lambda a</m>, say by the constant <m>B</m>, and accordingly that
+            <md>
+                |c_k| \leqq \frac{B}{(\lambda a)^k}.
+            </md>
+            Since the Legendre polynomials never exceed 1 in absolute value for <m>-1 \leqq u \leqq 1</m>, the series
+            <md>
+                U = \sum_0^\infty c_k P_k(u) \varrho^k
+            </md>
+            is dominated by the series
+            <md>
+                \sum_0^\infty B \frac{\varrho^k}{(\lambda a)^k},
+            </md>
+            and therefore converges uniformly for <m>\varrho \leqq \lambda^2 a</m>. Hence by <xref ref="ch10-theorem-1"/>, it represents a function harmonic in the interior of the sphere of radius <m>\lambda^2 a</m>, and since <m>\lambda</m> is any positive number less than 1, this function is harmonic in the interior of the sphere of radius <m>a</m>. As the sum <m>U</m> has the requisite symmetry and reduces to <m>f(\varrho)</m> for <m>\vartheta = 0</m>, and to <m>f(-\varrho)</m> for <m>\vartheta = \pi</m>, the theorem is proved.
+        </p>
+        <p>
+            As an example of a development in zonal harmonics, let us take the potential of the circular wire, studied in § 4<!-- XREF: ch3, § 4 -->, <xref ref="ch3" text="custom">Chapter III</xref>, (p. 58<!-- XREF: ch3, § 4, page 58 (PDF 72) -->). The determination of the value of the potential at points of the axis is very simple, and was found in Exercise 2<!-- XREF: ch3, Exercise 2, § 4 -->, page 56<!-- XREF: ch3, § 3, page 56 (PDF 70), Exercise 2, probably -->:
+            <md>
+                U(\varrho, 0) = \frac{M}{\sqrt{c^2 + \varrho^2}} = \frac{M}{c}\left[1 - \frac{1}{2} \frac{\varrho^2}{c^2} + \frac{1}{2} \frac{3}{4} \frac{\varrho^4}{c^4} - \frac{1}{2} \frac{3}{4} \frac{5}{6} \frac{\varrho^6}{c^6} + \cdots\right],
+            </md>
+            <!-- page 256 (PDF 270) -->
+            where <m>M</m> is the total mass and <m>c</m> the radius of the wire. Hence for <m>0 \leqq \varrho \lt c</m>
+            <md>
+                U(\varrho, \vartheta) = \frac{M}{c}\left[P_0(\cos\vartheta) - \frac{1}{2} P_2(\cos\vartheta) \frac{\varrho^2}{c^2} + \frac{1}{2} \frac{3}{4} P_4(\cos\vartheta) \frac{\varrho^4}{c^4} - \cdots\right].
+            </md>
+            Similarly, it may be shown that for <m>\varrho > c</m>,
+            <md>
+                U(\varrho, \vartheta) = \frac{M}{\varrho}\left[P_0(\cos\vartheta) - \frac{1}{2} P_2(\cos\vartheta) \frac{c^2}{\varrho^2} + \frac{1}{2} \frac{3}{4} P_4(\cos\vartheta) \frac{c^4}{\varrho^4} - \cdots\right].
+            </md>
+        </p>
+        <exercises xml:id="ch10-exercises-3">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 3 -->
+            <exercise xml:id="ch10-ex-3-1">
+                <statement>
+                    <p>
+                        Check the result of Exercise 3, page 62<!-- XREF: ch3, page 62 (PDF 76), Exercise 3 -->, by means of one of the above series.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 3 -->
+            <exercise xml:id="ch10-ex-3-2">
+                <statement>
+                    <p>
+                        Obtain and establish the development of a function harmonic outside a given sphere in terms of zonal harmonics divided by proper powers of <m>\varrho</m>, the function being symmetric about an axis.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 3 -->
+            <exercise xml:id="ch10-ex-3-3">
+                <statement>
+                    <p>
+                        The surface of the northern hemisphere of a homogeneous isotropic sphere of radius 1 is kept at the constant temperature 1, while the surface of the southern hemisphere is kept at the constant temperature 0.<!-- The full stop after "temperature 0" is not visible on the page. --> Determine a series of zonal harmonics for the temperature at interior points, a steady state being postulated. Estimate the temperature at a distance 0.5<!-- Printed with a raised decimal point, 0·5, faint on the page. --> from the center on a radius making the angle <m>60^\circ</m> with the axis. Check the estimate by computation.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 3 -->
+            <exercise xml:id="ch10-ex-3-4">
+                <statement>
+                    <p>
+                        Find the potential of a hemispherical surface of constant density in the form of series in zonal harmonics, one valid for points outside the sphere and one valid inside. Partial answer,
+                        <md>
+                            U = \frac{M}{c}\left[P_0(\cos\vartheta) + \frac{1}{2} P_1(\cos\vartheta) \frac{\varrho}{c} - \frac{1}{2} \frac{1}{4} P_3(\cos\vartheta) \frac{\varrho^3}{c^3} + \cdots\right],
+                        </md>
+                        where <m>M</m> is the mass and <m>c</m> the radius of the hemisphere, the origin being at the center and the axis of <m>\vartheta</m> pointing toward the pole of the hemisphere.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 4. Convergence on the Surface of the Sphere -->
+    <section xml:id="ch10-surface-convergence">
+        <title>Convergence on the Surface of the Sphere</title>
+        <p>
+            Suppose that in the development <xref ref="ch10-eq-5"/> we write, under the integral sign, <m>f(\varphi', \vartheta')</m> in place of the function <m>U(a, \vartheta', \varphi')</m>, and call the resulting series <m>V(\varrho, \varphi, \vartheta)</m>:
+            <!-- Original: (8) -->
+            <md xml:id="ch10-eq-8" number="yes">
+                V(\varrho, \varphi, \vartheta) = \sum_0^\infty (2k + 1) \left[\frac{1}{4\pi a^2} \iint_S f(\varphi', \vartheta') P_k(u)\, dS\right] \frac{\varrho^k}{a^k}.
+            </md>
+            If <m>f(\varphi, \vartheta)</m> is continuous, as we shall assume, the integrals are bounded in absolute value, so the series is uniformly convergent for <m>\varrho \leqq \lambda a</m>, <m>0 \lt \lambda \lt 1</m>. As the terms are spherical harmonics, the series converges here to a harmonic function. Moreover, for <m>\varrho \lt a</m>, the series converges to the function given by (8), § 4<!-- XREF: ch9, § 4 -->, <xref ref="ch9" text="custom">Chapter IX</xref><!-- XREF: ch9, equation (8) -->, that is, by Poisson's integral. So we know that the series converges at all interior points of the sphere to the harmonic function whose boundary values are <m>f(\varphi, \vartheta)</m>. However, it is often of importance to know that the series converges on the bounding surface <m>S</m>. We shall show that this is the case if <m>f(\varphi, \vartheta)</m>
+            <!-- page 257 (PDF 271) -->
+            is continuously differentiable on the unit sphere, or, what amounts to the same thing, that it has continuous partial derivatives of the first order with respect to <m>\varphi</m> and <m>\vartheta</m> for two distinct positions of the axis from which <m>\vartheta</m> is measured. The series converges under lighter conditions on <m>f(\varphi, \vartheta)</m>, but the hypothesis chosen yields a simpler proof.
+        </p>
+        <p>
+            The derivative of <m>f(\varphi, \vartheta)</m> with respect to the arc <m>s</m> of any continuously turning curve, making an angle <m>\tau</m> with the direction of increasing <m>\varphi</m>, the sense of increasing <m>\tau</m> being initially toward the north pole, from which <m>\vartheta</m> is measured, is given by the formula
+            <md>
+                \frac{df}{ds} = \frac{\partial f}{\partial \varphi} \frac{\cos\tau}{\sin\vartheta} - \frac{\partial f}{\partial \vartheta} \sin\tau.
+            </md>
+            From this we draw two inferences. Since such a representation holds for two distinct positions of the axis, we may, for any point of the sphere, choose that coördinate system for which <m>\vartheta</m> and <m>\pi - \vartheta</m> are not less than half the angular distance between the two positions of the axes, so that <m>\left|\frac{df}{ds}\right|</m> <em>is uniformly bounded</em>, say by <m>B</m>. For <m>\left|\frac{\partial f}{\partial \varphi}\right|</m> and <m>\left|\frac{\partial f}{\partial \vartheta}\right|</m>, being uniformly continuous on the sphere, are bounded. Secondly, the variable <m>s</m> may be identified with the length of arc along any meridian curve or parallel of latitude, so that <m>f(\varphi, \vartheta)</m> has continuous derivatives of the first order with respect to the angles, with <em>any</em> orientation of the axes of coördinates.
+        </p>
+        <p>
+            Turning now to the proof of the convergence of the series <xref ref="ch10-eq-8"/>, we denote by <m>s_n(\varphi, \vartheta)</m> the sum of the terms of the series as far as the term in <m>\varrho^n</m>. Then by equation (12), page 127<!-- XREF: ch5, equation (12), page 127 (PDF 141) -->, we have, for <m>\varrho = a</m>,
+            <md>
+                <mrow>s_n(\varphi, \vartheta) \amp = \frac{1}{4\pi} \int_0^\pi \int_0^{2\pi} \sum_0^n (2k + 1) f(\varphi', \vartheta') P_k(u) \sin\vartheta'\, d\varphi'\, d\vartheta'</mrow>
+                <mrow>\amp = \frac{1}{4\pi} \int_{-1}^1 \int_0^{2\pi} f(\varphi', \vartheta') [P'_{n+1}(u) + P'_n(u)]\, d\varphi'\, du.</mrow>
+            </md>
+            As all the terms of this equation can be interpreted as values of functions at points of the unit sphere, it is really independent of a coördinate system, and we are free to take what orientation of the axes we wish. Let us therefore take the polar axis through the point at which we wish to study the convergence. Then <m>u = \cos\gamma</m> becomes <m>\cos\vartheta'</m>, and we may carry out the integration with respect to <m>\varphi'</m> by introducing the mean on parallel circles of <m>f(\varphi, \vartheta)</m>:
+            <md>
+                F(u) = \frac{1}{2\pi} \int_0^{2\pi} f(\varphi', \vartheta')\, d\varphi', \qquad u = \cos\vartheta'.
+            </md>
+            <!-- page 258 (PDF 272) -->
+            <!-- The right margin of this page is cut off in the scan: the last letter or two of several lines is missing ("bounded ir", "rememberin", "tha", "thi", "wher", "func", "continuoush", "establishec"). The words are completed here; see the notes. -->
+            The result is
+            <!-- Original: (9) -->
+            <md xml:id="ch10-eq-9" number="yes">
+                s_n(\varphi, 0) = \frac{1}{2} \int_{-1}^1 F(u) [P'_{n+1}(u) + P'_n(u)]\, du.
+            </md>
+            Since the derivatives of <m>f(\varphi', \vartheta')</m> with respect to <m>\varphi'</m> and <m>\vartheta'</m> are bounded in absolute value by <m>B</m>,
+            <md>
+                \left|\frac{dF(u)}{d\vartheta'}\right| = \frac{1}{2\pi} \left|\int_0^{2\pi} \frac{\partial}{\partial \vartheta'} f(\varphi', \vartheta')\, d\varphi'\right| \leqq B,
+            </md>
+            and
+            <!-- Original: (10) -->
+            <md xml:id="ch10-eq-10" number="yes">
+                |F'(u)| = \left|\frac{dF(u)}{du}\right| = \left|\frac{\dfrac{dF(u)}{d\vartheta'}}{\dfrac{du}{d\vartheta'}}\right| \leqq \frac{B}{\sqrt{1 - u^2}}.
+            </md>
+        </p>
+        <p>
+            Let us now carry out an integration by parts in <xref ref="ch10-eq-9"/>, remembering that <m>P_{n+1}(-1)</m> and <m>P_n(-1)</m> are equal and opposite, and that <m>P_{n+1}(1) = P_n(1) = 1</m>, <m>F(1) = f(\varphi, 0)</m>:
+            <md>
+                s_n(\varphi, 0) = f(\varphi, 0) - \frac{1}{2} \int_{-1}^1 F'(u) P_{n+1}(u)\, du - \frac{1}{2} \int_{-1}^1 F'(u) P_n(u)\, du.
+            </md>
+            It is now not difficult to show that these integrals approach 0 as <m>n</m> becomes infinite. Take, for instance the second. Let <m>0 \lt \alpha \lt 1</m>. Then
+            <md>
+                \int_{-1}^1 F'(u) P_n(u)\, du \leqq \frac{B}{\sqrt{1 - \alpha^2}} \int_{-\alpha}^{\alpha} |P_n(u)|\, du + B \int_{-1}^{-\alpha} \frac{du}{\sqrt{1 - u^2}} + B \int_{\alpha}^1 \frac{du}{\sqrt{1 - u^2}}.
+            </md>
+            We apply Schwarz' inequality to the first term (see page 134, Exercise 15<!-- XREF: ch5, page 134 (PDF 148), Exercise 15 -->) and evaluate the last two integrals, with the result
+            <md>
+                \left|\int_{-1}^1 F'(u) P_n(u)\, du\right| \leqq \frac{2B}{\sqrt{1 - \alpha^2}\sqrt{2n + 1}} + 2B \cos^{-1}\alpha.
+            </md>
+            If <m>\varepsilon > 0</m> is given, we choose <m>\alpha \lt 1</m>, so that the second term is less than <m>\frac{\varepsilon}{2}</m> and then choose <m>n</m> so that the first term is less than <m>\frac{\varepsilon}{2}</m>. Thus, as stated the integrals in the expression for <m>s_n(\varphi, 0)</m> approach 0 as <m>n</m> becomes infinite, and it follows that <m>s_n(\varphi, 0)</m> approaches the limit <m>f(\varphi, 0)</m>. Thus the series <xref ref="ch10-eq-8"/> does converge for <m>\varrho = a</m>, and to the value <m>f(\varphi, \vartheta)</m>. Moreover the inequalities being independent of the position of the point where the convergence was studied, <em>the convergence is uniform</em>.
+        </p>
+        <p>
+            Incidentally, we may draw conclusions as to the expansion of functions in series of Legendre polynomials. Let <m>f(\varphi, \vartheta)</m> be independent of <m>\varphi</m>.<!-- The full stop after φ falls in the part of the line cut off by the scan; the next sentence begins with a capital. --> Writing <m>f(\varphi, \vartheta) = f(u)</m>, we assume that this function is continuously differentiable in <m>(-1, 1)</m>. The conditions of the theorem just established
+            <!-- page 259 (PDF 273) -->
+            are then met, and the series <xref ref="ch10-eq-8"/> becomes a series of zonal harmonics, uniformly convergent for <m>\varrho = a</m>, and we have
+            <md>
+                f(u) = \sum_0^\infty \left[\frac{2k + 1}{2} \int_{-1}^1 f(u') P_k(u')\, du'\right] P_k(u).
+            </md>
+            We formulate the results as follows.
+        </p>
+        <!-- Original: Theorem III -->
+        <theorem xml:id="ch10-theorem-3">
+            <statement>
+                <p>
+                    Let <m>f(\varphi, \vartheta)</m> be continuously differentiable on the unit sphere. It is then developable in a uniformly convergent series of surface spherical harmonics.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: Corollary (to Theorem III), bold heading -->
+        <corollary xml:id="ch10-corollary-legendre">
+            <statement>
+                <p>
+                    Any function <m>f(u)</m>, continuously differentiable in the closed interval <m>(-1, 1)</m>, is developable in that interval in a uniformly convergent series of Legendre polynomials in <m>u</m>.
+                </p>
+            </statement>
+        </corollary>
+        <exercises xml:id="ch10-exercises-4">
+            <title>Exercise</title>
+            <!-- Original: unnumbered Exercise, § 4 -->
+            <exercise xml:id="ch10-ex-4-1">
+                <statement>
+                    <p>
+                        By means of Exercises 11 and 12 of § 3<!-- XREF: ch5, Exercises 11, 12, § 3 -->, <xref ref="ch5" text="custom">Chapter V</xref> (p. 133<!-- XREF: ch5, § 3, page 133 (PDF 147), Exercises 11 and 12 -->) extended to the function <m>f(x) = 0</m>, <m>-1 \leqq x \leqq a</m>, <m>f(x) = x - a</m>, <m>a \leqq x \leqq 1</m>, generalize the above corollary to the case in which <m>f(u)</m> is merely piecewise differentiable in <m>(-1, 1)</m>.
+                        <!-- The four signs in -1 ≦ x ≦ a and a ≦ x ≦ 1 are broken in the print; each shows an angle with a short double bar below, read as ≦. -->
+                        Suggestion. Using integration by parts, and the formula following (11), page 127<!-- XREF: ch5, equation (11), page 127 (PDF 141) -->, we find
+                        <md>
+                            c_r = \frac{1}{2}\left[\frac{P_{r+2}(a)}{2r + 3} - \left(\frac{1}{2r + 3} + \frac{1}{2r - 1}\right) P_r(a) + \frac{P_{r-2}(a)}{2r - 1}\right].
+                        </md>
+                        <!-- The equals sign after c_r is broken on the page. -->
+                        Thus the series for <m>f(x)</m> will converge uniformly if the series <m>\sum \frac{1}{n} |P_n(a)|</m> converges. We obtain a bound for <m>|P_n(a)|</m>, <m>a^2 \lt 1</m>, from Laplace's formula, page 133<!-- XREF: ch5, page 133 (PDF 147), Laplace's formula -->. Replacing the integrand by its absolute value, and <m>\sqrt{1 - a^2}</m> by <m>k</m>, we have
+                        <md>
+                            <mrow>|P_n(a)| \amp \leqq \frac{2}{\pi} \int_0^{\frac{\pi}{2}} (1 - k^2 \sin^2\varphi)^{\frac{n}{2}}\, d\varphi \lt \frac{2}{\pi} \int_0^{\frac{\pi}{2}} \left[1 - \left(\frac{2k}{\pi}\varphi\right)^2\right]^{\frac{n}{2}} d\varphi</mrow>
+                            <mrow>\amp \lt \frac{1}{k} \int_0^{\frac{\pi}{2}} \sin^{n+1}\varphi\, d\varphi \left(\varphi = \frac{\pi}{2k} \cos\vartheta\right).</mrow>
+                        </md>
+                        <!-- The sign at the start of the second line is broken; only its lower stroke prints clearly. Read as <, like the sign before it. -->
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 5. The Continuation of Harmonic Functions -->
+    <section xml:id="ch10-continuation">
+        <title>The Continuation of Harmonic Functions</title>
+        <p>
+            In <xref ref="ch7" text="custom">Chapter VII</xref>, § 5<!-- XREF: ch7, § 5 --> (p. 189<!-- XREF: ch7, § 5, page 189 (PDF 203) -->), we had need of a theorem enabling us to identify as a single harmonic function, functions defined in different parts of space. We shall now consider this problem, and the general question of extending the region of definition of a harmonic function.
+        </p>
+        <!-- Original: Theorem IV -->
+        <theorem xml:id="ch10-theorem-4">
+            <statement>
+                <p>
+                    If <m>U</m> is harmonic in a domain <m>T</m>, and if <m>U</m> vanishes at all the points of a domain <m>T'</m> in <m>T</m>, then <m>U</m> vanishes at all the points of <m>T</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>T''</m> denote the set of all points of <m>T</m> in a neighborhood of each of which <m>U = 0</m>. Then <m>T''</m> is an open set, containing <m>T'</m>. The theorem amounts to the statement that <m>T''</m> coincides with <m>T</m>. Suppose this were not the case. Then <m>T''</m> would have a frontier point <m>P_0</m> in <m>T</m> (cf. <xref ref="ch4" text="custom">Chapter IV</xref>,
+            <!-- page 260 (PDF 274) -->
+            § 5<!-- XREF: ch4, § 5 -->, Exercise 4<!-- XREF: ch4, Exercise 4, § 5 -->, p. 94<!-- XREF: ch4, § 5, page 94 (PDF 108), Exercise 4 -->). In any neighborhood of <m>P_0</m> there would be points of <m>T''</m>, and thus about one of them, <m>P_1</m>, there would be a sphere <m>\sigma</m> containing <m>P_0</m> and lying in <m>T</m>. Taking <m>P_1</m> as origin, <m>U</m> would be developable in a series of spherical harmonics, convergent in this sphere. The spherical harmonics of this development could be determined by integration over a sphere of radius so small that <m>U</m> vanished identically on its surface, since <m>P_1</m> was to be interior to <m>T''</m>. Thus the development <xref ref="ch10-eq-5"/> would show that <m>U</m> vanished throughout <m>\sigma</m>, and therefore throughout a neighborhood of <m>P_0</m>. Thus <m>P_0</m> would be an interior point of <m>T''</m>, and not a frontier point, as assumed. It follows that <m>T''</m> contains all the points of <m>T</m>, and the theorem is proved.
+        </p>
+        <p>
+            It follows that if a function is harmonic in a domain <m>T</m>, it is determined throughout <m>T</m> by its values in any domain <m>T'</m> whatever, in <m>T</m>. For if <m>U_1</m> and <m>U_2</m> are two functions, harmonic in <m>T</m>, and coinciding in <m>T'</m>, their difference is 0 throughout <m>T</m>, by the theorem.
+        </p>
+        <!-- Original: Theorem V -->
+        <theorem xml:id="ch10-theorem-5">
+            <statement>
+                <p>
+                    If <m>T_1</m> and <m>T_2</m> are two domains with common points, and if <m>U_1</m> is harmonic in <m>T_1</m> and <m>U_2</m> in <m>T_2</m>, these functions coinciding at the common points of <m>T_1</m> and <m>T_2</m>, then they define a single function, harmonic in the domain <m>T</m> consisting of all points of <m>T_1</m> and <m>T_2</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For since <m>T_1</m> and <m>T_2</m> have common points, and any such point <m>P_0</m> is interior to both, there is a sphere about <m>P_0</m> lying in both <m>T_1</m> and <m>T_2</m>. Let its interior be denoted by <m>T'</m>. Then if <m>U</m> be defined as equal to <m>U_1</m> in <m>T_1</m> and to <m>U_2</m> in <m>T_2</m>, it is uniquely determined in <m>T_1</m> by its values in <m>T'</m>, by <xref ref="ch10-theorem-4"/>, and similarly, it is uniquely determined in <m>T_2</m>. It is therefore harmonic throughout <m>T</m>, as was to be shown.
+        </p>
+        <p>
+            So far, we have been restricting ourselves to one-valued functions. But when it comes to continuations, this is not always possible. For we may have a chain of overlapping domains, the last of which overlaps the first, and a function harmonic in the first, and continuable in accordance with the above theorem throughout the chain, may fail to have the same values in the overlapping part of the last and first domains, when thought of as single-valued functions in each of these domains. For instance, let the interior of a torus, with <m>z</m>-axis as axis, be divided by meridian planes into a number of overlapping domains of the sort considered. Starting in one of them with the function <m>\tan^{-1}\left(\frac{y}{x}\right)</m>, we arrive, after a circuit of the domains, at sets of values differing by <m>2\pi</m>. These values constitute branches of the many-valued function, and each branch can be continued in the same way. We arrive, in this case, at an infinitely many-valued function, any of whose branches is harmonic in any simply connected region in the torus. Since any of these branches is a harmonic continuation of any other, it is customary to speak of them all as constituting a single <em>many-valued harmonic function</em>. However, we shall continue to understand that we are speaking of one-valued
+            <!-- page 261 (PDF 275) -->
+            functions unless the contrary is stated, although this does not mean that the one-valued function may not be a specified branch of a many-valued one, in a region in which a continuation to another branch is impossible.
+        </p>
+        <p>
+            We now establish the theorem on harmonic continuation which was needed in connection with the problem of a static charge on an ellipsoidal conductor:
+        </p>
+        <!-- Original: Theorem VI.  The statement is italic as far as "the harmonic continuation of the other,"; the rest, from "that is, the two together form ...", is printed in roman type. -->
+        <theorem xml:id="ch10-theorem-6">
+            <statement>
+                <p>
+                    Let <m>T_1</m> and <m>T_2</m> be two domains without common points, but whose boundaries contain a common isolated regular surface element <m>E</m>. Let <m>U_1</m> be harmonic in <m>T_1</m> and <m>U_2</m> in <m>T_2</m>. If <m>U_1</m> and <m>U_2</m> and their partial derivatives of the first order have continuous limits on <m>E</m>, and if the limits of <m>U_1</m> and <m>U_2</m> and of their normal derivatives in the same sense coincide on <m>E</m>, then each is the harmonic continuation of the other, that is, the two together form a single harmonic function in the domain <m>T</m> consisting of the points of <m>T_1</m>, <m>T_2</m> and the interior points of <m>E</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By saying that the boundaries contain a common <em>isolated</em> regular surface element <m>E</m>, we mean that about each interior point of <m>E</m>, there is a sphere within which the only boundary points of either <m>T_1</m> or <m>T_2</m> are points of <m>E</m>.
+        </p>
+        <p>
+            To prove the theorem, let <m>P_0</m> be any interior point of <m>E</m>, and let <m>\sigma</m> denote a sphere about <m>P_0</m>, all of whose points are in <m>T_1</m>, <m>T_2</m>, or <m>E</m>. Let <m>r_1</m> and <m>r_2</m> be the regions consisting of the points in <m>\sigma</m> and <m>T_1</m>, and in <m>\sigma</m> and <m>T_2</m>, respectively, together with their boundary points. If now <m>U</m> is defined as equal to <m>U_1</m> in <m>r_1</m>, and to <m>U_2</m> in <m>r_2</m>, and if <m>P</m> is any interior point of <m>r_1</m>, the identity III of <xref ref="ch8" text="custom">Chapter VIII</xref>, § 4<!-- XREF: ch8, § 4 -->, p. 219<!-- XREF: ch8, § 4, page 219 (PDF 233), identity (III) -->, becomes
+            <md>
+                U(P) = \frac{1}{4\pi} \iint_{s_1} \frac{\partial U}{\partial \nu} \frac{1}{r}\, dS - \frac{1}{4\pi} \iint_{s_1} U \frac{\partial}{\partial \nu} \frac{1}{r}\, dS,
+            </md>
+            <m>s_1</m> being the surface bounding <m>r_1</m>.
+        </p>
+        <p>
+            Again, the identity II (page 215<!-- XREF: ch8, page 215 (PDF 229), identity (II) -->) is applicable to the region <m>r_2</m>, with the above <m>U</m> and with <m>V = \frac{1}{r}</m>, since <m>r</m> does not vanish in <m>r_2</m>:
+            <md>
+                0 = \frac{1}{4\pi} \iint_{s_2} \frac{\partial U}{\partial \nu} \frac{1}{r}\, dS - \frac{1}{4\pi} \iint_{s_2} U \frac{\partial}{\partial \nu} \frac{1}{r}\, dS,
+            </md>
+            <m>s_2</m> being the surface bounding <m>r_2</m>. If these two equations are added, the integrals over the portion of <m>E</m> in <m>\sigma</m> distroy<!-- As printed: "distroy" for "destroy". --> each other, since the normal derivatives are taken in opposite senses, and so, by the hypothesis on <m>U_1</m> and <m>U_2</m>, are equal and opposite. The resulting equation is
+            <md>
+                U(P) = \frac{1}{4\pi} \iint_{\sigma} \frac{\partial U}{\partial \nu} \frac{1}{r}\, dS - \frac{1}{4\pi} \iint_{\sigma} U \frac{\partial}{\partial \nu} \frac{1}{r}\, dS.
+            </md>
+            Exactly the same formula determines <m>U</m> in <m>r_2</m>. But it gives <m>U</m> as harmonic throughout <m>\sigma</m>. Thus, by <xref ref="ch10-theorem-5"/>, <m>U</m>, defined as <m>U_1</m> in <m>T_1</m>, as <m>U_2</m> in <m>T_2</m>, and as their common limit on <m>E</m>, is harmonic throughout <m>T_1</m>, <m>T_2</m>, and a
+            <!-- page 262 (PDF 276) -->
+            neighborhood of <m>P_0</m>. But as <m>P_0</m> is any interior point of <m>E</m>, this function is harmonic throughout <m>T</m>, as was to be proved.
+        </p>
+        <p>
+            As a corollary, we may state the following:
+        </p>
+        <!-- Original: unnumbered italic statement, run into the paragraph after "As a corollary, we may state the following:", page 262 -->
+        <corollary xml:id="ch10-corollary-vanishing">
+            <statement>
+                <p>
+                    If <m>U</m> is harmonic in a closed region <m>R</m>, and if the boundary of <m>R</m> contains a regular surface element on which <m>U</m> and its normal derivative vanish, then <m>U</m> is identically 0 in <m>R</m>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            For, by the theorem, 0 is a harmonic continuation of <m>U</m>, and thus, by <xref ref="ch10-theorem-4"/>, <m>U</m> is 0 throughout the interior of <m>R</m>, and, being continuous in <m>R</m>, it is also 0 on the boundary of <m>R</m>.
+        </p>
+        <exercises xml:id="ch10-exercises-5">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 5 -->
+            <exercise xml:id="ch10-ex-5-1">
+                <statement>
+                    <p>
+                        Why is the above corollary not a consequence of the Cauchy-Kowalevsky existence theorem?
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 5 -->
+            <exercise xml:id="ch10-ex-5-2">
+                <statement>
+                    <p>
+                        Let <m>U</m> be harmonic in a regular region <m>R</m> whose boundary contains a plane regular surface element, and let <m>U = 0</m> at all points of this element. Show that <m>U</m> admits a harmonic continuation in the region symmetric to <m>R</m> in the plane. The same when <m>U</m> has any constant value on the plane surface element.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 5 -->
+            <exercise xml:id="ch10-ex-5-3">
+                <statement>
+                    <p>
+                        Show that if <m>U</m> is harmonic in a sphere, and vanishes at all those points of the surface of the sphere which are in a neighborhood of a point of the surface, it admits a harmonic extension throughout all of space exterior to the sphere.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 5 -->
+            <exercise xml:id="ch10-ex-5-4">
+                <statement>
+                    <p>
+                        Derive results similar to those of Exercises <xref ref="ch10-ex-5-2" text="custom">2</xref> and <xref ref="ch10-ex-5-3" text="custom">3</xref>, where instead of it being assumed that <m>U</m> vanishes on a portion of the boundary, it is assumed that the normal derivative of <m>U</m> vanishes on that portion.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 6. Harnack's Inequality and Second Convergence Theorem -->
+    <section xml:id="ch10-harnack-inequality">
+        <title>Harnack's Inequality and Second Convergence Theorem</title>
+        <p>
+            Harnack has derived an inequality<!-- Original: footnote 1, page 262 --><fn><pubtitle>Grundlagen der Theorie des logarithmischen Potentials</pubtitle>, Leipzig, 1887, p. 62.</fn>, of frequent usefulness, for harmonic functions which do not change signs. If <m>U</m> is harmonic in the sphere <m>S</m>, and is either never negative or never positive in <m>S</m>, we may take a mean value of <m>\frac{1}{r^3}</m> from under the integral sign in Poisson's integral [<xref ref="ch9" text="custom">Chapter IX</xref>, (7)<!-- XREF: ch9, (7) -->, p. 241<!-- XREF: ch9, page 241 (PDF 255), equation (7) -->], and write
+            <md>
+                U(P) = \frac{a^2 - \varrho^2}{4\pi a\, r^3} \iint_S U(Q)\, dS = \frac{a(a^2 - \varrho^2)}{r^3} U(O),
+            </md>
+            where <m>O</m> is the center of the sphere, the last step being an application of Gauss' theorem. The extreme values of <m>r</m>, if <m>\overline{OP} = \varrho</m> is held fixed, are <m>a - \varrho</m> and <m>a + \varrho</m>. Accordingly we have the <em>inequality of Harnack</em> for the case in which <m>U \geqq 0</m>:
+            <!-- Original: (11) -->
+            <md xml:id="ch10-eq-11" number="yes">
+                \frac{a(a - \varrho)}{(a + \varrho)^2} U(O) \leqq U(P) \leqq \frac{a(a + \varrho)}{(a - \varrho)^2} U(O).
+            </md>
+            If <m>U \leqq 0</m>, the inequality signs are reversed.
+        </p>
+        <p>
+            From this we derive a more general inequality. We keep to the case <m>U \geqq 0</m>, as that in which <m>U \leqq 0</m> may be treated by a simple change of sign of <m>U</m>. We state the result in
+        </p>
+        <!-- page 263 (PDF 277) -->
+        <!-- Original: Theorem VII -->
+        <theorem xml:id="ch10-theorem-7">
+            <statement>
+                <p>
+                    Let <m>U</m> be harmonic and never negative in the domain <m>T</m>, and let <m>R</m> be a closed region in <m>T</m>. Let <m>O</m> be a point of <m>R</m>. Then there exist two positive constants, <m>c</m> and <m>C</m>, depending only on <m>R</m> and <m>T</m>, such that in <m>R</m>
+                    <md>
+                        c\, U(O) \leqq U(P) \leqq C\, U(O).
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To prove this, let <m>4a</m> be the minimum distance from the points of <m>R</m> to the boundary of <m>T</m>. This quantity is positive, for otherwise <m>R</m> would have a point on the boundary of <m>T</m>, which is impossible since <m>R</m> is in <m>T</m> and all the points of <m>T</m> are interior points. Consider the set of domains consisting of the spheres of radius <m>a</m> with centers at the points of <m>R</m>. By the Heine-Borel theorem all the points of <m>R</m> are interior to a finite number of these spheres. We add one, if necessary, namely that with center <m>O</m>, and call the resulting system of a finite number of spheres <m>\Sigma</m>. Now <m>U</m> is harmonic and not negative in a sphere about <m>O</m> of radius <m>4a</m>, and hence, writing in Harnack's inequality <m>4a</m> in place of <m>a</m>, and <m>2a</m> in place of <m>\varrho</m>, we find that on, and therefore in, a sphere of radius <m>2a</m> about <m>O</m>,
+            <md>
+                \frac{2}{9} U(O) \leqq U(P) \leqq 6\, U(O).
+            </md>
+            As every point of <m>R</m> is interior to a sphere of <m>\Sigma</m>, of radius <m>a</m>, it follows that there is a center of a sphere of <m>\Sigma</m>, other than <m>O</m>, in the sphere of radius <m>2a</m> about <m>O</m>. Call this center <m>P_1</m>. <m>U</m> is harmonic and not negative in a sphere of radius <m>4a</m> about <m>P_1</m>, and hence Harnack's inequality can be applied in this sphere. Since the value at the center is restricted by the last inequalities, we have, in a sphere of radius <m>2a</m> about <m>P_1</m>,
+            <md>
+                \left(\frac{2}{9}\right)^2 U(O) \leqq U(P) \leqq 6^2\, U(O).
+            </md>
+            If <m>n</m> is the number of spheres in <m>\Sigma</m>, we can, in at most <m>n</m> steps, pass from the sphere about <m>O</m> to a sphere containing any point of <m>R</m>. It follows, by repeating the reasoning, that for any point in <m>R</m>,
+            <md>
+                \left(\frac{2}{9}\right)^n U(O) \leqq U(P) \leqq 6^n\, U(O),
+            </md>
+            so that the theorem is proved, with <m>c = \left(\frac{2}{9}\right)^n</m> and <m>C = 6^n</m>.
+        </p>
+        <p>
+            As a corollary we have at once Harnack's second convergence theorem,
+        </p>
+        <!-- Original: Theorem VIII -->
+        <theorem xml:id="ch10-theorem-8">
+            <statement>
+                <p>
+                    Let <m>U_1(P)</m>, <m>U_2(P)</m>, <m>U_3(P), \dots</m> be an infinite sequence of functions, harmonic in a domain <m>T</m>, such that for every <m>P</m> in <m>T</m>, <m>U_n(P) \leqq U_{n+1}(P)</m>, <m>n = 1, 2, 3, \dots</m>. Then if the sequence is bounded at a single point <m>O</m> of <m>T</m>, it converges uniformly in any closed region <m>R</m> in <m>T</m> to a function which is harmonic in <m>T</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 264 (PDF 278) -->
+        <p>
+            A bounded monotone sequence is always convergent, so that the sequence <m>[U_i(O)]</m> is convergent. Moreover, by <xref ref="ch10-theorem-7"/>, if <m>P</m> is in <m>R</m> (which may always be extended, if necessary, so as to contain <m>O</m>),
+            <md>
+                c[U_{n+p}(O) - U_n(O)] \leqq U_{n+p}(P) - U_n(P) \leqq C[U_{n+p}(O) - U_n(O)],
+            </md>
+            <!-- The first subscript is printed n + p with the plus sign broken. -->
+            so that the convergence of the sequence at <m>O</m> carries with it the uniform convergence of the sequence throughout <m>R</m>. It follows from <xref ref="ch10-theorem-1"/> that the limiting function is harmonic in <m>R</m>. But as <m>R</m> is any region in <m>T</m>, the limiting function is harmonic in <m>T</m>. The theorem is thus proved.
+        </p>
+        <p>
+            It is clear that the theorem may be applied to series of harmonic functions whose terms are not negative, and that a corresponding theorem holds for a harmonic function depending on a parameter, as the parameter approaches a limit, provided that at every point <m>P</m> of the domain in which the function is harmonic, the function is a never decreasing function of the parameter.
+        </p>
+        <exercises xml:id="ch10-exercises-6">
+            <title>Exercise</title>
+            <!-- Original: unnumbered Exercise, § 6 -->
+            <exercise xml:id="ch10-ex-6-1">
+                <statement>
+                    <p>
+                        Let <m>R</m> be a closed region with the property that there is a number <m>a</m>, such that any point <m>Q</m> of the boundary of <m>R</m> lies on the surface of a sphere in <m>R</m>, of radius <m>a</m>. If <m>U</m> is harmonic, and never negative in the interior of <m>R</m>, show that there is a constant <m>K</m>, such that at any point <m>P</m> of <m>R</m>,
+                        <md>
+                            U \leqq \frac{K}{\delta^2},
+                        </md>
+                        where <m>\delta</m> is the distance from <m>P</m> to the nearest boundary point of <m>R</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 7. Further Convergence Theorems -->
+    <section xml:id="ch10-further-convergence">
+        <title>Further Convergence Theorems</title>
+        <p>
+            Suppose we have an infinite set of functions <m>f_1, f_2, f_3, \dots</m>, all continuous in a region <m>R</m>. Since <m>R</m> is closed, each function is uniformly continuous in <m>R</m>; that is, corresponding to any <m>n</m> and any <m>\varepsilon > 0</m>, there is a <m>\delta > 0</m>, such that for any two points of <m>R</m> whose distance apart does not exceed <m>\delta</m>,
+            <md>
+                | f_n(P) - f_n(Q) | \lt \varepsilon.
+            </md>
+        </p>
+        <p>
+            Here, the number <m>\delta</m> may have to be chosen smaller and smaller, for any given <m>\varepsilon</m>, as <m>n</m> increases. But if for any <m>\varepsilon > 0</m> a <m>\delta</m> can be chosen which is independent of <m>n</m>, so that one and the same inequality of the above type holds for all <m>P</m> and <m>Q</m> whose distance does not exceed <m>\delta</m>, and for all <m>n</m>, then the functions are said to be <em>equicontinuous</em>, or <em>equally continuous</em> in <m>R</m>. This means that their continuity is uniform, not only with respect to the positions of <m>P</m> and <m>Q</m> in <m>R</m>, but also with respect to <m>n</m>. To illustrate in the simple case of a linear region, the functions
+            <md>
+                f_n(x) = \frac{2nx}{1 + n^2 x^2}, \qquad n = 1, 2, 3, \dots,
+            </md>
+            <!-- The x of n²x² in the denominator is broken on the page. -->
+            are not equicontinuous in an interval including <m>x = 0</m>. For <m>f_n(x)</m> is
+            <!-- page 265 (PDF 279) -->
+            0 at <m>x = 0</m>, and 1 at <m>x = \frac{1}{n}</m>. Thus, no matter how small <m>\delta > 0</m>, there are functions of the set whose values at points in an interval of length <m>\delta</m> differ by 1. On the other hand, the functions <m>f(x) = ax + b</m>, <m>0 \leqq b \leqq 1</m>, <m>0 \leqq a + b \leqq 1</m>, are equicontinuous. For since <m>|a| \leqq 1</m>, no function of the set varies by more than <m>\varepsilon</m> in an interval of length <m>\varepsilon</m>. The choice <m>\delta = \varepsilon</m> will serve for the whole set.
+        </p>
+        <p>
+            We now prove the
+        </p>
+        <!-- Original: unnumbered "Theorem of Ascoli", bold heading, with footnote 1 on the heading (page 265); the footnote is hung on the first words of the statement, since a title holds no footnote. -->
+        <theorem xml:id="ch10-theorem-ascoli">
+            <title>Theorem of Ascoli</title>
+            <statement>
+                <p>
+                    Any<!-- Original: footnote 1, page 265, printed on the heading "Theorem of Ascoli" --><fn><pubtitle>Atti della R. Accademia dei Lincei</pubtitle>, 18 memorie mat. (1883), pp. 521<ndash/>586.</fn> infinite sequence of functions which are equicontinuous and uniformly bounded in absolute value in a closed bounded region <m>R</m>, contains a sub-sequence which converges uniformly in <m>R</m> to a continuous limit.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To prove this, we form first an infinite sequence of points in <m>R</m>, <m>P_1, P_2, P_3, \dots</m>, the points of the sequence being everywhere dense in <m>R</m>. This means that in every sphere about any point of <m>R</m>, there are points of the sequence. Such a sequence may be formed in a variety of ways, for instance as follows. Assuming some cartesian coördinate system, we take first the points in <m>R</m> whose coördinates are all integers. These we arrange in <q>dictionary order</q>, <em>i. e.</em> two points whose <m>x</m>-coördinates are different are placed in order of magnitude of these coördinates. Two points whose <m>x</m>-coördinates are the same, are placed in the order of magnitude of their <m>y</m>-coördinates, if these are different, otherwise in order of their <m>z</m>-coördinates. These points are then taken as <m>P_1, P_2, \dots P_n</m>, <m>n</m> being the number of them, in the order in which we have arranged them. Next we add all new points of <m>R</m> whose coördinates are integral multiples of <m>\frac{1}{2}</m>, also arranged in dictionary order. After these, we add all new points whose coördinates are integral multiples of <m>\frac{1}{2^2}</m>, and so on. To find a point of this set in a sphere of radius <m>a</m> about any point of <m>R</m>, we merely need to determine what power of <m>\frac{1}{2}</m> is less than <m>a</m>, and we are sure to find a point in the sphere among those of the set whose coördinates are integral multiples of that power of <m>\frac{1}{2}</m>.
+        </p>
+        <p>
+            Since the functions of the set are bounded in absolute value, their values at <m>P_1</m> have at least one limit point, by the Bolzano-Weierstrass theorem. Then there is an infinite sequence culled from the sequence <m>f_1, f_2, f_3, \dots</m> which converge, at <m>P_1</m>, to such a limiting value. Let us call this sequence
+            <md>
+                f_{11}, f_{12}, f_{13}, \dots.
+            </md>
+            In the same way, we can cull from this sequence, a second sub-sequence, which converges to a limit at <m>P_2</m>. Let it be denoted by
+            <md>
+                f_{21}, f_{22}, f_{23}, \dots.
+            </md>
+            <!-- page 266 (PDF 280) -->
+            From this, we can cull again a sub-sequence converging to a limit at <m>P_3</m>. Let it be denoted by
+            <md>
+                f_{31}, f_{32}, f_{33}, \dots.
+            </md>
+            And so on. We may thus obtain an infinite sequence of sequences, with the property that the <m>n^{\text{th}}</m> sequence converges at <m>P_1, P_2, P_3, \dots P_n</m>.
+        </p>
+        <p>
+            From these, we can now cull a sequence which converges at all the points of the set <m>P_1, P_2, P_3, \dots</m>. We have only to use the <em>diagonal process</em>, and form the sequence
+            <!-- Original: (12) -->
+            <md xml:id="ch10-eq-12" number="yes">
+                f_{11}, f_{22}, f_{33}, \dots f_{nn}, \dots.
+            </md>
+            Since this sequence, at least from the <m>n^{\text{th}}</m> term on, is contained in the sequence
+            <md>
+                f_{n1}, f_{n2}, f_{n3}, \dots,
+            </md>
+            it converges at <m>P_n</m>, and all the points of the set with smaller index. As <m>n</m> can be any integer, the sequence <xref ref="ch10-eq-12"/> converges at all points <m>P_i</m>.
+        </p>
+        <p>
+            This sequence converges uniformly in <m>R</m>. For if any <m>\varepsilon > 0</m> be given, there is a <m>\delta > 0</m> such that
+            <!-- Original: (13) -->
+            <md xml:id="ch10-eq-13" number="yes">
+                | f_{nn}(P) - f_{nn}(Q) | \lt \frac{\varepsilon}{3}
+            </md>
+            for any two points <m>P</m> and <m>Q</m> of <m>R</m> whose distance apart does not exceed <m>\delta</m>, for all <m>n</m>. This because the given sequence is equicontinuous. Now let <m>m</m> be such that <m>\frac{1}{2^m} \lt \delta</m>, and let <m>n_1</m> be such that the finite set of points <m>P_1, P_2, P_3, \dots P_{n_1}</m> contains all the points of <m>R</m>, whose coördinates are integral multiples of <m>\frac{1}{2^m}</m>. Then there are points of this finite set <m>S</m> within a distance <m>\delta</m> of every point of <m>R</m>. Finally, let <m>N</m> be such that for <m>n > N</m>, <m>p > 0</m>,
+            <!-- Original: (14) -->
+            <md xml:id="ch10-eq-14" number="yes">
+                | f_{n+p,\, n+p}(P_i) - f_{nn}(P_i) | \lt \frac{\varepsilon}{3}
+            </md>
+            for all the points <m>P_i</m> of the set <m>S</m>.
+        </p>
+        <p>
+            Then for any point <m>P</m> of <m>R</m>, there is a point <m>Q = P_i</m> of the set <m>S</m> for which the inequality <xref ref="ch10-eq-13"/> is in force for <m>f_{n+p,\, n+p}(P)</m> and for <m>f_{nn}(P)</m>. Writing the corresponding inequalities, and combining them with <xref ref="ch10-eq-14"/>, we find
+            <md>
+                | f_{n+p,\, n+p}(P) - f_{nn}(P) | \lt \varepsilon,
+            </md>
+            an inequality which holds for all <m>P</m> in <m>R</m>. But this is the Cauchy condition for convergence, and as it is uniform throughout <m>R</m>, the sequence <xref ref="ch10-eq-12"/> converges uniformly in <m>R</m>. Since a uniformly convergent sequence of continuous<!-- The letters "on" of "continuous" are damaged on the page. --> functions has a continuous limit function, the theorem is proved.
+        </p>
+        <p>
+            Applying Ascoli's theorem to harmonic functions, we have the following result:
+        </p>
+        <!-- page 267 (PDF 281) -->
+        <!-- Original: Theorem IX -->
+        <theorem xml:id="ch10-theorem-9">
+            <statement>
+                <p>
+                    If <m>U_1, U_2, U_3, \dots</m> is an infinite sequence of functions all harmonic in a bounded domain <m>T</m>, and uniformly bounded in <m>T</m>, then given any closed region <m>R</m> in <m>T</m>, there is an infinite sub-sequence taken from the given sequence which converges uniformly in <m>R</m> to a limit function harmonic in <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>a</m> be the minimum distance of the points of <m>R</m> from the boundary of <m>T</m>, and let <m>B</m> be a bound for the absolute values of the functions <m>U_i</m> in <m>T</m>. Then, by Theorem XII<!-- XREF: ch8, Theorem XII --> of <xref ref="ch8" text="custom">Chapter VIII</xref> (p. 227<!-- XREF: ch8, Theorem XII, page 227 (PDF 241) -->), the directional derivatives of the functions <m>U_i</m> are bounded in absolute value, in <m>R</m>, by
+            <md>
+                \frac{3}{4a} 2B,
+            </md>
+            and the sequence of these functions is therefore equicontinuous in <m>R</m>. Hence, by the theorem of Ascoli, the sequence contains a sub-sequence which converges uniformly in <m>R</m>, and by <xref ref="ch10-theorem-1"/>, the limiting function is harmonic in <m>R</m>. By taking further subsequences, we can show that the limiting function is harmonic in <m>T</m>. The condition that <m>T</m> be bounded may be removed by an inversion, if <m>T</m> has an exterior point.
+        </p>
+        <!-- Original: italic run-in head "Convergence in the Mean." -->
+        <paragraphs xml:id="ch10-convergence-mean">
+            <title>Convergence in the Mean</title>
+            <p>
+                A final theorem, which is sometimes useful, deals with convergence in the mean. A sequence of functions <m>f_1, f_2, f_3, \dots</m>, defined and integrable in a regular region <m>R</m> is said to <em>converge in the mean to a function <m>f</m></em> provided the sequence
+                <md>
+                    s_n = \iiint_R [f_n - f]^2\, dV
+                </md>
+                converges to 0. That is, the error, in the sense of least squares, in substituting <m>f_n</m> for <m>f</m>, approaches 0 as <m>n</m> becomes infinite.
+            </p>
+        </paragraphs>
+        <!-- The section goes on after its Exercises; PreTeXt allows nothing after an exercises division but its conclusion, so the rest of the section is the conclusion of this exercises division (as in ch1, § 9). -->
+        <exercises xml:id="ch10-exercises-7">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 7 -->
+            <exercise xml:id="ch10-ex-7-1">
+                <statement>
+                    <p>
+                        Show that there exist sequences which converge at every point of an interval, but do not converge in the mean in that interval, by an examination of the sequence
+                        <md>
+                            f_n(x) = n^2 x e^{-nx}, \qquad n = 1, 2, 3, \dots
+                        </md>
+                        <!-- The page shows two dots of the three after "3," clearly. -->
+                        on the interval <m>(0, 1)</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 7 -->
+            <exercise xml:id="ch10-ex-7-2">
+                <statement>
+                    <p>
+                        Construct an example showing that there exist sequences of functions which converge in the mean in a region, but converge at no point of the region. Suggestion. Take the interval <m>(0, 1)</m>, and construct a sequence of functions 0 everywhere on this interval, except that the <m>n^{\text{th}}</m> function is 1 on a sub-interval whose length decreases as <m>n</m> increases. Do this in such a way as to bring out the required situation, and prove that your results are correct. The functions so constructed will be discontinuous, but the example can easily be modified so as to make the functions continuous.
+                    </p>
+                </statement>
+            </exercise>
+            <conclusion>
+                <p>
+                    If a sequence <m>f_1, f_2, f_3, \dots</m> converges in the mean to a function <m>f</m>, then, given <m>\varepsilon > 0</m>, there exists an <m>N</m> such that for any <m>n > N</m>, <m>m > N</m>,
+                    <md>
+                        \iiint_R [f_n - f]^2\, dV \lt \frac{\varepsilon}{4}, \qquad \iiint_R [f_m - f]^2\, dV \lt \frac{\varepsilon}{4},
+                    </md>
+                    <!-- page 268 (PDF 282) -->
+                    so that by means of the easily verified inequality
+                    <md>
+                        |a - b|^2 \leqq 2[|a - c|^2 + |b - c|^2],
+                    </md>
+                    we see that
+                    <md>
+                        s_{m,n} = \iiint_R [f_m - f_n]^2\, dV \lt \varepsilon.
+                    </md>
+                    It is therefore a necessary condition for convergence in the mean to a function, that, given any <m>\varepsilon > 0</m>, there is an <m>N</m> such that for <m>n > N</m>, <m>m > N</m>, <m>s_{m,n} \lt \varepsilon</m>. When this condition is fulfilled, the sequence is said to <em>converge in the mean</em> <mdash/> quite apart from any question as to the existence of a limit function to which the sequence converges in the mean. As a matter of fact, it can be proved, under suitable assumptions, that such a limiting function exists, but we shall not concern ourselves with a general proof here<!-- Original: footnote 1, page 268 --><fn>See E. Fischer, <pubtitle>Comptes Rendus de l'Académie des Sciences de Paris</pubtitle>, T. 144 (1907), pp.<!-- The point after "pp" is not visible on the page. --> 1022<ndash/>24; 1148<ndash/>51.</fn>. In the case of harmonic functions, however, the existence of a limiting function is easily established.
+                </p>
+                <!-- Original: Theorem X.  The first word "Let" is printed in roman type. -->
+                <theorem xml:id="ch10-theorem-10">
+                    <statement>
+                        <p>
+                            Let <m>U_1, U_2, U_3, \dots</m> be an infinite sequence of functions, harmonic in the closed region <m>R</m>, and convergent in the mean in <m>R</m>. Then the sequence converges uniformly, in any closed region <m>R'</m> interior to <m>R</m>, to a harmonic limiting function.
+                        </p>
+                    </statement>
+                </theorem>
+                <p>
+                    Let <m>P</m> be any point of <m>R'</m>, and <m>a</m> the minimum distance from the points of <m>R'</m> to the boundary of <m>R</m>. Let <m>\sigma</m> denote the sphere of radius <m>a</m> about <m>P</m>. Then as harmonic functions are their own arithmetic means throughout spheres in the regions in which they are harmonic (see page 224<!-- XREF: ch8, page 224 (PDF 238), the mean value over a sphere -->),
+                    <md>
+                        U_m(P) - U_n(P) = \frac{3}{4\pi a^3} \iiint_{\sigma} [U_m(Q) - U_n(Q)]\, dV.
+                    </md>
+                    Accordingly, applying Schwarz' inequality, we find
+                    <md>
+                        <mrow>[U_m(P) - U_n(P)]^2 \amp \leqq \left(\frac{3}{4\pi a^3}\right)^2 \iiint_{\sigma} [U_m(Q) - U_n(Q)]^2\, dV \iiint_{\sigma} dV</mrow>
+                        <mrow>\amp \leqq \frac{3}{4\pi a^3} \iiint_R [U_m(Q) - U_n(Q)]^2\, dV.</mrow>
+                    </md>
+                    The right hand member is independent of <m>P</m>, and by hypothesis, becomes arbitrarily small with <m>n > N</m>, <m>m > N</m>, for large <m>N</m>. Hence the sequence <m>U_1, U_2, U_3, \dots</m> is uniformly convergent in <m>R'</m>. The rest of the argument is now familiar.
+                </p>
+            </conclusion>
+        </exercises>
+    </section>
+
+    <!-- Original: 8. Isolated Singularities of Harmonic Functions -->
+    <section xml:id="ch10-isolated-singularities">
+        <title>Isolated Singularities of Harmonic Functions</title>
+        <p>
+            A singular point of a harmonic function <m>U</m> is a point at which <m>U</m> is not harmonic, but in every neighborhood of which there are points at
+            <!-- page 269 (PDF 283) -->
+            which <m>U</m> is harmonic. Thus the surfaces bearing Newtonian distributions consist of singular points of the potentials of the distributions. We have devoted a chapter to the study of the behavior of harmonic functions in the neighborhood of such singular points. But we have done little with isolated singular points, such a point being one at which a function <m>U</m> is not harmonic although it is harmonic in the rest of a neighborhood of that point. The point at which a particle is situated is an isolated singular point for the potential of the particle, but this is not the only type of isolated singular point.
+        </p>
+        <p>
+            Let <m>U</m> have an isolated singular point, and let us take this point as origin of coördinates. If <m>S_1</m> and <m>S_2</m> are two spheres, both within the neighborhood in which <m>U</m> is harmonic except at the origin <m>O</m>, and with centers at <m>O</m>, the formula (9), page 223<!-- XREF: ch8, (9), page 223 (PDF 237) -->, applied to the region between <m>S_1</m> and <m>S_2</m>, the latter having the larger radius, becomes
+            <md>
+                U(P) = \frac{1}{4\pi} \iint_{S_2} \left[\frac{\partial U}{\partial \nu} \frac{1}{r} - U \frac{\partial}{\partial \nu} \frac{1}{r}\right] dS + \frac{1}{4\pi} \iint_{S_1} \left[\frac{\partial U}{\partial \nu} \frac{1}{r} - U \frac{\partial}{\partial \nu} \frac{1}{r}\right] dS.
+            </md>
+            The first of the surface integrals is harmonic within <m>S_2</m>. The second, no matter how small <m>S_1</m>, is harmonic outside <m>S_1</m>, and can be expanded in a series of spherical harmonics divided by powers of <m>\varrho</m>, the series being convergent for any <m>\varrho > 0</m>, and uniformly so outside any sphere about <m>O</m>. Thus we may write the equation, valid except at <m>O</m> within the sphere <m>S_2</m>,
+            <!-- Original: (15) -->
+            <md xml:id="ch10-eq-15" number="yes">
+                U(P) = V(P) + \frac{c}{\varrho} + \frac{S_1(\varphi, \vartheta)}{\varrho^2} + \frac{S_2(\varphi, \vartheta)}{\varrho^3} + \cdots,
+            </md>
+            where <m>V(P)</m> is harmonic within <m>S_2</m>.
+        </p>
+        <p>
+            Suppose first, that for some <m>\mu \geqq 0</m>, <m>|\varrho^\mu U(P)|</m> is bounded in <m>S_2</m>. We change, in <xref ref="ch10-eq-15"/>, <m>\varphi</m> and <m>\vartheta</m> to <m>\varphi'</m> and <m>\vartheta'</m>, multiply by <m>\varrho^\mu P_n(u)</m>, where <m>u = \cos\gamma</m>, and integrate over the surface of the sphere of radius <m>\varrho</m> about <m>O</m>, within <m>S_2</m>:
+            <md>
+                <mrow>\int_0^\pi \int_0^{2\pi} \varrho^\mu U(Q) P_n(u) \sin\vartheta'\, d\varphi'\, d\vartheta' \amp = \varrho^\mu \int_0^{2\pi} \int_0^\pi V(Q) P_n(u) \sin\vartheta'\, d\varphi'\, d\vartheta'</mrow>
+                <mrow>\amp \quad + \frac{4\pi}{2n + 1} S_n(\varphi, \vartheta) \varrho^{\mu - n - 1},</mrow>
+            </md>
+            <!-- The limits of the integral on the right are printed 2π over 0 on the outer sign and π over 0 on the inner, the reverse of the integral on the left; kept as printed. -->
+            by <xref ref="ch10-eq-6"/>. The integral on the left is bounded, and so is the first term on the right. Then the last term must also be bounded. This means that if <m>\mu - n - 1 \lt 0</m>, <m>S_n(\varphi, \vartheta)</m> must vanish identically. For otherwise, there would be a ray <m>(\varphi_0, \vartheta_0)</m> on which it had a constant value not 0, and for points on this ray, <m>\varrho</m> could be taken so small as to make the last terms arbitrarily large. We therefore have the theorem:
+        </p>
+        <!-- Original: Theorem XI -->
+        <theorem xml:id="ch10-theorem-11">
+            <statement>
+                <p>
+                    Let the function <m>U</m> be harmonic in a neighborhood of <m>O</m> except at <m>O</m> itself. If there is a constant <m>\mu \geqq 0</m>, such that in some
+                    <!-- page 270 (PDF 284) -->
+                    included neighborhood of <m>O</m> <m>|\varrho^\mu U(P)|</m> is bounded, then in that neighborhood, except at <m>O</m>, <m>U</m> is given by a finite number of terms of the series <xref ref="ch10-eq-15"/>, there being no terms for which <m>n > \mu - 1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            As a special case, we have the important
+        </p>
+        <!-- Original: Corollary (to Theorem XI), italic heading -->
+        <corollary xml:id="ch10-corollary-removable">
+            <statement>
+                <p>
+                    An isolated singularity of a bounded harmonic function is removable<!-- Original: footnote 1, page 270 --><fn>Due to H. A. Schwarz, <pubtitle>Journal für reine und angewandte Mathematik</pubtitle>, Vol. 74 (1872), p. 252.</fn>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            If <m>\mu = 0</m>, there are no terms at all of the series after the function <m>V(P)</m>. Thus <m>U</m> coincides, except at <m>O</m>, with a function which is harmonic at <m>O</m>, and by a change in definition at this point, namely the definition which gives it the value <m>V(O)</m>, it becomes harmonic at <m>O</m>. A harmonic function is said to have a <em>removable</em> singularity at an isolated singular point if it can be made harmonic at the point by a change in its definition at that point alone.
+        </p>
+        <p>
+            It is evident that the corollary continues to hold if instead of requiring that <m>U</m> be bounded, we ask merely that <m>|\varrho^\mu U|</m> be bounded, for some <m>\mu \lt 1</m>. But one does not often meet the need of it in the broader form.
+        </p>
+        <!-- Original: "Exercise." (bold italic heading), Exercise 1, § 8.  This section has three groups of exercises with text between them, and PreTeXt allows a section only one exercises division, at its end; the first two groups are therefore inline exercises, and the heading "Exercise." / "Exercises." of each is not printed. -->
+        <exercise xml:id="ch10-ex-8-1">
+            <statement>
+                <p>
+                    If <m>G_1(P, Q)</m> and <m>G_2(P, Q)</m> are Green's functions for two regions, one in the other, show that <m>G_2(P, Q) - G_1(P, Q)</m> may be so defined at the pole <m>Q</m> as to be harmonic in <m>P</m> in the smaller region.
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            Let us now assume that in some neighborhood of <m>O</m>, say a sphere of radius <m>a</m>, about <m>O</m>, <m>U</m> is harmonic except at <m>O</m>, and never negative. As <m>1 + P_n(u)</m> is also never negative, we have, by <xref ref="ch10-eq-15"/> for all <m>0 \lt \varrho \lt a</m>,
+            <md>
+                <mrow>\amp \int_0^\pi \int_0^{2\pi} U(Q)[1 + P_n(u)] \sin\vartheta'\, d\varphi'\, d\vartheta' =</mrow>
+                <mrow>\amp \int_0^\pi \int_0^{2\pi} V(\varrho, \varphi', \vartheta')[1 + P_n(u)] \sin\vartheta'\, d\varphi'\, d\vartheta' + 4\pi\left[\frac{c}{\varrho} + \frac{S_n(\varphi, \vartheta)}{(2n + 1)\varrho^{n+1}}\right] \geqq 0.</mrow>
+            </md>
+            We conclude from this that for <m>n > 1</m>, <m>S_n(\varphi, \vartheta) \equiv 0</m>. For since <m>S_n(\varphi, \vartheta)</m>, for <m>n > 1</m>, is orthogonal on the unit sphere to any constant, it must, unless identically 0, change signs. For the points of a ray on which <m>S_n(\varphi, \vartheta) \lt 0</m>, we could take <m>\varrho</m> so small that the term in <m>S_n(\varphi, \vartheta)</m> in the last inequality, predominated over the preceding ones, and thus, because of its negative sign, we should have a contradiction of the inequality. By applying the same reasoning to <m>U(P) + C</m> and to <m>C - U(P)</m>, we arrive at
+        </p>
+        <!-- Original: Theorem XII -->
+        <theorem xml:id="ch10-theorem-12">
+            <statement>
+                <p>
+                    If in the neighborhood of an isolated singular point, the function <m>U</m> is either bounded above, or bounded below, then in the neighborhood of that point, it is the sum of a function harmonic at that point and a function <m>\frac{c}{\varrho}</m>, where <m>c</m> is a constant, positive, negative or 0.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 271 (PDF 285) -->
+        <!-- Original: "Exercises." (bold italic heading), Exercises 2-4, § 8 (inline exercises; see the comment before Exercise 1) -->
+        <exercise xml:id="ch10-ex-8-2">
+            <statement>
+                <p>
+                    From the equation
+                    <md>
+                        \int_0^\pi \int_0^{2\pi} [U(Q) - V(Q)] P_n(u) \sin\vartheta'\, d\varphi'\, d\vartheta' = \frac{4\pi}{2n + 1} \frac{S_n(\varphi, \vartheta)}{\varrho^{n+1}},
+                    </md>
+                    the integral being over the sphere of radius <m>\varrho</m> about <m>O</m>, derive for the spherical harmonic <m>S_n(\varphi, \vartheta)</m> in <xref ref="ch10-eq-15"/> the inequality
+                    <md>
+                        |S_n(\varphi, \vartheta)| \leqq \sqrt{\frac{2n + 1}{2\pi}}\, \varrho^{n+1} \sqrt{\int_0^\pi \int_0^{2\pi} U^2 \sin\vartheta'\, d\varphi'\, d\vartheta' + \int_0^\pi \int_0^{2\pi} V^2 \sin\vartheta'\, d\varphi'\, d\vartheta'}.
+                    </md>
+                    From this draw the conclusions a) if
+                    <md>
+                        \int_0^\pi \int_0^{2\pi} U^2 \sin\vartheta'\, d\varphi'\, d\vartheta'
+                    </md>
+                    is bounded, the singularity of <m>U</m> at <m>O</m> is removable, b) if
+                    <md>
+                        \varrho^\mu \int_0^\pi \int_0^{2\pi} U^2 \sin\vartheta'\, d\varphi'\, d\vartheta'
+                    </md>
+                    is bounded, the series <xref ref="ch10-eq-15"/> contains no spherical harmonics of order greater than <m>\frac{(\mu - 2)}{2}</m>. In particular the singularity is removable if the above function is bounded for some <m>\mu \lt 2</m>. (Evans).
+                </p>
+            </statement>
+        </exercise>
+        <exercise xml:id="ch10-ex-8-3">
+            <statement>
+                <p>
+                    To say that <m>U</m> becomes positively infinite at <m>O</m> means that given <m>N</m>, however large, there is a neighborhood of <m>O</m> at all points of which, except <m>O</m>, <m>U > N</m>. Show that if <m>O</m> is an isolated singularity of <m>U</m> at which <m>U</m> becomes positively infinite, then <m>U</m> must be of the form
+                    <md>
+                        U(P) = V(P) + \frac{c}{\varrho}.
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <exercise xml:id="ch10-ex-8-4">
+            <statement>
+                <p>
+                    Show that if <m>O</m> is an isolated singularity of <m>U</m>, and if <m>U</m> is neither bounded nor becomes positively infinite, nor negatively infinite, then in every neighborhood of <m>O</m>, <m>U</m> takes on any preassigned real value.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: italic run-in head "Isolated Singular Curves." -->
+        <paragraphs xml:id="ch10-isolated-curves">
+            <title>Isolated Singular Curves</title>
+            <p>
+                We say that a curve is an isolated singular curve of a harmonic function <m>U</m>, provided <m>U</m> is harmonic at none of the points of the curve, but is harmonic in some neighborhood of every point of the curve, the curve excepted. We shall confine ourselves to a single theorem on isolated singular curves, needed in Chapter VIII<!-- As printed: "Chapter VIII"; p. 190 is in Chapter VII, and the place meant is Chapter VII, § 5, cited as p. 189 on p. 259 (PDF 273). -->, § 5<!-- XREF: ch7, § 5, probably --> (p. 190<!-- XREF: ch7, § 5, page 190 (PDF 204), probably -->).
+            </p>
+        </paragraphs>
+        <!-- Original: Theorem XIII -->
+        <theorem xml:id="ch10-theorem-13">
+            <statement>
+                <p>
+                    Let <m>C</m> denote a regular curve. If <m>C</m> is an isolated singular curve for the harmonic function <m>U</m>, and if <m>U</m> is bounded in some domain containing the curve, then the singularity of <m>U</m> on the curve is removable.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>V</m> denote the potential of a distribution of unit linear density on <m>C</m>. We need as a lemma that <m>V</m> becomes positively infinite at every point of <m>C</m>. This is easily shown by means of the observation that the potential
+            <!-- page 272 (PDF 286) -->
+            at <m>P</m> of a distribution of positive density is only decreased by a change of position of the masses to more distant points. Thus the value of <m>V</m> at <m>P</m> is greater than or equal to that of a straight wire lying in a ray from <m>P</m>, of the same length as <m>C</m>, whose nearest point to <m>P</m> is as<!-- As printed: "is as the same distance"; probably "is at the same distance". --> the same distance as the nearest point of <m>C</m>. We find for the potential of the straight wire
+            <md>
+                \log\left(1 + \frac{l}{\varrho}\right),
+            </md>
+            where <m>l</m> is the length of the wire, and <m>\varrho</m> the distance from <m>P</m> to its nearest point. Hence <m>V</m> is uniformly greater than or equal to this function, when <m>\varrho</m> is the distance from <m>P</m> to the nearest point of <m>C</m>.
+        </p>
+        <p>
+            By the Heine-Borel theorem, there is a finite number of spheres with centers on <m>C</m> containing all the points of <m>C</m> in their interiors, which lie in the domain in which <m>U</m> is harmonic, except at the points of <m>C</m>, and in which <m>U</m> is bounded. If their radii are all decreased, so slightly that they still contain all points of <m>C</m> in their interiors, the points in all of them constitute a regular region <m>R</m>, on the surface <m>S</m> of which <m>U</m> is continuous. We now borrow from the next chapter the fact that the Dirichlet problem is solvable for <m>R</m>. Let <m>U^*</m> denote the function, harmonic in <m>R</m>, and assuming the same boundary values as <m>U</m>. Then <m>U - U^*</m> is <m>O</m><!-- As printed: an italic capital O, where the sense calls for the digit 0. --> on <m>S</m>, harmonic in the interior of <m>R</m> except on <m>C</m>, and bounded in absolute value, say by <m>B</m>. Now <m>\alpha V</m> becomes infinite on <m>C</m> for any fixed <m>\alpha</m>, <m>0 \lt \alpha \lt 1</m>. Hence the region <m>R'</m> consisting of the points of <m>R</m> for which <m>\alpha V</m> is less than any given fixed constant <m>K</m>, however great, excludes all the points of <m>C</m>. Given any point <m>P</m> in <m>R</m> but not on <m>C</m>, let <m>K</m> be chosen, greater than <m>B</m>, and so that <m>P</m> is in <m>R'</m>. Then in <m>R'</m>, the function
+            <md>
+                \alpha V - (U - U^*)
+            </md>
+            is continuous, and has only positive boundary values. It is harmonic in the interior of <m>R'</m>, and hence is positive throughout <m>R'</m>. Hence at <m>P</m>,
+            <md>
+                (U - U^*) \lt \alpha V \lt \alpha \log\left(1 + \frac{l}{\varrho}\right).
+            </md>
+            Here <m>\varrho</m> is fixed, but <m>\alpha</m> can be any number between 0 and 1. Hence <m>U - U^*</m> is less at <m>P</m> than any positive number. By applying the same considerations to <m>U^* - U</m>, we see that this difference also is less than any positive number. Hence <m>U = U^*</m> at any point of <m>R</m> not on <m>C</m>. If, therefore, we define <m>U</m> as equal to <m>U^*</m> on <m>C</m>, <m>U</m> becomes harmonic throughout <m>R</m>. This is what is meant by saying that the singularity of <m>U</m> on <m>C</m> is removable.
+        </p>
+        <p>
+            It is clear that the reasoning applies to any set of points which can be so spread with masses as to have a potential which becomes positively infinite at every point of the set. But the theorem as stated suffices for our purposes<!-- Original: footnote 1, page 272 --><fn>A completely general result of this type will be found in <xref ref="ch11" text="custom">Chapter XI</xref>, § 20<!-- XREF: ch11, § 20 -->.</fn>.
+        </p>
+        <!-- page 273 (PDF 287) -->
+        <exercises xml:id="ch10-exercises-8">
+            <title>Exercise</title>
+            <!-- Original: unnumbered Exercise at the end of § 8 -->
+            <exercise xml:id="ch10-ex-8-5">
+                <statement>
+                    <p>
+                        Study the behavior of a harmonic function at infinity when this is an isolated singular point, by an inversion, or otherwise.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 9. Equipotential Surfaces -->
+    <section xml:id="ch10-equipotential-surfaces">
+        <title>Equipotential Surfaces</title>
+        <p>
+            A question, for the discussion of which developments in spherical harmonics constitute the most suitable tool, is that of the character of equipotential surfaces, particularly in the neighborhood of a point of equilibrium of the field. At other points, the equipotential surfaces have exceedingly simple character, but at points of equilibrium the study of the character of these surfaces presents serious difficulties. The problem is rather one of geometric beauty than of physical importance, and perhaps for this reason, it has not been carried far. Yet from an analytic standpoint, it is one of the first applications of the theory of functions defined implicitly. We must content ourselves with some indications.
+        </p>
+        <p>
+            Let <m>U</m> be one-valued, harmonic, and not constant in a neighborhood of a point <m>O</m>, which we take as origin of coördinates. Suppose first that the gradient of <m>U</m> does not vanish at <m>O</m>. Then in the development in spherical harmonics,
+            <!-- Original: (16) -->
+            <md xml:id="ch10-eq-16" number="yes">
+                U - U_0 = H_1(x, y, z) + H_2(x, y, z) + \dots,
+            </md>
+            <m>H_1(x, y, z)</m> is not identically 0. If we choose the orientation of the axes so that the plane <m>H_1(x, y, z) = 0</m> becomes the <m>(x, y)</m>-plane,
+            <md>
+                \frac{\partial U}{\partial z} \neq 0
+            </md>
+            at the origin. The equation <m>U = U_0</m> has the solution <m>(0, 0, 0)</m>, and hence by the theorem on implicit functions, there is an analytic surface <m>z = f(x, y)</m> which in a neighborhood of <m>O</m> is identical with the locus <m>U = U_0</m> in that neighborhood. That is, <em>the equipotential surface <m>U = U_0</m> in the neighborhood of a point at which <m>\nabla U \neq 0</m>, consists of a single analytic regular surface element.</em> Furthermore, this surface element divides the points in a neighborhood of <m>O</m> into two domains, in one of which <m>U > U_0</m>, and in the other <m>U \lt U_0</m>, since <m>\frac{\partial U}{\partial z} \neq 0</m> near <m>O</m>.
+        </p>
+        <p>
+            The next question which arises is as to how frequently the exceptional points at which <m>\nabla U = 0</m> occur. They may be isolated, as is the case with <m>U = x^2 + y^2 - 2z^2</m>. They may fill a line, as is the case with <m>U = xy</m>. They cannot fill any regular surface element <m>E</m>. For if <m>C</m> be any regular curve on <m>E</m>, whose length of arc, measured from a convenient point is <m>s</m>, we find from the vanishing of the gradient the fact that
+            <md>
+                \frac{\partial U}{\partial s} = 0,
+            </md>
+            <!-- page 274 (PDF 288) -->
+            and so, that <m>U</m> would be constant on <m>E</m>. Thus <m>U - U_0</m> and its normal derivative would vanish on <m>E</m>, and hence, by the <xref ref="ch10-corollary-vanishing" text="custom">corollary</xref> to <xref ref="ch10-theorem-6"/>, this difference would vanish in any region in which it was harmonic. Thus <m>U</m> would be constant, contrary to our assumption.
+        </p>
+        <p>
+            Let us now suppose that <m>\nabla U = 0</m> at <m>O</m>. Then in the development <xref ref="ch10-eq-16"/>, <m>H_1(x, y, z)</m> will be lacking. Let <m>H_n(x, y, z)</m> be the first term not identically 0. Then the locus defined by <m>H_n(x, y, z) = 0</m> consists of a conical surface with vertex at <m>O</m>. The function <m>H_n(x, y, z)</m> may have rational factors, in which case the locus will consist of several algebraic cones with vertex at <m>O</m>. Among these, there may, in case some factors are linear, be planes. But no factor will occur twice, for if it did, <m>H_n(x, y, z)</m><!-- The H of this H_n looks upright on the page. --> and its gradient would vanish at the points where this factor vanished, and as the set of these points certainly contains a regular surface element, <m>H_n(x, y, z)</m> would be identically 0. Thus <m>\nabla H_n(x, y, z)</m> vanishes at most on a finite number of the elements of the conical locus <m>H_n(x, y, z) = 0</m>. Let us call this locus <m>C</m>.
+        </p>
+        <p>
+            The points of the locus <m>U = U_0</m>, other than <m>O</m>, are given by
+            <!-- Original: (17) -->
+            <md xml:id="ch10-eq-17" number="yes">
+                0 = S_n(\varphi, \vartheta) + S_{n+1}(\varphi, \vartheta) \varrho + S_{n+2}(\varphi, \vartheta) \varrho^2 + \cdots = F(\varrho, \varphi, \vartheta),
+            </md>
+            where <m>S_n(\varphi, \vartheta) = \varrho^{-n} H_n(x, y, z)</m>, is not identically 0. Let <m>P_0</m> be a point of the cone <m>C</m>, at which <m>\nabla H_n(x, y, z)</m> is not 0, and let us take for the <m>(x, y)</m>-plane the tangent plane to <m>C</m> at <m>P_0</m>, with the <m>x</m>-axis through <m>P_0</m>. The spherical coördinates of <m>P_0</m> will be <m>\left(\varrho_0, 0, \frac{\pi}{2}\right)</m>. At <m>P_0</m>,
+            <md>
+                \left.\frac{\partial}{\partial \vartheta} S_n(\varphi, \vartheta)\right|_0 = \left.\frac{1}{\varrho^n} \frac{\partial}{\partial \vartheta} H_n\right|_0 = -\left.\frac{1}{\varrho^{n-1}} \frac{\partial H_n}{\partial z}\right|_0,
+            </md>
+            and this is not 0, as we have seen in considering equipotentials at points where the gradient does not vanish. It follows that the equipotential <xref ref="ch10-eq-17"/> has a point near the generator of the cone <m>C</m>, <m>S_n(\varphi, \vartheta) = 0</m>, through <m>P_0</m>. For <m>S_n(0, \vartheta)</m> has opposite signs for <m>\vartheta = \left(\frac{\pi}{2}\right) + \eta</m> and <m>\vartheta = \left(\frac{\pi}{2}\right) - \eta</m>, for sufficiently small <m>\eta</m>, and on the rays <m>\left(0, \frac{\pi}{2} - \eta\right)</m> and <m>\left(0, \frac{\pi}{2} + \eta\right)</m>, <m>\varrho</m> can be taken so small that the first term in <xref ref="ch10-eq-17"/> predominates over the rest, which form a uniformly convergent series even after division by <m>\varrho</m>. Thus for such a <m>\varrho</m>, <m>F\left(\varrho, 0, \frac{\pi}{2} - \eta\right)</m> and <m>F\left(\varrho, 0, \frac{\pi}{2} + \eta\right)</m> have opposite signs, and hence <m>F(\varrho, 0, \vartheta)</m> must vanish for an intermediate value of <m>\vartheta</m>. This holds for all sufficiently small <m>\varrho</m>; and for small enough <m>\varrho</m>, the derivative with respect to <m>\vartheta</m> of <m>S_n(0, \vartheta)</m> predominates over the derivative of the sum of the remaining terms, so that for small enough <m>\varrho</m>, there is a point <m>P_1</m> of the equipotential, for which <m>\varphi = 0</m>, and at which
+            <md>
+                \frac{\partial}{\partial \vartheta} F(\varrho, 0, \vartheta) \neq 0.
+            </md>
+            <!-- page 275 (PDF 289) -->
+            Thus the conditions for the theorem on implicit functions are fulfilled, and the equipotential in the neighborhood of <m>P_1</m> consists of the points of a surface element <m>S</m>, given by
+            <md>
+                \vartheta = f(\varrho, \varphi).
+            </md>
+            This surface can be continued, by the same theorem, for values of <m>\varrho</m> near 0, toward the origin to within any given distance of that point. The derivative of <m>\vartheta</m> with respect to <m>\varrho</m> is given by the usual rule for the differentiation of implicit functions, and is seen, because <m>\frac{\partial S_n}{\partial \vartheta} \neq 0</m> at <m>\left(0, \frac{\pi}{2}\right)</m>, to be uniformly bounded in absolute value, say by <m>c</m>, for all sufficiently small <m>\varrho</m> and <m>\varphi</m>. As <m>\vartheta</m> lies, for small enough <m>\varrho</m>, between <m>\frac{\pi}{2} - \eta</m> and <m>\frac{\pi}{2} + \eta</m> for any positive <m>\eta</m>, it follows that the limit of <m>\vartheta</m> as <m>\varrho</m> approaches 0, is <m>\frac{\pi}{2}</m>, and hence that
+            <md>
+                \left|\vartheta - \frac{\pi}{2}\right| \leqq c\varrho.
+            </md>
+            Hence on <m>S</m>,
+            <md>
+                |z| = |\varrho\cos\vartheta| = \left|\varrho\sin\left(\frac{\pi}{2} - \vartheta\right)\right| \leqq |\varrho\sin c\varrho|,
+            </md>
+            <!-- The absolute value bars in these two displays are faint, some barely visible. -->
+            so that the distance from <m>S</m> to <m>C</m> for small <m>\varphi</m> is an infinitesimal of second order in <m>\varrho</m>. In this sense, the equipotential surface element <m>S</m> is tangent to the cone <m>C</m>. It is obvious that <m>F(\varrho, \varphi, \vartheta)</m> does not vanish on any ray through <m>O</m> for which <m>S_n(\varphi, \vartheta) \neq 0</m>, for small enough <m>\varrho</m>, so that <em>the equipotential <m>U = U_0</m>, except within circular cones of arbitrarily small angular opening about the finite number of singular generators of the cone <m>C</m>, will, in the neighborhood of <m>O</m>, consist of a finite number of smooth surface elements tangent to the cone <m>C</m>.</em>
+        </p>
+        <p>
+            One consequence of this fact is that the equipotential surface, near one of its points where the gradient of <m>U</m> vanishes, cannot consist of a single regular surface element. For such an element can be tangent, in the above sense, only to a cone which is flat, that is, to a plane, and the cone <m>C</m> can be a plane only when <m>H_1(x, y, z)</m> is not identically 0.
+        </p>
+        <p>
+            In general, the character of the equipotential surface near a point where the gradient vanishes, is thus closely related to the cone <m>C</m>. The general properties of algebraic cones given by the vanishing of a spherical harmonic do not appear to have been extensively studied. For <m>n = 2</m>, the cone is characterized by the fact that it has three generators each at right angles to the others.
+        </p>
+        <p>
+            Another case in which we can make a definite statement is that in which <m>H_n(x, y, z)</m> is the product of linear factors, the planes corresponding to which all intersect in a single line. If this line be taken as <m>z</m>-axis, <m>H_n(x, y, z)</m> will be independent of <m>z</m>, and if we substitute <m>H_n = \varrho^n S_n(\varphi)</m>
+            <!-- page 276 (PDF 290) -->
+            in Laplace's equation in cylindrical coördinates, we find
+            <md>
+                \frac{d^2 S_n}{d\varphi^2} + n^2 S_n = 0,
+            </md>
+            so that <m>S_n = A \sin(\varphi - \varphi_0)</m>. The cone <m>C</m> then degenerates into a set of equally spaced planes through a common line. If in addition <m>U</m> itself is independent of <m>z</m>, we know that the equipotential surface through <m>O</m> consists of <m>n</m> cylindrical surface elements in the neighborhood of the axis, each tangent to one of the planes of <m>C</m>.
+        </p>
+        <p>
+            But it would be a mistake to suppose that in general, <m>U</m>, the first not identically vanishing term in whose development in spherical harmonics about <m>O</m>, is of the character just considered, had an equipotential surface through <m>O</m> consisting of <m>n</m> separate sheets each tangent to one of the planes of <m>C</m>. An inspection of the equipotential
+            <md>
+                U = z^2 - x^2 - y^3 + 3x^2 y = 0
+            </md>
+            is sufficient to show that this is not always the case<!-- Original: footnote 1, page 276 --><fn>This example shows the inaccuracy of certain statements in Maxwell's <pubtitle>Treatise on Electricity and Magnestism</pubtitle><!-- As printed: "Magnestism" for "Magnetism". -->, 3rd ed. Oxford (1904), p. 172. <q>If the point <m>P</m> is not on a line of equilibrium, the nodal line does not intersect itself.</q> This and the assertion which follows are wrong.<!-- The full stop after "wrong" is not visible on the page. --> Rankine's theorem as there stated is also in need of change: <q>If <m>n</m> sheets of the same equipotential intersect each other, they make angles <m>\frac{\pi}{n}</m>.</q> Consider, for instance, the example <m>U = z(x^3 - 3xy^2)</m>.</fn>.
+        </p>
+        <!-- The section goes on after this exercise; the rest of the section is the conclusion of the exercises division (see the comment in § 7). -->
+        <exercises xml:id="ch10-exercises-9">
+            <title>Exercise on the Logarithmic Potential</title>
+            <!-- Original: unnumbered Exercise on the Logarithmic Potential, § 9 -->
+            <exercise xml:id="ch10-ex-9-1">
+                <statement>
+                    <p>
+                        Study the character of the isolated singularities of harmonic functions in two dimensions.
+                    </p>
+                </statement>
+            </exercise>
+            <conclusion>
+                <p>
+                    There is a further result on equipotential surfaces which has already been of use to us (p. 238<!-- XREF: ch9, page 238 (PDF 252) -->). It may be formulated as follows:
+                </p>
+                <!-- Original: Theorem XIV.  The words "finite number" are printed in roman type inside the italic statement. -->
+                <theorem xml:id="ch10-theorem-14">
+                    <statement>
+                        <p>
+                            Let <m>R</m> denote a closed bounded region, and let <m>U</m> be harmonic in a domain including <m>R</m>. Then the points of <m>R</m> at which the gradient <m>\nabla U</m> vanishes lie on a <em>finite number</em> of equipotential surfaces <m>U = \text{const}</m>.
+                        </p>
+                    </statement>
+                </theorem>
+                <p>
+                    It is known<!-- Original: footnote 2, page 276 --><fn>See Osgood, <pubtitle>Funktionentheorie</pubtitle>, Vol. II, Chap. II, § 17, p. 104; Kellogg, <pubtitle>Singular Manifolds among those of an Analytic Family</pubtitle>, <pubtitle>Bulletin of the American Mathematical Society</pubtitle>, Vol. XXXV (1929).</fn> that about any point <m>P_0</m> of <m>R</m> at which
+                    <md>
+                        \frac{\partial U}{\partial x} = 0, \qquad \frac{\partial U}{\partial y} = 0, \qquad \frac{\partial U}{\partial z} = 0,
+                    </md>
+                    there is a neighborhood, including all points with real or imaginary coördinates sufficiently near to <m>P_0</m>, such that all points of the neighborhood, at which these derivatives vanish simultaneously, consist either of the point <m>P_0</m> alone, or of a finite number of manifolds. For our purposes,
+                    <!-- page 277 (PDF 291) -->
+                    the essential property of these manifolds is that any two points,
+                    <md>
+                        <mrow>\amp P_1(x'_1 + i x''_1,\ y'_1 + i y''_1,\ z'_1 + i z''_1)</mrow>
+                        <mrow>\text{and}\qquad \amp P_2(x'_2 + i x''_2,\ y'_2 + i y''_2,\ z'_2 + i z''_2),</mrow>
+                    </md>
+                    of any one of them, can be connected by a continuous curve,
+                    <md>
+                        x = x'(t) + i x''(t), \qquad y = y'(t) + i y''(t), \qquad z = z'(t) + i z''(t),
+                    </md>
+                    whose coördinates have continuous derivatives with respect to <m>t</m> except possibly at a finite number of points, and which lies entirely in the manifold. On such a curve,
+                    <md>
+                        \frac{dU}{dt} = \frac{\partial U}{\partial x} \frac{dx}{dt} + \frac{\partial U}{\partial y} \frac{dy}{dt} + \frac{\partial U}{\partial z} \frac{dz}{dt} = 0,
+                    </md>
+                    and hence <m>U</m> has the same value at any two points of the manifold. As the number of manifolds is finite, we conclude that there is a complex neighborhood of <m>P_0</m> in which all the points at which <m>\nabla U = 0</m> lie on a finite number of equipotentials <m>U = c_1</m>, <m>U = c_2, \dots</m>, <m>U = c_n</m>. The real points at which the gradient vanishes, being in the neighborhood in question, must also lie on these surfaces, and, since we are supposing <m>U</m> real, on those for which the constants <m>c_i</m> are real.
+                </p>
+                <p>
+                    If <m>E</m> is the set of points of <m>R</m> at which <m>\nabla U = 0</m>, <m>E</m> is obviously a closed set, and each of its points lie in a neighborhood of the above character. Hence, by the Heine-Borel theorem, <m>E</m> lies in a finite number of such neighborhoods, and the number of the equipotential surfaces which contain all points in <m>R</m> at which <m>\nabla U = 0</m> is thus finite, as we wished to prove.
+                </p>
+            </conclusion>
+        </exercises>
+    </section>
+    <!-- The entry ends here, above the heading of Chapter XI on page 277 (PDF 291). -->
 </chapter>
