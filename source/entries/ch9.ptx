@@ -2,7 +2,829 @@
 <!-- Original: IX. Electric Images; Green's Function -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Electric Images; Green's Function</title>
-    <p>
-        Not yet transcribed (printed pages 228-248).
-    </p>
+
+    <!-- page 228 (PDF 242): the chapter begins below the exercises that close Chapter VIII. -->
+    <!-- Original: 1. Electric Images -->
+    <section xml:id="ch9-electric-images">
+        <title>Electric Images</title>
+        <p>
+            In the closing section of <xref ref="ch7" text="custom">Chapter VII</xref>, we saw an example of a case in which a potential with certain requirements as to its normal derivatives on a plane could be represented on one side of the plane by the potential of a point charge on the opposite side of the plane. This is an example of the use of electric images.
+        </p>
+        <!-- page 229 (PDF 243) -->
+        <p>
+            In the present section, we shall confine ourselves to the case in which one homogeneous medium is supposed to fill space, the dielectric constant being 1. Let us suppose that we have a plane conducting lamina, so great in its dimensions that it may be considered infinite, and let us suppose that it is <em>grounded</em>, or <em>connected to earth</em>, which means that it may acquire whatever charges are necessary to enable it to remain at the potential 0. If then a point charge is brought into the neighborhood of the plane, it will induce charges on it, namely such as make the potential of point charge and charge on the plane together equal to 0 on the plane. How can we find the induced charge?
+        </p>
+        <p>
+            We shall presently have the necessary materials to show that on the far side of the plane, the potential, if bounded, must be everywhere 0. If that region had a finite boundary, this would follow from <xref ref="ch8-theorem-2" text="custom">Theorem II</xref>, of the last chapter. But it has not, and we shall borrow the fact. Let us take the plane of the infinite lamina as the <m>(y, z)</m>-plane, with the <m>x</m>-axis through the point charge. Let this be of amount <m>e</m>, and situated at <m>P(a, 0, 0)</m>. If now we place a point charge <m>-e</m> at the image of <m>P</m> in the lamina, thought of as a mirror, that is at the point <m>P'(-a, 0, 0)</m>, the potential of the two charges will be 0 on the lamina, and the problem is solved. For (supposing <m>a > 0</m>), the potential is
+            <!-- The first relation sign is printed with a double bar (≧), the second with a single bar (≤); kept as printed. -->
+            <md>
+                <mrow>U \amp = \frac{e}{\sqrt{(x - a)^2 + y^2 + z^2}} - \frac{e}{\sqrt{(x + a)^2 + y^2 + z^2}}, \amp \amp x \geqq 0,</mrow>
+                <mrow>U \amp = 0. \amp \amp x \leq 0.</mrow>
+            </md>
+            The density of the charge on the lamina is
+            <md>
+                \sigma = -\frac{1}{4\pi}\left(\frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-}\right) = -\frac{e a}{2\pi(a^2 + \eta^2 + \zeta^2)^{\frac{3}{2}}},
+            </md>
+            as is readily verified. The total induced charge is found, by integrating the density over the infinite lamina, to be <m>-e</m>, that is, the total induced charge is equal and opposite to the inducing charge. We notice moreover, that the density of the charge varies inversely with the cube of the distance from the inducing charge.
+        </p>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 6 of § 1 in small type.  The section goes on after them ("Infinite Series of Images"), and PreTeXt allows an exercises division only at the end of a section, so they are inline exercises and the head is not printed. -->
+        <!-- Original: Exercise 1, § 1 -->
+        <exercise xml:id="ch9-ex-1-1">
+            <statement>
+                <p>
+                    Verify the correctness of the values given for the density and total amount of the induced charge given above.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 1 -->
+        <exercise xml:id="ch9-ex-1-2">
+            <statement>
+                <p>
+                    Consider the conducting surface consisting of the half plane <m>z = 0</m>, <m>y \geqq 0</m>, and the half plane <m>y = 0</m>, <m>z \geqq 0</m>. Find the potential due to a charge <m>e</m> at <m>(0, b, c)</m> <m>b > 0</m>, <m>c > 0</m>, and the induced charge on the conductor. Determine the density of electrification of the half planes, showing that they bear charges proportional to the angles between them and the coaxial plane through the point charge, and that the sum of the charges on the two planes is the negative of the inducing charge. Show that the density approaches 0 at the edge of the conductor.<!-- No comma is printed after "(0, b, c)". -->
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 3, § 1 -->
+        <exercise xml:id="ch9-ex-1-3">
+            <statement>
+                <p>
+                    Given a point source of fluid in the presence of an infinite plane barrier, determine the potential of the flow, assumed to be irrotational and solenoidal.
+                </p>
+            </statement>
+        </exercise>
+        <!-- page 230 (PDF 244) -->
+        <!-- Original: Exercise 4, § 1.  No point is visible after the number 4. -->
+        <exercise xml:id="ch9-ex-1-4">
+            <statement>
+                <p>
+                    At what angle other than a right angle can two half-planes meet to form a conductor the charge induced on which by a point charge can be determined by the method of images?
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 5, § 1.  No point is visible after "point charge". -->
+        <exercise xml:id="ch9-ex-1-5">
+            <statement>
+                <p>
+                    A grounded conductor, occupying a bounded region, is in the presence of a point charge. Show that the density of the induced charge will never change sign.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 6, § 1.  No point is visible after the number 6. -->
+        <exercise xml:id="ch9-ex-1-6">
+            <statement>
+                <p>
+                    The total charge on the above conductor will be less in magnitude than the inducing charge. But if the conductor is a closed hollow surface, and the inducing charge is in its interior, the induced charge will be equal in magnitude to the inducing charge. Prove these statements.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: italic run-in head "Infinite Series of Images." -->
+        <paragraphs xml:id="ch9-infinite-series-images">
+            <title>Infinite Series of Images</title>
+            <p>
+                Suppose now that we have two parallel grounded conducting planes, and a point charge between them. Let axes be chosen so that the planes are <m>x = 0</m> and <m>x = a</m>, while the charge is at <m>(c, 0, 0)</m>, <m>0 \lt c \lt a</m>. A charge <m>-e</m> at <m>(2a - c, 0, 0)</m><!-- The minus sign in 2a - c is broken in the print, a faint dot. --> will reduce the potential to 0 at <m>x = a</m>. To reduce it to 0 on <m>x = 0</m>, we shall have to introduce corresponding charges of opposite sign at the points symmetric in the plane <m>x = 0</m>, <em>i. e.</em> a charge <m>-e</m> at <m>(-c, 0, 0)</m> and a charge <m>e</m> at <m>(-2a + c, 0, 0)</m>. But the potential on <m>x = a</m> is then not 0, so we introduce a pair of new charges symmetric to the last in the plane <m>x = a</m>, and so on. Since the charges are getting farther and farther from the planes, their influence gets less and less, and it seems that the process should converge. If we write the potential in the form
+                <md>
+                    U = \sum_{-\infty}^{\infty} \frac{e}{\sqrt{(x - 2na - c)^2 + y^2 + z^2}} - \sum_{-\infty}^{\infty} \frac{e}{\sqrt{(x - 2na + c)^2 + y^2 + z^2}},
+                </md>
+                the series do not converge, for they have terms comparable with those of the harmonic series. But if we group the terms properly, say as in
+                <md>
+                    U = \sum_{-\infty}^{\infty} e\left(\frac{1}{\sqrt{(x - 2na - c)^2 + y^2 + z^2}} - \frac{1}{\sqrt{(x - 2na + c)^2 + y^2 + z^2}}\right),
+                </md>
+                the resulting series has terms whose ratios to the corresponding terms of the series
+                <md>
+                    \sum \frac{1}{n^2}
+                </md>
+                are bounded for sufficiently large <m>n^2</m>. It follows that when <m>(x, y, z)</m> is confined to any bounded region in which none of the charges are located, the second series for <m>U</m> is absolutely and uniformly convergent. It is not difficult to verify that this potential is 0 on the planes <m>x = 0</m> and <m>x = a</m>. That the sum of the series is harmonic is easily shown by means of <xref ref="ch8-theorem-11" text="custom">Theorem XI</xref> of the last chapter, for in any closed region in which the series is uniformly convergent, it may be integrated termwise.
+            </p>
+            <p>
+                The method of images is also available in the case of spherical conducting surfaces. We revert to this application later.
+            </p>
+        </paragraphs>
+        <!-- page 231 (PDF 245) -->
+        <!-- Original: bold italic head "Exercises.", Exercises 7 and 8 of § 1 in small type, ending the section -->
+        <exercises xml:id="ch9-exercises-1">
+            <title>Exercises</title>
+            <!-- Original: Exercise 7, § 1 -->
+            <exercise xml:id="ch9-ex-1-7">
+                <statement>
+                    <p>
+                        Show that the density of the induced distribution on the plane <m>x = 0</m> is given by
+                        <md>
+                            \sigma = \frac{e}{4\pi}\sum_{-\infty}^{\infty}\left\{\frac{2na - c}{[(2na - c)^2 + \varrho^2]^{\frac{3}{2}}} - \frac{2na + c}{[(2na + c)^2 + \varrho^2]^{\frac{3}{2}}}\right\}, \qquad \varrho^2 = \eta^2 + \zeta^2.
+                        </md>
+                        The density on the second plane may be obtained from this by replacing <m>c</m> by <m>a - c</m>. It is interesting and instructive to find the total charges on the two planes<!-- No point is visible after "planes". --> They turn out to be proportional to the distances of the point charge from the planes, and in total amount <m>-e</m><!-- No point is visible after -e. --> Referring to <xref ref="ch9-ex-1-6" text="custom">Exercise 6</xref>, we see that the situations here, and in the case of a single infinite plane, are as if the charge were enclosed in a hollow conducting surface, of finite extent.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 1 -->
+            <exercise xml:id="ch9-ex-1-8">
+                <statement>
+                    <p>
+                        Find the distribution of the charge induced on the walls of a cuboid by a point charge in its interior<!-- Original: footnote 1, page 231.  Small capitals (APPELL) in ordinary case. --><fn>See Appell, <pubtitle>Traité de Mécanique Rationelle</pubtitle>, T. III, Exercise 12, Chap. XXIX.<!-- "Rationelle" as printed (the title is "Rationnelle"). --></fn>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 2. Inversion; Kelvin Transformations -->
+    <section xml:id="ch9-inversion">
+        <title>Inversion; Kelvin Transformations</title>
+        <p>
+            From the solution of certain problems in electrostatics, and indeed, in potential theory in general, we may infer the solution of others by means of a transformation of space known as <em>inversion in a sphere</em>. Two points are said to be <em>inverse</em> in a sphere, or with respect to a sphere, if they are on the same ray from the center, and if the radius of the sphere is a mean proportional between their distances from the center. If every point of space be thought of as transported to its inverse in the sphere, we have the transformation in question.
+        </p>
+        <p>
+            Let us now examine some of the properties of an inversion. Let us take the center of the sphere as origin of coördinates, and let <m>a</m> denote the radius of the sphere. If <m>P(x, y, z)</m> and <m>P'(x', y', z')</m> be any two points which are inverse in the sphere, at distances <m>r</m> and <m>r'</m>, respectively, from the origin, we have for the equations of the transformation
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-1" number="yes">x = \frac{a^2}{r'^2}x', \qquad y = \frac{a^2}{r'^2}y', \qquad z = \frac{a^2}{r'^2}z', \qquad r r' = a^2.</mrow>
+            </md>
+        </p>
+        <p>
+            The transformation is obviously its own inverse. The equation <m>A(x^2 + y^2 + z^2) + Bx + Cy + Dz + E = 0</m> becomes <m>E(x'^2 + y'^2 + z'^2) + Ba^2x' + Ca^2y' + Da^2z' + Aa^4 = 0</m>, so that the inversion carries all spheres or planes into spheres or planes. A necessary and sufficient condition that a sphere be transformed into itself is that it be orthogonal to the sphere of inversion, as may be seen by means of the theorem that the length of the tangent from a point <m>P</m> to a sphere is a mean proportional between the distances from <m>P</m> to the two points where any secant through <m>P</m> cuts the sphere. Any circle orthogonal to the sphere of inversion is the intersection of spheres which are orthogonal to the sphere of inversion, and so is transformed into itself. If <m>l_1</m> is a line through <m>P</m>, there is a single circle <m>C_1</m> through <m>P</m>, tangent to <m>l_1</m> and orthogonal to
+            <!-- page 232 (PDF 246) -->
+            the sphere of inversion. If <m>l_2</m> is a second line through <m>P</m>, there is a single circle <m>C_2</m> with the corresponding properties. These circles are transformed into themselves by the inversion, and at their two intersections (for they must intersect again at the point inverse to <m>P</m>) they make the same angles. It follows that any angle is carried by the inversion into an equal angle, and the transformation is <em>conformal</em><!-- Original: footnote 1, page 232 --><fn>It should be remarked that the transformation by inversion, though conformal, does not carry a trihedral angle into a congruent trihedral angle, but into the symmetric one. Thus a set of rays forming the positive axes of a right-hand system would go over into circular arcs whose tangents form the positive axes of a left-hand system.<!-- The e of "left" is broken in the print ("l ft"). --></fn>.
+        </p>
+        <!-- Original: italic run-in head "Kelvin Transformations." -->
+        <paragraphs xml:id="ch9-kelvin-transformations">
+            <title>Kelvin Transformations</title>
+            <p>
+                Let us now consider the effect of an inversion on a harmonic function. We start by expressing the Laplacian of <m>U</m> in terms of <m>x'</m>, <m>y'</m>, <m>z'</m>. The differential of arc is given by
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch9-eq-2" number="yes">ds^2 = \frac{a^4}{r'^4}ds'^2 = \frac{a^4}{r'^4}(dx'^2 + dy'^2 + dz'^2),</mrow>
+                </md>
+                and accordingly,
+                <md>
+                    \nabla^2 U = \frac{r'^6}{a^6}\left[\frac{\partial}{\partial x'}\left(\frac{a^2}{r'^2}\frac{\partial U}{\partial x'}\right) + \frac{\partial}{\partial y'}\left(\frac{a^2}{r'^2}\frac{\partial U}{\partial y'}\right) + \frac{\partial}{\partial z'}\left(\frac{a^2}{r'^2}\frac{\partial U}{\partial z'}\right)\right].
+                </md>
+                This may be given a different form. As
+                <md>
+                    <mrow>\frac{\partial}{\partial x'}\frac{a^2}{r'^2}\frac{\partial U}{\partial x'} \amp = a^2\left[\frac{1}{r'^2}\frac{\partial^2 U}{\partial x'^2} + 2\frac{1}{r'}\left(\frac{\partial}{\partial x'}\frac{1}{r'}\right)\frac{\partial U}{\partial x'}\right]</mrow>
+                    <mrow>\amp = \frac{a^2}{r'}\left[\frac{\partial^2}{\partial x'^2}\left(\frac{1}{r'}U\right) - U\frac{\partial^2}{\partial x'^2}\frac{1}{r'}\right],</mrow>
+                </md>
+                and as <m>\frac{1}{r'}</m> is a harmonic function of <m>x'</m>, <m>y'</m>, <m>z'</m> (except at the origin), we have
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch9-eq-3" number="yes">\nabla^2 U = \frac{r'^5}{a^5}\left[\frac{\partial^2}{\partial x'^2}\left(\frac{a}{r'}U\right) + \frac{\partial^2}{\partial y'^2}\left(\frac{a}{r'}U\right) + \frac{\partial^2}{\partial z'^2}\left(\frac{a}{r'}U\right)\right].</mrow>
+                </md>
+                <em>It follows that if <m>U(x, y, z)</m> is a harmonic function of <m>x</m>, <m>y</m> and <m>z</m> in a domain <m>T</m>, then</em>
+                <md>
+                    V(x', y', z') = \frac{a}{r'}U\left(\frac{a^2x'}{r'^2}, \frac{a^2y'}{r'^2}, \frac{a^2z'}{r'^2}\right)
+                </md>
+                <em>is harmonic in <m>x'</m>, <m>y'</m>, and <m>z'</m> in the domain <m>T'</m> into which <m>T</m> is carried by the inversion.</em>
+            </p>
+            <p>
+                This transformation of one harmonic function into another is known as a <em>Kelvin transformation</em><!-- Original: footnote 2, page 232.  Small capitals (THOMSON, KELVIN) in ordinary case. --><fn>W. Thomson, Lord Kelvin, <pubtitle>Journal de mathématiques pures et appliquées</pubtitle>, Vol. 12 (1847), p. 256.</fn>.
+            </p>
+        </paragraphs>
+        <!-- Original: italic run-in head "The Point Infinity." -->
+        <paragraphs xml:id="ch9-point-infinity">
+            <title>The Point Infinity</title>
+            <p>
+                An inversion in a sphere is one-to-one except that the center of the sphere of inversion has no corresponding point. The neighborhood of the origin goes over into a set of points at a great
+                <!-- page 233 (PDF 247) -->
+                distance<mdash/>into an infinite domain. If <m>U</m> is harmonic at the center of the sphere of inversion, or the center of inversion, as it is sometimes called, <m>V</m> will be regular at infinity, as is easily verified. On the other hand, if <m>U</m> is harmonic in an infinite domain, and therefore also regular at infinity, it may be expressed in terms of potentials of distributions on the surface of a sufficiently large sphere, by <xref ref="ch8-eq-III" text="custom">(III)</xref>, <xref ref="ch8-eq-III" text="custom">page 219</xref>, and will thus be expressible in the form
+                <md>
+                    U = \frac{H_0(x, y, z)}{r} + \frac{H_1(x, y, z)}{r^3} + \cdots,
+                </md>
+                where <m>H_0</m>, <m>H_1</m>, <m>\ldots</m> are homogeneous polynomials of the degrees given by the indices, as we saw in <xref ref="ch5" text="custom">Chapter V</xref> (<xref ref="ch5-theorem-5" text="custom">p. 143</xref>). Accordingly
+                <md>
+                    V = \frac{H_0(x', y', z')}{a} + \frac{H_1(x', y', z')}{a^3} + \cdots,
+                </md>
+                is convergent inside the sphere about the origin inverse to any sphere outside of which the series for <m>U</m> is convergent. Of course the transformation does not define <m>V</m> at the origin, but we see that if it is defined there by this series which defines it at points nearby, it will be harmonic at the origin. Thus a function which is harmonic in an infinite domain goes over, by a Kelvin transformation, into a function which is harmonic in a neighborhood of the origin, if properly defined at that single point.
+            </p>
+            <p>
+                In order to be able to regard an inversion as one-to-one, we introduce an ideal point infinity, and say that the inversion carries the center of inversion into the point infinity, and the point infinity into the center of inversion. We should naturally say that the point infinity belongs to any infinite domain with finite boundary, and this demands an extension of the notion of interior point. We say that the point infinity is interior to a set of points provided there is a sphere such that every point outside the sphere belongs to the set. An unbounded set is a domain provided all its points are interior points, and provided any two of its points can be joined by a polygonal line of a finite number of sides, at most one of which is infinite in length, and all of whose points belong to the domain. The point infinity is a limit point of a set provided there are points of the set outside of every sphere. In short, we ascribe to the point infinity with respect to any set of points, exactly the properties which the center of inversion has with respect to the set into which the given set is transformed by an inversion.
+            </p>
+        </paragraphs>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 4 of § 2 in small type (inline exercises, the section goes on; the head is not printed) -->
+        <!-- Original: Exercise 1, § 2 -->
+        <exercise xml:id="ch9-ex-2-1">
+            <statement>
+                <p>
+                    If <m>H_n(x, y, z)</m> is a spherical harmonic of order <m>n</m>, show that <m>\frac{H_n(x, y, z)}{r^{2n+1}}</m> is harmonic throughout space except at the origin.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 2 -->
+        <exercise xml:id="ch9-ex-2-2">
+            <statement>
+                <p>
+                    Show that an inversion in a sphere with center <m>O</m> and a Kelvin transformation carry the potential of a point charge <m>e</m> at a point <m>Q(\alpha, \beta, \gamma)</m>, not the point <m>O</m>,
+                    <!-- page 234 (PDF 248) -->
+                    into the potential of a charge at the point <m>Q'(\alpha', \beta', \gamma')</m> inverse to <m>Q</m>. Show that the amount of the charge is changed in the ratio <m>OQ' : a</m>, where <m>a</m> is the radius of the sphere of inversion <m>\left(e' = \frac{e\delta'}{a},\ \delta'^2 = \alpha'^2 + \beta'^2 + \gamma'^2\right)</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 3, § 2 -->
+        <exercise xml:id="ch9-ex-2-3">
+            <statement>
+                <p>
+                    Show that if <m>v</m> is a small volume about <m>Q(\alpha, \beta, \gamma)</m>, and <m>v'</m> the volume into which <m>v</m> is transformed by an inversion in a sphere about <m>O</m>, of radius <m>a</m>, then, to within an infinitesimal of higher order in the maximum chord of <m>v</m>, <m>v' = \frac{\delta'^6}{a^6}v</m>, where <m>\delta'</m> is the distance from the origin <m>O</m> to some point of <m>v'</m>. Hence show that densities <m>\varkappa</m> and <m>\varkappa'</m>, at corresponding points <m>Q</m> and <m>Q'</m>, of volume distributions producing potentials <m>U</m> and <m>V</m> related by the corresponding Kelvin transformation, are related by the equation <m>\varkappa' = \left(\frac{a}{\delta'}\right)^5\varkappa</m>. Determine a similar relation for surface distributions. Check by Poisson's equation and the equation <xref ref="ch9-eq-3"/>, and by the equation relating surface densities with the break in the normal derivatives of the potential.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 4, § 2 -->
+        <exercise xml:id="ch9-ex-2-4">
+            <statement>
+                <p>
+                    Show that two points symmetric in a plane are transformed by an inversion into two points inverse in the sphere corresponding by the inversion to the plane.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: italic run-in head "Induced Charge on a Sphere." -->
+        <paragraphs xml:id="ch9-induced-charge-sphere">
+            <title>Induced Charge on a Sphere</title>
+            <p>
+                Let us now see what we get by an inversion and a Kelvin transformation from the problem of the charge induced on a plane <m>\Pi</m> by a point charge <m>e</m> at <m>P_1</m> not on <m>\Pi</m>. The potential <m>U</m> of the charge <m>e</m> and of the charge induced on <m>\Pi</m>, is, as we have seen, equal, on the side of <m>\Pi</m> on which <m>P_1</m> lies, to the combined potential of the charge <m>e</m> at <m>P_1</m> and of a charge <m>-e</m> at the point <m>P_2</m> symmetric in <m>\Pi</m>; beyond <m>\Pi</m>, <m>U = 0</m>.
+            </p>
+        </paragraphs>
+        <figure xml:id="ch9-figure-27">
+            <!-- Original: Fig. 27, no caption, at the left of the text on page 234 (PDF 248); the printed label "Fig. 27." is left out of the crop. -->
+            <caption/>
+            <image source="ch9-figure-27" width="40%">
+                <description>
+                    <p>Two diagrams, one above the other. Above: a horizontal line with marked points, from left to right, <m>O</m>; <m>P_2</m> with charge <m>-e</m>; a plane drawn in perspective as a parallelogram crossing the line, labelled <m>\Pi</m>; and <m>P_1</m> with charge <m>e</m>. Below: a horizontal line through a circle labelled <m>\Sigma</m>; the line meets the circle at its left end at <m>O</m>. A radius from the centre is labelled <m>a</m>, and the distance from the centre to the point <m>P_1'</m>, with charge <m>e</m>, inside the circle is labelled <m>c</m>. Far to the right, outside the circle, is the point <m>P_2'</m>, with charge <m>-\frac{ce}{a}</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Let us now subject space to an inversion in a sphere with center <m>O</m> at a point of the ray from <m>P_1</m> through <m>P_2</m>, beyond <m>P_2</m>, and let us subject <m>U</m> to the corresponding Kelvin transformation. The plane <m>\Pi</m> goes over into a sphere <m>\Sigma</m> through <m>O</m>, and <m>P_1</m> and <m>P_2</m> go over into two points <m>P_1'</m> and <m>P_2'</m> which are inverse with respect to <m>\Sigma</m>, by <xref ref="ch9-ex-2-4" text="custom">Exercise 4</xref> (<xref ref="ch9-figure-27" text="custom">fig. 27</xref>). If <m>a</m> is the radius of <m>\Sigma</m>, and <m>c</m> the distance of <m>P_1'</m> from the center of <m>\Sigma</m>, the distance of <m>P_2'</m> from the center will be <m>\frac{a^2}{c}</m>. The distances of <m>P_1'</m> and <m>P_2'</m> from the center of inversion <m>O</m> will then be <m>a + c</m> and <m>a + \frac{a^2}{c} = \frac{(a + c)a}{c}</m>, respectively. Thus, by <xref ref="ch9-ex-2-2" text="custom">Exercise 2</xref>, the Kelvin transformation carries <m>U</m> into a potential <m>V</m>, which, in the interior of <m>\Sigma</m> is the potential of charges at<!-- The t of "at" is broken in the print. --> <m>P_1'</m> and <m>P_2'</m>, of opposite signs, and whose magnitudes are proportional to the distances of these points from the center of inversion, <em>i.e.</em> in the ratio <m>c : a</m>. We have thus the desired result: <em>a charge <m>e</m> at a point a distance
+            <!-- page 235 (PDF 249) -->
+            <m>c</m> from the center of a sphere, and a charge <m>-\frac{ec}{a}</m><!-- In the numerator the first letter has the small closed eye of an italic e, the second is an open c; the figure labels the same charge -ce/a. --> at the point inverse to the first in the sphere, produce together a potential which is 0 on the surface of the sphere.</em> This enables us to find the induced charge on a sphere caused by a point charge either within or without the sphere. We could find the density by means of <xref ref="ch9-ex-2-3" text="custom">Exercise 3</xref>, but we shall find it directly at a later point.
+        </p>
+        <p>
+            The problem of <xref ref="ch9-ex-1-2" text="custom">Exercise 2</xref>, <xref ref="ch9-electric-images" text="custom">§ 1</xref> enables us to find, by inverting in a sphere with center on one of the planes, the charge induced by a point charge on the surface, consisting of a hemisphere and the part of its diametral plane outside the sphere of which the hemisphere is part.
+        </p>
+        <!-- Original: bold italic head "Exercise.", one unnumbered exercise in small type (inline, the section goes on; the head is not printed) -->
+        <exercise xml:id="ch9-ex-2-5">
+            <statement>
+                <p>
+                    What will be the shape<!-- A speck after "shape" looks like a point; not transcribed. --> of the conductor if the center of inversion is not on one of the two planes? Enumerate a number of other cases in which induced charges on surfaces may be found by the method of images and inversions.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: italic run-in head "The Possibility of Further Transformations." -->
+        <paragraphs xml:id="ch9-further-transformations">
+            <title>The Possibility of Further Transformations</title>
+            <p>
+                It is natural to ask whether there are not further transformations of space, similar to inversions, and of functions, similar to Kelvin transformations, which enable us to pass from a function, harmonic in one set of variables, to a function harmonic in a second set. We have seen that Laplace's equation is invariant under a rigid motion of space, and hence harmonic functions remain harmonic functions under such a transformation of coördinates. The same is clearly true of a reflection in a plane, say the <m>(y, z)</m>-plane: <m>x' = -x</m>, <m>y' = y</m>, <m>z' = z</m>. The Laplacian of a function goes over into a constant multiple of itself under a homothetic transformation: <m>x' = ax</m>, <m>y' = ay</m>, <m>z' = az</m>, and such transformations leave harmonic functions harmonic. But these transformations, together with inversions and combinations of them, are all there are of the kind in question.
+            </p>
+            <p>
+                The transformations of space mentioned are the only conformal ones, as is proved in works on differential geometry<!-- Original: footnote 1, page 235.  Small capitals (BLASCHKE) in ordinary case. --><fn>See, for instance, Blaschke, <pubtitle>Vorlesungen über Differentialgeometrie</pubtitle>, Berlin 1924, Bd. I, § 40.</fn>. But if we are to have any analytic transformation
+                <md>
+                    x = f(x', y', z'), \qquad y = g(x', y', z'), \qquad z = h(x', y', z')
+                </md>
+                in which
+                <md>
+                    V(x', y', z') = \varphi(x', y', z')\, U[f(x', y', z'), g(x', y', z'), h(x', y', z')]
+                </md>
+                is harmonic in <m>x'y'z'</m> whenever <m>U</m> is harmonic in <m>x</m>, <m>y</m>, <m>z</m>, it can be shown that the transformation must be conformal.
+            </p>
+            <p>
+                The situation is different if we do not require the transformation to carry over <em>every</em> harmonic function into a harmonic function. Thus if we only require that it shall carry all harmonic functions independent of <m>z</m> into harmonic functions, there are transformations in which <m>z</m> is un<!-- page 236 (PDF 250) -->changed, which carry such harmonic functions into harmonic functions, namely all those in which <m>f</m> and <m>g</m> are the real and imaginary parts of an analytic function of <m>x' + iy'</m> (see Exercise 10, p. 363<!-- XREF: ch12, Exercise 10, page 363 (PDF 377) -->).
+            </p>
+            <p>
+                We may say, therefore, that in space, there are no new transformations of the character of Kelvin transformations, although in the plane, there is a great variety of them.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 3. Green's Function -->
+    <section xml:id="ch9-greens-function">
+        <title>Green's Function</title>
+        <p>
+            At the close of <xref ref="ch8-uniqueness" text="custom">§ 1</xref> in the last chapter, the question of the existence of certain harmonic functions was raised, among them, one which we shall now formulate as that of the existence of a function, harmonic in a closed region <m>R</m>, and taking on preassigned continuous boundary values. The problem of showing that such a function exists, or of finding it when it exists, is known as the <em>Dirichlet problem</em>, or the <em>first boundary problem of potential theory</em>. It is historically the oldest problem of existence of potential theory. We are about to outline an attack on this problem, and in the next section, carry it through in the very simple but important case in which <m>R</m> is a sphere. We shall see that there is a relation between this problem and the problem of the charge induced on the surface of <m>R</m> by a point charge within <m>R</m>. The guiding thought is simple. We first seek to express a harmonic function in terms of its boundary values. We then see if the expression found continues to represent a harmonic function when the boundary values are any given continuous function.
+        </p>
+        <p>
+            The natural point of departure is the formula <xref ref="ch8-eq-9"/> of the last chapter,
+            <md>
+                U(P) = -\frac{1}{4\pi}\iint_S \left(U\frac{\partial}{\partial\nu}\frac{1}{r} - \frac{\partial U}{\partial\nu}\frac{1}{r}\right) dS,
+            </md>
+            valid if <m>U</m> is harmonic in the closed regular region <m>R</m> bounded by <m>S</m>. This formula expresses <m>U</m> at any interior point of <m>R</m> in terms of its boundary values and those of its normal derivative. But we know that the boundary values alone determine <m>U</m>, and it is natural to try to eliminate the normal derivative. For this purpose we may take the relation of <xref ref="ch8-theorem-6" text="custom">Theorem VI</xref> of the last chapter:
+            <md>
+                0 = -\frac{1}{4\pi}\iint_S \left(U\frac{\partial V}{\partial\nu} - \frac{\partial U}{\partial\nu}V\right) dS,
+            </md>
+            where <m>V</m> is any function harmonic in <m>R</m>. If, now, a harmonic function <m>V</m> can be found, such that
+            <md>
+                \frac{1}{r} + V
+            </md>
+            vanishes at all points of <m>S</m>, the normal derivative of <m>U</m> will be eliminated
+            <!-- page 237 (PDF 251) -->
+            by adding these two equations. Such a function <m>V</m>, however, is nothing other than the potential of the charge induced on a grounded sheet conductor with the form of the surface <m>S</m>, by a unit charge at <m>P</m>, and the function
+            <md>
+                G(Q, P) = \frac{1}{r} + V(Q, P)
+            </md>
+            is the value at <m>Q</m> of the potential of the inducing charge at <m>P</m> and the induced charge together. This function is known as <em>Green's function</em> for the region <m>R</m> and the <em>pole</em> <m>P</m>. In terms of Green's function we have
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch9-eq-4" number="yes">U(P) = -\frac{1}{4\pi}\iint_S U(Q)\frac{\partial}{\partial\nu}G(Q, P)\, dS,</mrow>
+            </md>
+            where the differentiation and integration are with respect to the coördinates <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, of <m>Q</m>. Thus if Green's function exists, and has continuous partial derivatives of the first order in any closed portion of <m>R</m> which does not contain <m>P</m>, any function <m>U(P)</m>, harmonic in <m>R</m>, admits the above representation<!-- Original: footnote 1, page 237 --><fn>It is true that the derivation of the formula <xref ref="ch9-eq-4"/> is based on the assumption that <m>U</m> is continuously differentiable in <m>R</m>. But if harmonic in <m>R</m>, <m>U</m> will be continuously differentiable in any closed region interior to <m>R</m>, and by applying <xref ref="ch9-eq-4"/> to a suitably chosen interior region, we can, by a limit process, infer its validity for <m>R</m> without further hypothesis on the derivatives of <m>U</m>.</fn>.
+        </p>
+        <p>
+            Now suppose that instead of having under the integral sign the function <m>U(Q)</m>, representing the boundary values of a function known to be harmonic in <m>R</m>, we have an arbitrary continuous function of the position of <m>Q</m> on <m>S</m>. What then does the integral
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch9-eq-5" number="yes">F(P) = -\frac{1}{4\pi}\iint_S f(Q)\frac{\partial}{\partial\nu}G(Q, P)\, dS</mrow>
+            </md>
+            represent? Granted (a) that Green's function exists, we have to show, if we wish to solve the Dirichlet problem in this way, (b) that <m>F(P)</m> is harmonic in <m>P</m>, and (c) that it takes on the boundary values <m>f(P)</m>. Let us consider this programme for a moment.
+        </p>
+        <p>
+            First, to establish the existence of Green's function, we have to solve a special case of the Dirichlet problem, namely find a harmonic function taking on the same boundary values as <m>-\frac{1}{r}</m>. Moreover, we have to solve the problem for all positions of <m>P</m> in the interior of <m>R</m>. Green himself argued that such a function existed from the physical evidence. Of course the static charge on <m>S</m> exists! We have here an excellent example of the value and danger of intuitional reasoning. On the credit side is the fact that it led Green to a series of important discoveries, since well
+            <!-- page 238 (PDF 252) -->
+            established. On the debit side is its unreliability, for there are, in fact, regions for which Green's function does <em>not</em> exist<!-- Original: footnote 1, page 238.  Small capitals (GREEN, LEBESGUE) in ordinary case. --><fn>Green's introduction of the function which bears his name is in his <pubtitle>Essay</pubtitle>, l. c. footnote § 5, Chapter II, p. 38<!-- XREF: ch2, § 5, page 38 (PDF 52), footnote 1, which cites Green's Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism -->. An example of a region for which Green's function does not exist is given by Lebesgue, <articletitle>Sur des cas d'impossibilité du problème de Dirichlet</articletitle>, <pubtitle>Comptes Rendus de la Société Mathématique de France</pubtitle>, 1913, p. 17<!-- The "p." is broken in the print. -->. See Exercise 10, p. 334<!-- XREF: ch11, Exercise 10, page 334 (PDF 348) -->.</fn>.
+        </p>
+        <p>
+            If Green's function has been shown to exist for <m>R</m>, we must then make sure that <m>F(P)</m> is harmonic in <m>R</m>. We know that <m>G(Q, P)</m> is harmonic in <m>Q</m> for fixed <m>P</m>, and we shall see presently that it is symmetric, and it will follow that it is harmonic in <m>P</m>. After that, it must be shown that the integral is harmonic in <m>P</m>. This done, we must show that <m>F(P)</m> takes on the given boundary values.
+        </p>
+        <p>
+            Under proper limitations on <m>R</m>, the programme is a feasible one, and has been carried out in an elegant manner by Liapounoff<!-- Original: footnote 2, page 238.  Small capitals (LIAPOUNOFF) in ordinary case. --><fn><articletitle>Sur quelques questions qui se ratachent au problème de Dirichlet</articletitle>, <pubtitle>Journal de mathématiques pures et appliquées</pubtitle>, 5 Ser<!-- No point is visible after "Ser". --> Vol. IV, (1898).<!-- "ratachent" as printed (the word is "rattachent"). --></fn>. We shall find it relatively easy in the case of the sphere, but for more general regions, simpler and farther reaching methods are now available.
+        </p>
+        <!-- Original: italic run-in head "The Symmetry of Green's Function", with footnote mark 3 on the head; PreTeXt allows no footnote in a title, so the note hangs on the first words of the paragraph. -->
+        <paragraphs xml:id="ch9-symmetry">
+            <title>The Symmetry of Green's Function</title>
+            <p>
+                The usual proofs<!-- Original: footnote 3, page 238, on the run-in head --><fn>This topic may well be omitted on a first reading of the book.</fn> of the symmetry of Green's function are based on Green's identity <xref ref="ch8-eq-II" text="custom">II</xref>, which demands some hypothesis on the derivatives of the function on the boundary. These, in general, do not exist. We may, however, proceed as follows.
+            </p>
+            <p>
+                Let <m>R</m> denote a closed bounded region, and let <m>G(Q, P)</m> denote Green's function for <m>R</m> with pole <m>P</m>, supposed to exist. This supposition includes the demand that it be harmonic in <m>R</m>, except at <m>P</m>, and that it approach 0 at every boundary point, but includes no demand on the derivatives on the boundary. We note that the continuity is uniform in any region in <m>R</m> which omits a sphere about <m>P</m>, and hence that for any <m>\varepsilon > 0</m>, there is a <m>\delta > 0</m>, such that <m>G(Q, P) \lt \varepsilon</m> at all points of <m>R</m> whose distance from the boundary is less than <m>\delta</m>. Furthermore, in any closed region interior to <m>R</m>, the minimum of <m>G(Q, P)</m> is positive, for otherwise we should have a contradiction of Gauss' theorem of the arithmetic mean.
+            </p>
+            <p>
+                Now let <m>\mu</m> be any positive constant. The equipotential <m>G(Q, P) = \mu</m> lies in the interior of <m>R</m>; it also lies in the closed subregion of <m>R</m> <m>\frac{\mu}{2} \leqq G(Q, P) \leqq 2\mu</m>. In this region the hypotheses of <xref ref="ch10-theorem-14" text="custom">Theorem XIV</xref>, <xref ref="ch10" text="custom">Chapter X</xref> (<xref ref="ch10-theorem-14" text="custom">p. 276</xref>) are in force, and hence <em>in any neighborhood of any equipotential surface, there are non-singular equipotential surfaces</em>.
+            </p>
+            <p>
+                We next show that a non-singular equipotential surface <m>G(Q, P) = \mu'</m> bounds a finite regular region. The interior points of such a region, namely those for which <m>G(Q, P) > \mu'</m>, evidently constitute an open set, since <m>G(Q, P)</m> is continuous, except at <m>P</m>, which is clearly interior to the set. Secondly, any two interior points can be connected by a regular
+                <!-- page 239 (PDF 253) -->
+                curve lying in the interior. This will be proved if it can be shown that any interior point <m>Q_0</m> can be so connected with <m>P</m>, for any two can then be connected by way of <m>P</m>.
+            </p>
+            <p>
+                Let <m>T_0</m> denote the set of points of <m>R'</m> which can be connected with <m>Q_0</m> by regular curves entirely in the interior of <m>R'</m>. If a boundary point <m>Q_1</m> of <m>T_0</m> were not a boundary point of <m>R'</m>, there would be a sphere about it interior to <m>R'</m>, and within this sphere there would be points of <m>T_0</m>. Thus <m>Q_1</m> and all points near it could be joined by straight line segments to a point of <m>T_0</m>, and this, by a regular curve, to <m>Q_0</m>. <m>Q_1</m> would then be an interior point of <m>T_0</m>, and not a boundary point. Thus <m>G(Q, P) = \mu'</m> at every boundary point of <m>T_0</m>, so that if <m>T_0</m> did not contain <m>P</m>, and <m>G(Q, P)</m> were thus harmonic in <m>T_0</m>, it would be constant. As this is not the case, <m>P</m> lies in <m>T_0</m>, and so can be joined to <m>Q_0</m> in the required way.
+            </p>
+            <p>
+                Finally, as the bounding surface <m>S'</m> of <m>R'</m> has no singular points, it may be represented in the neighborhood of any of its points by an equation <m>z = \varphi(x, y)</m>, if the axes are properly orientated, <m>\varphi(x, y)</m> being analytic. It follows that the surface can be divided by regular curves into regular surface elements. These will be properly joined, and so <m>R'</m>, being bounded by a regular surface, is a regular region.
+            </p>
+            <p>
+                Turning now to the symmetry of Green's function, we cut out from <m>R'</m> two small spheres <m>\sigma</m> and <m>\sigma'</m>, about <m>P</m> and any second interior point <m>P'</m> of <m>R'</m>, the spheres lying in the interior of <m>R'</m>. In the resulting region both <m>G(Q, P)</m> and <m>G(Q, P')</m> are continuously differentiable and harmonic. Hence <xref ref="ch8-eq-II" text="custom">II</xref> is applicable (see the footnote, p. 217<!-- XREF: ch8, § 3, page 217 (PDF 231), footnote 1, on the divergence theorem for the region R' -->), and we have
+                <md>
+                    <mrow>\iint_{S'} \left[G(Q, P)\frac{\partial G(Q, P')}{\partial\nu} - G(Q, P')\frac{\partial G(Q, P)}{\partial\nu}\right] dS \amp</mrow>
+                    <mrow>\amp + \iint_{\sigma' + \sigma} \left[G(Q, P)\frac{\partial G(Q, P')}{\partial\nu} - G(Q, P')\frac{\partial G(Q, P)}{\partial\nu}\right] dS = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                We now allow the radii of <m>\sigma</m> and <m>\sigma'</m> to approach 0. Near <m>P'</m>, <m>G(Q, P)</m> and its derivatives are continuous, whereas <m>G(Q, P')</m> differs from <m>\frac{1}{r'}</m> by a harmonic function <m>V(Q, P)</m>, <m>r'</m> being the distance <m>P'Q</m>. On <m>\sigma'</m> the normal <m>\nu</m> points along the radius toward the center <m>P'</m>. Accordingly, the integral over <m>\sigma'</m> may be written
+                <md>
+                    <mrow>\iint_{\sigma'} G(Q, P)\, d\Omega + r'^2\iint G(Q, P)\frac{\partial V(Q, P')}{\partial\nu}\, d\Omega \amp</mrow>
+                    <mrow>\amp - r'\iint \frac{\partial G(Q, P)}{\partial\nu}\, d\Omega - r'^2\iint V(Q, P')\frac{\partial G(Q, P)}{\partial\nu}\, d\Omega,</mrow>
+                </md>
+                the integrations being with respect to the solid angle subtended at <m>P'</m>. As <m>r'</m> approaches 0, all but the first term approach 0, and this approaches <m>4\pi G(P', P)</m>. Similarly, the integral over <m>\sigma</m> approaches <m>-4\pi G(P, P')</m>.
+            </p>
+            <!-- page 240 (PDF 254) -->
+            <p>
+                The integral over <m>S'</m> is unaffected by this limit process. The resulting equation holds for all non-singular equipotential surfaces <m>G(Q, P) = \mu'</m>. But there are values of <m>\mu'</m> as close to 0 as we please for which this surface is non-singular. Accordingly we may allow <m>\mu'</m> to approach 0 through such values. The first term in the integral over <m>S'</m> has the value
+                <md>
+                    \mu'\iint_{S'} \frac{\partial G(Q, P')}{\partial\nu}\, dS = -4\pi\mu',
+                </md>
+                for <m>G(Q, P')</m> is the sum of a function harmonic in <m>R'</m> and the potential of a unit particle in <m>R'</m>. As to the second term, <m>G(Q, P')</m> is not constant on <m>S'</m>, but as the other factor of the integrand is never positive, we may employ the law of the mean, and write this second term
+                <md>
+                    4\pi G(\bar{Q}, P'),
+                </md>
+                where <m>\bar{Q}</m> is some point on <m>S'</m>. As <m>\mu'</m> approaches 0, the first term approaches 0, and as <m>\bar{Q}</m> must become arbitrarily near to the boundary of <m>R</m>, where <m>G(Q, P')</m> approaches 0 uniformly, the second term also approaches 0. In the limit then, there are but two terms left in the identity, and this, after a transposition and division by <m>4\pi</m>, becomes
+                <md>
+                    G(P', P) = G(P, P').
+                </md>
+                Here <m>P</m> and <m>P'</m> may be any two interior points of <m>R</m>, and thus the symmetry of Green's function is established.
+            </p>
+        </paragraphs>
+        <!-- Original: bold italic head "Exercise.", Exercise 1 of § 3 in small type, ending the section -->
+        <exercises xml:id="ch9-exercises-3">
+            <title>Exercise</title>
+            <!-- Original: Exercise 1, § 3 -->
+            <exercise xml:id="ch9-ex-3-1">
+                <statement>
+                    <p>
+                        Show that if <m>\sigma(P, Q)</m> is the density at <m>Q</m> of the charge induced on <m>S</m> by a unit charge at <m>P</m>, the formula <xref ref="ch9-eq-4"/> may be written
+                        <md>
+                            U(P) = -\iint_S U(Q)\sigma(Q, P)\, dS,
+                        </md>
+                        Referring to <xref ref="ch9-ex-1-6" text="custom">Exercise 6</xref>, <xref ref="ch9-ex-1-6" text="custom">p. 230</xref>, show that <m>U(P)</m> is a weighted mean of its values on <m>S</m>, and hence lies between its extreme values on <m>S</m>. The above is the form in which Green<!-- Small capitals (GREEN) in ordinary case. --> wrote the formula <xref ref="ch9-eq-4"/>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 4. Poisson's Integral -->
+    <section xml:id="ch9-poisson-integral">
+        <title>Poisson's Integral</title>
+        <p>
+            We proceed now to set up Green's function for the sphere. Let <m>a</m> be the radius of the sphere, and let <m>P</m> be a point a distance <m>\varrho</m> from the center <m>O</m>. Then a unit charge at <m>P</m> will induce on the surface of the sphere, thought of as a grounded conducting surface, a distribution whose potential in the interior of the sphere is the same as that of a charge <m>\frac{-a}{\varrho}</m> at the point <m>P'</m> inverse to <m>P</m> in the sphere, as we saw in <xref ref="ch9-inversion" text="custom">§ 2</xref>. Accordingly, if <m>r</m> and <m>r'</m> are the distances of <m>P</m> and <m>P'</m> from <m>Q</m>, Green's function for the sphere is
+            <md>
+                <mrow xml:id="ch9-green-sphere">G(Q, P) = \frac{1}{r} - \frac{a}{\varrho}\cdot\frac{1}{r'} = \frac{1}{r} - \frac{\overline{OP'}}{a}\frac{1}{r'}.</mrow>
+            </md>
+            <!-- page 241 (PDF 255) -->
+            Evidently Green's function is continuously differentiable in the coördinates of <m>Q</m> in any closed portion of the sphere omitting the point <m>P</m>, so that it may be used in the formula <xref ref="ch9-eq-4"/>. This then becomes
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch9-eq-6" number="yes">U(P) = -\frac{1}{4\pi}\iint_S U(Q)\frac{\partial}{\partial\nu}\left[\frac{1}{r} - \frac{a}{\varrho}\frac{1}{r'}\right] dS.</mrow>
+            </md>
+        </p>
+        <p>
+            Let us express the integrand in terms of the coördinates <m>(\varrho, \varphi, \vartheta)</m> of <m>P</m> and <m>(\varrho', \varphi', \vartheta')</m> of <m>Q</m>. Since
+            <md>
+                r^2 = \varrho^2 + \varrho'^2 - 2\varrho\varrho'\cos\gamma, \quad\text{and}\quad r'^2 = \frac{a^4}{\varrho^2} + \varrho'^2 - 2\frac{a^2}{\varrho}\varrho'\cos\gamma,
+            </md>
+            where
+            <md>
+                \cos\gamma = \cos\vartheta\cos\vartheta' + \sin\vartheta\sin\vartheta'\cos(\varphi - \varphi'),
+            </md>
+            we have
+            <md>
+                <mrow>\frac{\partial}{\partial\nu}\frac{1}{r} \amp = \left.\frac{\partial}{\partial\varrho'}\frac{1}{r}\right|_{\varrho' = a} = \left.\frac{\varrho\cos\gamma - \varrho'}{r^3}\right|_{\varrho' = a} = \frac{\varrho\cos\gamma - a}{r^3},</mrow>
+                <mrow>\frac{\partial}{\partial\nu}\frac{1}{r'} \amp = \frac{\frac{a^2}{\varrho}\cos\gamma - a}{r'^3} = \frac{\varrho^2}{a^2}\,\frac{a\cos\gamma - \varrho}{r^3},</mrow>
+            </md>
+            where in the last step we have used the fact that <m>G(Q, P)</m> vanishes when <m>Q</m> is on the surface of the sphere. With these values, the formula <xref ref="ch9-eq-6"/> becomes
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch9-eq-7" number="yes">U(\varrho, \varphi, \vartheta) = \frac{a^2 - \varrho^2}{4\pi a}\iint_S \frac{U(\varphi', \vartheta')\, dS}{r^3}, \qquad r^2 = \varrho^2 + a^2 - 2a\varrho\cos\gamma.</mrow>
+            </md>
+            As this formula involves no derivatives of <m>U</m>, it holds if <m>U</m> is harmonic in the interior of <m>R</m> and continuous in <m>R</m>, as may be seen by applying it to a smaller concentric sphere and passing to the limit as the radius of this sphere approaches <m>a</m>. It is known as <em>Poisson's integral</em><!-- Original: footnote 1, page 241.  Small capitals (BURKHARDT, MEYER) in ordinary case. --><fn><pubtitle>Journal de l'Ecole Polytechnique</pubtitle>, Vol. 11 (1820), p. 422. See also the <pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, II, A 7b, <articletitle>Potentialtheorie</articletitle>, Burkhardt u. Meyer, p. 489.<!-- "Ecole" is printed without an accent. --></fn>.
+        </p>
+        <p>
+            Let us now ask whether the boundary values can be any continuous function. Does
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch9-eq-8" number="yes">V(\varrho, \varphi, \vartheta) = \frac{a^2 - \varrho^2}{4\pi a}\iint_S \frac{f(\varphi', \vartheta')\, dS}{r^3}</mrow>
+            </md>
+            solve the Dirichlet problem for the sphere? We shall prove that it does.
+        </p>
+        <p>
+            First of all, we have the identity, for <m>Q</m> on <m>S</m>,
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch9-eq-9" number="yes">\frac{a^2 - \varrho^2}{r^3} = -\frac{1}{r} + 2a\frac{a - \varrho\cos\gamma}{r^3} = -\frac{1}{r} - 2a\frac{\partial}{\partial\nu}\frac{1}{r},</mrow>
+            </md>
+            which shows that <m>V</m> is the sum of the potentials of a simple and of a double distribution on <m>S</m> with continuous density and moment. Hence
+            <!-- page 242 (PDF 256) -->
+            <m>V</m> is harmonic in all of space except on <m>S</m>, and in particular, within the sphere.
+        </p>
+        <p>
+            Secondly, as <m>P(\varrho, \varphi, \vartheta)</m> approaches the point <m>Q_0(a, \varphi_0, \vartheta_0)</m> of the surface of the sphere in any manner, <m>V(\varrho, \varphi, \vartheta)</m> approaches <m>f(\varphi_0, \vartheta_0)</m>. To show this, we start with the remark that the formula <xref ref="ch9-eq-7"/> holds for the harmonic function 1, so that
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch9-eq-10" number="yes">1 = \frac{a^2 - \varrho^2}{4\pi a}\iint_S \frac{dS}{r^3}.</mrow>
+            </md>
+            Multiplying both sides of this equation by the constant <m>f(\varphi_0, \vartheta_0)</m> and subtracting the resulting equation from <xref ref="ch9-eq-8"/>, we have
+            <!-- The last ϑ of the left member carries a speck above it, like a dot; not transcribed. -->
+            <md>
+                V(\varrho, \varphi, \vartheta) - f(\varphi_0, \vartheta_0) = \frac{a^2 - \varrho^2}{4\pi a}\iint_S \frac{[f(\varphi', \vartheta') - f(\varphi_0, \vartheta_0)]}{r^3}\, dS.
+            </md>
+            Now let <m>\sigma</m> denote a small cap of the sphere <m>S</m> with <m>Q_0</m> as center, subtending at the center of the sphere a cone whose elements make an angle <m>2\alpha</m> with its axis. If <m>\varepsilon > 0</m> is given, <m>\alpha</m> can be chosen so small that on <m>\sigma</m>, <m>|f(\varphi', \vartheta') - f(\varphi_0, \vartheta_0)| \lt \frac{\varepsilon}{2}</m>. Then, making use of <xref ref="ch9-eq-10"/>, we see that
+            <md>
+                \left|\frac{a^2 - \varrho^2}{4\pi a}\iint_\sigma \frac{f(\varphi', \vartheta') - f(\varphi_0, \vartheta_0)}{r^3}\, dS\right| \lt \frac{\varepsilon}{2}\,\frac{a^2 - \varrho^2}{4\pi a}\iint_S \frac{dS}{r^3} = \frac{\varepsilon}{2}.
+            </md>
+            But if we confine <m>P</m> to the interior of the cone coaxial with the one subtended by <m>\sigma</m>, and with the same vertex, but with half the angular opening, then when <m>Q</m> is on the portion <m>S - \sigma</m> of <m>S</m>,
+            <md>
+                \cos\gamma \leqq \cos\alpha, \quad\text{and}\quad r^2 \geqq \varrho^2 + a^2 - 2\varrho a\cos\alpha.
+            </md>
+            Let us call <m>r_0</m> the minimum value of <m>r</m> thus limited. Then if <m>M</m> is a bound for <m>|f(\varphi, \vartheta)|</m> on <m>S</m>,
+            <md>
+                \left|\frac{a^2 - \varrho^2}{4\pi a}\iint_{S - \sigma} \frac{f(\varphi', \vartheta') - f(\varphi_0, \vartheta_0)}{r^3}\, dS\right| \lt \frac{a^2 - \varrho^2}{4\pi a}\,\frac{2M}{r_0^3}\,4\pi a^2,
+            </md>
+            a quantity which can be made less than <m>\frac{\varepsilon}{2}</m> by sufficiently restricting <m>a - \varrho</m>. Thus
+            <md>
+                |V(\varrho, \varphi, \vartheta) - f(\varphi_0, \vartheta_0)| \lt \varepsilon
+            </md>
+            in a region which contains all the points within and on the sphere which are within a certain distance of <m>Q_0</m>. So <m>V</m> is not only continuous on the boundary, but assumes the given boundary values. Accordingly, <em>the Dirichlet problem is solved for the sphere</em>. There is no real difference between the formulas <xref ref="ch9-eq-7"/> and <xref ref="ch9-eq-8"/> when <m>f(\varphi, \vartheta)</m> is a continuous function.
+        </p>
+        <p>
+            Moreover, Poisson's integral also solves the Dirichlet problem for the infinite region exterior to the sphere. For, as we have seen, the inte<!-- page 243 (PDF 257) -->gral is the sum of simple and double distributions on <m>S</m>. The first is continuous. For the second, we have the moment
+            <md>
+                \mu = -\frac{f(\varphi', \vartheta')}{2\pi},
+            </md>
+            as a glance at the formulas <xref ref="ch9-eq-8"/> and <xref ref="ch9-eq-9"/> shows. Accordingly the limits <m>V_-</m> and <m>V_+</m> of <m>V</m> from within and from without <m>S</m> are connected by the relation
+            <md>
+                V_+ - V_- = 4\pi\mu = -2f(\varphi', \vartheta').
+            </md>
+            Hence, as we have shown that <m>V_- = f(\varphi', \vartheta')</m>, we know that <m>V_+ = -f(\varphi', \vartheta')</m>. If we change a sign in <xref ref="ch9-eq-8"/>, and write it
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch9-eq-11" number="yes">V(\varrho, \varphi, \vartheta) = \frac{\varrho^2 - a^2}{4\pi a}\iint_S \frac{f(\varphi', \vartheta')\, dS}{r^3},</mrow>
+            </md>
+            the function thus represented is harmonic outside the sphere (this implying also regularity at infinity), and assumes the boundary values <m>f(\varphi, \vartheta)</m>.
+        </p>
+        <!-- Original: italic run-in head "Remark." -->
+        <remark xml:id="ch9-remark-poisson">
+            <p>
+                As a matter of fact, Poisson's integral represents a function harmonic everywhere except on <m>S</m> when <m>f(\varphi, \vartheta)</m> is any integrable function. We shall have the materials for a proof of this fact in the next chapter. But in case <m>f(\varphi, \vartheta)</m>, while remaining integrable, has discontinuities, <m>V</m> can no longer approach this function at every boundary point. What we can say<mdash/>for the above reasoning still applies to integrable bounded functions<mdash/>is that <m>V</m> approaches <m>f(\varphi, \vartheta)</m> at every boundary point where this function is continuous, and lies between the least upper and greatest lower bound of this function.
+            </p>
+        </remark>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 9 of § 4 in small type.  Two paragraphs of text follow them and end the section, so they are inline exercises and the head is not printed. -->
+        <!-- Original: Exercise 1, § 4 -->
+        <exercise xml:id="ch9-ex-4-1">
+            <statement>
+                <p>
+                    Show by elementary geometry that the function <m>G(Q, P)</m>, <xref ref="ch9-green-sphere" text="custom">p. 240</xref>, vanishes when <m>Q</m> is on the surface of the sphere.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 4 -->
+        <exercise xml:id="ch9-ex-4-2">
+            <statement>
+                <p>
+                    Verify that Green's function is symmetric, when <m>R</m> is a sphere.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 3, § 4 -->
+        <exercise xml:id="ch9-ex-4-3">
+            <statement>
+                <p>
+                    Show that the density of the charge induced on the surface of a sphere by a point charge is inversely proportional to the cube of the distance from the point charge.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 4, § 4 -->
+        <exercise xml:id="ch9-ex-4-4">
+            <statement>
+                <p>
+                    Set up Green's function for the region <m>R</m> consisting of all of space to one side of an infinite plane. Set up the equation corresponding to Poisson's integral for this region, and show that it can be given the form
+                    <md>
+                        V(P) = \frac{1}{2\pi}\iint_S f(Q)\, d\Omega,
+                    </md>
+                    the integration being with respect to the solid angle subtended at <m>P</m> by an element of the plane <m>S</m>. Show that this formula solves the Dirichlet problem for the region <m>R</m>, on the understanding that instead of requiring that <m>V</m> shall be regular at infinity (which may not be consistent with its assuming the boundary values <m>f(P)</m>), we require that it shall be bounded in absolute value. Here <m>f(P)</m> should be assumed to be continuous and bounded. Discuss the possibility of inferring the solution of the Dirichlet problem for the sphere from this by means of an inversion.
+                </p>
+            </statement>
+        </exercise>
+        <!-- page 244 (PDF 258) -->
+        <!-- Original: Exercise 5, § 4 -->
+        <exercise xml:id="ch9-ex-4-5">
+            <statement>
+                <p>
+                    Show that if <m>f(Q)</m> is piecewise continuous on the surface of a sphere <m>S</m>, there exists a function, harmonic in the interior of the sphere, and approaching <m>f(P)</m> at every boundary point at which this function is continuous. Show that if <m>Q_0</m> is an interior point of one of the regular arcs on which <m>f(Q)</m> is discontinuous, the harmonic function will approach the arithmetic mean of the two limiting values of <m>f(Q)</m> at <m>Q_0</m>, and determine the limiting value of the harmonic function if <m>Q_0</m> is a point at which several arcs on which <m>f(Q)</m> is discontinuous meet.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 6, § 4 -->
+        <exercise xml:id="ch9-ex-4-6">
+            <statement>
+                <p>
+                    A homogeneous thermally isotropic sphere has its surface maintained at temperatures given by <m>U = \cos\vartheta</m>, <m>\vartheta</m> being the co-latitude. Determine the temperatures in the interior of the sphere for a steady state.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 7, § 4 -->
+        <exercise xml:id="ch9-ex-4-7">
+            <statement>
+                <p>
+                    Derive Gauss' theorem of the arithmetic mean from Poisson's integral.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 8, § 4 -->
+        <exercise xml:id="ch9-ex-4-8">
+            <statement>
+                <p>
+                    Show that if <m>U</m> is harmonic at every proper point of space (not the point infinity) and is bounded, it is a constant.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 9, § 4 -->
+        <exercise xml:id="ch9-ex-4-9">
+            <statement>
+                <p>
+                    Let <m>R</m> be a closed region bounded by a surface <m>S</m> with a definite normal at each point, and such that each point of <m>S</m> is on a sphere entirely in <m>R</m>. Let <m>U</m> be harmonic in <m>R</m>, no hypothesis being made on its first derivatives on the boundary, other than that the normal derivatives exist as one-sided limits and are 0. Show that <m>U</m> is constant in <m>R</m>, thus generalizing in one direction <xref ref="ch8-theorem-4" text="custom">Theorem IV</xref>, <xref ref="ch8" text="custom">Chapter VIII</xref>, <xref ref="ch8-theorem-4" text="custom">p. 213</xref>. Suggestion. Apply Poisson's integral to <m>U</m> in the sphere through the boundary point at which <m>U</m> attains its maximum, on the assumption that the statement is not true.
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            A great deal has been written about Poisson's integral, and something on it will be found in nearly every book on Potential Theory (see the <xref ref="bibliographical-notes" text="custom">bibliographical notes, p. 377</xref>). In recent literature on the subject, the reader may be interested in the geometric treatment given by Perkins<!-- Small capitals (PERKINS, BÔCHER, EVANS) in ordinary case. -->, <articletitle>An Intrinsic Treatment of Poisson's Integral</articletitle>, <pubtitle>American Journal of Mathematics</pubtitle>, Vol. 50 (1928), pp. 389<ndash/>414.
+        </p>
+        <p>
+            Poisson's integral in two dimensions has similar properties. An excellent treatment of it is to be found in Bôcher's <articletitle>Introduction to the Theory of Fourier's Series</articletitle>, <pubtitle>Annals of Mathematics</pubtitle>, 2d<!-- Printed with a superior d: "2^d Ser." --> Ser. Vol. VII (1906) pp. 91<ndash/>99. Very general theorems on the subject are found in Evans, <pubtitle>The Logarithmic Potential</pubtitle>, New York, 1927.
+        </p>
+    </section>
+
+    <!-- Original: 5. Other Existence Theorems -->
+    <section xml:id="ch9-other-existence">
+        <title>Other Existence Theorems</title>
+        <p>
+            We have spoken several times of existence theorems, and we have proved one, namely, that given a sphere and a function defined and continuous on the surface of the sphere, there exists a function continuous in the sphere and harmonic in its interior, which assumes the given boundary values. An existence theorem in mathematics has nothing to do with any metaphysical sense of the word <q>exist</q>; it is merely a statement that the conditions imposed on a function, number, or other mathematical concept, are not contradictory. The proof of an existence theorem usually consists in showing how the function, or other thing whose existence is asserted, can be actually produced or constructed. Indeed it has been maintained that a proof of existence must be of this nature. The solution of the Dirichlet problem for the sphere has established the existence of a harmonic function with given boundary values
+            <!-- page 245 (PDF 259) -->
+            on a sphere by producing a formula which gives the harmonic function. The existence theorem corresponding to this for a general region is known as the <em>first fundamental existence theorem of potential theory</em>.
+        </p>
+        <!-- Original: italic run-in head "The Cauchy-Kowalevsky Existence Theorem." -->
+        <paragraphs xml:id="ch9-cauchy-kowalevsky">
+            <title>The Cauchy-Kowalevsky Existence Theorem</title>
+            <p>
+                There are other existence theorems concerning harmonic functions. Applicable to all differential equations with analytic coefficients is the Cauchy-Kowalevsky theorem<!-- Original: footnote 1, page 245.  Small capitals (GOURSAT, HEDRICK, BIEBERBACH) in ordinary case. --><fn>See, for instance, Goursat, <pubtitle>A Course in Mathematical Analysis</pubtitle>, translated by Hedrick, Boston, 1917, Vol. II, Part. II, sections 25 and 94; Bieberbach, <pubtitle>Differentialgleichungen</pubtitle>, Berlin, 1923, pp. 265<ndash/>270.</fn>. For Laplace's equation, its content may be formulated as follows. Let <m>P(x_0, y_0, z_0)</m> be a point of space, and let <m>S</m> denote an arbitrary surface passing through <m>P</m>, analytic at <m>P</m>. By this we shall understand that for a proper orientation of the axes <m>S</m> has a representation <m>z = f(x, y)</m>, where <m>f(x, y)</m> is developable in a power series in <m>x - x_0</m>, <m>y - y_0</m>, convergent in some neighborhood of the point <m>(x_0, y_0)</m>. Let <m>\varphi_0(x, y)</m> and <m>\varphi_1(x, y)</m> denote two functions, analytic at <m>(x_0, y_0)</m>. Then <em>there exists a three dimensional neighborhood <m>N</m> of <m>P</m> and a function <m>U(x, y, z)</m> which is harmonic in <m>N</m> and which assumes on the portion of <m>S</m> in <m>N</m> the same values as the function <m>\varphi_0(x, y)</m>, and whose normal derivative assumes on the same portion of <m>S</m> the values <m>\varphi_1(x, y)</m>. There is only one such function.</em> Here a positive sense is supposed to have been assigned to the normal to <m>S</m>, in such a way that it varies continuously over <m>S</m>.
+            </p>
+            <p>
+                This theorem tells us that we may assign arbitrarily the value of a harmonic function <em>and</em> of its normal derivative on a surface element, provided all data are analytic. Thus it appears that essentially <em>two</em> arbitrary functions of position on a surface fix a harmonic function, whereas the first fundamental existence theorem indicates that one arbitrary function is sufficient. But in the latter case, this function is given over the <em>whole</em> of a closed surface, whereas in the former, the two functions are given only on an open piece of surface. The Cauchy-Kowalevsky theorem asserts the existence of a function harmonic on both sides of the surface on which values are assigned, as well as on the surface, but only in a neighborhood of a point. The first fundamental existence theorem asserts that even though the assigned boundary values be merely continuous, a function exists which is harmonic throughout the entire interior of the region on whose surface values are assigned, but not that it can be continued through the surface. The Cauchy-Kowalevsky theorem asserts the existence of a function in some neighborhood of a point (or <em>im Kleinen</em>, as it is expressed in German), the first fundamental existence theorem, throughout a given extended region (im Großen).
+            </p>
+        </paragraphs>
+        <!-- Original: italic run-in head "The Second Fundamental Existence Theorem." -->
+        <paragraphs xml:id="ch9-second-existence">
+            <title>The Second Fundamental Existence Theorem</title>
+            <p>
+                We have seen that if continuous boundary values are assigned, on the surface of a regular region, to the normal derivatives, not more than one function, apart
+                <!-- page 246 (PDF 260) -->
+                from an additive constant, harmonic in the region, can have normal derivatives with these values. Can the boundary values be any continuous function? Evidently not, in the case of finite regions at least, for <xref ref="ch8-theorem-1" text="custom">Theorem I</xref> of the last chapter places a restriction on them. Suppose that this condition is fulfilled, that is, in the case of finite regions, that the integral over the surface of the assigned boundary values vanishes. The problem of finding a function, harmonic in the region, and having normal derivatives equal to the function given on the boundary is known as <em>Neumann's problem</em>, or the <em>second boundary value problem of potential theory</em>, and the theorem asserting the existence of a solution of this problem is known as the <em>second fundamental existence theorem of potential theory</em>.
+            </p>
+            <p>
+                In considering the Neumann problem, it is natural to ask whether there is not a function similar to Green's function which may here play the role which Green's did for the Dirichlet problem. We consider the case of a bounded region, and follow the analogy of the work of <xref ref="ch9-greens-function" text="custom">§ 3</xref>. We wish to eliminate <m>U</m> from under the integral sign in
+                <md>
+                    U(P) = \frac{1}{4\pi}\iint_S \left[\frac{\partial U}{\partial\nu}\frac{1}{r} - U\frac{\partial}{\partial\nu}\frac{1}{r}\right] dS
+                </md>
+                by means of
+                <md>
+                    0 = \frac{1}{4\pi}\iint_S \left[\frac{\partial U}{\partial\nu}V - U\frac{\partial}{\partial\nu}V\right] dS,
+                </md>
+                in order that <m>U</m> may be expressed in terms of the boundary values of its normal derivative alone. This could be accomplished if we could find a function <m>V</m>, harmonic in <m>R</m>, and having a normal derivative which was the negative of that of <m>\frac{1}{r}</m>. But this is impossible, since, by Gauss' theorem on the integral of the normal derivative, the integral of the normal derivative of <m>\frac{1}{r}</m> over <m>S</m>, the surface of <m>R</m>, is <m>-4\pi</m>, while if <m>V</m> is harmonic in <m>R</m>, the integral of its normal derivative over <m>S</m> is 0. We therefore demand that <em>the normal derivative of <m>V</m> shall differ from that of <m>-\frac{1}{r}</m> by a constant</em>, and this will serve our purpose. Then the combined potential
+                <md>
+                    G(Q, P) = \frac{1}{r} + V(Q, P),
+                </md>
+                if it exists, is known as <em>Green's function of the second kind for <m>R</m></em>. In terms of this function, we obtain the following expression for <m>U(P)</m> by adding the last two equations:
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch9-eq-12" number="yes">U(P) = \frac{1}{4\pi}\iint_S \frac{\partial U}{\partial\nu}G(Q, P)\, dS + \frac{c}{4\pi}\iint_S U(Q)\, dS.</mrow>
+                </md>
+                This gives <m>U</m> in terms of its normal derivatives except for an additive
+                <!-- page 247 (PDF 261) -->
+                constant, which is all that could be expected, since <m>U</m> is determined by its normal derivatives only to within an additive constant. Further consideration of this formula is left for the following exercises, where it is assumed once and for all that <m>G(Q, P)</m> exists and possesses the requisite continuity and differentiability.
+            </p>
+        </paragraphs>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 8 of § 5 in small type; then the bold italic head "Exercises on the Logarithmic Potential.", Exercises 9 to 14, ending the chapter. -->
+        <exercises xml:id="ch9-exercises-5">
+            <title>Exercises</title>
+            <!-- The second set of exercises has a heading of its own, so PreTeXt needs both sets as subexercises; the first has no heading of its own on the page. -->
+            <subexercises xml:id="ch9-exercises-5-general">
+            <!-- Original: Exercise 1, § 5 -->
+            <exercise xml:id="ch9-ex-5-1">
+                <statement>
+                    <p>
+                        Determine the value of the constant in the formula <xref ref="ch9-eq-12"/>, and thus show that the last term is the mean of the values of <m>U(P)</m> on <m>S</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 5 -->
+            <exercise xml:id="ch9-ex-5-2">
+                <statement>
+                    <p>
+                        Show that <m>G(P, Q) = G(Q, P)</m> for Green's function of the second kind.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 5 -->
+            <exercise xml:id="ch9-ex-5-3">
+                <statement>
+                    <p>
+                        Given a generalized function of Green
+                        <md>
+                            G(Q, P) = \frac{1}{r} + V(Q, P),
+                        </md>
+                        where <m>V(P, Q)</m> is harmonic in <m>R</m> and subject to any boundary conditions which have as consequence that
+                        <md>
+                            \iint_S \left[G(Q, P_1)\frac{\partial}{\partial\nu}G(Q, P_2) - G(Q, P_2)\frac{\partial}{\partial\nu}G(Q, P_1)\right] dS = 0,
+                        </md>
+                        show that <m>G(P, Q) = G(Q, P)</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 5 -->
+            <exercise xml:id="ch9-ex-5-4">
+                <statement>
+                    <p>
+                        With the notation of <xref ref="ch9-poisson-integral" text="custom">§ 4</xref>, show that
+                        <md>
+                            G(Q, P) = \frac{1}{r} + \frac{a}{\varrho r'} + \frac{1}{a}\log\frac{2a^2}{a^2 - \varrho\varrho'\cos\gamma + \varrho r'}
+                        </md>
+                        is Green's function of the second kind for the sphere, <em>i. e.</em> (<em>a</em>) that the second and third terms constitute a function <m>\Phi(\varrho', \varphi', \vartheta')</m> harmonic in the sphere, and (<em>b</em>) that the normal derivative is constant on the surface of the sphere. Suggestion as to part (<em>a</em>). The direct reckoning showing that the third term is harmonic may be tedious. Remembering that <m>P</m> is fixed, it is easily verified that the third term is a linear function of the logarithm of the sum of the distance of <m>Q</m> from a fixed point (the inverse of <m>P</m>) and the projection of this distance on a fixed line. It is then simply a matter of verifying the fact that the logarithm of such a sum, referred in the simplest possible way to a suitable coördinate system, is harmonic, and of the examination of possible exceptional points.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 5 -->
+            <exercise xml:id="ch9-ex-5-5">
+                <statement>
+                    <p>
+                        Verify that the above function is symmetric in <m>P</m> and <m>Q</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 5 -->
+            <exercise xml:id="ch9-ex-5-6">
+                <statement>
+                    <p>
+                        With the above function, show that <xref ref="ch9-eq-12"/> becomes
+                        <md>
+                            U(P) = \frac{1}{4\pi}\iint_S \frac{\partial U}{\partial\nu}\left[\frac{2}{r} + \frac{1}{a}\log\frac{2a}{a - \varrho\cos\gamma + r}\right] dS + U(O),
+                        </md>
+                        <m>O</m> being the center of the sphere.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 5 -->
+            <exercise xml:id="ch9-ex-5-7">
+                <statement>
+                    <p>
+                        Show that the formula
+                        <md>
+                            V(\varrho, \varphi, \vartheta) = \frac{1}{4\pi}\iint_S f(\varphi', \vartheta')\left[\frac{2}{r} + \frac{1}{a}\log\frac{2a}{a - \varrho\cos\gamma + r}\right] dS,
+                        </md>
+                        <m>f(\varphi, \vartheta)</m> being any continuous function such that <m>\iint_S f(\varphi', \vartheta')\, dS = 0</m>, solves the Neumann problem for the sphere.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 5 -->
+            <exercise xml:id="ch9-ex-5-8">
+                <statement>
+                    <p>
+                        Show how to solve the Neumann problem for the outside region bounded by a sphere. Show how the condition that the integral of <m>f(\varphi, \vartheta)</m> shall vanish can be removed by the addition of a suitable multiple of <m>\frac{1}{\varrho}</m> to a formula analogous to that of <xref ref="ch9-ex-5-6" text="custom">Exercise 6</xref>.
+                    </p>
+                </statement>
+            </exercise>
+            </subexercises>
+            <!-- page 248 (PDF 262) -->
+            <subexercises xml:id="ch9-exercises-logarithmic">
+                <title>Exercises on the Logarithmic Potential</title>
+                <!-- Original: Exercise 9, § 5 -->
+                <exercise xml:id="ch9-ex-5-9">
+                    <statement>
+                        <p>
+                            Define harmonic functions in bounded domains of the plane, establish Green's identities for bounded regular plane regions, and develop the properties of functions harmonic in bounded domains.
+                        </p>
+                    </statement>
+                </exercise>
+                <!-- Original: Exercise 10, § 5 -->
+                <exercise xml:id="ch9-ex-5-10">
+                    <statement>
+                        <p>
+                            Set up Laplace's equation in general coördinates in the plane, and discuss inversion in the plane. If, by an inversion, a bounded domain <m>T</m> goes over into a bounded domain <m>T'</m>, and if <m>U(x, y)</m> is harmonic in <m>T</m>, show that
+                            <md>
+                                V(x', y') = U\left(\frac{a^2x'}{r'^2}, \frac{a^2y'}{r'^2}\right)
+                            </md>
+                            is harmonic in <m>T'</m>. Thus, in the plane, we have in place of a Kelvin transformation, a mere transformation by inversion, and this leaves a harmonic function harmonic.
+                        </p>
+                    </statement>
+                </exercise>
+            <!-- Original: a paragraph in small type between Exercises 10 and 11, which the exercises after it use; it is the introduction of a group of its own. -->
+            <exercisegroup xml:id="ch9-exercises-logarithmic-infinite">
+                <introduction>
+                    <p>
+                        In space, regularity at infinity has been so defined that a function, harmonic at infinity (and, by definition, this means also regular at infinity) goes over by a Kelvin transformation into a function harmonic at the center of inversion. We follow the same procedure in the plane and say that <m>U</m> is regular at infinity provided
+                        <ol marker="a)">
+                            <li xml:id="ch9-regular-infinity-a">
+                                <p>
+                                    <m>U</m> approaches a limit as <m>\varrho</m> becomes infinite in any way, <m>\varrho</m> being the distance from any fixed point, and
+                                </p>
+                            </li>
+                            <li xml:id="ch9-regular-infinity-b">
+                                <p>
+                                    <m>\left|\varrho^2\frac{\partial U}{\partial x}\right|</m> and <m>\left|\varrho^2\frac{\partial U}{\partial y}\right|</m> remain bounded as <m>\varrho</m> becomes infinite.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </introduction>
+                <!-- Original: Exercise 11, § 5.  No point is visible after the number 11. -->
+                <exercise xml:id="ch9-ex-5-11">
+                    <statement>
+                        <p>
+                            Develop properties of functions harmonic in infinite domains of the plane. In particular show that
+                            <md>
+                                \int \frac{\partial U}{\partial n}\, ds = 0
+                            </md>
+                            when extended over any closed regular curve including the boundary of the infinite domain in which <m>U</m> is harmonic (see <xref ref="ch8-theorem-1-prime" text="custom">Theorem I'</xref>, <xref ref="ch8-theorem-1-prime" text="custom">p. 218</xref>), and that if <m>U</m> is harmonic and not constant in the infinite region <m>R</m>, it attains its extremes on and only on the boundary of <m>R</m> (see <xref ref="ch8-ex-6-1" text="custom">Exercise 1</xref>, <xref ref="ch8-ex-6-1" text="custom">p 224</xref>).<!-- No point is visible after "p". -->
+                        </p>
+                    </statement>
+                </exercise>
+                <!-- Original: Exercise 12, § 5 -->
+                <exercise xml:id="ch9-ex-5-12">
+                    <statement>
+                        <p>
+                            Define and discuss the properties of Green's function in two dimensions, and derive Poisson's integral in two dimensions.
+                        </p>
+                    </statement>
+                </exercise>
+                <!-- Original: Exercise 13, § 5 -->
+                <exercise xml:id="ch9-ex-5-13">
+                    <statement>
+                        <p>
+                            Discuss Neumann's problem for the circle.
+                        </p>
+                    </statement>
+                </exercise>
+                <!-- Original: Exercise 14, § 5 -->
+                <exercise xml:id="ch9-ex-5-14">
+                    <statement>
+                        <p>
+                            Study harmonic functions in one dimension, considering, in particular, Green's function.
+                        </p>
+                    </statement>
+                </exercise>
+            </exercisegroup>
+            </subexercises>
+        </exercises>
+    </section>
+    <!-- The chapter ends here, above the heading "Chapter X." on page 248 (PDF 262). -->
 </chapter>
