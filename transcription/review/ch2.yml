@@ -1,0 +1,63 @@
+entry: ch2
+decisions:
+  - pdf_page: 46
+    where: "§ 3, sentence after display (2): 'The functions occuring in these equations'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'functions occuring'
+    corrected: 'functions occurring'
+    prints: '"occuring"'
+    means: '"occurring"'
+    note: "the page clearly prints 'occuring', a misspelling of 'occurring' (not a recognised old spelling); the 'As printed' comment was replaced by CORRECTED 1"
+  - pdf_page: 49
+    where: "§ 4, first paragraph of p. 35: 'the quotient is 1, und by decreasing a'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'quotient is 1, und'
+    corrected: 'quotient is 1, and'
+    prints: '"und"'
+    means: '"and"'
+    note: "the page clearly prints 'und' in an English sentence; only 'and' fits; the 'As printed' comment was replaced by CORRECTED 2"
+  - pdf_page: 52
+    where: "§ 5, footnote 1 (p. 38), title of Gauss's memoir"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'methodo novo'
+    corrected: 'methodo nova'
+    prints: '"methodo novo"'
+    means: '"methodo nova"'
+    note: "the page clearly prints 'methodo novo'; Gauss's title is 'methodo nova tractata' (methodus is feminine), so only 'nova' works. The CORRECTED 3 comment stands directly after the footnote"
+  - pdf_page: 55
+    where: "§ 6, last line of p. 41: 'may just as well be considered a continuating of the line of force'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'a continuating'
+    corrected: 'a continuation'
+    prints: '"continuating"'
+    means: '"continuation"'
+    note: "the page clearly prints 'continuating', which is not an English noun; after 'considered a' the only word that fits is 'continuation'; the 'As printed' comment was replaced by CORRECTED 4"
+  - pdf_page: 57
+    where: "§ 7, sentence after display (11): 'The integral giving the flux is know as Gauss' integral'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'flux is know'
+    corrected: 'flux is known'
+    prints: '"know"'
+    means: '"known"'
+    note: "the page clearly prints 'know'; the same sentence goes on 'is known as Gauss' theorem', so only 'known' fits; the 'As printed' comment was replaced by CORRECTED 5"
+summary: "The page images confirm all five findings: 'occuring', 'und', 'methodo novo', 'continuating' and 'know' are printed exactly as transcribed. Each is a slip of the original and is marked with a CORRECTED comment (1–5) for correction; the text itself still reads as printed. Nothing else was found."
