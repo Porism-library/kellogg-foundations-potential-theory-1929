@@ -1,0 +1,110 @@
+entry: ch6
+decisions:
+  - pdf_page: 164
+    where: "§ 2, sentence before Lemma IV"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'occurence'
+    corrected: 'occurrence'
+    prints: '"occurence"'
+    means: '"occurrence"'
+    note: "the page clearly prints 'occurence'; a misspelling"
+  - pdf_page: 164
+    where: "§ 2, Lemma IV (c), second identity"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\sum_1^4 \frac{1}{r^{4-i} r_0^i}'
+    corrected: '\sum_0^4 \frac{1}{r^{4-i} r_0^i}'
+    prints: '$\sum_1^4$'
+    means: '$\sum_0^4$'
+    reason: 'The factorization of $\frac{1}{r^5} - \frac{1}{r_0^5}$ needs the five terms $i = 0, \dots, 4$; from $i = 1$ the term $\frac{1}{r^4}$ is missing.'
+    note: "the 300 dpi zoom shows a clear lower limit 1; a^5 - b^5 = (a - b)(a^4 + a^3 b + ... + b^4) forces 0. The CORRECTED comment stands after 'add them as', the words before the lemma, since the lemma's statement holds no running words."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 168
+    where: "§ 3, text before the display for I with (2ζ - h)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'using Lemma III (c) and (b)'
+    corrected: 'using Lemma IV (c) and (b)'
+    prints: '"Lemma III (c) and (b)"'
+    means: '"Lemma IV (c) and (b)"'
+    reason: 'Lemma III has only parts (a) and (b), about convergent integrals; the identities (b) and (c) used here are those of Lemma IV.'
+    note: "the page clearly prints 'Lemma III'; the step uses the algebraic identities of Lemma IV (b), (c), and the same step on PDF 184 cites Lemma IV. Once corrected, the words could become an xref to ch6-lemma-4. Left as printed: the printed text stands 0 times in the entry."
+    reading: 1
+    reader_note: The original prints "Lemma III (c) and (b)", perhaps a misprint for "Lemma IV (c) and (b)". Lemma III has only parts (a) and (b), about convergent integrals; the identities (b) and (c) used here are those of Lemma IV.
+  - pdf_page: 170
+    where: "§ 3, Theorem III"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: "Poissons'"
+    corrected: "Poisson's"
+    prints: "\"Poissons'\""
+    means: "\"Poisson's\""
+    note: "the page prints 'Poissons''; 'Poisson's' stands before and after the theorem"
+  - pdf_page: 174
+    where: "§ 5, first display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'U = \iint_S \frac{\sigma}{r^3}\, dS = \iint_{S''} \sigma\sec\gamma \frac{1}{r^3}\, dS'''
+    corrected: 'U = \iint_S \frac{\sigma}{r}\, dS = \iint_{S''} \sigma\sec\gamma \frac{1}{r}\, dS'''
+    prints: '$\frac{\sigma}{r^3}$ and $\sigma\sec\gamma\frac{1}{r^3}$'
+    means: '$\frac{\sigma}{r}$ and $\sigma\sec\gamma\frac{1}{r}$'
+    reason: 'The potential of a surface distribution is $\iint_S \frac{\sigma}{r}\, dS$, and its convergence by Lemma III (b) needs an exponent less than 2.'
+    note: "the 300 dpi zoom shows r^3 clearly in both members; the display defines the potential U, whose convergence the next sentence draws from Lemma III (b) (beta < 2), so both exponents must be 1. One place, both members in one display."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 178
+    where: "§ 5, Normal Derivatives, sentence before the display for (∂U/∂z)_±"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'limits of <m>\frac{\partial U''}{\partial z}</m>'
+    corrected: 'limits of <m>\frac{\partial U}{\partial z}</m>'
+    prints: '$\frac{\partial U''}{\partial z}$'
+    means: '$\frac{\partial U}{\partial z}$'
+    reason: 'The display that follows gives the limits of $\frac{\partial U}{\partial z}$ for the curved lamina, those of $\frac{\partial U''}{\partial z}$ having been found before.'
+    note: "the prime is clear on the page; the limits of ∂U'/∂z were found on PDF 177 (−2πσ(p), +2πσ(p)), and the display here gives (∂U/∂z)_±, obtained by adding the continuous difference ∂U/∂z − ∂U'/∂z"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 185
+    where: "§ 6, divergence-theorem display, volume integral over V - v"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '\iint_{V - v} \left['
+    corrected: '\iiint_{V - v} \left['
+    prints: '$\iint_{V - v}$'
+    means: '$\iiint_{V - v}$'
+    reason: 'The integral over the region $V - v$ with $dV$ is a volume integral, written with three signs in the display that follows.'
+    note: "the page clearly prints two integral signs over V − v; the integrand carries dV and the limiting form below has ∭_V"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 185
+    where: "§ 6, 'Hence, as μ approaches μ(P), we have'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints a plain μ here and in the middle member μ∬dΩ just above; the author uses μ loosely for the mean value twice, so this is not a certain slip, and the sense is clear. The existing comment records it."
+  - pdf_page: 186
+    where: "§ 6, Exercise after Theorem XI"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Possible mathematical error: the exercise speaks of 'the term −4πμ(P) in formula (4)', but (4) prints +4πμ(P). The full-size photograph settles what is printed: the sign before 4πμ(P) at the end of (4) is a plus with a clear upright stroke, and both signs in the exercise, before 4πμ(P) and before 2πμ(P), are plain horizontal bars with no upright stroke, the same as the minus at the head of (4). So the transcription matches the page, and the question is only about the mathematics. In what follows I rely on the mathematics, not on the print. The plus in (4) is what the derivation needs: the derivation on PDF 185 gives +4πμ(P) (∬_σ = 4πμ̄). With (4) as printed, continuity of the left side and of the single-layer term across S, with the jump −4πμ of the double layer, makes the replacement on S +2πμ(P), not −2πμ(P). The two signs of the exercise agree with each other, so the author may have named the term as moved to the other side; a single-sign correction does not work. A mathematician should decide whether readers get a note. The transcription keeps the page."
+summary: "All nine findings concern slips of the original; the transcription matched the page in each. Seven are marked for correction (occurence, the lower limit of Lemma IV (c)'s sum, Lemma III for Lemma IV, Poissons', r^3 for r in the surface potential, ∂U'/∂z for ∂U/∂z, ∬ for ∭ over V − v). Their 'As printed' comments are replaced by CORRECTED 1–7. The plain μ on PDF 185 is rejected as the author's loose notation. The sign of the § 6 exercise against formula (4) is left as a possible mathematical error for a mathematician to decide. The full-size photograph confirms the printed signs there (+ in (4), − twice in the exercise)."
