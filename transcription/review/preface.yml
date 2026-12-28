@@ -1,0 +1,10 @@
+entry: preface
+decisions:
+  - pdf_page: 9
+    where: "fourth paragraph, first line"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "the transcription had 'acknowledgements'; the page prints 'acknowledgments', with no e after the g"
+summary: "The reviewer reported no findings. Checking the page image turned up one slip in the transcription: 'acknowledgements' should be 'acknowledgments', as printed, and that is now fixed. Everything else matches the page."
