@@ -2,7 +2,1468 @@
 <!-- Original: VII. Potentials as Solutions of Laplace's Equation; Electrostatics -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Potentials as Solutions of Laplace's Equation; Electrostatics</title>
-    <p>
-        Not yet transcribed (printed pages 175-211).
-    </p>
+
+    <!-- page 175 (PDF 189): the chapter begins below the closing paragraph of Chapter VI. -->
+    <!-- Original: 1. Electrostatics in Homogeneous Media -->
+    <section xml:id="ch7-homogeneous-media">
+        <title>Electrostatics in Homogeneous Media</title>
+        <p>
+            The fundamental law of electrostatics was discovered by Couloumb<!-- As printed: "Couloumb", here and on page 176; the physicist's name is Coulomb. --><!-- Original: footnote 1, page 175 --><fn><pubtitle>Histoire et mémoires de l'Académie royale de sciences</pubtitle>, Paris, 1785, pp. 569<ndash/>577.</fn>, and states that <em>the force between two small charged bodies is proportional in magnitude to the product of the charges and inversely proportional to the square of their distance apart,</em>
+            <md>
+                F = c\frac{e_1 e_2}{r^2},
+            </md>
+            <em>the force being one of repulsion or attraction according as the charges are of the same or opposite kinds.</em>
+        </p>
+        <p>
+            The constant of proportionality depends on the units employed. The unit of charge is usually so chosen in electrostatics that <m>c = 1</m>. In determining this unit, however, it is found that the medium present has an effect. Thus if the unit were determined in air at atmospheric pressure, the value of <m>c</m> would be found to rise by a fraction of one percent as the pressure was reduced toward <m>0</m>. It is understood then, that the unit charge is such that two of them, a unit distance apart, repel with a unit force in vacuo. We shall consider in <xref ref="ch7-nonhomogeneous-media" text="custom">§ 9</xref> the effect of the medium or <em>dielectric</em> in which the charges are located. For the present we shall regard the space in which the charged bodies are placed as devoid of other matter. This will serve as a good approximation to actuality when
+            <!-- page 176 (PDF 190) -->
+            the charges are situated in air, with all different dielectric media at a considerable distance from the charges compared with their distances from each other.
+        </p>
+        <p>
+            Couloumb's law then agrees with Newton's law, except for a reversal of the sense of the force. We shall have electrostatic potentials of the same form as the gravitational potentials. The reversal of sense in the force will be accounted for by agreeing that the force shall be the <em>negative</em> of the gradient of the potential (see <xref ref="ch3" text="custom">Chapter III</xref>, p. 53<!-- XREF: ch3, § 1, page 53 (PDF 67), the conventions on the sign of the potential in Newtonian fields -->).
+        </p>
+        <!-- Original: italic run-in head "Conductors." -->
+        <paragraphs xml:id="ch7-conductors">
+            <title>Conductors</title>
+            <p>
+                Materials differ in the resistance they offer to the motion of charges placed on them. A charge on a <em>non-conductor</em>, such as a piece of glass, will not change in distribution perceptibly, even when subjected to electric forces. On the other hand, charges on conductors, among which are metals, move under any changes in the field of force in which the conductors are placed. A <em>conductor</em> may be defined as a body, a charge on which cannot be in equilibrium, if there is any electric force at any point of the body. The charge will be so distributed as to produce a field exactly neutralizing that in which the conductor is placed.
+            </p>
+            <p>
+                If the conductor was initially uncharged, it nevertheless appears to possess charges when introduced into a field of force. This is accounted for by the assumption that the conductor originally had equal and opposite charges, distributed with equal and opposite densities, so that they produced no effect. The production of a field of force in the conductor, by changing its position to one where there are forces, or by bringing charges into the neighborhood of the conductor, separates these charges, and produces the distribution which annihilates the field in the conductor in the manner indicated. The charges which appear because of the field are called <em>induced</em> charges, and their total amount is <m>0</m>. If the conductor was originally charged, the induced charges are superposed, and the total charge remains unchanged by the addition of the induced charges. Since there is no force in a conductor when equilibrium is established, Gauss' theorem (<xref ref="ch2-eq-11" text="custom">p. 43</xref>) indicates that there are no charges in the interior. This is born out experimentally. We recapitulate:
+            </p>
+            <!-- Original: an italic paragraph, without a heading, summing up physical facts; kept as an italic paragraph. -->
+            <p>
+                <em>In an electrostatic field, the potential is constant throughout each conductor, and there are no charges in the interiors of the conductors. There will, in general, be induced charges on the surfaces of the conductors. The total charge on each conductor is independent of the inducing field.</em>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 2. The Electrostatic Problem for a Spherical Conductor -->
+    <section xml:id="ch7-spherical-conductor">
+        <title>The Electrostatic Problem for a Spherical Conductor</title>
+        <p>
+            So far, potential theory has appeared in the light of the theory of certain distributions of matter acting in accordance with Newton's law, the distributions being given. The last two chapters were concerned with a derivation of properties needed for a change of point of view, and
+            <!-- page 177 (PDF 191) -->
+            from now on, the potential theory will take on more the aspect of the theory of Laplace's equation.
+        </p>
+        <p>
+            In order to determine the electrostatic distribution of a given charge on a spherical conductor, new methods are not needed. At the same time, we approach the question from the new point of view, since in other problems, we cannot, as a rule, know the distribution from simple considerations of symmetry, or on the basis of knowledge already gained of distributions which satisfy all the requirements. The spherical conductor will thus illustrate a general problem of electrostatics.
+        </p>
+        <p>
+            We formulate the problem as follows. We have a sphere of radius <m>a</m>, whose center we take as origin of coördinates. We first determine the potential and then the density of a charge <m>E</m> in equilibrium on the sphere, from the following data:
+            <ol marker="a)">
+                <li xml:id="ch7-sphere-a">
+                    <p>
+                        <m>U = \text{const}</m>, <m>0 \leqq \varrho \leqq a</m>, <m>\nabla^2 U = 0</m>, <m>a \lt \varrho</m>;
+                    </p>
+                </li>
+                <li xml:id="ch7-sphere-b">
+                    <p>
+                        <m>U</m> is everywhere continuous;
+                    </p>
+                </li>
+                <li xml:id="ch7-sphere-c">
+                    <p>
+                        the derivatives of the first order of <m>U</m> are everywhere continuous, except for <m>\varrho = a</m>; here they satisfy the equation
+                        <md>
+                            \frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-} = -4\pi\sigma,
+                        </md>
+                        <m>\sigma</m> being the surface density of the distribution;
+                    </p>
+                </li>
+                <li xml:id="ch7-sphere-d">
+                    <p>
+                        <m>\varrho U \to E</m> as <m>\varrho</m> becomes infinite.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            We shall seek a solution of this problem on the assumption that <m>U</m> is a function of <m>\varrho</m> only. It will appear later (p. 218, Ex. 1<!-- XREF: ch8, probably § 3, page 218 (PDF 232), Exercise 1, the uniqueness of the solution of the conductor problem -->) that the solution is unique. Either by substituting <m>U = U(\varrho)</m> in Laplace's equation, or by borrowing the form of that equation in spherical coördinates from <xref ref="ch7-general-coordinates" text="custom">§ 3</xref>, we find that it takes the form
+            <md>
+                \nabla^2 U = \frac{1}{\varrho^2}\frac{d}{d\varrho}\varrho^2\frac{dU}{d\varrho} = 0.
+            </md>
+            We find, accordingly, from (a), that
+            <md>
+                \varrho^2\frac{dU}{d\varrho} = c_1, \qquad U = -\frac{c_1}{\varrho} + c_2, \quad\text{for}\quad \varrho \gt a.
+            </md>
+            The condition (d) then shows that <m>c_2 = 0</m> and <m>c_1 = -E</m>. Accordingly, from (b) and (a),
+            <md>
+                <mrow>U = \frac{E}{\varrho}, \amp\qquad a \leqq \varrho,</mrow>
+                <mrow>U = \frac{E}{a}, \amp\qquad \varrho \leqq a.</mrow>
+            </md>
+            This gives the potential. The density is determined by (c). This gives
+            <md>
+                -\frac{E}{a^2} - 0 = -4\pi\sigma, \quad\text{or}\quad \sigma = \frac{E}{4\pi a^2}.
+            </md>
+            The density is thus constant. As a check, we notice that its integral over the surface of the sphere gives the total charge.
+        </p>
+        <!-- page 178 (PDF 192) -->
+        <!-- Original: bold italic head "Exercises.", Exercises 1 and 2 in small type, ending the section -->
+        <exercises xml:id="ch7-exercises-2">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 2 -->
+            <exercise xml:id="ch7-ex-2-1">
+                <statement>
+                    <p>
+                        Determine, as a solution of Laplace's equation with suitable auxiliary conditions, the potential of a double distribution on the surface of a sphere<!-- No full stop is visible after "sphere" on the page. --> Assume that the potential is a function of the distance from the center only, and that the total moment is a given quantity <m>M</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 2 -->
+            <exercise xml:id="ch7-ex-2-2">
+                <statement>
+                    <p>
+                        Determine, by the method of this section, the potential of a hollow sphere of radii <m>a</m> and <m>b</m>, of constant density <m>\varkappa</m>. Compare the results with Exercise <xref ref="ch3-ex-3-11" text="custom">11</xref>, <xref ref="ch3-special-distributions" text="custom">§ 3</xref>, <xref ref="ch3" text="custom">Chapter III</xref> (<xref ref="ch3-ex-3-11" text="custom">p 57</xref>).<!-- The full stop after "p" has not printed. -->
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 3. General Coördinates -->
+    <section xml:id="ch7-general-coordinates">
+        <title>General Coördinates</title>
+        <p>
+            For the treatment of special problems, suitable coördinate systems are well nigh indispensable. The fact that the surface of the sphere, in the last section, is given by setting <m>\varrho</m> equal to a constant, was a great help. We shall be justified if we devote some attention to coördinate systems in general, with the main object of finding a means of expressing <m>\nabla^2 U</m> in terms of any given coördinates in a simple manner.
+        </p>
+        <p>
+            Unless the reader is already somewhat familiar with the subject, he may find it helpful to illustrate for himself the following developments in the case of spherical coördinates, of which the simplest analytic description is given by the equations
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch7-eq-1" number="yes">x = \varrho\sin\varphi\cos\vartheta, \qquad y = \varrho\sin\varphi\sin\vartheta, \qquad z = \varrho\cos\vartheta.</mrow>
+            </md>
+            <!-- As printed: z = ϱ cos ϑ (read at 600 dpi). With x and y as printed it should be z = ϱ cos φ; the later use (Exercise 1 below, and page 183, where ds² = dϱ² + ϱ² sin² ϑ dφ² + ϱ² dϑ²) makes ϑ the polar angle, which would rather call for x = ϱ sin ϑ cos φ, y = ϱ sin ϑ sin φ. -->
+            In an analogous way we define a system of coördinates in general by the equations
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch7-eq-2" number="yes">x = f(q_1, q_2, q_3), \qquad y = g(q_1, q_2, q_3), \qquad z = h(q_1, q_2, q_3).</mrow>
+            </md>
+            We shall suppose that the functions <m>f</m>, <m>g</m>, <m>h</m> are continuously differentiable for any values of the variables considered, and that they are solvable for <m>q_1</m>, <m>q_2</m>, <m>q_3</m>:
+            <md>
+                q_1 = q_1(x, y, z), \qquad q_2 = q_2(x, y, z), \qquad q_3 = q_3(x, y, z).
+            </md>
+            Then to a point <m>(x, y, z)</m> of space, or of a region of space where the necessary conditions are fulfilled, there corresponds a set of values of <m>q_1</m>, <m>q_2</m>, <m>q_3</m>, and to a set of values of <m>q_1</m>, <m>q_2</m>, <m>q_3</m>, there corresponds a point <m>(x, y, z)</m> of space.
+        </p>
+        <p>
+            A geometric picture of the system of coördinates <m>q_1</m>, <m>q_2</m>, <m>q_3</m> is possible (<xref ref="ch7-figure-23" text="custom">fig. 23</xref>). Suppose we regard <m>q_3</m> as constant, and allow <m>q_1</m> and <m>q_2</m> to vary. Then the equations <xref ref="ch7-eq-2"/> are the parametric equations of a surface, which we shall call a <m>q_3</m>-surface. To different values of <m>q_3</m> correspond different surfaces. We thus have a family of <m>q_3</m>-surfaces, to each of which is attached a value of <m>q_3</m>. Similarly, we have a family of <m>q_1</m>-surfaces, and a family of <m>q_2</m>-surfaces. When values are assigned to <m>q_1</m>, <m>q_2</m>, and <m>q_3</m>, these values pick out surfaces, one from each family, and their intersection gives the point whose coördinates are <m>(q_1, q_2, q_3)</m>. On the other hand, if a point is given, the three surfaces on which it lies, one from each family,
+            <!-- page 179 (PDF 193) -->
+            determine the values of the three coördinates. Of course this is based on the assumption that the surfaces are well behaved, and intersect properly. Thus, if at a point, the surfaces, one from each family through that point, intersected in a curve through that point, the point would not be determined by the coördinates. Such inconveniences cannot arise if the curves in which the pairs of surfaces intersect meet at angles which are the faces of a trihedral angle which is not flat, <em>i. e.</em> if the functional determinant
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch7-eq-3" number="yes">\frac{\partial(x, y, z)}{\partial(q_1, q_2, q_3)} = \begin{vmatrix} \frac{\partial x}{\partial q_1}, \amp \frac{\partial y}{\partial q_1}, \amp \frac{\partial z}{\partial q_1} \\ \frac{\partial x}{\partial q_2}, \amp \frac{\partial y}{\partial q_2}, \amp \frac{\partial z}{\partial q_2} \\ \frac{\partial x}{\partial q_3}, \amp \frac{\partial y}{\partial q_3}, \amp \frac{\partial z}{\partial q_3} \end{vmatrix},</mrow>
+            </md>
+        </p>
+        <figure xml:id="ch7-figure-23">
+            <!-- Original: Fig. 23, beside the display (3); the printed label "Fig 23." is left out of the crop, but for a sliver of its top. -->
+            <caption/>
+            <image source="ch7-figure-23" width="30%">
+                <description>
+                    <p>Three curves leaving one point: the <m>q_3</m>-curve rising steeply to the upper left, the <m>q_2</m>-curve rising to the upper right, and the <m>q_1</m>-curve running nearly horizontally to the right. The <m>q_3</m>-curve is labelled <m>q_1 = \text{const.}</m>, <m>q_2 = \text{const.}</m> The region between the <m>q_1</m>- and <m>q_2</m>-curves is hatched and labelled <m>q_3 = \text{const.}</m>; the angle between these two curves at the point is labelled <m>\omega_{12}</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            is not <m>0</m>, for its rows are direction ratios of these three curves. We assume that it is not <m>0</m>; this amounts to the condition already mentioned, that the equations <xref ref="ch7-eq-2"/> be solvable for <m>q_1</m>, <m>q_2</m>, <m>q_3</m>.
+        </p>
+        <p>
+            The curves given by <xref ref="ch7-eq-2"/> when <m>q_2</m> and <m>q_3</m> are held constant, that is, the intersections of <m>q_2</m>-surfaces and <m>q_3</m>-surfaces, are curves along which <m>q_1</m> alone varies. We call them <m>q_1</m>-curves. Similarly, we have <m>q_2</m>-curves and <m>q_3</m>-curves. If <m>q_1</m>, <m>q_2</m>, <m>q_3</m> are functions of a single variable <m>t</m>, the equations <xref ref="ch7-eq-2"/> give us the parametric equations of a curve. We shall find useful, expressions for the differentials of <m>x, y, z</m> and of the length of arc <m>s</m> of such a curve. The first follow at once from <xref ref="ch7-eq-2"/>:
+            <md>
+                <mrow>dx \amp = \frac{\partial x}{\partial q_1}\, dq_1 + \frac{\partial x}{\partial q_2}\, dq_2 + \frac{\partial x}{\partial q_3}\, dq_3,</mrow>
+                <!-- Original: (4), set at the left of the middle line, one number for the three lines -->
+                <mrow xml:id="ch7-eq-4" number="yes">dy \amp = \frac{\partial y}{\partial q_1}\, dq_1 + \frac{\partial y}{\partial q_2}\, dq_2 + \frac{\partial y}{\partial q_3}\, dq_3,</mrow>
+                <mrow>dz \amp = \frac{\partial z}{\partial q_1}\, dq_1 + \frac{\partial z}{\partial q_2}\, dq_2 + \frac{\partial z}{\partial q_3}\, dq_3,</mrow>
+            </md>
+            The square of the differential of arc is the sum of the squares of these:
+            <md>
+                <!-- Original: (5), at the left of the first line, one number for the two lines -->
+                <mrow xml:id="ch7-eq-5" number="yes">ds^2 = Q_1\, dq_1^2 + Q_2\, dq_2^2 + Q_3\, dq_3^2 \amp</mrow>
+                <mrow>\amp + 2Q_{23}\, dq_2\, dq_3 + 2Q_{31}\, dq_3\, dq_1 + 2Q_{12}\, dq_1\, dq_2,</mrow>
+            </md>
+            where
+            <md>
+                Q_i = \left(\frac{\partial x}{\partial q_i}\right)^2 + \left(\frac{\partial y}{\partial q_i}\right)^2 + \left(\frac{\partial z}{\partial q_i}\right)^2, \quad Q_{ij} = \frac{\partial x}{\partial q_i}\frac{\partial x}{\partial q_j} + \frac{\partial y}{\partial q_i}\frac{\partial y}{\partial q_j} + \frac{\partial z}{\partial q_i}\frac{\partial z}{\partial q_j}.
+            </md>
+            None of the quantities <m>Q_1</m>, <m>Q_2</m>, <m>Q_3</m> vanish, for then one of the rows of the functional determinant <xref ref="ch7-eq-3"/> would consist of vanishing elements, and the determinant would vanish.
+        </p>
+        <p>
+            From <xref ref="ch7-eq-5"/> we obtain the differentials of arc of the coördinate curves, measured in the sense of increasing values of the coördinates, by allowing one alone to vary at a time:
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="ch7-eq-6" number="yes">ds_1 = \sqrt{Q_1}\, dq_1, \quad ds_2 = \sqrt{Q_2}\, dq_2, \quad ds_3 = \sqrt{Q_3}\, dq_3.</mrow>
+            </md>
+        </p>
+        <!-- page 180 (PDF 194) -->
+        <p>
+            From <xref ref="ch7-eq-4"/> we find the direction cosines of these curves:
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="ch7-eq-7" number="yes">\frac{\frac{\partial x}{\partial q_1}}{\sqrt{Q_1}}, \frac{\frac{\partial y}{\partial q_1}}{\sqrt{Q_1}}, \frac{\frac{\partial z}{\partial q_1}}{\sqrt{Q_1}}; \quad \frac{\frac{\partial x}{\partial q_2}}{\sqrt{Q_2}}, \frac{\frac{\partial y}{\partial q_2}}{\sqrt{Q_2}}, \frac{\frac{\partial z}{\partial q_2}}{\sqrt{Q_2}}; \quad \frac{\frac{\partial x}{\partial q_3}}{\sqrt{Q_3}}, \frac{\frac{\partial y}{\partial q_3}}{\sqrt{Q_3}}, \frac{\frac{\partial z}{\partial q_3}}{\sqrt{Q_3}},</mrow>
+            </md>
+            and from these, we find the cosines of the angles <m>\omega_{23}</m>, <m>\omega_{31}</m>, <m>\omega_{12}</m>, between the pairs of coördinates lines:
+            <md>
+                \cos\omega_{23} = \frac{Q_{23}}{\sqrt{Q_2 Q_3}}, \qquad \cos\omega_{31} = \frac{Q_{31}}{\sqrt{Q_3 Q_1}}, \qquad \cos\omega_{12} = \frac{Q_{12}}{\sqrt{Q_1 Q_2}}.
+            </md>
+            In spherical and cylindrical coördinates, these quantities vanish <mdash/> that is, the coördinate curves, and hence also the coördinate surfaces, meet at right angles (except at points where the functional determinant vanishes). Such systems of coördinates are called <em>orthogonal systems</em>, and from now on, we shall confine ourselves to orthogonal systems. Accordingly, we shall have <m>Q_{23} = Q_{31} = Q_{12} = 0</m>.
+        </p>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 and 2 in small type; the text of the section continues after them. -->
+        <!-- Original: Exercise 1, § 3 -->
+        <exercise xml:id="ch7-ex-3-1">
+            <statement>
+                <p>
+                    Determine the points at which the functional determinant <xref ref="ch7-eq-3"/> is <m>0</m>, in the case of spherical coordinates, and note that (<em>a</em>) at such points the coordinate surfaces cannot be said to meet at right angles, and (<em>b</em>) that such points do not uniquely determine the coördinates, even under the restriction of the usual inequalities <m>0 \leqq \vartheta \leqq \pi</m>, <m>0 \leqq \varphi \leqq 2\pi</m><!-- The four signs are broken in the print: each shows a < with a short bar below it; the first has a clearer double bar. All four read as ≦, since they have the same shape. No full stop is visible at the end. -->
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 3 -->
+        <exercise xml:id="ch7-ex-3-2">
+            <statement>
+                <p>
+                    Show that the condition for orthogonality can also be expressed in the form
+                    <md>
+                        \frac{\partial q_i}{\partial x}\frac{\partial q_j}{\partial x} + \frac{\partial q_i}{\partial y}\frac{\partial q_j}{\partial y} + \frac{\partial q_i}{\partial z}\frac{\partial q_j}{\partial z} = 0, \quad i \neq j.
+                    </md>
+                    <!-- The sign in i ≠ j is the old not-equal sign, an equals sign crossed by a vertical stroke; written \neq. -->
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            There are two quantities which we now wish to know in terms of <m>Q_1</m>, <m>Q_2</m>, and <m>Q_3</m>. The first of these is the absolute value of the functional determinant <xref ref="ch7-eq-3"/>. If we square that determinant according to Laplace's rule<!-- Original: footnote 1, page 180 --><fn>See, for instance Bôcher's <pubtitle>Introduction to Higher Algebra</pubtitle>, Chap. II, § 9.</fn> we find
+            <md>
+                \left|\frac{\partial(x, y, z)}{\partial(q_1, q_2, q_3)}\right|^2 = \begin{vmatrix} Q_1, \amp Q_{12}, \amp Q_{31} \\ Q_{12}, \amp Q_2, \amp Q_{23} \\ Q_{31}, \amp Q_{23}, \amp Q_3 \end{vmatrix},
+            </md>
+            and hence, since our system is orthogonal,
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="ch7-eq-8" number="yes">\left|\frac{\partial(x, y, z)}{\partial(q_1, q_2, q_3)}\right| = \sqrt{Q_1 Q_2 Q_3}.</mrow>
+            </md>
+        </p>
+        <p>
+            The second quantity for which an expression in terms of <m>Q_1</m>, <m>Q_2</m>, and <m>Q_3</m> is desired is
+            <md>
+                D_{12} = \sqrt{\left[\frac{\partial(y, z)}{\partial(q_1, q_2)}\right]^2 + \left[\frac{\partial(z, x)}{\partial(q_1, q_2)}\right]^2 + \left[\frac{\partial(x, y)}{\partial(q_1, q_2)}\right]^2}.
+            </md>
+            <!-- page 181 (PDF 195) -->
+            This we transform by the readily verified algebraic identity
+            <md>
+                <mrow>\begin{vmatrix} b, \amp c \\ \beta, \amp \gamma \end{vmatrix}^2 + \begin{vmatrix} c, \amp a \\ \gamma, \amp \alpha \end{vmatrix}^2 + \begin{vmatrix} a, \amp b \\ \alpha, \amp \beta \end{vmatrix}^2 = (a^2 + b^2 + c^2)(\alpha^2 + \beta^2 + \gamma^2) \amp</mrow>
+                <mrow>\amp - (a\alpha + b\beta + c\gamma)^2,</mrow>
+            </md>
+            with the result
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="ch7-eq-9" number="yes">D_{12} = \sqrt{Q_1 Q_2 - Q_{12}^2} = \sqrt{Q_1 Q_2}.</mrow>
+            </md>
+        </p>
+        <!-- Original: italic run-in head "Expressions for Gradient, Divergence, Curl and Laplacian in General Coördinates." -->
+        <paragraphs xml:id="ch7-gradient-divergence">
+            <title>Expressions for Gradient, Divergence, Curl and Laplacian in General Coördinates</title>
+            <p>
+                In general systems of coördinates it is usually convenient to express a vector at a point in terms of its components in the directions of the coördinate lines at that point. We have seen that the gradient of a scalar function is a vector which is independent of any system of axes. If we allow the <m>(x, y, z)</m>-axes to have the directions of the coördinate curves at <m>P</m>, for the moment, we have for the gradient of <m>U</m> at <m>P</m>,
+                <md>
+                    \left(\frac{\partial U}{\partial x}, \frac{\partial U}{\partial y}, \frac{\partial U}{\partial z}\right) = \left(\frac{\partial U}{\partial s_1}, \frac{\partial U}{\partial s_2}, \frac{\partial U}{\partial s_3}\right),
+                </md>
+                or, using the expressions <xref ref="ch7-eq-6"/>,
+                <!-- Original: (10) -->
+                <md>
+                    <mrow xml:id="ch7-eq-10" number="yes">\operatorname{grad} U = \nabla U = \left(\frac{1}{\sqrt{Q_1}}\frac{\partial U}{\partial q_1}, \frac{1}{\sqrt{Q_2}}\frac{\partial U}{\partial q_2}, \frac{1}{\sqrt{Q_3}}\frac{\partial U}{\partial q_3}\right),</mrow>
+                </md>
+                the components being along the coördinate lines.
+            </p>
+            <p>
+                The quantities <m>Q_1</m>, <m>Q_2</m>, <m>Q_3</m> are given, in the expressions following <xref ref="ch7-eq-5"/>, in terms of <m>q_1</m>, <m>q_2</m>, <m>q_3</m>. It is often convenient to have them in terms of <m>x</m>, <m>y</m> and <m>z</m>. This can now be accomplished by means of the above expression for the gradient. In fact, if we set <m>U = q_1</m> in <xref ref="ch7-eq-10"/>, we have
+                <md>
+                    \nabla q_1 = \left(\frac{1}{\sqrt{Q_1}}, 0, 0\right).
+                </md>
+                Thus <m>\frac{1}{\sqrt{Q_1}}</m> appears as the magnitude <m>|\nabla q_1|</m> of the gradient of <m>q_1</m>, whose value is
+                <md>
+                    |\nabla q_1| = \sqrt{\left(\frac{\partial q_1}{\partial x}\right)^2 + \left(\frac{\partial q_1}{\partial y}\right)^2 + \left(\frac{\partial q_1}{\partial z}\right)^2}.
+                </md>
+                Thus, if we know the coördinates <m>q_i</m> in terms of <m>x</m>, <m>y</m>, <m>z</m>, the desired expressions are
+                <!-- Original: (11) -->
+                <md>
+                    <mrow xml:id="ch7-eq-11" number="yes">Q_1 = \frac{1}{(\nabla q_1)^2}, \qquad Q_2 = \frac{1}{(\nabla q_2)^2}, \qquad Q_3 = \frac{1}{(\nabla q_3)^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                We next seek the expression for the divergence of a given vector field. Let <m>\mathbf{W}(W_1, W_2, W_3)</m> denote a vector field, specified in terms of its components in the direction of the coördinate curves. We may find an expression for the divergence of this field by the method of Exercise <xref ref="ch2-ex-5-5" text="custom">5</xref>, <xref ref="ch2-divergence-theorem" text="custom">§ 5</xref>, <xref ref="ch2" text="custom">Chapter II</xref> (<xref ref="ch2-ex-5-5" text="custom">p. 39</xref>). That is, we start from the definition
+                <md>
+                    \operatorname{div}\mathbf{W} = \lim\frac{\displaystyle\iint_S W_n\, dS}{V}
+                </md>
+                <!-- page 182 (PDF 196) -->
+                where <m>V</m> is the volume of a regular region <m>R</m> containing the fixed point <m>P</m>, the divergence at which is defined; <m>S</m> is its bounding surface, and the limit is to be taken as the maximum chord of <m>R</m> approaches <m>0</m>. By the use of the divergence theorem it can be shown that in case the field is continuously differentiable in a neighborhood of <m>P</m> the limit exists, and actually gives the divergence (see <xref ref="ch2-divergence-theorem" text="custom">p. 39</xref>, especially Exercise <xref ref="ch2-ex-5-5" text="custom">5</xref>). Under these circumstances we may take for the regions employed, any convenient shape. We shall suppose that <m>R</m> is bounded by a pair of coördinate surfaces from each of the three families: <m>q_1 = a_1</m>, <m>q_1 = a_1 + \Delta a_1</m>, <m>q_2 = a_2</m>, <m>q_2 = a_2 + \Delta a_2</m>, <m>q_3 = a_3</m>, <m>q_3 = a_3 + \Delta a_3</m>. We now evaluate the above limit. First we have to compute the surface integral. To do this, we shall need to know the area <m>\Delta S</m> of an element of the <m>q_3</m>-surface, bounded by <m>q_1</m>-curves and <m>q_2</m>-curves. For this we have the formula from the Calculus<!-- Original: footnote 1, page 182 --><fn>Osgood, <pubtitle>Advanced Calculus</pubtitle>, p. 66, (7) and p. 269, Ex. 3.</fn>
+                <md>
+                    \Delta S = \int_{q_2}^{q_2 + \Delta q_2}\int_{q_1}^{q_1 + \Delta q_1} D_{12}\, dq_1\, dq_2,
+                </md>
+                where <m>D_{12}</m> is the expression for which we found the value <xref ref="ch7-eq-9"/>. The result of employing the law of the mean in this integral is the expression
+                <md>
+                    \Delta S = \sqrt{Q_1 Q_2}\, \Delta q_1\, \Delta q_2,
+                </md>
+                which will form the basis for the surface integrals in the computation of the divergence. Similarly, the expression for the volume of <m>R</m> is
+                <md>
+                    \Delta V = \sqrt{Q_1 Q_2 Q_3}\, \Delta q_1\, \Delta q_2\, \Delta q_3.
+                </md>
+            </p>
+            <p>
+                Consider now the integral of the normal component of the field over the face <m>q_3 = a_3</m> of the region <m>R</m>. Since <m>W_n = -W_3</m>, this is the negative of
+                <md>
+                    <mrow>\iint W_3\, dS \amp = \lim\sum W_3\, \Delta S = \lim\sum W_3 \sqrt{Q_1 Q_2}\, \Delta q_1\, \Delta q_2</mrow>
+                    <mrow>\amp = \int_{a_1}^{a_1 + \Delta a_1}\int_{a_2}^{a_2 + \Delta a_2} W_3 \sqrt{Q_1 Q_2}\, dq_1\, dq_2.</mrow>
+                </md>
+                If we form the same integral for <m>q_3 = a_3 + \Delta a_3</m>, and subtract the above from it, we shall have the integral of the normal component of the field over two opposite faces of the region:
+                <md>
+                    <mrow>\int_{a_2}^{a_2 + \Delta a_2}\int_{a_1}^{a_1 + \Delta a_1} \left\{\left[W_3\sqrt{Q_1 Q_2}\right]_{q_3 = a_3 + \Delta a_3} - \left[W_3\sqrt{Q_1 Q_2}\right]_{q_3 = a_3}\right\} dq_1\, dq_2 \amp</mrow>
+                    <mrow>\amp = \left\{\left[W_3\sqrt{Q_1 Q_2}\right]_{\substack{q_1 = q_1' \\ q_2 = q_2' \\ q_3 = a_3 + \Delta a_3}} - \left[W_3\sqrt{Q_1 Q_2}\right]_{\substack{q_1 = q_1' \\ q_2 = q_2' \\ q_3 = a_3}}\right\} \Delta a_1\, \Delta a_2,</mrow>
+                </md>
+                <!-- page 183 (PDF 197) -->
+                where we have employed the law of the mean for integrals. Using also the law of the mean for differences, we reduce this to
+                <md>
+                    \frac{\partial}{\partial q_3}\left[W_3\sqrt{Q_1 Q_2}\right] \Delta a_1\, \Delta a_2\, \Delta a_3,
+                </md>
+                in which the variables <m>q_1</m>, <m>q_2</m>, <m>q_3</m> have mean values corresponding to some point in <m>R</m>.
+            </p>
+            <p>
+                If we now add the corresponding expressions for the other pairs of faces in the <m>q_2</m>-surfaces and the <m>q_3</m>-surfaces<!-- As printed: "q2-surfaces and the q3-surfaces" (clear on the page); the faces q3 = const. have just been treated, so the other pairs are rather in the q1-surfaces and the q2-surfaces. -->, divide by the expression <m>\Delta V = \sqrt{Q_1 Q_2 Q_3}\, \Delta a_1\, \Delta a_2\, \Delta a_3</m> obtained above, for the volume of <m>R</m>, and pass to the limit as <m>\Delta a_1</m>, <m>\Delta a_2</m>, <m>\Delta a_3</m> approach <m>0</m>, we find
+                <md>
+                    <!-- Original: (12), at the left of the first line, one number for the two lines -->
+                    <mrow xml:id="ch7-eq-12" number="yes">\operatorname{div}\mathbf{W} \amp = \nabla\cdot\mathbf{W}</mrow>
+                    <mrow>\amp = \frac{1}{\sqrt{Q_1 Q_2 Q_3}}\left[\frac{\partial}{\partial q_1}\sqrt{Q_2 Q_3}\, W_1 + \frac{\partial}{\partial q_2}\sqrt{Q_3 Q_1}\, W_2 + \frac{\partial}{\partial q_3}\sqrt{Q_1 Q_2}\, W_3\right].</mrow>
+                </md>
+                It is true that for this expression all that is required of <m>\mathbf{W}</m> is the existence of its derivatives of first order. We have supposed that they are continuous. But the existence of the derivatives of <m>Q_1</m>, <m>Q_2</m>, <m>Q_3</m> is also implied, and this means a requirement not explicitly made. We shall assume that the derivatives involved exist and are continuous. Usually the coördinate systems employed are those in which the functions <m>Q_1</m>, <m>Q_2</m>, <m>Q_3</m> are analytic in their arguments.
+            </p>
+            <p>
+                We are now able to find easily the expression for the Laplacian of <m>U</m> in terms of general coördinates. As it is the divergence of the gradient of <m>U</m>, we have at once, from <xref ref="ch7-eq-10"/> and <xref ref="ch7-eq-12"/>,
+                <md>
+                    <!-- Original: (13), at the left of the first line, one number for the two lines -->
+                    <mrow xml:id="ch7-eq-13" number="yes">\nabla^2 U = \frac{1}{\sqrt{Q_1 Q_2 Q_3}}\left[\frac{\partial}{\partial q_1}\left(\sqrt{\frac{Q_2 Q_3}{Q_1}}\frac{\partial U}{\partial q_1}\right) + \frac{\partial}{\partial q_2}\left(\sqrt{\frac{Q_3 Q_1}{Q_2}}\frac{\partial U}{\partial q_2}\right)\right. \amp</mrow>
+                    <mrow>\amp \left. + \frac{\partial}{\partial q_3}\left(\sqrt{\frac{Q_1 Q_2}{Q_3}}\frac{\partial U}{\partial q_3}\right)\right].</mrow>
+                </md>
+            </p>
+            <p>
+                As an application, let us find the Laplacian of <m>U</m> in spherical coördinates. We identify <m>q_1</m> with <m>\varrho</m>, <m>q_2</m> with <m>\varphi</m>, <m>q_3</m> with <m>\vartheta</m>. The square of the differential of arc can be found by geometric considerations, or from the equations <xref ref="ch7-eq-4"/> and <xref ref="ch7-eq-5"/>, and is
+                <md>
+                    ds^2 = d\varrho^2 + \varrho^2\sin^2\vartheta\, d\varphi^2 + \varrho^2\, d\vartheta^2,
+                </md>
+                so that
+                <md>
+                    Q_1 = 1, \qquad Q_2 = \varrho^2\sin^2\vartheta, \qquad Q_3 = \varrho^2.
+                </md>
+                We have, accordingly, by <xref ref="ch7-eq-13"/>,
+                <md>
+                    <!-- Original: (14), at the left of the first line, one number for the two lines -->
+                    <mrow xml:id="ch7-eq-14" number="yes">\nabla^2 U \amp = \frac{1}{\varrho^2\sin\vartheta}\left[\frac{\partial}{\partial\varrho}\left(\varrho^2\sin\vartheta\frac{\partial U}{\partial\varrho}\right) + \frac{\partial}{\partial\varphi}\left(\frac{1}{\sin\vartheta}\frac{\partial U}{\partial\varphi}\right) + \frac{\partial}{\partial\vartheta}\left(\sin\vartheta\frac{\partial U}{\partial\vartheta}\right)\right]</mrow>
+                    <mrow>\amp = \frac{1}{\varrho^2}\frac{\partial}{\partial\varrho}\left(\varrho^2\frac{\partial U}{\partial\varrho}\right) + \frac{1}{\varrho^2\sin^2\vartheta}\frac{\partial^2 U}{\partial\varphi^2} + \frac{1}{\varrho^2\sin\vartheta}\frac{\partial}{\partial\vartheta}\left(\sin\vartheta\frac{\partial U}{\partial\vartheta}\right).</mrow>
+                </md>
+            </p>
+        </paragraphs>
+        <!-- page 184 (PDF 198) -->
+        <!-- Original: bold italic head "Exercises.", Exercises 3 to 5 in small type, ending the section; the numbering continues from Exercises 1 and 2 above. -->
+        <exercises xml:id="ch7-exercises-3">
+            <title>Exercises</title>
+            <!-- Original: Exercise 3, § 3 -->
+            <exercise xml:id="ch7-ex-3-3">
+                <statement>
+                    <p>
+                        Express the Laplacian of <m>U</m> in terms of cylindrical coördinates, <m>\varrho</m>, <m>\varphi</m>, <m>z</m>:
+                        <md>
+                            x = \varrho\cos\varphi, \qquad y = \varrho\sin\varphi, \qquad z = z.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 3 -->
+            <exercise xml:id="ch7-ex-3-4">
+                <statement>
+                    <p>
+                        Check, by the formula <xref ref="ch7-eq-12"/>, the expression for the divergence in spherical coordinates obtained in Exercise <xref ref="ch2-ex-5-6" text="custom">6</xref>, <xref ref="ch2-divergence-theorem" text="custom">§ 5</xref>, <xref ref="ch2" text="custom">Chapter II</xref> (<xref ref="ch2-ex-5-6" text="custom">p. 39</xref>).
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 3, with the italic title "Ring Coordinates." -->
+            <exercise xml:id="ch7-ex-3-5">
+                <title>Ring Coordinates</title>
+                <statement>
+                    <p>
+                        The equations
+                        <md>
+                            x = r\cos\varphi, \quad y = r\sin\varphi, \quad z = \frac{\sin\mu}{\cosh\lambda + \cos\mu}, \qquad\text{where}\quad r = \frac{\sinh\lambda}{\cosh\lambda + \cos\mu},
+                        </md>
+                        define <m>x</m>, <m>y</m>, <m>z</m> as functions of <m>\lambda</m>, <m>\mu</m>, <m>\varphi</m><!-- No full stop is visible after "φ" on the page. --> Show that the <m>\varphi</m>-surfaces are meridian planes through the <m>z</m>-axis, that the <m>\lambda</m>-surfaces are the toruses whose meridian sections are the circles
+                        <md>
+                            x^2 + z^2 - 2x\coth\lambda + 1 = 0,
+                        </md>
+                        <!-- The plus and equals signs of this display are faint and broken on the page. -->
+                        and that the <m>\mu</m>-surfaces are the spheres whose meridian sections are the circles
+                        <md>
+                            x^2 + z^2 + 2z\tan\mu - 1 = 0.
+                        </md>
+                        Show that the system is orthogonal, except at points where the functional determinant <xref ref="ch7-eq-3"/> vanishes, and find these points<!-- No full stop is visible after "points" on the page. --> Finally, show that
+                        <md>
+                            ds^2 = r^2\left[\frac{d\lambda^2 + d\mu^2}{\sinh^2\lambda} + d\varphi^2\right],
+                        </md>
+                        and, accordingly, that
+                        <md>
+                            \nabla^2 U = \frac{\sinh^2\lambda}{r^3}\left[\frac{\partial}{\partial\lambda}\left(r\frac{\partial U}{\partial\lambda}\right) + \frac{\partial}{\partial\mu}\left(r\frac{\partial U}{\partial\mu}\right) + \frac{r}{\sinh^2\lambda}\frac{\partial^2 U}{\partial\varphi^2}\right].
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 4. Ellipsoidal Coördinates -->
+    <section xml:id="ch7-ellipsoidal-coordinates">
+        <title>Ellipsoidal Coördinates</title>
+        <p>
+            As an illustration of coördinate systems, we choose ellipsoidal coördinates. We shall then make use of them in the discussion of the conductor problem for an ellipsoid. We start with a basic ellipsoid,
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="ch7-eq-15" number="yes">\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1, \qquad c^2 \lt b^2 \lt a^2,</mrow>
+            </md>
+            <!-- Each of the two signs in c² < b² < a² shows a small stroke at its upper right, not a bar below; read as <. Compare (18), where the signs are clearly ≦. -->
+            and form the functions
+            <md>
+                <mrow>f(s) = \frac{x^2}{a^2 + s} + \frac{y^2}{b^2 + s} + \frac{z^2}{c^2 + s} - 1,</mrow>
+                <mrow>\varphi(s) = (a^2 + s)(b^2 + s)(c^2 + s).</mrow>
+            </md>
+        </p>
+        <p>
+            The equation <m>f(s) = 0</m>, when <m>s</m> has any fixed value not a root of <m>\varphi(s)</m>, represents a central quadric surface, and for various values of <m>s</m>, a family of such surfaces. The sections of these surfaces by each of the coördinate planes are conic sections with the same foci, and the family of surfaces is called a <em>confocal family</em>. When <m>s</m> is very large and positive, the surface is a large ellipsoid of nearly spherical form. As <m>s</m> decreases, the ellipsoid shrinks, the difference in its axes becoming more pronounced. For <m>s = 0</m>, the ellipsoid reduces to the basic ellipsoid <xref ref="ch7-eq-15"/>. The surface continues to be an ellipsoid as long as <m>s \gt -c^2</m>. As <m>s</m> approaches
+            <!-- page 185 (PDF 199) -->
+            <m>-c^2</m>, the semi-axes of the ellipsoid approach <m>\sqrt{a^2 - c^2}</m>, <m>\sqrt{b^2 - c^2}</m>, <m>0</m>, that is, the ellipsoid approaches the flat elliptical surface
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="ch7-eq-16" number="yes">\frac{x^2}{a^2 - c^2} + \frac{y^2}{b^2 - c^2} \leqq 1, \qquad z = 0,</mrow>
+            </md>
+            having swept out all the rest of space.
+        </p>
+        <p>
+            When <m>s</m> becomes slightly less than <m>-c^2</m>, the quadric surface becomes a hyperboloid of one sheet, at first very close to the portion of the <m>(x, y)</m>-plane outside the elliptic surface <xref ref="ch7-eq-16"/>. As <m>s</m> goes from <m>-c^2</m> to <m>-b^2</m>, this hyperboloid expands, sweeping out all the rest of space except for the points of its limiting form, which is a portion of the <m>(x, z)</m>-plane bounded by a hyperbola, namely
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="ch7-eq-17" number="yes">\frac{x^2}{a^2 - b^2} - \frac{z^2}{b^2 - c^2} \leqq 1, \qquad y = 0,</mrow>
+            </md>
+        </p>
+        <p>
+            As <m>s</m> decreases from <m>-b^2</m> to <m>-a^2</m>, the surface passes from the complementary portion of the <m>(x, z)</m>-plane, as a hyperboloid of two sheets, to a limiting form which is the entire <m>(y, z)</m>-plane, having swept through the whole of space except for the points of its limiting positions.
+        </p>
+        <p>
+            Thus for any point <m>(x, y, z)</m> not in a coördinate plane, and, in limiting forms, for points in these planes, there is an ellipsoid of the family, a hyperboloid of one sheet of the family, and a hyperboloid of two sheets of the family, which pass through the point. It looks as if we might have here three systems of surfaces which could function as coördinate surfaces, one of which is the basic ellipsoid. This is indeed the case. The values of <m>s</m> giving the members of the confocal system are the roots of the cubic
+            <md>
+                f(s)\varphi(s) = 0.
+            </md>
+            We have just had geometric evidence that this equation has three real roots, <m>\lambda</m>, <m>\mu</m>, and <m>\nu</m>, distributed as follows
+            <!-- Original: (18) -->
+            <md>
+                <mrow xml:id="ch7-eq-18" number="yes">-a^2 \leqq \nu \leqq -b^2 \leqq \mu \leqq -c^2 \leqq \lambda.</mrow>
+            </md>
+        </p>
+        <figure xml:id="ch7-figure-24">
+            <!-- Original: Fig. 24, beside the preceding paragraph; the printed label "Fig. 24." is left out of the crop. -->
+            <caption/>
+            <image source="ch7-figure-24" width="45%">
+                <description>
+                    <p>The graph of <m>f(s)</m>. A horizontal axis labelled <m>s</m>, with the points <m>-a^2</m>, <m>-b^2</m>, <m>-c^2</m> and <m>0</m> marked on it, and vertical lines through each of them; a second horizontal line below the axis is labelled <m>-1</m>. The vertical lines through <m>-a^2</m>, <m>-b^2</m>, <m>-c^2</m> are asymptotes. To the left of <m>-a^2</m> the curve lies below the line <m>-1</m> and falls to minus infinity as <m>s</m> approaches <m>-a^2</m>. In each of the intervals from <m>-a^2</m> to <m>-b^2</m> and from <m>-b^2</m> to <m>-c^2</m> the curve falls from plus infinity to minus infinity, crossing the axis at a small circle labelled <m>\nu</m> and <m>\mu</m> respectively. To the right of <m>-c^2</m> it falls from plus infinity, crosses the vertical line through <m>0</m>, meets the axis at a small circle labelled <m>\lambda</m>, and approaches the line <m>-1</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The fact admits an immediate verification by considering the variation of the function <m>f(s)</m> as <m>s</m> ranges from <m>-\infty</m> to <m>+\infty</m> (<xref ref="ch7-figure-24" text="custom">fig. 24</xref>). The equation <m>f(s)\varphi(s) = 0</m> has the same roots as <m>f(s) = 0</m>, except that the infinities of <m>f(s)</m> may be additional roots of the first equation. These occur at the end-points of the intervals <xref ref="ch7-eq-18"/>, and as the roots of <m>f(s)\varphi(s) = 0</m>
+            <!-- page 186 (PDF 200) -->
+            vary continuously with <m>x</m>, <m>y</m>, <m>z</m>, we see thus that this equation has, in fact, the roots distributed as stated.
+        </p>
+        <p>
+            We thus find that the system of confocal quadrics may be regarded as a system of <m>\lambda</m>-surfaces, which are ellipsoids, a system of <m>\mu</m>-surfaces, which are hyperboloids of one sheet, and a system of <m>\nu</m>-surfaces, which are hyperboloids of two sheets, and we may take <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> as a system of coördinates. A point in space, except possibly for certain points in the coördinate planes, determines uniquely a set of values of <m>\lambda</m>, <m>\mu</m>, <m>\nu</m>. Let us see if, conversely, a set of values of <m>\lambda</m>, <m>\mu</m>, <m>\nu</m>, in the intervals <xref ref="ch7-eq-18"/>, determines a point in space. Expressing the determining cubic in factored form, we have, since the coefficient of <m>s^3</m> is <m>-1</m>,
+            <md>
+                <!-- Original: (19), at the left of the first line, one number for the two lines -->
+                <mrow xml:id="ch7-eq-19" number="yes">f(s)\varphi(s) = x^2(b^2 + s)(c^2 + s) + y^2(c^2 + s)(a^2 + s) \amp</mrow>
+                <mrow>\amp + z^2(a^2 + s)(b^2 + s) - \varphi(s) = -(s - \lambda)(s - \mu)(s - \nu).</mrow>
+            </md>
+            <!-- The second equals sign of (19) is broken on the page, showing as two short dashes one above the other. -->
+            From this, we find by putting <m>s = -a^2</m>, <m>-b^2</m>, <m>-c^2</m>, successively,
+            <md>
+                <!-- Original: (20), at the left between the two lines, one number for both -->
+                <mrow xml:id="ch7-eq-20" number="yes">x^2 = \frac{(a^2 + \lambda)(a^2 + \mu)(a^2 + \nu)}{(a^2 - b^2)(a^2 - c^2)}, \qquad y^2 = -\frac{(b^2 + \lambda)(b^2 + \mu)(b^2 + \nu)}{(a^2 - b^2)(b^2 - c^2)},</mrow>
+                <mrow>z^2 = \frac{(c^2 + \lambda)(c^2 + \mu)(c^2 + \nu)}{(a^2 - c^2)(b^2 - c^2)}.</mrow>
+            </md>
+            Each set of values of <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> determines thus, not one, but eight points, symmetrically situated with respect to the <m>(x, y, z)</m>-planes. This difficulty can be avoided by an introduction of new coördinates, like those given by the equations <m>q_1^2 = a^2 + \lambda</m>, <m>q_2^2 = b^2 + \mu</m>, <m>q_3^2 = c_2 + \nu</m><!-- As printed: "c₂ + ν" (read at 600 dpi); by the pattern of the other two, c² + ν. -->, with the understanding that <m>q_1</m> shall have the same sign as <m>x</m>, etc., or also by the introduction of elliptic functions. However, we shall not do this at this point, for our application will deal only with functions which are symmetric in the <m>(x, y, z)</m> planes, and it will not be necessary to distinguish between symmetric points.
+        </p>
+        <p>
+            The coördinates <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> are known as <em>ellipsoidal</em> coördinates. We shall now show that the system is orthogonal. The components of the gradient of <m>\lambda</m> are its partial derivatives with respect to <m>x</m>, <m>y</m> and <m>z</m>. We find these by differentiating the equation defining <m>\lambda</m>, <m>f(\lambda) = 0</m>:
+            <md>
+                f'(\lambda)\frac{\partial\lambda}{\partial x} + \frac{2x}{a^2 + \lambda} = 0,
+            </md>
+            where
+            <md>
+                f'(\lambda) = -\frac{x^2}{(a^2 + \lambda)^2} - \frac{y^2}{(b^2 + \lambda)^2} - \frac{z^2}{(c^2 + \lambda)^2}.
+            </md>
+            Accordingly,
+            <!-- Original: (21); the 1 of the label is broken on the page. -->
+            <md>
+                <mrow xml:id="ch7-eq-21" number="yes">\nabla\lambda = \left(-\frac{2x}{(a^2 + \lambda)f'(\lambda)}, \quad -\frac{2y}{(b^2 + \lambda)f'(\lambda)}, \quad -\frac{2z}{(c^2 + \lambda)f'(\lambda)}\right),</mrow>
+            </md>
+            <m>\nabla\mu</m> and <m>\nabla\nu</m> being found by substituting <m>\mu</m> and <m>\nu</m> for <m>\lambda</m>. The condition for the orthogonality of the <m>\lambda</m>-surfaces and the <m>\mu</m>-surfaces, is, in accordance
+            <!-- page 187 (PDF 201) -->
+            with Exercise <xref ref="ch7-ex-3-2" text="custom">2</xref>, <xref ref="ch7-general-coordinates" text="custom">§ 3</xref> (<xref ref="ch7-ex-3-2" text="custom">p. 180</xref>),
+            <md>
+                \frac{x^2}{(a^2 + \lambda)(a^2 + \mu)} + \frac{y^2}{(b^2 + \lambda)(b^2 + \mu)} + \frac{z^2}{(c^2 + \lambda)(c^2 + \mu)} = 0,
+            </md>
+            from which we have dropped the factor <m>\frac{4}{f'(\lambda)f'(\mu)}</m>. This factor is certainly different from <m>0</m> at all points off the coördinate planes. We omit a consideration of the orthogonality at points of these planes, though it does not break down at all of them. We see that the above condition is fulfilled at other points by subtracting the equations <m>f(\lambda) = 0</m>, <m>f(\mu) = 0</m>, defining <m>\lambda</m> and <m>\mu</m>:
+            <md>
+                (\lambda - \mu)\left[\frac{x^2}{(a^2 + \lambda)(a^2 + \mu)} + \frac{y^2}{(b^2 + \lambda)(b^2 + \mu)} + \frac{z^2}{(c^2 + \lambda)(c^2 + \mu)}\right] = 0.
+            </md>
+            Thus, if <m>\lambda</m> and <m>\mu</m> are distinct, the condition for orthogonality is fulfilled, and <m>\lambda = \mu</m> is only possible on a coördinate plane, in fact, on the <em>boundaries</em> of the limiting areas <xref ref="ch7-eq-16"/> and <xref ref="ch7-eq-17"/>. One shows similarly that the other sets of surfaces are orthogonal.
+        </p>
+        <p>
+            Our object is now to find Laplace's equation in ellipsoidal coördinates. It is all a question of the quadratic form <xref ref="ch7-eq-5"/> for <m>ds^2</m>. We use the expressions <xref ref="ch7-eq-11"/>. By <xref ref="ch7-eq-21"/>,
+            <md>
+                (\nabla\lambda)^2 = \frac{4}{f'^2(\lambda)}\left[\frac{x^2}{(a^2 + \lambda)^2} + \frac{y^2}{(b^2 + \lambda)^2} + \frac{z^2}{(c^2 + \lambda)^2}\right] = -\frac{4}{f'(\lambda)},
+            </md>
+            <m>(\nabla\mu)^2</m> and <m>(\nabla\nu)^2</m> being found by the substitution of <m>\mu</m> and <m>\nu</m> for <m>\lambda</m>. But we should like to have these coefficients expressed in terms of <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> alone. This can be done by differentiating the identity <xref ref="ch7-eq-19"/> with respect to <m>s</m> and substituting <m>\lambda</m>, <m>\mu</m>, <m>\nu</m>, for <m>s</m>, successively. We find
+            <md>
+                <mrow>\amp f'(s)\varphi(s) + f(s)\varphi'(s)</mrow>
+                <mrow>\amp \quad = -(s - \lambda)(s - \mu) - (s - \lambda)(s - \nu) - (s - \mu)(s - \nu),</mrow>
+                <mrow>\amp f'(\lambda) = -\frac{(\lambda - \mu)(\lambda - \nu)}{\varphi(\lambda)}, \qquad f'(\mu) = +\frac{(\lambda - \mu)(\mu - \nu)}{\varphi(\mu)},</mrow>
+                <mrow>\amp f'(\nu) = -\frac{(\lambda - \nu)(\mu - \nu)}{\varphi(\nu)}.</mrow>
+            </md>
+            With these values the quadratic form becomes
+            <md>
+                <!-- Original: (22), at the left of the first line, one number for the two lines -->
+                <mrow xml:id="ch7-eq-22" number="yes">ds^2 = (\lambda - \mu)(\lambda - \nu)\left(\frac{d\lambda}{2\sqrt{\varphi(\lambda)}}\right)^2 + (\lambda - \mu)(\mu - \nu)\left(\frac{d\mu}{2\sqrt{-\varphi(\mu)}}\right)^2 \amp</mrow>
+                <mrow>\amp + (\lambda - \nu)(\mu - \nu)\left(\frac{d\nu}{2\sqrt{\varphi(\nu)}}\right)^2.</mrow>
+            </md>
+            A simplification suggests itself, namely the introduction of new coördinates defined by the differential equations
+            <!-- Original: (23) -->
+            <md>
+                <mrow xml:id="ch7-eq-23" number="yes">d\xi = \frac{d\lambda}{\pm 2\sqrt{\varphi(\lambda)}}, \qquad d\eta = \frac{d\mu}{\pm 2\sqrt{-\varphi(\mu)}}, \qquad d\zeta = \frac{d\nu}{\pm 2\sqrt{\varphi(\nu)}}.</mrow>
+            </md>
+            <!-- page 188 (PDF 202) -->
+            The differential of arc is then given by
+            <!-- Original: (24) -->
+            <md>
+                <mrow xml:id="ch7-eq-24" number="yes">ds^2 = (\lambda - \mu)(\lambda - \nu)\, d\xi^2 + (\lambda - \mu)(\mu - \nu)\, d\eta^2 + (\lambda - \nu)(\mu - \nu)\, d\zeta^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Such a change of coördinates does not affect the system of coördinate surfaces, since each of the coördinates is a function of but one of the old. We shall employ the following solutions of the differential equations <xref ref="ch7-eq-23"/>:
+            <!-- Original: (25) -->
+            <md>
+                <mrow xml:id="ch7-eq-25" number="yes">\xi = \frac{1}{2}\int_\lambda^\infty \frac{ds}{\sqrt{\varphi(s)}}, \qquad \eta = \frac{1}{2}\int_{-b^2}^\mu \frac{ds}{\sqrt{-\varphi(s)}}, \qquad \zeta = \frac{1}{2}\int_{-c^2}^\nu \frac{ds}{\sqrt{\varphi(s)}}.</mrow>
+            </md>
+            By <xref ref="ch7-eq-8"/>, the absolute value of the functional determinant <xref ref="ch7-eq-3"/> is
+            <md>
+                (\lambda - \mu)(\lambda - \nu)(\mu - \nu),
+            </md>
+            and this vanishes only on the ellipse <xref ref="ch7-eq-16"/> or the hyperbola <xref ref="ch7-eq-17"/>, where the equality sign is used in those relations.
+        </p>
+        <p>
+            The Laplacian of <m>U</m> is given by
+            <md>
+                <!-- Original: (26), at the left of the first line, one number for the two lines -->
+                <mrow xml:id="ch7-eq-26" number="yes">\nabla^2 U = \frac{1}{(\lambda - \mu)(\lambda - \nu)(\mu - \nu)}\left[(\mu - \nu)\frac{\partial^2 U}{\partial\xi^2} + (\lambda - \nu)\frac{\partial^2 U}{\partial\eta^2}\right. \amp</mrow>
+                <mrow>\amp \left. + (\lambda - \mu)\frac{\partial^2 U}{\partial\zeta^2}\right].</mrow>
+            </md>
+        </p>
+        <!-- Original: bold italic head "Exercise.", one unnumbered exercise in small type, ending the section -->
+        <exercises xml:id="ch7-exercises-4">
+            <title>Exercise</title>
+            <exercise xml:id="ch7-ex-4">
+                <statement>
+                    <p>
+                        Develop the notion of general coordinates in the plane. Develop elliptic coordinates.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 5. The Conductor Problem for the Ellipsoid -->
+    <section xml:id="ch7-ellipsoid-conductor">
+        <title>The Conductor Problem for the Ellipsoid</title>
+        <p>
+            For the solution of the problem of finding the distribution of a charge in equilibrium on an ellipsoidal conductor<!-- Original: footnote 1, page 188 --><fn>For historical indications with respect to the potentials of ellipsoidal surface distributions and of solid ellipsoids, see the <pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, II A 7b, Burkhardt-Meyer, § 15.<!-- The dots over the a of "Encyklopädie" have not printed; written ä, as the same work is spelled in other entries. --></fn>, we have the conditions, analogous to those for the spherical conductor,
+            <ol marker="a)">
+                <li xml:id="ch7-ellipsoid-a">
+                    <p>
+                        <md>
+                            <mrow>U \amp = \text{const}, \amp \lambda \amp \leqq 0,</mrow>
+                            <mrow>\nabla^2 U \amp = 0, \amp 0 \amp \lt \lambda;</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="ch7-ellipsoid-b">
+                    <p>
+                        <m>U</m> is everywhere continuous;
+                    </p>
+                </li>
+                <li xml:id="ch7-ellipsoid-c">
+                    <p>
+                        the derivatives of the first order of <m>U</m> are continuous everywhere except for <m>\lambda = 0</m>, where they satisfy the equation
+                        <md>
+                            \frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-} = -4\pi\sigma;
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="ch7-ellipsoid-d">
+                    <p>
+                        <m>\varrho U \to E</m> as <m>\varrho</m> becomes infinite, <m>\varrho^2 = x^2 + y^2 + z^2</m>.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <!-- page 189 (PDF 203) -->
+        <p>
+            Let us see if there is a solution of Laplace's equation depending only on <m>\lambda</m>. If there is, it will reduce to a constant on the surface of the ellipsoid, as it should. If <m>U</m> depends only on <m>\lambda</m>, or, what amounts to the same thing, only on <m>\xi</m>, the expression <xref ref="ch7-eq-26"/> shows that it must satisfy the equation
+            <md>
+                \frac{d^2 U}{d\xi^2} = 0, \quad\text{whence}\quad U = A\xi + B.
+            </md>
+            The constants are now determined by (d). Comparing the coefficients of <m>s</m> in the identity <xref ref="ch7-eq-19"/>, we find
+            <md>
+                \lambda + \mu + \nu = \varrho^2 - (a^2 + b^2 + c^2).
+            </md>
+            As <m>\mu</m> and <m>\nu</m> are bounded, <m>\lambda</m> becomes infinite with <m>\varrho</m>, and <m>\lim\frac{\lambda}{\varrho^2} = 1</m>. Moreover,
+            <md>
+                (c^2 + s)^3 \lt \varphi(s) \lt (a^2 + s)^3,
+            </md>
+            and hence
+            <md>
+                \frac{1}{2}\int_\lambda^\infty \frac{ds}{(a^2 + s)^{\frac{3}{2}}} \lt \xi \lt \frac{1}{2}\int_\lambda^\infty \frac{ds}{(c^2 + s)^{\frac{3}{2}}}, \qquad\textit{i. e.}\quad \frac{1}{\sqrt{a^2 + \lambda}} \lt \xi \lt \frac{1}{\sqrt{c^2 + \lambda}}.
+            </md>
+            It follows that <m>\lim\sqrt{\lambda}\,\xi = 1</m>, and hence that <m>\lim\varrho\xi = 1</m>. Hence
+            <md>
+                \lim\varrho U = \lim\frac{1}{\xi}U = \lim\left(A + \frac{B}{\xi}\right).
+            </md>
+            If this limit is to exist and equal <m>E</m>, we must have <m>A = E</m> and <m>B = 0</m>. Thus
+            <md>
+                <!-- Original: (27), at the left between the two lines, one number for both -->
+                <mrow xml:id="ch7-eq-27" number="yes">U = E\xi \amp = \frac{E}{2}\int_\lambda^\infty \frac{ds}{\sqrt{\varphi(s)}}, \amp 0 \amp \leqq \lambda,</mrow>
+                <mrow>U \amp = \frac{E}{2}\int_0^\infty \frac{ds}{\sqrt{\varphi(s)}}, \amp \lambda \amp \leqq 0,</mrow>
+            </md>
+            the second formula resulting from condition (b) and the fact (a) that <m>U = \text{const.}</m> in the interior of the ellipsoid.
+        </p>
+        <p>
+            We have thus found a function which satisfies all the stated conditions in the interior of each octant. But <m>U</m> is obviously continuous and continuously differentiable in <m>\lambda</m>, and <m>\lambda</m> is a continuous and continuously differentiable function of <m>x</m>, <m>y</m>, <m>z</m>, for a root of an algebraic equation, whose leading coefficient is constant, is a continuous function of the coefficients, and is continuously differentiable in any region in which it does not coincide with another root. But the points at which roots of the equation <m>f(s)\varphi(s) = 0</m> coincide are on the bounding curves of <xref ref="ch7-eq-16"/> and <xref ref="ch7-eq-17"/>. Thus <m>U</m> is continuous, with its derivatives of first order, also on the coördinate planes, except on these curves. We shall see (Theorem VI<!-- XREF: ch10, Theorem VI -->, <xref ref="ch10" text="custom">Chapter X</xref>) that solutions of Laplace's equation on two sides of a
+            <!-- page 190 (PDF 204) -->
+            smooth surface, on which the solutions and their normal derivatives agree, form a single function satisfying Laplace's equation both near and <em>on</em> the surface. The doubtful curves are then cared for by Theorem XIII<!-- XREF: ch10, Theorem XIII -->, <xref ref="ch10" text="custom">Chapter X</xref>. Thus the values of <m>U</m> in the various octants form a single function, which really meets the conditions of the problem.
+        </p>
+        <p>
+            It remains to determine the density. As <m>U</m> is constant in the interior of the conductor, condition (c) becomes
+            <md>
+                \frac{\partial U}{\partial n_+} = -4\pi\sigma, \quad\text{or}\quad \sigma = -\frac{1}{4\pi}\frac{\partial U}{\partial n_+} = \frac{E}{8\pi}\frac{1}{\sqrt{\varphi(\lambda)}}\frac{\partial\lambda}{\partial n_+},
+            </md>
+            as is seen by the rule for differentiating an integral with respect to a limit of integration. The outward normal points in the direction of the <m>\lambda</m>-curve, so that by <xref ref="ch7-eq-22"/>
+            <md>
+                dn^2 = \frac{(\lambda - \mu)(\lambda - \nu)}{4\varphi(\lambda)}\, d\lambda^2, \quad\text{and hence}\quad \frac{\partial\lambda}{\partial n} = 2\sqrt{\frac{\varphi(\lambda)}{(\lambda - \mu)(\lambda - \nu)}},
+            </md>
+            If we put this value, for <m>\lambda = 0</m>, in the expression for <m>\sigma</m> just obtained, we find the result
+            <!-- Original: (28) -->
+            <md>
+                <mrow xml:id="ch7-eq-28" number="yes">\sigma = \frac{E}{4\pi\sqrt{\mu\nu}}.</mrow>
+            </md>
+            The problem is completely solved, if we are content with a formula! But here curiosity should be encouraged rather than the reverse, and discontent is in order. How does the charge distribute itself? The product <m>\mu\nu</m> is the value, for <m>\lambda = 0</m>, of one of the symmetric functions of the roots of the equation determining the ellipsoidal coördinates. Let us find its value in terms of the coefficients. We compare the coefficients of <m>s</m> in the identy<!-- As printed: "identy", for "identity". --> <xref ref="ch7-eq-19"/>:
+            <md>
+                <mrow>\amp -(\mu\nu + \nu\lambda + \lambda\mu)</mrow>
+                <mrow>\amp = x^2(b^2 + c^2) + y^2(c^2 + a^2) + z^2(a^2 + b^2) - (b^2 c^2 + c^2 a^2 + a^2 b^2)</mrow>
+                <mrow>\amp = a^2 b^2 c^2\left[\frac{x^2}{a^2}\left(\frac{1}{b^2} + \frac{1}{c^2}\right) + \frac{y^2}{b^2}\left(\frac{1}{c^2} + \frac{1}{a^2}\right) + \frac{z^2}{c^2}\left(\frac{1}{a^2} + \frac{1}{b^2}\right) - \left(\frac{1}{a^2} + \frac{1}{b^2} + \frac{1}{c^2}\right)\right]</mrow>
+                <mrow>\amp = a^2 b^2 c^2\left[\left(\frac{1}{a^2} + \frac{1}{b^2} + \frac{1}{c^2}\right)\left(\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} - 1\right) - \left(\frac{x^2}{a^4} + \frac{y^2}{b^4} + \frac{z^2}{c^4}\right)\right].</mrow>
+            </md>
+            Hence, on the surface of the ellipsoid <m>\lambda = 0</m>,
+            <md>
+                \mu\nu = a^2 b^2 c^2\left(\frac{x^2}{a^4} + \frac{y^2}{b^4} + \frac{z^2}{c^4}\right).
+            </md>
+            The equation of the plane tangent to the ellipsoid at <m>(x, y, z)</m>, is
+            <md>
+                (X - x)\frac{x}{a^2} + (Y - y)\frac{y}{b^2} + (Z - z)\frac{z}{c^2} = 0,
+            </md>
+            and the distance of this plane from the center is
+            <md>
+                p = \frac{\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} + \dfrac{z^2}{c^2}}{\sqrt{\dfrac{x^2}{a^4} + \dfrac{y^2}{b^4} + \dfrac{z^2}{c^4}}}, \quad\text{whence}\quad \sqrt{\frac{x^2}{a^4} + \frac{y^2}{b^4} + \frac{z^2}{c^4}} = \frac{1}{p}.
+            </md>
+            <!-- page 191 (PDF 205) -->
+            Collecting the results, we reduce <xref ref="ch7-eq-28"/> to
+            <!-- Original: (29) -->
+            <md>
+                <mrow xml:id="ch7-eq-29" number="yes">\sigma = \frac{E}{4\pi abc}p,</mrow>
+            </md>
+            or, <em>the density of the charge at any point of the ellipsoid is proportional to the distance from the center of the tangent plane at that point.</em>
+        </p>
+        <p>
+            Since the tangent planes to two similar and similarly placed ellipsoids have, at the points where they are pierced by any ray from their center, distances from the center which are in the constant ratio of the dimensions of the ellipsoids, we may also picture the distribution of the charge as follows. Imagine a slightly larger similar and similarly placed ellipsoid, and think of the space between the two ellipsoids filled with homogeneous material of total mass <m>E</m>. The thickness of this layer of material gives an approximate idea of the density, for the distance between tangent planes at corresponding points differs from the distance between the ellipsoids, measured perpendicularly to one of them at the point in question, by an infinitesimal of higher order. If now the outer ellipsoid shrinks down on the inner one, always remaining similar to it, and the material between them remaining homogeneously distributed, we shall have in the limit a distribution of the material which has the density of the charge in equilibrium on the conductor.
+        </p>
+        <p>
+            It will be observed that the density is greatest at the ends of the longest diameter, and least at the ends of the shortest diameter. This illustrates the tendency of a static charge to heap up at the points of greatest curvature<!-- Original: footnote 1, page 191 --><fn>In fact, the density of charge on the ellipsoid is proportional to the fourth root of the total curvature of the surface.</fn>.
+        </p>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 4 in small type, ending the section -->
+        <exercises xml:id="ch7-exercises-5">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 5 -->
+            <exercise xml:id="ch7-ex-5-1">
+                <statement>
+                    <p>
+                        Check the result <xref ref="ch7-eq-29"/> by integrating the density over the surface of the ellipsoid.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 5 -->
+            <exercise xml:id="ch7-ex-5-2">
+                <statement>
+                    <p>
+                        On the assumption that the density varies continuously with the form of the ellipsoid, show that the density of a static charge on a circular lamina of radius <m>a</m> at a distance <m>\varrho</m> from the center is given by
+                        <md>
+                            = \frac{E}{4\pi a}\cdot\frac{1}{\sqrt{a^2 - \varrho^2}}.
+                        </md>
+                        <!-- As printed: nothing stands before the equals sign (read at 450 dpi); σ is expected there. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 5 -->
+            <exercise xml:id="ch7-ex-5-3">
+                <statement>
+                    <p>
+                        Find the potential of the above lamina at points of its axis (a) by specializing the result <xref ref="ch7-eq-27"/>, and (b) by finding the integral of the density times the reciprocal of the distance. Reconcile the two results. Beware an error which introduces a factor <m>\frac{1}{2}</m>!
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 5 -->
+            <exercise xml:id="ch7-ex-5-4">
+                <statement>
+                    <p>
+                        Show that if the ellipsoid is a prolate spheroid, and we pass to the limit as the equatorial radius approaches <m>0</m>, the limiting distribution is that of a material straight line segment of constant linear density. Thus find again the result on the equipotential surfaces of Exercise <xref ref="ch3-ex-3-1" text="custom">1</xref>, <xref ref="ch3-ex-3-1" text="custom">page 56</xref>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 192 (PDF 206) -->
+    <!-- Original: 6. The Potential of the Solid Homogeneous Ellipsoid -->
+    <section xml:id="ch7-solid-ellipsoid">
+        <title>The Potential of the Solid Homogeneous Ellipsoid</title>
+        <p>
+            Let us now consider a solid homogeneous ellipsoid <xref ref="ch7-eq-15"/>, of density <m>\varkappa</m>. By Exercise <xref ref="ch2-ex-5-3" text="custom">3</xref> (<xref ref="ch2-ex-5-3" text="custom">p. 39</xref>) the volume cut out from this ellipsoid by a conical surface with vertex at the center and cutting out an element <m>\Delta S</m> from the surface is
+            <md>
+                \Delta V = \frac{1}{3}\iint_{\Delta S} r\cos(n, r)\, dS = \frac{1}{3}\iint_{\Delta S} p\, dS,
+            </md>
+            where <m>p</m> is the perpendicular from the center to the plane tangent to the ellipsoid at the variable point of integration. The volume cut out by the same cone from a similar and similarly placed ellipsoid, whose dimensions are <m>u_1</m> times those of the basic ellipsoid, is <m>u_1^3</m> times the above quantity, or
+            <md>
+                \Delta V = \frac{u_1^3}{3}\iint_{\Delta S_0} p_0\, dS_0,
+            </md>
+            where we have introduced a subscript in order to emphasize the fact that the integration is over the surface of the basic ellipsoid. The volume cut out by the same cone from the region between two homothetic ellipsoids <m>u = u_1</m>, <m>u = u_2</m> is
+            <md>
+                \Delta V = \frac{u_2^3 - u_1^3}{3}\iint_{\Delta S_0} p_0\, dS_0 = \bar{u}^2\bar{p}_0\, \Delta u\, \Delta S_0,
+            </md>
+            where we have used the laws of the mean for differences and for integrals. We should like, however, to have this element of volume expressed in terms of the values of the functions involved at a point within the element of volume. We notice that for points on the same ray from the center, the values of <m>p</m>, for two ellipsoids, are proportional to the dimensions of the ellipsoids, so that on the ellipsoid <m>u = u</m>, <m>p = \bar{u}p_0</m>.<!-- As printed: "u = u" (read at 500 dpi, no bar visible over the second u); the sense is u = ū, as in the next sentence. --> Also, for the element of surface of this ellipsoid, we have, <m>\Delta S = \bar{u}^2\Delta S_0</m>. Hence
+            <md>
+                \Delta V = \frac{1}{u}\bar{p}\, \Delta S\, \Delta u.
+            </md>
+            <!-- As printed: 1/u, without a bar over the u. -->
+        </p>
+        <p>
+            Armed with this implement, we may now find the potential of a solid ellipsoid, or, more generally, of the body bounded by two homothetic ellipsoids, <m>u = u_1</m>, <m>u = u_2</m>. We have, for the latter
+            <!-- Original: (30) -->
+            <md>
+                <mrow xml:id="ch7-eq-30" number="yes">U = \lim\sum\frac{\varkappa\, \Delta V}{r} = \varkappa\lim\sum\frac{\bar{p}\, \Delta S\, \Delta u}{u r} = \varkappa\int_{u_1}^{u_2}\frac{1}{u}\iint_S \frac{p\, dS}{r}\, du.</mrow>
+            </md>
+        </p>
+        <p>
+            We notice first that the inner integral is the potential of a charge in equilibrium on the surface of the ellipsoid <m>u = u</m>, since the density of such a charge is proportional to <m>p</m>. Hence the inner integral is constant
+            <!-- page 193 (PDF 207) -->
+            within the inner limiting ellipsoid; that is, it is independent of <m>x</m>, <m>y</m> and <m>z</m>, and is a function of <m>u</m> alone. Hence <m>U</m> is itself constant inside the inner ellipsoid <m>u = u_1</m>, and we find again Newton's theorem (<xref ref="ch1" text="custom">Chapter I</xref>, <xref ref="ch1-ellipsoidal-homoeoid" text="custom">p. 22</xref>), to the effect that <em>an ellipsoidal homoeoid exercises no attraction at points in its interior.</em> In fact, we might have found the law of distribution of a static charge on an ellipsoidal conductor by means of Newton's theorem, but we should still have had left the problem of determining the potential.
+        </p>
+        <p>
+            Let us now revert to the solid ellipsoid, writing accordingly, in <xref ref="ch7-eq-30"/>, <m>u_1 = 0</m>, <m>u_2 = 1</m>. The inner integral is the potential of a spread of density <m>p</m> on the ellipsoid <m>u = u</m> of semi-axes <m>ua</m>, <m>ub</m>, <m>uc</m>. It is therefore, by <xref ref="ch7-eq-29"/>, the potential of a spread of total charge <m>4\pi abcu^3</m>. This potential, as given by <xref ref="ch7-eq-27"/> is
+            <!-- Original: (31) -->
+            <md>
+                <mrow xml:id="ch7-eq-31" number="yes">U_u = 2\pi abcu^3\int_{\lambda(u)}^\infty \frac{ds}{\sqrt{\varphi(u, s)}},</mrow>
+            </md>
+            where
+            <md>
+                \varphi(u, s) = (a^2 u^2 + s)(b^2 u^2 + s)(c^2 u^2 + s),
+            </md>
+            and where <m>\lambda(u)</m> is the greatest root of the equation
+            <md>
+                f(u, \lambda) = \frac{x^2}{a^2 u^2 + \lambda} + \frac{y^2}{b^2 u^2 + \lambda} + \frac{z^2}{c^2 u^2 + \lambda} - 1 = 0.
+            </md>
+            Thus the potential <m>U</m> of the solid ellipsoid, at an exterior point, given by <xref ref="ch7-eq-30"/>, becomes
+            <md>
+                U_e = 2\pi abc\varkappa\int_0^1 u^2\int_{\lambda(u)}^\infty \frac{ds}{\sqrt{\varphi(u, s)}}\, du.
+            </md>
+        </p>
+        <p>
+            This expression can be reduced to a simple integral. We introduce first a new variable of integration in the inner integral, by the substitution <m>s = u^2 t</m>:
+            <md>
+                U_e = 2\pi abc\varkappa\int_0^1 u\int_v^\infty \frac{dt}{\sqrt{\varphi(t)}}\, du, \qquad v = \frac{\lambda(u)}{u^2}.
+            </md>
+            We next employ integration by parts in the outer integral:
+            <md>
+                \int_0^1 u\int_v^\infty \frac{dt}{\sqrt{\varphi(t)}}\, du = \left[\frac{u^2}{2}\int_v^\infty \frac{dt}{\sqrt{\varphi(t)}}\right]_0^1 + \frac{1}{2}\int_0^1 u^2\frac{1}{\sqrt{\varphi(v)}}\frac{dv}{du}\, du.
+            </md>
+            As <m>v</m> is the greatest root of the equation
+            <!-- Original: (32) -->
+            <md>
+                <mrow xml:id="ch7-eq-32" number="yes">\frac{x^2}{a^2 + v} + \frac{y^2}{b^2 + v} + \frac{z^2}{c^2 + v} = u^2,</mrow>
+            </md>
+            it always decreases as <m>u</m> increases, and hence may be used as a variable of integration in place of <m>u</m>. For <m>u = 1</m>, <m>v = \lambda</m>, the greatest root of the
+            <!-- page 194 (PDF 208) -->
+            equation <m>f(\lambda) = 0</m>, while as <m>u</m> approaches <m>0</m>, <m>v</m> becomes infinite. Hence
+            <md>
+                U_e = \pi abc\varkappa\left\{\int_\lambda^\infty \frac{dt}{\sqrt{\varphi(t)}} - \int_\lambda^\infty \left[\frac{x^2}{a^2 + v} + \frac{y^2}{b^2 + v} + \frac{z^2}{c^2 + v}\right]\frac{dv}{\sqrt{\varphi(v)}}\right\}.
+            </md>
+            or, finally
+            <!-- Original: (33) -->
+            <md>
+                <mrow xml:id="ch7-eq-33" number="yes">U_e = \pi abc\varkappa\int_\lambda^\infty \left[1 - \frac{x^2}{a^2 + s} - \frac{y^2}{b^2 + s} - \frac{z^2}{c^2 + s}\right]\frac{ds}{\sqrt{\varphi(s)}}.</mrow>
+            </md>
+        </p>
+        <p>
+            To find the potential at an interior point, let <m>u = u_0</m> characterize the ellipsoid of the family of similar ellipsoids which passes through the point <m>P(x, y, z)</m>. We shall now have to break the integral <xref ref="ch7-eq-30"/>,<mdash/>always with <m>u_1 = 0</m>, <m>u_2 = 1</m><mdash/>into two, since for the ellipsoids <m>u \lt u_0</m>, <m>P</m> is an exterior point. For the first, we still use for the inner integral in <xref ref="ch7-eq-30"/> the value <xref ref="ch7-eq-31"/>. For the second, we have merely, by <xref ref="ch7-eq-27"/>, to replace the lower limit by <m>0</m>. Accordingly we have
+            <md>
+                U_i = 2\pi abc\varkappa\left[\int_0^{u_0} u\int_v^\infty \frac{dt}{\sqrt{\varphi(t)}}\, du + \int_{u_0}^1 u\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}}\, du\right].
+            </md>
+            In the first integral, we carry out an integration by parts. In the second, the inner integral is a constant. We note that when <m>v = 0</m>, <m>u = u_0</m>, by <xref ref="ch7-eq-32"/>, since <m>P(x, y, z)</m> lies on the ellipsoid <m>u = u_0</m>. We have, then,
+            <md>
+                <mrow>U_i \amp = 2\pi abc\varkappa\left[\frac{u^2}{2}\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}}\,\Bigg|_0^{u_0} + \frac{1}{2}\int_0^{u_0} u^2\frac{1}{\sqrt{\varphi(v)}}\frac{dv}{du}\, du + \frac{1 - u_0^2}{2}\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}}\right]</mrow>
+                <mrow>\amp = \pi abc\varkappa\left\{u_0^2\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}} - \int_0^\infty \left[\frac{x^2}{a^2 + v} + \frac{y^2}{b^2 + v} + \frac{z^2}{c^2 + v}\right]\frac{dv}{\sqrt{\varphi(t)}}\right.</mrow>
+                <mrow>\amp \qquad \left. + (1 - u_0^2)\int_0^\infty \frac{dt}{\sqrt{\varphi(t)}}\right\},</mrow>
+            </md>
+            <!-- As printed: dv/√φ(t) in the second line (read at 600 dpi); by the pattern of the exterior case, dv/√φ(v). -->
+            <!-- In the first line the vertical bar after the first integral has no lower limit; the limits 0 and u₀ stand at the bar. -->
+            that is,
+            <!-- Original: (34) -->
+            <md>
+                <mrow xml:id="ch7-eq-34" number="yes">U_i = \pi abc\varkappa\int_0^\infty \left[1 - \frac{x^2}{a^2 + s} - \frac{y^2}{b^2 + s} - \frac{z^2}{c^2 + s}\right]\frac{ds}{\sqrt{\varphi(s)}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Thus in the interior of the ellipsoid, the potential is a quadratic function of <m>x</m>, <m>y</m> and <m>z</m>:
+            <!-- Original: (35) -->
+            <md>
+                <mrow xml:id="ch7-eq-35" number="yes">U_i = -Ax^2 - By^2 - Cz^2 + D,</mrow>
+            </md>
+            where
+            <md>
+                A = \pi abc\varkappa\int_0^\infty \frac{ds}{(a^2 + s)\sqrt{\varphi(s)}}, \qquad D = \pi abc\varkappa\int_0^\infty \frac{ds}{\sqrt{\varphi(s)}},
+            </md>
+            <m>B</m> and <m>C</m> being obtained from <m>A</m> by interchanging <m>b</m> with <m>a</m>, and <m>c</m> with <m>a</m>, respectively.
+        </p>
+        <!-- page 195 (PDF 209) -->
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 6 in small type; the text of the section continues after them. -->
+        <!-- Original: Exercise 1, § 6 -->
+        <exercise xml:id="ch7-ex-6-1">
+            <statement>
+                <p>
+                    Show that the constants <m>A</m>, <m>B</m>, <m>C</m> are the same for all similar ellipsoids of the same density. Hence infer Newton's theorem on the ellipsoidal homoeoid. Find the value of the potential at interior points in terms of a single integral.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 6 -->
+        <exercise xml:id="ch7-ex-6-2">
+            <statement>
+                <p>
+                    Specialize the results obtained for the potential at exterior and interior points of a homogeneous ellipsoid to the case of the sphere.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 3, § 6 -->
+        <exercise xml:id="ch7-ex-6-3">
+            <statement>
+                <p>
+                    Obtain from the potential the components of force at interior and exterior points of a homogeneous ellipsoid. Verify directly that the formulas <xref ref="ch7-eq-33"/> and <xref ref="ch7-eq-35"/> define a potential for which <m>\nabla^2 U_e = 0</m>, <m>\nabla^2 U_i = -2(A + B + C) = -4\pi\varkappa</m>. Verify that the potential and force are everywhere continuous, and that <m>\varrho U_e</m> approaches the total mass as <m>\varrho</m> become infinite.<!-- "become" as printed. -->
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 4, § 6 -->
+        <exercise xml:id="ch7-ex-6-4">
+            <statement>
+                <p>
+                    Show that in the interior of a homogeneous ellipsoid, the equipotentials are similar and similarly placed ellipsoids of more nearly spherical form than the given ellipsoid. Show by means of the developments of the preceding chapter that these equipotentials join on continuously, with continuously turning tangent planes, to the equipotentials outside the ellipsoid, but, as a rule, with breaks in the curvatures.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 5, § 6 -->
+        <exercise xml:id="ch7-ex-6-5">
+            <statement>
+                <p>
+                    In finding the solution of the conductor problem, we saw that a family of confocal ellipsoids, <m>\lambda = \text{const}</m> would be equipotentials. Show that a necessary and sufficient condition that a family of surfaces <m>F(x, y, z) = C</m>, where <m>F(x, y, z)</m> has continuous partial derivatives of the second order, may be equipotential surfaces of a Newtonian potential (solution of Laplace's equation) is that <m>\frac{\nabla^2 F}{(\nabla F)^2}</m> is a function <m>\varphi(F)</m> of <m>F</m> only. Show that if this condition is fulfilled, the potential is
+                    <md>
+                        U = c_1\int^F e^{-\int^t \varphi(t)\, dt}\, dt + c_2.
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 6, § 6 -->
+        <exercise xml:id="ch7-ex-6-6">
+            <statement>
+                <p>
+                    Specialize the formulas for the potential of a homogeneous ellipsoid to the cases of prolate and oblate spheroids, evaluating the integrals which occur. Answers, for the prolate spheroid,
+                    <md>
+                        U_e = \frac{6E}{f^2}\left[\frac{4x^2 - 2r^2 - f^2}{2f}\log\sqrt{\frac{s - f}{s + f}} + \frac{s^2(2x^2 - r^2) - 2f^2 x^2}{s(s^2 - f^2)}\right],
+                    </md>
+                    <!-- The minus sign in s² - f² of the last denominator is faint. -->
+                    for the oblate spheroid,
+                    <md>
+                        U_e = \frac{6E}{f^2}\left[\frac{4z^2 - 2r^2 + f^2}{2f}\sin^{-1}\frac{f}{s} + \frac{s^2(r^2 - 2z^2) - f^2 r^2}{s^2\sqrt{s^2 - f^2}}\right],
+                    </md>
+                    <!-- The minus signs in 4z² - 2r² and in s² - f² under the root are faint. -->
+                    where <m>f</m> is the distance between the foci of a meridian section, <m>s</m> the sum of the focal radii to <m>P</m>, <m>x</m>, or <m>z</m>, the distance of <m>P</m> from the equatorial plane, and <m>r</m> the distance from <m>P</m> to the axis. In both cases <m>U_i</m> is obtained from <m>U_e</m> by replacing <m>s</m> by <m>2a</m>, the maximum diameter of the ellipsoid.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: italic run-in head "Numerical Computation." -->
+        <paragraphs xml:id="ch7-numerical-computation">
+            <title>Numerical Computation</title>
+            <p>
+                The computation of the potential and of the forces due to the distributions considered above, involves, in general, the solution of cubics and the evaluation of certain elliptic integrals. The approximate solution of the cubics in numerical cases will give no difficulty, but the usual approximation methods for the integrals do not work well on account of the slow convergence of the integrals. They are
+                <!-- page 196 (PDF 210) -->
+                probably best handled by reducing them to normal forms and having recourse to tables<!-- Original: footnote 1, page 196 --><fn>The definitions of the Legendre normal forms, and brief tables of their values may be found in B. O. Pierce<!-- As printed: "Pierce"; the author of A Short Table of Integrals is B. O. Peirce. -->, <pubtitle>A Short Table of Integrals</pubtitle>, Boston. A discussion of elliptic integrals may be found in the ninth chapter of Osgood's <pubtitle>Advanced Calculus</pubtitle>.</fn>.
+            </p>
+        </paragraphs>
+        <!-- Original: bold italic head "Exercises.", Exercises 7 to 9 in small type, ending the section; the numbering continues from Exercises 1 to 6 above. -->
+        <exercises xml:id="ch7-exercises-6">
+            <title>Exercises</title>
+            <!-- Original: Exercise 7, § 6 -->
+            <exercise xml:id="ch7-ex-6-7">
+                <statement>
+                    <p>
+                        Writing the formula <xref ref="ch7-eq-33"/> in the form
+                        <md>
+                            U_e = \pi abc\varkappa[D(\lambda) - A(\lambda)x^2 - B(\lambda)y^2 - C(\lambda)z^2],
+                        </md>
+                        and writing
+                        <md>
+                            <mrow>\sqrt{a^2 + s} = \frac{\sqrt{a^2 - c^2}}{\sin\varphi}, \quad \sqrt{a^2 + \lambda} = \frac{\sqrt{a^2 - c^2}}{\sin\vartheta}, \quad 0 \leqq \vartheta \leqq \frac{\pi}{2},</mrow>
+                            <mrow>k = \sqrt{\frac{a^2 - b^2}{a^2 - c^2}}, \quad k' = \sqrt{1 - k^2} = \sqrt{\frac{b^2 - c^2}{a^2 - c^2}},</mrow>
+                        </md>
+                        <!-- The first sign in 0 ≦ ϑ ≦ π/2 is broken, showing as a dot; read as ≦, like the second. -->
+                        show that
+                        <md>
+                            <mrow>A(\lambda) \amp = \frac{2}{(a^2 - c^2)^{\frac{3}{2}} k^2}[F(k, \vartheta) - E(k, \vartheta)],</mrow>
+                            <mrow>B(\lambda) \amp = \frac{2}{(a^2 - c^2)^{\frac{3}{2}} k^2 k'^2}\left[E(k, \vartheta) - k'^2 F(k, \vartheta) - k^2\frac{\sin\vartheta\cos\vartheta}{\sqrt{1 - k^2\sin^2\vartheta}}\right],</mrow>
+                            <mrow>C(\lambda) \amp = \frac{2}{(a^2 - c^2)^{\frac{3}{2}} k'^2}\left[\frac{\sin\vartheta\sqrt{1 - k^2\sin^2\vartheta}}{\cos\vartheta} - E(k, \vartheta)\right],</mrow>
+                            <mrow>D(\lambda) \amp = -\frac{2}{(a^2 - c^2)^{\frac{1}{2}}} F(k, \vartheta).</mrow>
+                        </md>
+                        <!-- In D(λ) the page shows an equals sign followed by a separate minus sign, read at 500 dpi; kept as printed. D(λ) is a positive integral, so the minus sign may be a misprint. The minus sign inside (a² - c²) of D(λ) has not printed; supplied as in A, B and C. The minus signs in the brackets of A and B are faint. -->
+                    </p>
+                    <p>
+                        In the derivation of the above values for <m>B(\lambda)</m> and <m>C(\lambda)</m>, reduction formulas are needed. These may be obtained by differentiating
+                        <md>
+                            \frac{\sin\varphi\cos\varphi}{\sqrt{1 - k^2\sin^2\varphi}} \quad\text{and}\quad \frac{\sin\varphi\sqrt{1 - k^2\sin^2\varphi}}{\cos\varphi}.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 6 -->
+            <exercise xml:id="ch7-ex-6-8">
+                <statement>
+                    <p>
+                        An ellipsoidal conductor of semi-axes 7, 5 and 1 carries a unit charge in equilibrium<!-- No full stop is visible after "equilibrium" on the page. --> Determine the potential on the ellipsoid, and at points on the axes distant 20 units from the center. Compare these values with those of the potential at the last three points due to a unit charge on a small spherical conductor with the same center. Give the results to at least three significant figures.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 9, § 6 -->
+            <exercise xml:id="ch7-ex-6-9">
+                <statement>
+                    <p>
+                        The same ellipsoid, instead of being charged, is filled with homogeneously distributed attracting matter, of total mass 1. Find the potential at the same three exterior points, and determine the coefficients of the quadratic expression giving the potential at interior points. Plot the section, by the plane containing the greatest and least diameters, of the material ellipsoid, and of several interior equipotential surfaces.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 7. Remarks on the Analytic Continuation of Potentials -->
+    <section xml:id="ch7-analytic-continuation">
+        <title>Remarks on the Analytic Continuation of Potentials</title>
+        <p>
+            Newtonian potentials are analytic at the points of free space. On the other hand, the potentials, or some of their derivatives, are discontinuous
+            <!-- page 197 (PDF 211) -->
+            on surfaces bearing masses, or bounding regions containing masses. But if the surfaces and the densities are analytic, the potentials to either side of the surfaces, as we have seen in special cases, may be analytic, and may be continued analytically across the surfaces. This is not in contradiction with the results of the last chapter, it simply means that the functions representing the potentials, when so continued, cease to represent the potentials on the farther sides of the surfaces.
+        </p>
+        <p>
+            Take, for instance, the potential of a charge <m>E</m> on the surface of a spherical conductor of radius <m>a</m>. Inside the sphere, the potential has the constant value <m>\frac{E}{a}</m>. Outside, it is <m>\frac{E}{\varrho}</m>. The first is analytic throughout space. The second is analytic except at the origin. For <m>\varrho \lt a</m>, <m>\frac{E}{\varrho}</m> no longer represents the potential of the charge on the given sphere. It does, however, represent the potential of the same charge on any smaller concentric sphere of radius <m>b</m>, as long as <m>\varrho \gt b</m>. This is an example of the fact that one and the same function may be the potential of different distributions in a region exterior to both. We shall see later (p. 222<!-- XREF: ch8, page 222 (PDF 236), the uniqueness of the distribution producing a potential given throughout space; section not settled -->) that when, and only when, the potential is given throughout all of space, the distribution of masses producing that potential is uniquely determined.
+        </p>
+        <p>
+            The potential, at exterior points, of a charge in equilibrium on an ellipsoidal conductor can also be continued into the interior, when it will also be the potential of an equal charge in equilibrium on a smaller confocal ellipsoid at exterior points. In fact, this holds for <m>\lambda \gt -c^2</m>, and even in the limit, so that the same function can represent the potential of an elliptic lamina. Here the function ceases to be analytic on the edge of the lamina<mdash/>but only on the edge. It can therefore be continued across the lamina. Here it ceases to be the potential of the lamina, because that potential must have a break in its normal derivative on the lamina. The function cannot therefore be single valued (see the <xref ref="ch7-ex-7" text="custom">exercise, to follow</xref>).
+        </p>
+        <p>
+            A potential, then, can be due to various distributions. We shall see that it can always be regarded as due to masses nearer to the attracted particle than those which first determine it. Whether the masses may be made more distant or not is usually a question to be decided in special cases<!-- Original: footnote 1, page 197 --><fn>The formulas of the last chapter show that if a potential of a volume distribution can be continued analytically across an analytic bounding surface from either side, the density, if it satisfies a Hölder condition, must be analytic, and similar results hold for other distributions. Conversely, it can be shown that analytic densities on analytic surfaces always yield potentials which are analytically continuable across the surfaces, and similarly for volume distributions with analytic densities. For references, see the <pubtitle>Enzyklopädie der Mathematischen Wissenschaften</pubtitle>, II C 3, Lichtenstein, p. 209.<!-- The dots over the o of "Hölder" have not printed; written ö, as elsewhere in the book. --></fn>.
+        </p>
+        <!-- page 198 (PDF 212) -->
+        <!-- Original: bold italic head "Exercise.", one unnumbered exercise in small type, ending the section -->
+        <exercises xml:id="ch7-exercises-7">
+            <title>Exercise</title>
+            <exercise xml:id="ch7-ex-7">
+                <statement>
+                    <p>
+                        Specialize the result <xref ref="ch7-eq-27"/> to the case of a charge on an oblate spheroid, and evaluate the integral. Show that
+                        <md>
+                            \lambda = \frac{(r_1 + r_2)^2}{2} - a^2,
+                        </md>
+                        <!-- The denominator 2 is clear on the page. -->
+                        where <m>r_1</m> and <m>r_2</m> are the extreme distances from <m>P</m> to the circumference of the limiting circular lamina. Thus obtain the result in the form
+                        <md>
+                            U_e = \frac{E}{a}\sin^{-1}\frac{2a}{r_1 + r_2},
+                        </md>
+                        the branch of the inverse sine being so determined that <m>U_e</m> vanishes at infinity. Thus show that <m>U_e</m> is continuable across the limiting lamina, and forms then a <em>two</em>-valued function of the position of <m>P</m>. Note that <m>U_e</m> is constant on a system of confocal spheroids, and that on the axis, it is equal to <m>\frac{E}{a}</m> times the angle subtended at <m>P</m> by a radius of the limiting lamina.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 8. Further Examples Leading to Solutions of Laplace's Equation -->
+    <section xml:id="ch7-further-examples">
+        <title>Further Examples Leading to Solutions of Laplace's Equation</title>
+        <!-- Original: italic run-in head "Steady Flow of Heat in an Infinite Strip." -->
+        <paragraphs xml:id="ch7-heat-strip">
+            <title>Steady Flow of Heat in an Infinite Strip</title>
+            <p>
+                Suppose we have a very long strip of homogeneous metal, so long that we may idealize it as infinitely long. Let its two edges be kept at the temperature <m>0</m>, and let one end be kept at temperatures which are a given function of position along that end. Let the faces be insulated. What will be the distribution of temperatures in the strip when a steady state is realized?
+            </p>
+            <p>
+                Let the strip lie in the region of the <m>(x, y)</m>-plane
+                <md>
+                    R\colon \quad 0 \leqq x \leqq \pi, \; y \geqq 0.
+                </md>
+                We have, then, for the temperature <m>U</m>, the conditions
+                <md>
+                    <mrow>\amp \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} = 0 \text{ in } R,</mrow>
+                    <mrow>\amp U = 0 \text{ for } x = 0 \text{ and } x = \pi,</mrow>
+                    <mrow>\amp U = f(x) \text{ for } 0 \leqq x \leqq \pi \text{ and } y = 0,</mrow>
+                    <mrow>\amp U \text{ continuous and bounded.}</mrow>
+                </md>
+            </p>
+            <p>
+                We follow a method used by Daniel Bernouilli<!-- As printed: "Bernouilli", here, in "Bernouilli's principle" and on page 202; the name is Bernoulli. --><!-- Original: footnote 1, page 198 --><fn><pubtitle>Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae</pubtitle>, Vol. 19, (1775), p. 239.</fn> in a discussion of the vibrating string, and called by Euler <em>Bernouilli's principle</em>. It consists in finding particular solutions of the differential equation, and building up the desired solution as a linear combination of the particular solutions with constant coefficients, a process here rendered feasible by the linear homogeneous character of Laplace's equation. For, because of this character, a constant times a solution is a solution, and a sum of solutions is a solution.
+            </p>
+            <!-- page 199 (PDF 213) -->
+            <p>
+                The method of finding particular solutions consists in seeking to satisfy the differential equation by a product of functions, of which each depends on one variable only. The solution of the partial differential equation is then reduced to the solution of ordinary differential equations. Thus if <m>X</m> is a function of <m>x</m> only, and <m>Y</m> of <m>y</m> only, <m>U = XY</m> will satisfy Laplace's equation provided
+                <md>
+                    X''Y + XY'' = 0,
+                </md>
+                or
+                <md>
+                    \frac{X''}{X} = -\frac{Y''}{Y}.
+                </md>
+                As the left hand member does not depend on <m>y</m>, and the right hand member does not depend on <m>x</m>, neither can depend on either. Hence both are equal to a constant, which we shall write <m>-c^2</m>. Then
+                <md>
+                    X'' + c^2 X = 0, \qquad Y'' - c^2 Y = 0,
+                </md>
+                and we find, accordingly, four types of particular solutions:
+                <md>
+                    U = XY = e^{cy}\cos cx, \quad e^{-cy}\cos cx, \quad e^{cy}\sin cx, \quad e^{-cy}\sin cx.
+                </md>
+            </p>
+            <p>
+                The first and third are not bounded in <m>R</m>, and we therefore reject them. The first does not vanish for <m>x = 0</m>.<!-- As printed: "The first" (clear on the page); the first has just been rejected, and it is the second, e^{-cy} cos cx, that does not vanish for x = 0. --> But the fourth does. The fourth will also vanish for <m>x = \pi</m>, for all values of <m>y</m>, provided <m>\sin\pi c = 0</m>. This equation is satisfied for <m>c = 1, 2, 3, \dots</m>. Thus we have an infinity of solutions of Laplace's equation, all satisfying all but the third of the conditions to be met.
+            </p>
+            <p>
+                The question is now, can we build up the desired solution, fulfilling the third condition, in the form
+                <md>
+                    U = \sum_1^\infty b_n e^{-ny}\sin nx?
+                </md>
+                If so, and if the series converges for <m>y = 0</m>, the third condition demands that
+                <md>
+                    f(x) = \sum_1^\infty b_n\sin nx \qquad 0 \leqq x \leqq \pi.
+                </md>
+                We are thus led to a problem in Fourier series, and if <m>f(x)</m> can be expanded in a series of this type which converges at every point of the interval, it is not difficult to show that the above series for <m>U</m> satisfies the conditions of the problem. We shall not consider questions of convergence at present. For Fourier series, a discussion of this topic will be found in <xref ref="ch12-fourier-convergence" text="custom">Chapter XII, § 9</xref>. For reasonably smooth functions, the convergence is assured.
+            </p>
+        </paragraphs>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 3 in small type; the text of the section continues after them. -->
+        <!-- Original: Exercise 1, § 8 -->
+        <exercise xml:id="ch7-ex-8-1">
+            <statement>
+                <p>
+                    Show that if in the above problem <m>f(x) = 1</m>, we are led to the solution
+                    <md>
+                        U = \frac{4}{\pi}\left[e^{-y}\sin x + \frac{1}{3}e^{-3y}\sin 3x + \frac{1}{5}e^{-5y}\sin 5x \dots\right] = \frac{2}{\pi}\tan^{-1}\frac{\sin x}{\sinh y},
+                    </md>
+                    <!-- page 200 (PDF 214) -->
+                    the inverse tangent lying in the interval <m>\left(0, \frac{\pi}{2}\right)</m>. Show that <m>U</m> satisfies the conditions of the problem, except at the corners, where they are contradictory. Draw the isothermals for small <m>x</m> and <m>y</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 8 -->
+        <exercise xml:id="ch7-ex-8-2">
+            <statement>
+                <p>
+                    Solve the problem of the text with the alteration that the edges <m>x = 0</m> and <m>x = \pi</m> are insulated instead of kept at the temperature <m>0</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 3, § 8 -->
+        <exercise xml:id="ch7-ex-8-3">
+            <statement>
+                <p>
+                    Five of the faces of a homogeneous cube are kept at the temperature <m>0</m>, while the sixth is kept at temperatures which are a given function of position on this face. Show how to determine the temperatures in the interior, assumed stationary.
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            If, instead of having finite breadth, the plate occupies the whole upper half of the <m>(x, y)</m>-plane, the method of series is not available. Instead of replacing <m>c</m> in a particular solution by a variable <m>n</m> taking on positive integral values, multiplying by a function of <m>n</m> and summing, we may, however, replace it by a variable <m>\alpha</m>, taking on continuous values, multiply by a function of <m>\alpha</m>, and integrate. In fact, we assume
+            <md>
+                U(x, y) = \int_0^\infty e^{-\alpha y}[A(\alpha)\cos\alpha x + B(\alpha)\sin\alpha x]\, d\alpha.
+            </md>
+            Waiving the justification of the steps, we now set <m>y = 0</m>. If <m>U</m> is to take on the assigned values <m>f(x)</m> on the edge <m>y = 0</m> of the plate, we should have
+            <md>
+                f(x) = \int_0^\infty [A(\alpha)\cos\alpha x + B(\alpha)\sin\alpha x]\, d\alpha.
+            </md>
+            The question then arises, can <m>A(\alpha)</m> and <m>B(\alpha)</m> be so chosen that an arbitrary function <m>f(x)</m> is represented by this formula? The answer is contained in the following identity, known as Fourier's integral theorem<!-- Original: footnote 1, page 200 --><fn xml:id="ch7-fn-fourier-integral">See, for instance, Riemann-Weber, <pubtitle>Die Differential- und Integralgleichungen der Mechanik und Physik</pubtitle>, Vol. I, Chapter IV, § 3. Braunschweig 1925; Carslaw, <pubtitle>Introduction to the Theory of Fourier's Series and Integrals</pubtitle>, Chapter X, London 1921.</fn>
+            <md>
+                f(x) = \frac{1}{\pi}\int_{-\infty}^{+\infty} f(\xi)\int_0^\infty \cos\alpha(x - \xi)\, d\alpha\, d\xi,
+            </md>
+            which is valid, and in which the order of integration can be inverted, provided <m>f(x)</m> satisfies certain conditions of smoothness and of behavior at infinity. In fact, if these conditions are met, the choice
+            <md>
+                A(\alpha) = \frac{1}{\pi}\int_{-\infty}^\infty \cos\alpha\xi\, f(\xi)\, d\xi, \qquad B(\alpha) = \frac{1}{\pi}\int_{-\infty}^\infty \sin\alpha\xi\, f(\xi)\, d\xi
+            </md>
+            meets the requirements of the problem, and the solution is
+            <md>
+                U(x, y) = \frac{1}{\pi}\int_{-\infty}^\infty f(\xi)\int_0^\infty e^{-\alpha y}\cos\alpha(x - \xi)\, d\alpha\, d\xi.
+            </md>
+        </p>
+        <!-- page 201 (PDF 215) -->
+        <!-- Original: bold italic head "Exercise.", one unnumbered exercise in small type; the text of the section continues after it. -->
+        <exercise xml:id="ch7-ex-8">
+            <statement>
+                <p>
+                    Determine the stationary temperatures in a homogeneous isotropic plate occupying a half-plane, when a strip of length 2 of the edge is kept at the temperature 1, while the rest of the edge is kept at the temperature 0. Answer, <m>U(x, y) = \frac{\vartheta}{\pi}</m>, where <m>\vartheta</m> is the angle subtended at the point <m>(x, y)</m> by the segment kept at the temperature 1.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: italic run-in head "Flow of Heat in a Circular Cylinder." -->
+        <paragraphs xml:id="ch7-heat-cylinder">
+            <title>Flow of Heat in a Circular Cylinder</title>
+            <p>
+                To solve Laplace's equation in a way to get solutions adaptable to problems dealing with circular cylinders, we start with that equation in cylindrical coördinates
+                <md>
+                    \nabla^2 U = \frac{1}{\varrho}\frac{\partial}{\partial\varrho}\varrho\frac{\partial U}{\partial\varrho} + \frac{1}{\varrho^2}\frac{\partial^2 U}{\partial\varphi^2} + \frac{\partial^2 U}{\partial z^2} = 0,
+                </md>
+                <!-- In this and the next displays the φ of ∂φ², dφ² is a small upright form that looks like q; read as φ, the cylindrical coördinate (Exercise 3, § 3, and Φ = cos nφ below). -->
+                and seek solutions of the form <m>R\Phi Z</m>. For such a solution
+                <md>
+                    \frac{\dfrac{1}{\varrho}\dfrac{d}{d\varrho}\varrho\dfrac{dR}{d\varrho}}{R} + \frac{1}{\varrho^2}\frac{\dfrac{d^2\Phi}{d\varphi^2}}{\Phi} + \frac{\dfrac{d^2 Z}{dz^2}}{Z} = 0.
+                </md>
+                The last term depends on <m>z</m> only, and the first two are independent of <m>z</m>. Hence we must have
+                <!-- Original: (36), one number for the two equations, joined by a brace -->
+                <md>
+                    <mrow xml:id="ch7-eq-36" number="yes">\left\{\begin{aligned} \amp \frac{d^2 Z}{dz^2} - c_1 Z = 0, \\ \amp \frac{\dfrac{1}{\varrho}\dfrac{d}{d\varrho}\varrho\dfrac{dR}{d\varrho}}{R} + \frac{\dfrac{d^2\Phi}{d\varphi^2}}{\Phi} + c_1\varrho^2 = 0. \end{aligned}\right.</mrow>
+                </md>
+                <!-- As printed: the second equation of (36) is the preceding equation multiplied by ϱ² in its second and third terms, but its first term keeps the factor 1/ϱ without the factor ϱ²; likewise (38) below. Possibly the author's; kept as printed. -->
+                The second equation leads, by similar reasoning, to
+                <!-- Original: (37) -->
+                <md>
+                    <mrow xml:id="ch7-eq-37" number="yes">\frac{d^2\Phi}{d\varphi^2} - c_2\Phi = 0,</mrow>
+                </md>
+                <!-- Original: (38) -->
+                <md>
+                    <mrow xml:id="ch7-eq-38" number="yes">\frac{1}{\varrho}\frac{d}{d\varrho}\varrho\frac{dR}{d\varrho} + (c_2 + c_1\varrho^2)R = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                If <m>U</m> is to be a one-valued function in the cylinder<mdash/>which we assume to have the axis of the cylindrical coördinates as axis<mdash/>, <m>\Phi</m> must be a function of <m>\varphi</m> with period <m>2\pi</m>. It follows that in <xref ref="ch7-eq-37"/>, <m>c_2</m> must have the form <m>c_2 = -n^2</m>, where <m>n</m> is an integer. Hence
+                <md>
+                    \Phi = \cos n\varphi \quad\text{or}\quad \sin n\varphi.
+                </md>
+            </p>
+            <p>
+                The character of <m>c_1</m> will depend on the given boundary conditions. We leave it undetermined for the present. It can be made to disappear from the equation <xref ref="ch7-eq-38"/> by introducing a new independent variable, <m>x = \sqrt{c_1}\varrho</m>. The equation then becomes
+                <!-- Original: (39) -->
+                <md>
+                    <mrow xml:id="ch7-eq-39" number="yes">\frac{d^2 R}{dx^2} + \frac{1}{x}\frac{dR}{dx} + \left(1 - \frac{n^2}{x^2}\right)R = 0.</mrow>
+                </md>
+                <!-- page 202 (PDF 216) -->
+                This is known as <em>Bessel's equation</em>, and its solutions, as <em>Bessel functions</em><!-- Original: footnote 1, page 202 --><fn>Bessel, <articletitle>Untersuchungen des Theils der planetarischen Störungen, welcher aus der Bewegung der Sonne entsteht</articletitle>, <pubtitle>Abhandlungen der Königlichen Akademie der Wissenschaften zu Berlin</pubtitle>, mathematische Klasse, 1824, pp. 1<ndash/>52. Special cases of Bessel functions had been considered by D. Bernouilli and by Euler. See Watson, <pubtitle>Treatise on the Theory of Bessel Functions</pubtitle>, Cambridge, 1922, Chapter I.<!-- The word "der" before "Bewegung" is blotted on the page; read as "der", the word the title requires. --></fn>.
+            </p>
+            <p>
+                By the power series method, a solution of this differential equation may be found:
+                <md>
+                    <!-- Original: (40), at the left of the first line, one number for the two lines -->
+                    <mrow xml:id="ch7-eq-40" number="yes">R = J_n(x) \amp = \sum_0^\infty \frac{(-1)^k\left(\frac{x}{2}\right)^{n + 2k}}{k!\,(n + k)!}</mrow>
+                    <mrow>\amp = \frac{x^n}{2^n\cdot n!}\left[1 - \frac{x^2}{2(2n + 2)} + \frac{x^4}{2\cdot 4(2n + 2)(2n + 4)} - \cdots\right].</mrow>
+                </md>
+                The series is always convergent, and represents <em>Bessel's function of the first kind of order <m>n</m></em>. No solution of the differential equation other than a constant times <m>J_n(x)</m> remains finite at the origin.
+            </p>
+            <p>
+                When we know a particular solution of an ordinary homogeneous linear differential equation of the second order, we may reduce the problem of finding the general solution to a quadrature. Thus if we substitute in the differential equation
+                <md>
+                    R = uJ_n(x),
+                </md>
+                and integrate the resulting differential equation for <m>u</m>, we find
+                <md>
+                    R = cJ_n(x)\int\frac{dx}{xJ_n^2(x)} + c'J_n(x).
+                </md>
+                The second term of this solution is the Bessel function of the first kind. The first term, with the constant of integration properly fixed, is <em>Bessel's function of the second kind of order <m>n</m></em>.
+            </p>
+            <p>
+                If the problem is to find the stationary distribution of temperatures in an infinite homogeneous cylinder
+                <md>
+                    \varrho \leqq a, \quad z \geqq 0,
+                </md>
+                the temperature being kept at <m>0</m> on the curved surface <m>\varrho = a</m>, and kept at values given by a function <m>f(\varrho)</m> on the plane face <m>z = 0</m> (where, for simplicity we have assumed these temperatures to depend only on <m>\varrho</m>), we should expect the internal temperatures to be independent of <m>\varphi</m>. Accordingly, we should take <m>n = 0</m>. Then we should have, as particular solutions
+                <md>
+                    U = J_0(\sqrt{c_1}\varrho)e^{\sqrt{c_1}z} \quad\text{and}\quad U = J_0(\sqrt{c_1}\varrho)e^{-\sqrt{c_1}z}.
+                </md>
+                <!-- page 203 (PDF 217) -->
+                If the temperatures are to be bounded, the first of these must be rejected. Solutions involving Bessel functions of the second kind are also to be rejected, since they become infinite for <m>\varrho = 0</m>. Accordingly, we take the solution
+                <md>
+                    U = J_0(\sqrt{c_1}\varrho)e^{-\sqrt{c_1}z},
+                </md>
+                and since the temperature is to be <m>0</m> on the wall <m>\varrho = a</m>, for all <m>z</m>, we must have
+                <md>
+                    J_0(\sqrt{c_1}a) = 0.
+                </md>
+                Now <m>J_0(x)</m> has only real positive roots, and of these it has an infinite number<!-- Original: footnote 1, page 203; the mark is printed "1)", the only footnote mark of the chapter with a parenthesis --><fn>See Riemann-Weber, l. c.<!-- the work of the footnote on page 200 -->, Vol. I, p. 337.</fn>). Let them be denoted, in order of increasing magnitude by <m>\alpha_1, \alpha_2, \alpha_3, \dots</m>. The condition on the wall will then be satisfied if <m>\sqrt{c_1} = \frac{\alpha_n}{a}</m>, <m>n = 1, 2, 3, \dots</m>. The problem is thus reduced to the examination of the question as to whether the desired solution can be built up of the particular solutions, that is, in the form
+                <md>
+                    <mrow>U = A_1 J_0\left(\alpha_1\frac{\varrho}{a}\right)e^{-\frac{\alpha_1}{a}z} \amp + A_2 J_0\left(\alpha_2\frac{\varrho}{a}\right)e^{-\frac{\alpha_2}{a}z}</mrow>
+                    <mrow>\amp + A_3 J_0\left(\alpha_3\frac{\varrho}{a}\right)e^{-\frac{\alpha_3}{a}z} + \cdots.</mrow>
+                </md>
+                If we are to satisfy the condition on the plane face of the cylinder, we must be able to develop the function
+                <md>
+                    f(\varrho) = f(at) = F(t)
+                </md>
+                in a series of the form
+                <md>
+                    F(t) = A_1 J_0(\alpha_1 t) + A_2 J_0(\alpha_2 t) + A_3 J_0(\alpha_3 t) + \cdots, \quad 0 \leqq t \leqq 1.
+                </md>
+                This is always possible for sufficiently smooth functions. Moreover, it can be shown that the functions
+                <md>
+                    J_0(\alpha_i t)\sqrt{t} \quad\text{and}\quad J_0(\alpha_k t)\sqrt{t}, \quad i \neq k,
+                </md>
+                are orthogonal on the interval <m>(0, 1)</m> and that
+                <md>
+                    \int_0^1 J_0^2(\alpha_i t)\, t\, dt = \frac{1}{2}J_1^2(\alpha_i),
+                </md>
+                so that if the series is uniformly convergent the coefficients are given by
+                <md>
+                    A_i = \frac{2}{J_1^2(\alpha_i)}\int_0^1 F(t)J_0(\alpha_i t)\, t\, dt.
+                </md>
+            </p>
+        </paragraphs>
+        <!-- page 204 (PDF 218) -->
+        <!-- Original: italic run-in head "Special Spherical Harmonics." -->
+        <paragraphs xml:id="ch7-spherical-harmonics">
+            <title>Special Spherical Harmonics</title>
+            <p>
+                The differential equation for surface spherical harmonics of order <m>n</m>, obtained by the method of substituting a product <m>U = \varrho^n S</m> in Laplace's equation, is
+                <md>
+                    \frac{\partial^2 S}{\partial\varphi^2} + \sin\vartheta\frac{\partial}{\partial\vartheta}\sin\vartheta\frac{\partial S}{\partial\vartheta} + n(n + 1)\sin^2\vartheta\, S = 0,
+                </md>
+                or, with the independent variable <m>u = \cos\vartheta</m>,
+                <md>
+                    \frac{\partial^2 S}{\partial\varphi^2} + (1 - u^2)\left[\frac{\partial}{\partial u}(1 - u^2)\frac{\partial S}{\partial u} + n(n + 1)S\right] = 0.
+                </md>
+                If we seek spherical harmonics which are products of functions each of one variable, <m>S = \Phi P</m>, we see at once that <m>\Phi</m> must be of the form <m>\sin c\varphi</m>, <m>\cos c\varphi</m>, or an exponential function. The only cases in which <m>S</m> will be a one-valued function of position on the whole sphere are those in which <m>\Phi</m> is <m>\cos m\varphi</m> or <m>\sin m\varphi</m>, where <m>m</m> is an integer. Accordingly, we take
+                <md>
+                    S = \cos m\varphi\, P(u), \quad\text{or}\quad S = \sin m\varphi\, P(u),
+                </md>
+                and the differential equation for <m>P(u)</m> is
+                <!-- Original: (41) -->
+                <md>
+                    <mrow xml:id="ch7-eq-41" number="yes">\frac{d}{du}(1 - u^2)\frac{dP}{du} + \left[n(n + 1) - \frac{m^2}{1 - u^2}\right]P = 0.</mrow>
+                </md>
+                This is found to have the solution
+                <md>
+                    P = (1 - u^2)^{\frac{m}{2}}\frac{d^m}{du^m}P_n(u) = P_n^m(u),
+                </md>
+                where <m>P_n(u)</m> is the Legendre polynomial of degree <m>n</m>, and <m>P_n^m(u)</m> is the usual notation for this solution of the equation <xref ref="ch7-eq-41"/>. It is obviously identically <m>0</m> for <m>m \gt n</m>, but not for <m>m \leqq n</m>. Expressed in terms of <m>\vartheta</m>, it is a polynomial of degree <m>n - m</m> in <m>\cos\vartheta</m>, multiplied by <m>\sin^m\vartheta</m>. Giving to <m>m</m> the values <m>0, 1, 2, \dots n</m>, we find the surface spherical harmonics of order <m>n</m>:
+                <md>
+                    <mrow>\amp P_n(u), \amp \amp</mrow>
+                    <mrow>\amp P_n^1(u)\cos\varphi, \amp \amp P_n^1(u)\sin\varphi,</mrow>
+                    <mrow>\amp P_n^2(u)\cos 2\varphi, \amp \amp P_n^2(u)\sin 2\varphi,</mrow>
+                    <mrow>\amp \quad\dots \amp \amp \quad\dots</mrow>
+                    <mrow>\amp P_n^n(u)\cos n\varphi, \amp \amp P_n^n(u)\sin n\varphi,</mrow>
+                </md>
+                These functions are clearly independent, and there are <m>2n + 1</m> of them. They therefore comprise a complete list of surface spherical harmonics of degree <m>n</m>, in terms of which any other can be expressed as a linear homogeneous combination. They are orthogonal on the surface of the unit sphere<mdash/>in fact the integral with respect to <m>\varphi</m> of the product of any two of them, from <m>0</m> to <m>2\pi</m> is <m>0</m>. Moreover, it can be shown that
+                <md>
+                    \int_{-1}^1 [P_n^n(u)]^2\, du = \frac{2}{2n + 1}\frac{(n + m)!}{(n - m)!}.
+                </md>
+                <!-- As printed: P with superscript n (read at 600 dpi; the narrow letter of the subscript, not the wider m of P_n^m above); the right member suggests P_n^m. -->
+            </p>
+            <!-- page 205 (PDF 219) -->
+            <p>
+                The above special surface spherical harmonics vanish on equally spaced meridians, and on parallel circles, dividing the surface of the sphere into curvelinear rectangles. They are sometimes called <em>Tesseral Harmonics</em>. These, and related functions in which <m>n</m> and <m>m</m> are not both integers are adapted for use in problems connected with regions bounded by spherical surfaces, meridian planes, and cones through parallel circles.
+            </p>
+        </paragraphs>
+        <!-- Original: italic run-in head "Lamé Functions." -->
+        <paragraphs xml:id="ch7-lame-functions">
+            <title>Lamé Functions</title>
+            <p>
+                Laplace's equation in ellipsoidal coördinates may be written
+                <md>
+                    <mrow>(\mu - \nu)\sqrt{\varphi(\lambda)}\frac{\partial}{\partial\lambda}\sqrt{\varphi(\lambda)}\frac{\partial U}{\partial\lambda} + (\lambda - \nu)\sqrt{\varphi(-\mu)}\frac{\partial}{\partial\mu}\sqrt{\varphi(-\mu)}\frac{\partial U}{\partial\mu} \amp</mrow>
+                    <mrow>\amp + (\lambda - \mu)\sqrt{\varphi(\nu)}\frac{\partial}{\partial\nu}\sqrt{\varphi(\nu)}\frac{\partial U}{\partial\nu} = 0.</mrow>
+                </md>
+                <!-- As printed: φ(-μ), with the minus sign inside the parentheses (read at 600 dpi), twice; by (22) and (25), √(-φ(μ)) is expected. -->
+                Assuming the product form <m>U = LMN</m> for the solution, we find
+                <md>
+                    (\mu - \nu)L^* + (\lambda - \nu)M^* + (\lambda - \mu)N^* = 0,
+                </md>
+                where <m>L^*</m>, <m>M^*</m>, <m>N^*</m> are functions of <m>\lambda</m>, <m>\mu</m>, <m>\nu</m>, alone, respectively. If we solve this equation for <m>L^*</m>, we see that <m>L^*</m> is linear in <m>\lambda</m>, with coefficients apparently depending on <m>\mu</m> and <m>\nu</m>. But as <m>L^*</m> is independent of these variables, we must have <m>L^* = a\lambda + b</m>, where <m>a</m> and <m>b</m> are constants. It is similar with <m>M^*</m> and <m>N^*</m>. It turns out that <m>L</m>, <m>M</m>, and <m>N</m> are all solutions, in different intervals, of the same differential equation
+                <md>
+                    \sqrt{\varphi(s)}\frac{d}{ds}\sqrt{\varphi(s)}\frac{dL}{ds} + (as + b)L = 0,
+                </md>
+                belonging to the same values of the parameters <m>a</m> and <m>b</m>. The solutions of this differential equation are known as <em>Lamé functions</em>. They are suited to the treatment of problems connected with regions bounded by ellipsoids, or by parts of any surfaces belonging to a system of confocal quadrics.
+            </p>
+            <p>
+                It thus appears that each region gives rise to functions more or less characteristic of the region, and also to a problem of developing an arbitrary function as an infinite series in the characteristic functions with constant coefficients. The treatment of such questions cannot be taken up here, as it would take us too far from the study of the fundamental properties of Newtonian potentials. The above indications have merely the purpose of suggesting the methods that are available for the actual solution of problems connected with Laplace's equation, and for the attaining of numerical results; and at the same time they may give some idea of the extent to which analysis is enriched by a great variety of interesting functions, which are useful in treating the most diverse problems. The reader who wishes to pursue the subject farther will find ample material. From the standpoint of actual application to problems, without much concern as to questions of convergence, he will find stimu<!-- page 206 (PDF 220) -->lating and rich in material Byerly's <pubtitle>Fourier Series and Spherical Harmonics</pubtitle>, Boston, 1902. He will also find interesting the chapters devoted to the subject in the book of Riemann-Weber (l. c. <xref ref="ch7-fn-fourier-integral" text="custom">footnote p. 200</xref>), and Courant-Hilbert, <pubtitle>Methoden der Mathematischen Physik</pubtitle>, Berlin, 1924. A more extensive study of the properties of the various functions may be made with the help of Whittaker and Watson, <pubtitle>A Course in Modern Analysis</pubtitle>, Cambridge, 1927; Bôcher, <pubtitle>Die Reihenentwickelungen der Potentialtheorie</pubtitle>, Leipzig, 1894. See also Carslaw (l. c. <xref ref="ch7-fn-fourier-integral" text="custom">footnote p. 200</xref>). References to further material may be found in the <pubtitle>Encyklopädie der mathematischen Wissenschaften</pubtitle>, Vol. II, especially II, A. 10, <articletitle>Kugelfunktionen</articletitle> etc., A. Wangerin; II, C, 11, <articletitle>Allgemeine Reihenentwickelungen</articletitle>, E. Hilb u. O. Szász.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 9. Electrostatics; Non-homogeneous Media -->
+    <section xml:id="ch7-nonhomogeneous-media">
+        <title>Electrostatics; Non-homogeneous Media</title>
+        <p>
+            We have considered briefly some problems in electrostatics in which it was assumed that there was but one medium present. Before taking up the coexistence of different dielectrics, let us consider the effect on the force due to a single unit point charge at <m>O</m>, of a homogeneous dielectric not a vacuum. The charges on the molecules of this dielectric, having a certain degree of mobility, will move under the influence of the force. We shall reason in a heuristic manner, our object being to make plausible the physical laws which we shall formulate. Their actual justification must rest on experiment.
+        </p>
+        <p>
+            Thinking of the molecules as like small conductors, we should expect the charges to move so as to reduce the potential within each to a constant. Throughout the small region occupied by this conductor, we may regard the potential <m>U' = \frac{1}{\varrho}</m>, of the unit charge at <m>O</m>, as linear. If the gradient of this linear function were increased, the potential within the conductor could be brought to a constant value again by multiplying the induced charges by the same constant, so that <em>the degree of electrification of the molecule is proportional to the inducing force.</em> The charge on the molecule being negative on the side toward <m>O</m>, positive on the side away from <m>O</m>, and of total amount <m>0</m>, its effect at moderate distances away will be sensibly that of a doublet, with axis in the direction of the radius from <m>O</m>, and of moment proportional to the inverse square of the distance from <m>O</m>. The factor of proportionality <m>k</m> will depend on the character of the molecule.
+        </p>
+        <p>
+            Let us now consider the potential of a uniform distribution of these doublets throughout space. We shall ignore the effects of the molecules in inducing charges on each other, a reasonable procedure, in view of their distances apart in comparison with their dimensions. Also, we shall ignore their tendency to move under the force of the charge at <m>O</m>. The sum of their combined effects will be satisfactorily given by an in<!-- page 207 (PDF 221) -->tegral. If there is an average of <m>N</m> molecules per unit of volume, the integral will be that giving the potential of a distribution of doublets of moment density <m>\frac{Nk}{\varrho'^2}</m>, where <m>\varrho'</m> is the distance of the point <m>Q</m> at which the doublet is situated, from <m>O</m> (<xref ref="ch5-figure-19" text="custom">fig. 19</xref>, <xref ref="ch5-figure-19" text="custom">p. 124</xref>). If <m>r</m> denote, as usual, the distance from <m>Q</m> to the point <m>P</m> (a distance <m>\varrho</m> from <m>O</m>) at which the potential is to be reckoned, the potential of the doublet will be (<xref ref="ch3-magnetic-particles" text="custom">p. 66</xref>)
+            <md>
+                \frac{Nk}{\varrho'^2}\frac{\partial}{\partial\varrho'}\frac{1}{r},
+            </md>
+            so that we have, for the potential of the induced charges,
+            <md>
+                U'' = \iiint\frac{Nk}{\varrho'^2}\frac{\partial}{\partial\varrho'}\frac{1}{r}\, dV,
+            </md>
+            the integral being extended over the whole of space. We shall, however, for a later application, first evaluate it when extended over the region between two spheres about <m>O</m> of radii <m>a</m> and <m>b</m>, <m>a \lt b</m>:
+            <md>
+                <mrow>U'' \amp = Nk\int_0^\pi\int_0^{2\pi}\int_a^b \frac{1}{\varrho'^2}\frac{\partial}{\partial\varrho'}\frac{1}{r}\varrho'^2\, d\varrho'\sin\vartheta\, d\varphi\, d\vartheta</mrow>
+                <mrow>\amp = Nk\int_0^\pi\int_0^{2\pi}\left[\frac{1}{r}\right]_{\varrho' = a}^{\varrho' = b}\sin\vartheta\, d\varphi\, d\vartheta</mrow>
+                <mrow>\amp = 4\pi Nk\left[\frac{1}{4\pi\varrho'^2}\int_0^\pi\int_0^{2\pi}\frac{1}{r}\varrho'^2\sin\vartheta\, d\varphi\, d\vartheta\right]_{\varrho' = a}^{\varrho' = b}.</mrow>
+            </md>
+            The quantity in brackets is the potential at <m>P</m> of a unit charge distributed uniformly on the sphere of radius <m>\varrho'</m> about <m>O</m>, and so is equal to <m>\frac{1}{\varrho}</m>, or to <m>\frac{1}{\varrho'}</m>, according as <m>P</m> is outside or inside the sphere. Accordingly we have the three cases,
+            <md>
+                <mrow>U'' \amp = 4\pi Nk\left[\frac{1}{b} - \frac{1}{a}\right] \amp \amp \text{for}\quad \varrho \lt a \lt b,</mrow>
+                <!-- Original: (42), at the left of the middle line, one number for the three lines -->
+                <mrow xml:id="ch7-eq-42" number="yes">U'' \amp = 4\pi Nk\left[\frac{1}{b} - \frac{1}{\varrho}\right] \amp \amp \text{for}\quad a \lt \varrho \lt b,</mrow>
+                <mrow>U'' \amp = 0 \amp \amp \text{for}\quad a \lt b \lt \varrho.</mrow>
+            </md>
+        </p>
+        <p>
+            In particular, if we extend the integration over the whole of space by allowing <m>a</m> to approach <m>O</m><!-- As printed: an italic capital O (read at 600 dpi), not the figure 0. --> and <m>b</m> to become infinite in the second expression, we find
+            <!-- Original: (43) -->
+            <md>
+                <mrow xml:id="ch7-eq-43" number="yes">U'' = -4\pi Nk\frac{1}{\varrho}.</mrow>
+            </md>
+            The constant <m>Nk</m> is always such that this potential is less in magnitude than the inducing potential <m>U' = \frac{1}{\varrho}</m>, so that <em>the effect of the surrounding
+            <!-- page 208 (PDF 222) -->
+            dielectric is to diminish the total potential in a constant ratio.</em> We write
+            <!-- Original: (44) -->
+            <md>
+                <mrow xml:id="ch7-eq-44" number="yes">U = U' + U'' = \frac{1}{\varepsilon r},</mrow>
+            </md>
+            <!-- As printed: εr, with an r (no descender, read at 400 dpi), where U' = 1/ϱ and U'' are in ϱ. -->
+            where
+            <md>
+                \varepsilon = \frac{1}{1 - 4\pi Nk}
+            </md>
+            is known as the <em>dielectric constant</em>, or the <em>inductive capacity of the medium</em>. The formula would indicate that its value is never less than 1, and no substance has been found which is not in harmony with this result.
+        </p>
+        <p>
+            We remark that if the dielectric had been different outside a neighborhood at <m>P</m>, the effect on the potential would simply have been to add to it the potential of distant distributions of charges. We are thus led to the first of the physical assumptions with respect to the effects of dielectrics:
+        </p>
+        <!-- The four physical assumptions (I) to (IV) are printed as paragraphs beginning with the label; kept so. -->
+        <p xml:id="ch7-assumption-1">
+            (I) The charges present in space produce an electric field of force <m>\mathbf{F}(X, Y, Z)</m>, which is conservative, and therefore has a potential <m>U</m>,
+            <md>
+                \mathbf{F} = -\operatorname{grad} U.
+            </md>
+            The potential of an isolated point charge <m>e</m> at <m>Q</m> differs from
+            <md>
+                \frac{e}{\varepsilon r}
+            </md>
+            by a function which has, at <m>Q</m>, the character of the potential of distant charges.
+        </p>
+        <p>
+            If the above potential of an isolated unit point charge be multiplied by a density and integrated over a volume or surface, we should have a gravitational potential with the same density divided by <m>\varepsilon</m>, except for the potential of distant charges, and so should be led to
+        </p>
+        <p xml:id="ch7-assumption-2">
+            (II) The potential of a distribution of volume density <m>\varkappa</m> satisfies, at <m>P</m>, the differential equation
+            <md>
+                \nabla^2 U = -4\pi\frac{\varkappa(P)}{\varepsilon},
+            </md>
+            and the potential of a surface distribution of density <m>\sigma</m> is continuous, at points of the surface, together with its tangential derivatives, while its normal derivatives satisfy the equation
+            <md>
+                \frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-} = -4\pi\frac{\sigma}{\varepsilon}.
+            </md>
+        </p>
+        <p>
+            A surface separating a medium of dielectric constant <m>\varepsilon_1</m> from one of dielectric constant <m>\varepsilon_2</m> requires consideration, even if no inducing charges are on it. Here the induced doublets on one side of the surface have different moments from those on the other side, and there is accordingly an unbalanced induced charge on the surface. In order to obtain a
+            <!-- page 209 (PDF 223) -->
+            suggestion as to the situation, let us consider the case of the field of a unit charge, at the center of a sphere of radius <m>R</m> separating two dielectrics. Employing the formulas <xref ref="ch7-eq-42"/>, with <m>Nk</m> replaced by its value in terms of <m>\varepsilon_1</m> inside the sphere, and in terms of <m>\varepsilon_2</m> outside, and adding in the potential <m>U'</m> of the inducing charge, we find for the potential within and without the sphere, the values
+            <md>
+                <mrow>U_i \amp = \frac{1}{\varepsilon_1\varrho} + \left(\frac{1}{\varepsilon_2} - \frac{1}{\varepsilon_1}\right)\frac{1}{R},</mrow>
+                <mrow>U_e \amp = \frac{1}{\varepsilon_2\varrho}.</mrow>
+            </md>
+            We are thus led to the assumption:
+        </p>
+        <p xml:id="ch7-assumption-3">
+            (III) On a surface separating a medium with one dielectric constant from one with another dielectric constant, no inducing charges being on it, the potential is continuous, together with its tangential derivatives. The normal derivatives, however, are in general discontinuous, and
+            <md>
+                \varepsilon_2\frac{\partial U}{\partial n_+} - \varepsilon_1\frac{\partial U}{\partial n_-} = 0.
+            </md>
+        </p>
+        <p>
+            It has been customary to call the charges placed in the field, as opposed to those induced in the dielectric, the <q>true</q> charges, while the induced charges, as they become evident when there are breaks, or variations, in the inductive capacity <m>\varepsilon</m>, have been called the <q>free</q> charges. The densities <m>\varkappa'</m> and <m>\sigma'</m> of the <q>free</q> charges are given, if inducing charges are at a distance, by
+            <md>
+                \nabla^2 U = -4\pi\varkappa' \quad\text{and}\quad \frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-} = -4\pi\sigma'.
+            </md>
+            In accordance with the modern electronic theory of the atom, however, these old terms are inappropriate, for the <q>free</q> charge is just as actual as the <q>true</q> charge. The above equations, as a matter of fact, give exactly the total charge present. It would be better to call this total charge the <em>true charge</em>, and to call the charges introduced by the experimenter, rather than those induced in the dielectric, the <em>free charges</em>, for they are free to move on the conductors on which they are placed, while the charges induced in the dielectric are bound, each to its molecule.
+        </p>
+        <p xml:id="ch7-assumption-4">
+            (IV) <m>\varrho U</m> remains bounded as <m>\varrho</m> becomes infinite, <m>\varrho</m> being the distance from some fixed point.
+        </p>
+        <p>
+            We now consider briefly two cases in which two dielectric media are present. We have just found the potential of the field of a point charge at the center of a sphere separating two homogeneous dielectrics. We note that in the first dielectric, the effect of the second makes itself felt merely by the addition of a constant to the potential, while in the second dielectric, the situation is as if it alone filled space. The lines of force are exactly as they would be in empty space; only the magnitude of the force experiences a break on the surface separating the media.
+        </p>
+        <!-- page 210 (PDF 224) -->
+        <p>
+            The situation is different, however, if the dividing surface is other than a sphere about the inducing charge. Let us consider the field of a point charge at the origin, the dividing surface being the plane <m>x = a</m>. We seek the potential on the assumption that it is symmetric about the <m>x</m>-axis, so that we may confine ourselves to a meridian plane, say the <m>(x, y)</m>-plane. If we write, in this plane,
+            <md>
+                U = \frac{1}{\varepsilon_1\sqrt{x^2 + y^2}} + V,
+            </md>
+            <m>V</m> will satisfy Laplace's equation everywhere except on the plane <m>x = a</m>, by <xref ref="ch7-assumption-2" text="custom">(II)</xref>, will be continuous everywhere by <xref ref="ch7-assumption-1" text="custom">(I)</xref> and <xref ref="ch7-assumption-3" text="custom">(III)</xref>, and, also by <xref ref="ch7-assumption-3" text="custom">(III)</xref>, will satisfy the equation
+            <md>
+                -\frac{a}{(a^2 + y^2)^{\frac{3}{2}}} + \varepsilon_1\left.\frac{\partial V}{\partial x}\right|_1 = -\frac{\varepsilon_2}{\varepsilon_1}\frac{a}{(a^2 + y^2)^{\frac{3}{2}}} + \varepsilon_2\left.\frac{\partial V}{\partial x}\right|_2.
+            </md>
+            We can satisfy the conditions on <m>V</m> by assuming that in the second medium it is the potential of a point charge at <m>O</m>, and in the first, of a point charge at the symmetric point <m>(2a, 0, 0)</m>:
+            <md>
+                V = \frac{A}{\sqrt{(2a - x)^2 + y^2}}, \quad x \leqq a, \qquad V = \frac{A}{\sqrt{x^2 + y^2}}, \quad a \leqq x,
+            </md>
+            the coefficient <m>A</m> being the same in both cases so that the potential will be continuous. If we substitute these expressions for <m>V</m> in the previous equation, we find
+            <md>
+                A = \frac{\varepsilon_1 - \varepsilon_2}{\varepsilon_1(\varepsilon_1 + \varepsilon_2)}.
+            </md>
+            Hence the required potential is
+            <md>
+                <mrow>U \amp = \frac{1}{\varepsilon_1\sqrt{x^2 + y^2}} + \frac{\varepsilon_1 - \varepsilon_2}{\varepsilon_1(\varepsilon_1 + \varepsilon_2)}\frac{1}{\sqrt{(2a - x)^2 + y^2}}, \amp x \amp \leqq a,</mrow>
+                <mrow>U \amp = \frac{2}{\varepsilon_1 + \varepsilon_2}\frac{1}{\sqrt{x^2 + y^2}}, \amp a \amp \leqq x.</mrow>
+            </md>
+        </p>
+        <figure xml:id="ch7-figure-25">
+            <!-- Original: Fig. 25, at the left of the preceding display and the next paragraph; the printed label "Fig. 25." is left out of the crop. -->
+            <caption/>
+            <image source="ch7-figure-25" width="35%">
+                <description>
+                    <p>Lines of force spreading from a point <m>O</m> at the left. A horizontal axis runs from <m>O</m> to the right, and a vertical line crosses it, labelled <m>x = a</m>; on the axis the region to its left is labelled <m>\varepsilon_1 = 1</m> and the region to its right <m>\varepsilon_2 = 2</m>. Above and below the axis, symmetrically, eight lines of force leave <m>O</m>: to the left of the vertical line they are curved, leaving <m>O</m> steeply and flattening as they go; at the vertical line each turns slightly, and to its right each continues as a straight line.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Comparing the situation with that in which the bounding surface was a sphere, we see that in the first medium the effect of the presence of the second amounts to more than the addition of a constant, whereas in the second medium the first makes itself felt as if the dielectric constant of the second were replaced by the arithmetic mean of the two. The lines of force in the first medium are now the curved lines due to
+            <!-- page 211 (PDF 225) -->
+            two Newtonian particles as discussed in the exercises of <xref ref="ch2-exercises-2" text="custom">page 31</xref>. They experience a refraction on the boundary, becoming straight in the second medium (<xref ref="ch7-figure-25" text="custom">fig. 25</xref>).
+        </p>
+        <p>
+            This problem also gives a basis for illustrating the effect of a second medium at some distance away. We see that if either the dielectric constants are nearly equal, or the bounding surface is at a great distance, <m>a</m> large, the effect of the second medium is slight. This makes plausible the assumption made in the earlier sections of this chapter.
+        </p>
+        <p>
+            For further study of electrostatics, the reader may consult the appropriate chapters in Abraham, <pubtitle>Theorie der Elektrizität</pubtitle>, Leipzig, 1918; Jeans, <pubtitle>Electricity and Magnetism</pubtitle>, Cambridge, 1925; Maxwell, <pubtitle>A Treatise on Electricity and Magnetism</pubtitle>, Oxford, 1904; Riemann-Weber, <pubtitle>Die Differential- und Integralgleichungen der Mechanik und Physik</pubtitle>, Braunschweig, 1925.
+        </p>
+    </section>
+    <!-- The chapter ends here, above the heading "Chapter VIII." on page 211 (PDF 225). -->
 </chapter>
