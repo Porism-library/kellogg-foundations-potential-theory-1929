@@ -2,7 +2,1142 @@
 <!-- Original: V. Properties of Newtonian Potentials at Points of Free Space -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Properties of Newtonian Potentials at Points of Free Space</title>
-    <p>
-        Not yet transcribed (printed pages 121-146).
-    </p>
+
+    <!-- page 121 (PDF 135): the chapter begins below § 12 (Stokes' Theorem) that ends Chapter IV. -->
+    <!-- Original: 1. Derivatives; Laplace's Equation -->
+    <section xml:id="ch5-derivatives">
+        <title>Derivatives; Laplace's Equation</title>
+        <p>
+            So far, we have studied potentials arising from given distributions of matter. But in many problems, the distribution is not known, and the potential must be determined by means of other data. Thus in higher geodesy, very little is known of the distribution of the masses except at the surface. But the forces can be measured on the surface, and from these the potential can be determined, approximately, at least. In order to solve problems given in terms of data other than the distribution of acting matter, we need more information on the properties of potentials. We first consider such properties at points exterior to the regions occupied by the distributions. Such points are called <em>points of free space.</em>
+        </p>
+        <p>
+            We have seen on page 52<!-- XREF: ch3, § 1, page 52 (PDF 66), the paragraph showing that Newtonian fields have force functions -->, that the partial derivatives of the first order of the potential exist at the points of free space, and give the corresponding components of the force. We now go farther, and show that at such points, the partial derivatives of all orders exist and are continuous.
+        </p>
+        <p>
+            It is easy to prove this for a particle by induction. The partial derivatives of the first order are linear polynomials in <m>x</m>, <m>y</m>, <m>z</m>, divided by <m>r^3</m>. The partial derivatives of order <m>n</m> are polynomials of degree <m>n</m> in <m>x</m>, <m>y</m>, <m>z</m>, divided by <m>r^{2n+1}</m>. For if <m>P_n</m> denote such a polynomial of degree <m>n</m>,
+            <!-- page 122 (PDF 136) -->
+            <md>
+                <mrow>\frac{\partial}{\partial x}\frac{P_n}{r^{2n+1}} \amp = \frac{P'_{nx}}{r^{2n+1}} - (2n+1)\frac{P_n}{r^{2n+2}}\frac{x - \xi}{r}</mrow>
+                <mrow>\amp = \frac{P'_{nx}[(x - \xi)^2 + (y - \eta)^2 + (z - \zeta)^2]}{r^{2n+3}} - \frac{(2n+1) P_n (x - \xi)}{r^{2n+3}} = \frac{P_{n+1}}{r^{2n+3}},</mrow>
+            </md>
+            where <m>P_{n+1}</m> is a polynomial of degree <m>n + 1</m>. Thus if the statement holds for one value of <m>n</m>, it holds for the next greater. It holds for <m>n = 1</m>, and so for any positive integral value of <m>n</m>. Now as the quotient of two continuous functions is continuous except at the points where the denominator vanishes, we see that the potential of a unit particle has continuous partial derivatives of all orders at all points of free space.
+        </p>
+        <p>
+            We notice that the polynomials in the numerators of the expressions for the partial derivatives are also polynomials in <m>\xi</m>, <m>\eta</m> and <m>\zeta</m>. Thus the derivatives are continuous in all six variables as long as <m>r \neq 0</m>. This remark finds its application when we consider the potentials of various continuous distributions. For, if we differentiate under the sign of integration, in the expression for the potential of such a distribution, we find that the resulting integrand is the density times the corresponding derivative of the potential of a unit particle at the point <m>Q(\xi, \eta, \zeta)</m> of integration. Hence, if the density is continuous, the integrand is continuous in all six variables, as long as <m>P(x, y, z)</m> is confined to a closed region having no points in common with the distribution, and the differentiation under the integral sign is justified. As the integrand is continuous, so are the partial derivatives. The same holds for the case in which the densities are piecewise continuous, for the distributions are then sums of distributions with continuous densities. Hence we have
+        </p>
+        <!-- Original: Theorem I -->
+        <theorem xml:id="ch5-theorem-1">
+            <statement>
+                <p>
+                    The potentials of the distributions of all the types studied in the preceding chapters have partial derivatives of all orders, which are continuous at all points of free space.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: "Exercise." (bold italic heading), unnumbered, § 1.  Text of the section follows it, and PreTeXt allows an exercises division only at the end of a section, so it is an inline exercise and the heading is not printed. -->
+        <exercise xml:id="ch5-ex-1-1">
+            <statement>
+                <p>
+                    Can the same be said of the potential of a distribution consisting of an infinite number of discrete particles? Consider, for instance the potential
+                    <md>
+                        U = \sum_{n=1}^{\infty} \frac{m_n}{\sqrt{(x - n)^2 + y^2 + z^2}}, \qquad \left(\sum_{1}^{\infty} \frac{m_n}{n} \text{ convergent}\right).
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            We shall see later that the derivatives are analytic functions of <m>x</m>, <m>y</m> and <m>z</m>. But before turning to questions of this sort, we should emphasize the important relation existing between the second derivatives of a Newtonian potential. We saw on <xref ref="ch2-newtonian-solenoidal" text="custom">page 40</xref> that the force field of a Newtonian distribution was solenoidal in free space, and on page 52<!-- XREF: ch3, § 1, page 52 (PDF 66), the paragraph showing that Newtonian fields have force functions --> that it has a potential, <m>U</m>, whose derivatives give the components of the field.
+            <!-- page 123 (PDF 137) -->
+            It follows that this potential satisfies the differential equation
+            <md>
+                \nabla^2 U = \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2} = 0,
+            </md>
+            known as <em>Laplace's differential equation</em><!-- Original: footnote 1, page 123.  The footnote has two paragraphs and sets six formulas on lines of their own; a PreTeXt fn holds neither, so it is one paragraph here and the formulas are inline.  Small capitals (LAPLACE, LAGRANGE, HAMILTON, GIBBS) are in ordinary case. --><fn xml:id="ch5-fn-laplace">The differential equation in polar coordinates<!-- No diaeresis is visible over the o, but the dots of the i's in this footnote have not printed either; kept as the page shows. -->, to which the above is equivalent was found by Laplace as a condition on the potential of a Newtonian distribution in the <pubtitle>Histoire de l'Académie des Sciences de Paris</pubtitle> (1782/85), p. 135, reprinted in the <pubtitle>Oeuvres de Laplace</pubtitle>, Vol. 10, p. 362<!-- No point is visible after "362". --> Later Laplace gave the equation in the above form, <em>ibid.</em> (1787/89), p<!-- No point is visible after "p". --> 252, <pubtitle>Oeuvres</pubtitle>, Vol. 11, p. 278. In connection with a hydrodynamical problem, the equation had already been used by Lagrange, <pubtitle>Miscellanea Taurinesia</pubtitle>, Vol. 2, (1760/61), p. 273, <pubtitle>Oeuvres</pubtitle>, Vol. 1, p. 444. As Laplace's equation occurs frequently, an abbreviation for the left hand member is convenient. The one used above is due to Sir W. R. Hamilton, and a brief explanation of its significance may not be out of place<!-- No point is visible after "place". --> If <m>\mathbf{u}(a_1, b_1, c_1)</m> and <m>\mathbf{v}(a_2, b_2, c_2)</m> are two vectors, the combination <m>\mathbf{u}\cdot\mathbf{v} = a_1 a_2 + b_1 b_2 + c_1 c_2</m> is called the scalar product of the two vectors, and has, according to Gibbs (<pubtitle>Vector Analysis</pubtitle>, edited by E<!-- No point is visible after "E". --> B<!-- No point is visible after "B". --> Wilson, New York, 1909), the notation given<!-- No point is visible after "given". --> The scalar product of a vector by itself is called the square of the vector, and is denoted by <m>\mathbf{u}^2</m>. The vector <m>\mathbf{u} \times \mathbf{v} = (b_1 c_2 - c_1 b_2,\ c_1 a_2 - a_1 c_2,\ a_1 b_2 - b_1 a_2)</m> is called the vector product of <m>\mathbf{v}</m> by <m>\mathbf{u}</m>. If <m>k</m> is a scalar, <em>i. e.</em> a single number or function, as opposed to a vector or a vector field, then <m>\mathbf{u} k = (a_1 k, a_2 k, a_3 k)</m> is called the product of the scalar <m>k</m> by the vector <m>\mathbf{u}</m>. We now introduce the symbolic vector, or <em>vector operator</em> <m>\nabla = \left(\frac{\partial}{\partial x}, \frac{\partial}{\partial y}, \frac{\partial}{\partial z}\right)</m>. This has no meaning when standing alone, but if combined with vectors or scalars, the operations indicated being carried out as if the three symbols were numbers, and these then interpreted as symbols of differentiation of the next following quantity, the resulting combinations have definite meanings. Thus <m>\nabla U = \left(\frac{\partial U}{\partial x}, \frac{\partial U}{\partial y}, \frac{\partial U}{\partial z}\right) = \operatorname{grad} U</m>, <m>\nabla\cdot\mathbf{V} = \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) = \operatorname{div} \mathbf{V} = \operatorname{div} (X, Y, Z)</m>, <m>\nabla \times \mathbf{V} = \left(\frac{\partial Z}{\partial y} - \frac{\partial Y}{\partial z}, \frac{\partial X}{\partial z} - \frac{\partial Z}{\partial x}, \frac{\partial Y}{\partial x} - \frac{\partial X}{\partial y}\right) = \operatorname{curl} \mathbf{V}, = \operatorname{curl} (X, Y, Z)</m>, <m>(\nabla U)^2 = \left(\frac{\partial U}{\partial x}\right)^2 + \left(\frac{\partial U}{\partial y}\right)^2 + \left(\frac{\partial U}{\partial z}\right)^2</m>, <m>\nabla^2 U = \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2}</m>.<!-- In the product u × v the two c's of the second component are faint; their shapes and the pattern of the components read c₁a₂ − a₁c₂.  The vector product sign is printed as two touching angle marks, a cross; written \times.  A speck over the bold V of curl V is a blot. --></fn><fn xml:id="ch5-reading-1">The original prints <m>(a_1 k, a_2 k, a_3 k)</m>, perhaps a misprint for <m>(a_1 k, b_1 k, c_1 k)</m>. The same footnote defines the vector as <m>\mathbf{u}(a_1, b_1, c_1)</m>, so its product by <m>k</m> has components <m>a_1 k</m>, <m>b_1 k</m>, <m>c_1 k</m>. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/20" visual="the question on GitHub">See the question on GitHub</url></fn>.
+        </p>
+        <!-- page 124 (PDF 138) -->
+        <!-- Original: Theorem II -->
+        <theorem xml:id="ch5-theorem-2">
+            <statement>
+                <p>
+                    The potentials of all the distributions studied satisfy Laplace's differential equation at all points of free space.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The significance of this fact is, that in many cases, the determination of a differential equation satisfied by a function which is sought, is the first step in finding that function. The main object of this and the next chapter may be described as the determination of auxiliary conditions, which, with the differential equation, determine the potential.
+        </p>
+    </section>
+
+    <!-- Original: 2. Developments of Potentials in Series -->
+    <section xml:id="ch5-developments">
+        <title>Developments of Potentials in Series</title>
+        <p>
+            Valuable information on the properties of Newtonian potentials may be inferred from developments in series of certain types. In addition, series frequently offer the best bases for computation in applications.
+        </p>
+        <!-- Original: Fig. 19, page 124 -->
+        <figure xml:id="ch5-figure-19">
+            <caption/>
+            <image source="ch5-figure-19" width="25%">
+                <description>
+                    <p>A triangle with vertices <m>O</m> at the lower left, <m>P</m> at the lower right and <m>Q</m> at the top right. The horizontal side <m>OP</m> is labelled <m>\varrho</m>, the long side <m>OQ</m> is labelled <m>\varrho'</m>, and the side <m>PQ</m> is labelled <m>r</m>. The angle at <m>O</m> between <m>OP</m> and <m>OQ</m> is labelled <m>\gamma</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            We seek first to develop a given potential as a power series in the distance of the variable point <m>P(\varrho, \varphi, \vartheta)</m> from the origin of coördinates, which we take at a point <m>O</m> of free space. We take first the potential of a unit particle at <m>Q(\varrho', \varphi', \vartheta')</m>, not the origin (<xref ref="ch5-figure-19" text="custom">fig. 19</xref>). Then, in terms of the given spherical coördinates of <m>P</m> and <m>Q</m>, the distance <m>r</m> between them is given by
+            <!-- Original: (2); the label stands beside the second line.  No display of the chapter is labelled (1). -->
+            <md>
+                <mrow>r^2 \amp = (\varrho\cos\varphi\sin\vartheta - \varrho'\cos\varphi'\sin\vartheta')^2 + (\varrho\sin\varphi\sin\vartheta - \varrho'\sin\varphi'\sin\vartheta')^2</mrow>
+                <mrow xml:id="ch5-eq-2" number="yes">\amp \qquad + (\varrho\cos\vartheta - \varrho'\cos\vartheta')^2</mrow>
+                <mrow>\amp = \varrho^2 - 2\varrho\varrho'\cos\gamma + \varrho'^2,</mrow>
+                <mrow>\amp \cos\gamma = \cos\vartheta\cos\vartheta' + \sin\vartheta\sin\vartheta'\cos(\varphi - \varphi'),</mrow>
+            </md>
+            <m>\gamma</m> being the angle between the rays <m>OP</m> and <m>OQ</m>. The potential at <m>P</m> of a unit particle at <m>Q</m> is
+            <!-- Original: (3) -->
+            <md xml:id="ch5-eq-3" number="yes">
+                \frac{1}{r} = \frac{1}{\varrho'\sqrt{1 - 2\frac{\varrho}{\varrho'}\cos\gamma + \frac{\varrho^2}{\varrho'^2}}} = \frac{1}{\varrho'\sqrt{1 - 2u\mu + \mu^2}},
+            </md>
+            where we have set <m>\frac{\varrho}{\varrho'} = \mu</m> and <m>\cos\gamma = u</m>.
+        </p>
+        <p>
+            Our task is now to develop <m>\frac{1}{r}</m> as a power series in <m>\mu</m>. By the binomial theorem, valid for <m>|z| \lt 1</m>,
+            <md>
+                (1 - z)^{-\frac{1}{2}} = \alpha_0 + \alpha_1 z + \alpha_2 z^2 + \alpha_3 z^3 + \cdots, \quad \alpha_n = \frac{1\cdot 3 \dots (2n - 1)}{2\cdot 4 \dots (2n)}, \quad \alpha_0 = 1.
+            </md>
+            Hence, if <m>|2u\mu - \mu^2| \lt 1</m>,
+            <!-- Original: (4) -->
+            <md xml:id="ch5-eq-4" number="yes">
+                \frac{1}{\sqrt{1 - 2u\mu + \mu^2}} = \alpha_0 + \alpha_1 (2u\mu - \mu^2) + \alpha_2 (2u\mu - \mu^2)^2 + \cdots.
+            </md>
+            This is not a power series in <m>\mu</m>, but it may be made into one by expanding the binomials in the separate terms and collecting like powers of <m>\mu</m>, a
+            <!-- page 125 (PDF 139) -->
+            process which is justified provided <m>|\mu| \lt \sqrt{2} - 1</m><!-- Original: footnote 1, page 125 --><fn>The possibility of this rearrangement is most easily established by means of a theorem in the theory of analytic functions of a complex variable (See <xref ref="ch12" text="custom">Chapter XII</xref>, § 6<!-- XREF: ch12, § 6 -->). The series <xref ref="ch5-eq-4"/> is a series of polynomials, and therefore of functions which are everywhere analytic, and it is uniformly convergent as to both <m>u</m> and <m>\mu</m> if <m>u</m> is real and <m>-1 \leqq u \leqq 1</m>, and <m>|\mu| \leqq \mu_1 \lt \sqrt{2} - 1</m>. The rearrangement may also be justified by elementary methods by first showing it possible for a dominating series, obtained from <xref ref="ch5-eq-4"/> by replacing <m>u</m> and <m>\mu</m> by their absolute values, and the minus signs by plus signs. It is then easy to infer the possibility for the series <xref ref="ch5-eq-4"/>.</fn>. The coefficients of the powers of <m>\mu</m> will now be polynomials in <m>u</m>, and we write the result
+            <!-- Original: (5) -->
+            <md xml:id="ch5-eq-5" number="yes">
+                \frac{1}{\sqrt{1 - 2u\mu + \mu^2}} = P_0(u) + P_1(u)\mu + P_2(u)\mu^2 + \cdots,
+            </md>
+            where
+            <md>
+                P_0(u) = 1, \quad P_1(u) = u, \quad P_2(u) = \frac{3}{2}\left(u^2 - \frac{1}{3}\right), \quad \dots.
+            </md>
+        </p>
+        <exercises xml:id="ch5-exercises-2">
+            <title>Exercise</title>
+            <!-- Original: "Exercise." (bold italic heading), unnumbered, § 2 -->
+            <exercise xml:id="ch5-ex-2-1">
+                <statement>
+                    <p>
+                        Continue the above list of the coefficients as far as <m>P_6(u)</m>. Show generally that <m>P_n(u)</m> may be written
+                        <md>
+                            <mrow>P_n(u) \amp = \sum_{k=0}^{[n/2]} \frac{1\cdot 3 \dots (2n - 2k - 1)}{2^k \cdot k!\,(n - 2k)!}\cdot(-1)^k u^{n-2k}</mrow>
+                            <mrow>\amp = \frac{1\cdot 3 \dots (2n - 1)}{n!}\left[u^n - \frac{n(n - 1)}{(2n - 1)\cdot 2} u^{n-2}\right.</mrow>
+                            <mrow>\amp \qquad \left. + \frac{n(n - 1)(n - 2)(n - 3)}{(2n - 1)(2n - 3)\cdot 2\cdot 4} u^{n-4} - \dots\right].</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 3. Legendre Polynomials -->
+    <section xml:id="ch5-legendre">
+        <title>Legendre Polynomials</title>
+        <p>
+            The coefficients <m>P_n(u)</m> are of such frequent use, not only in potential theory, but in other branches of analysis, that we shall be warranted in devoting a separate section to them. They are called <em>Legendre polynomials</em><!-- Original: footnote 2, page 125 --><fn>Legendre, <articletitle>Sur l'attraction des sphéroïdes</articletitle><!-- The page shows "sphéroıdes": the dots of the i's of this footnote (as of "attraction") have not printed, so a diaeresis over the i would not show either; read as ï. -->, <pubtitle>Mémoires présentés à l'Académie par diverses Savans</pubtitle>, Vol. X, Paris, 1785, p. 419. See also Heine, <pubtitle>Theorie der Kugelfunktionen</pubtitle>, Berlin (1878) Vol. I, p. 2.</fn>.
+        </p>
+        <p>
+            We observe first that <m>P_n(u)</m> is of degree <m>n</m>, and that only alternate powers of <m>u</m> occur in it, so that <em>the Legendre polynomials of even degree are even functions of <m>u</m>, and those of odd degree are odd functions of <m>u</m>.</em>
+        </p>
+        <!-- Original: italic run-in head "Recursion Formulas." -->
+        <paragraphs xml:id="ch5-recursion">
+            <title>Recursion Formulas</title>
+            <p>
+                The series obtained by differentiating termwise a power series converges at all interior points of the region in which the power series converges, and represents the derivative of the function represented by the given series<!-- Original: footnote 3, page 125 --><fn><xref ref="ch12" text="custom">Chapter XII</xref>, § 6<!-- XREF: ch12, § 6 -->, Exercise<!-- XREF: ch12, § 6, the Exercise of that section -->. The fact can also be verified by elementary methods, using the theorem that a series may be differentiated termwise, provided the result is a uniformly convergent series.</fn>. Hence, for <m>|\mu| \lt \sqrt{2} - 1</m>,
+                <!-- page 126 (PDF 140) -->
+                <!-- Original: (6) -->
+                <md xml:id="ch5-eq-6" number="yes">
+                    \frac{u - \mu}{(1 - 2u\mu + \mu^2)^{\frac{3}{2}}} = P_1(u) + 2P_2(u)\mu + 3P_3(u)\mu^2 + \cdots.
+                </md>
+                Comparing this series with <xref ref="ch5-eq-5"/>, we see that
+                <md>
+                    <mrow>\frac{u - \mu}{\sqrt{1 - 2u\mu + \mu^2}} \amp = (u - \mu)[P_0(u) + P_1(u)\mu + \cdots]</mrow>
+                    <mrow>\amp = (1 - 2u\mu + \mu^2)[P_1(u) + 2P_2(u)\mu + \cdots].</mrow>
+                </md>
+                The comparison of the coefficients of <m>\mu^n</m> in the two sides of this equation, written as power series, yields, after simplification, the recursion formula
+                <!-- Original: (7) -->
+                <md xml:id="ch5-eq-7" number="yes">
+                    (n + 1) P_{n+1}(u) - (2n + 1) u P_n(u) + n P_{n-1}(u) = 0.
+                </md>
+            </p>
+            <!-- Original: "Exercises." (bold italic heading), Exercise 1, § 3.  This section has eight groups of exercises with text between them, and PreTeXt allows a section only one exercises division, at its end; all are therefore inline exercises, and the headings "Exercise." / "Exercises." are not printed. -->
+            <exercise xml:id="ch5-ex-3-1">
+                <statement>
+                    <p>
+                        Show that
+                        <md>
+                            P_n(1) = 1, \quad P_n(-1) = (-1)^n, \quad P_{2n-1}(0) = 0, \quad P_{2n}(0) = (-1)^n \alpha_n.
+                        </md>
+                        <!-- The first sign of equality is broken on the page (two dots); read as =. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 3 (the page shows no point after the numeral) -->
+            <exercise xml:id="ch5-ex-3-2">
+                <statement>
+                    <p>
+                        Show that <m>P_n(u) = 0</m> has <m>n</m> distinct roots in the open interval <m>(-1, 1)</m>, and that they are separated by the roots of <m>P_{n-1}(u)</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </paragraphs>
+        <!-- Original: italic run-in head "Formulas for the Derivatives of Legendre Polynomials, and the Differential Equation which they Satisfy." -->
+        <paragraphs xml:id="ch5-derivative-formulas">
+            <title>Formulas for the Derivatives of Legendre Polynomials, and the Differential Equation which they Satisfy</title>
+            <p>
+                Just as <m>\frac{1}{\sqrt{1 - 2u\mu + \mu^2}}</m> was developed in a power series in <m>\mu</m>, we may develop the derivative of this function with respect to <m>u</m>:
+                <!-- Original: (8) -->
+                <md xml:id="ch5-eq-8" number="yes">
+                    \frac{\mu}{(1 - 2u\mu + \mu^2)^{\frac{3}{2}}} = P'_0(u) + P'_1(u)\mu + P'_2(u)\mu^2 + \cdots,
+                </md>
+                the coefficients being polynomials in <m>u</m>, not as yet shown to be the derivatives of the corresponding Legendre polynomials, the series being uniformly convergent for <m>-1 \leqq u \leqq 1</m>, <m>|\mu| \leqq \mu_1 \lt \sqrt{2} - 1</m>. But such a series may be integrated termwise with respect to <m>u</m> between any two points of the closed interval <m>(-1, 1)</m>, and we find
+                <md>
+                    <mrow>\int_0^u \frac{\mu\, du}{(1 - 2u\mu + \mu^2)^{\frac{3}{2}}} \amp = \frac{1}{\sqrt{1 - 2u\mu + \mu^2}} - \frac{1}{\sqrt{1 + \mu^2}} = \sum_0^{\infty}\left[\int_0^u P'_n(u)\, du\right]\mu^n</mrow>
+                    <mrow>\amp = \sum_0^{\infty}[P_n(u) - P_n(0)]\mu^n.</mrow>
+                </md>
+                Comparing the coefficients of <m>\mu^n</m> in the two power series, we find
+                <md>
+                    \int_0^u P'_n(u)\, du = P_n(u) - P_n(0),
+                </md>
+                and on differentiating both sides of this equation, we find that <m>P'_n(u)</m> is indeed the derivative of <m>P_n(u)</m>. If we now compare the developments
+                <!-- page 127 (PDF 141) -->
+                <xref ref="ch5-eq-5"/> and <xref ref="ch5-eq-8"/>, we find
+                <md>
+                    (u - \mu)[P'_0(u) + P'_1(u)\mu + \cdots] = \mu[P_1(u) + 2P_2(u)\mu + \cdots],
+                </md>
+                and from this we infer that
+                <!-- Original: (9) -->
+                <md xml:id="ch5-eq-9" number="yes">
+                    u P'_n(u) - P'_{n-1}(u) = n P_n(u).
+                </md>
+            </p>
+            <p>
+                As a first consequence of this relation, we may derive a differential equation satisfied by the Legendre polynomials. We eliminate between the equations <xref ref="ch5-eq-7"/> and <xref ref="ch5-eq-9"/>, and equations derived from them, the polynomials other than<fn xml:id="ch5-corrected-1">The original prints <q>then</q>, an apparent typo.</fn> <m>P_n(u)</m> and its derivatives. Differentiating <xref ref="ch5-eq-7"/>, we find
+                <md>
+                    (n + 1) P'_{n+1}(u) - (2n + 1) P_n(u) - (2n + 1) u P'_n(u) + n P'_{n-1}(u) = 0.
+                </md>
+                Eliminating <m>P'_{n-1}(u)</m> by means of <xref ref="ch5-eq-9"/>, we have, with <m>n</m> in place of <m>n + 1</m>,
+                <!-- Original: (10) -->
+                <md xml:id="ch5-eq-10" number="yes">
+                    P'_n(u) - u P'_{n-1}(u) = n P_{n-1}(u).
+                </md>
+                Again eliminating <m>P'_{n-1}(u)</m> by means of <xref ref="ch5-eq-9"/>, we have
+                <md>
+                    (1 - u^2) P'_n(u) + n u P_n(u) = n P_{n-1}(u).
+                </md>
+                Differentiating this relation and once more eliminating <m>P'_{n-1}(u)</m>, we have the <em>homogeneous linear differential equation of the second order satisfied by the Legendre polynomials</em>:
+                <!-- Original: (11) -->
+                <md xml:id="ch5-eq-11" number="yes">
+                    \frac{d}{du}[(1 - u^2) P'_n(u)] + n(n + 1) P_n(u) = 0.
+                </md>
+            </p>
+            <!-- Original: "Exercise." (bold italic heading), Exercise 3, § 3 (inline; see the comment before Exercise 1) -->
+            <exercise xml:id="ch5-ex-3-3">
+                <statement>
+                    <p>
+                        Determine <m>P_n(u)</m>, except for a constant factor, on the assumption that it is a polynomial of degree <m>n</m> satisfying the above differential equation.
+                    </p>
+                </statement>
+            </exercise>
+            <p>
+                If from <xref ref="ch5-eq-10"/> we eliminate the term <m>u P'_{n-1}(u)</m> by means of the equation obtained from <xref ref="ch5-eq-9"/> by replacing <m>n</m> by <m>n - 1</m>, we obtain the formula
+                <md>
+                    P'_n(u) = (2n - 1) P_{n-1}(u) + P'_{n-2}(u).
+                </md>
+                If we write the equations obtained from this by replacing <m>n</m> successively by <m>n - 2</m>, <m>n - 4, \dots</m>, and add them all, we arrive at the following development of <m>P'_n(u)</m> in terms of Legendre polynomials:
+                <!-- Original: (12) -->
+                <md>
+                    <mrow>P'_n(u) \amp = (2n - 1) P_{n-1}(u) + (2n - 5) P_{n-3}(u)</mrow>
+                    <mrow xml:id="ch5-eq-12" number="yes">\amp \qquad + (2n - 9) P_{n-5}(u) + \cdots,</mrow>
+                </md>
+                the sum breaking off with the last term in which the index of the polynomial is positive or zero.
+            </p>
+        </paragraphs>
+        <!-- Original: italic run-in head "Expression for the Legendre polynomials as Trigonometric Polynomials." -->
+        <paragraphs xml:id="ch5-trigonometric">
+            <title>Expression for the Legendre polynomials as Trigonometric Polynomials</title>
+            <p>
+                Making use of the formula of Euler for the cosine, we write
+                <md>
+                    u = \cos\gamma = \frac{e^{i\gamma} + e^{-i\gamma}}{2},
+                </md>
+                <!-- page 128 (PDF 142) -->
+                and with this value of <m>u</m>,
+                <md>
+                    <mrow>\frac{1}{\sqrt{1 - 2u\mu + \mu^2}} \amp = \frac{1}{\sqrt{(1 - e^{i\gamma}\mu)(1 - e^{-i\gamma}\mu)}} = (1 - e^{i\gamma}\mu)^{-\frac{1}{2}}(1 - e^{-i\gamma}\mu)^{-\frac{1}{2}}</mrow>
+                    <mrow>\amp = (\alpha_0 + \alpha_1 e^{i\gamma}\mu + \alpha_2 e^{2i\gamma}\mu^2 + \cdots)(\alpha_0 + \alpha_1 e^{-i\gamma}\mu + \alpha_2 e^{-2i\gamma}\mu^2 + \cdots),</mrow>
+                </md>
+                the series converging for all real <m>\gamma</m> if <m>|\mu| \lt 1</m>. These series may be multiplied termwise, and the product arranged as a power series in <m>\mu</m>. Thus we have a second development of the function in <xref ref="ch5-eq-5"/>:
+                <md>
+                    <mrow>\frac{1}{\sqrt{1 - 2u\mu + \mu^2}} \amp = \alpha_0^2 + (\alpha_1\alpha_0 e^{i\gamma} + \alpha_0\alpha_1 e^{-i\gamma})\mu</mrow>
+                    <mrow>\amp \qquad + (\alpha_2\alpha_0 e^{2i\gamma} + \alpha_1^2 + \alpha_0\alpha_2 e^{-2i\gamma})\mu^2 + \cdots</mrow>
+                    <mrow>\amp = \alpha_0^2 + 2\alpha_0\alpha_1\cos\gamma\,\mu + (2\alpha_0\alpha_2\cos 2\gamma + \alpha_1^2)\mu^2 + \cdots.</mrow>
+                </md>
+                Comparing the coefficients of <m>\mu^n</m> in the two, we have the desired expression for <m>P_n(u)</m> as a trigonometric polynomial:
+                <!-- Original: (13); the label stands beside the first line. -->
+                <md>
+                    <mrow xml:id="ch5-eq-13" number="yes">P_n(u) \amp = 2\alpha_0\alpha_n\cos n\gamma + 2\alpha_1\alpha_{n-1}\cos(n - 2)\gamma</mrow>
+                    <mrow>\amp \qquad + 2\alpha_2\alpha_{n-2}\cos(n - 4)\gamma + \cdots.</mrow>
+                </md>
+                the last term being<fn xml:id="ch5-corrected-2">The original prints <m>\alpha_{\frac{n}{2}}</m>, an apparent misprint. In the product of the two series the unpaired middle term of the coefficient of <m>\mu^n</m> is <m>\alpha_{n/2}\alpha_{n/2}</m>, as the term <m>\alpha_1^2</m> in the coefficient of <m>\mu^2</m> shows.</fn>
+                <md>
+                    <mrow>\alpha_{\frac{n}{2}}^2, \amp \quad n \text{ even},</mrow>
+                    <mrow>2\alpha_{\frac{n-1}{2}}\alpha_{\frac{n+1}{2}}\cos\gamma, \amp \quad n \text{ odd}.</mrow>
+                </md>
+            </p>
+            <p>
+                As the coefficients on the right are all positive, and as the separate terms attain their maxima for <m>\gamma = 0</m>, it follows that <m>|P_n(u)|</m> attains its maximum value for real <m>\gamma</m>, <em>i. e.</em> for real <m>u</m> in the interval <m>(-1, 1)</m>, for <m>u = 1</m>.<!-- A speck before "i. e." is not a mark of the text. --> This value has been found in Exercise <xref ref="ch5-ex-3-1" text="custom">1</xref> to be 1. It may also be found by setting <m>u = 1</m> in <xref ref="ch5-eq-5"/>. Thus, <em>the maximum of the absolute value of <m>P_n(u)</m> for real <m>u</m> in the interval <m>(-1, 1)</m> is 1, and this value is attained for <m>u = 1</m>.</em>
+            </p>
+            <p xml:id="ch5-convergence-all-mu">
+                We see thus that the series <xref ref="ch5-eq-5"/> is convergent and equals the given function, not only for <m>|\mu| \lt \sqrt{2} - 1</m>, but for all <m>|\mu| \lt 1</m>.
+            </p>
+            <!-- Original: "Exercise." (bold italic heading), Exercise 4, § 3 (inline; see the comment before Exercise 1) -->
+            <exercise xml:id="ch5-ex-3-4">
+                <statement>
+                    <p>
+                        Show by means of <xref ref="ch5-eq-12"/> that the maximum of <m>|P'_n(u)|</m> for real <m>u</m> in <m>(-1, 1)</m> is attained for <m>u = 1</m>, and is <m>\frac{n(n + 1)}{2}</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <p>
+                The maximum value of <m>|P_n(u)|</m> for real or imaginary <m>u</m>, <m>|u| \leqq 1</m>, is evidently attained for <m>u = i</m>, for then the terms of the polynomial as given in the exercise on <xref ref="ch5-ex-2-1" text="custom">page 125</xref> attain their maximum absolute values, and<!-- The n of "and" is broken on the page ("ar d"). --> except for the common factor <m>i^n</m>, are all real positive quantities. This maximum value is <m>\frac{P_n(i)}{i^n}</m>. It will be useful to have a simple upper bound for this maximum. Returning to equation <xref ref="ch5-eq-5"/>, valid for <m>|u| \leqq 1</m>,
+                <!-- page 129 (PDF 143) -->
+                <m>|\mu| \lt \sqrt{2} - 1</m>, we have
+                <md>
+                    <mrow>\frac{1}{\sqrt{1 - 2i\mu + \mu^2}} \amp = P_0(i) + P_1(i)\mu + P_2(i)\mu^2 + \dots</mrow>
+                    <mrow>\amp = \left[1 - i(1 + \sqrt{2})\mu\right]^{-\frac{1}{2}}\left[1 - i(1 - \sqrt{2})\mu\right]^{-\frac{1}{2}},</mrow>
+                </md>
+                and the coefficient of <m>\mu^n</m> in the expansion of this product cannot exceed in absolute value the coefficient of <m>\mu^n</m> in the expansion of
+                <md>
+                    \left[1 - (1 + \sqrt{2})\mu\right]^{-\frac{1}{2}}\left[1 - (1 + \sqrt{2})\mu\right]^{-\frac{1}{2}} = \left[1 - (1 + \sqrt{2})\mu\right]^{-1}.
+                </md>
+                It follows that for <m>|u| \leqq 1</m>,
+                <!-- Original: (14) -->
+                <md xml:id="ch5-eq-14" number="yes">
+                    |P_n(u)| \leqq (1 + \sqrt{2})^n.
+                </md>
+            </p>
+            <!-- Original: "Exercise." (bold italic heading), Exercise 5, § 3 (inline; see the comment before Exercise 1) -->
+            <exercise xml:id="ch5-ex-3-5">
+                <statement>
+                    <p>
+                        Show that the maximum <m>m_n</m> of <m>|P_n(u)|</m> for <m>|u| \leqq 1</m> satisfies the recursion formula, or difference equation:
+                        <md>
+                            m_{n+1} = \frac{2n + 1}{n + 1} m_n + \frac{n}{n + 1} m_{n-1}; \quad m_0 = m_1 = 1.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+        </paragraphs>
+        <!-- Original: italic run-in head "Orthogonality." -->
+        <paragraphs xml:id="ch5-orthogonality">
+            <title>Orthogonality</title>
+            <p>
+                Just as it is sometimes desirable to express a given function as a Fourier series, so it is also sometimes desirable to express a given function as a series in Legendre polynomials. It is clear that any polynomial can be expressed as a terminating series of Legendre polynomials. For the equation giving <m>P_n(x)</m> as a polynomial in <m>x</m> can be solved for <m>x^n</m>, so that <m>x^n</m> is a constant times a Legendre polynomial plus a polynomial of lower degree. Since this holds for each <m>n</m>, the lower powers of <m>x</m> can be eliminated, and <m>x^n</m> expressed as a terminating series of Legendre polynomials, with constant coefficients. Hence any polynomial can be so expressed by means of the formulas thus obtained. The equation <xref ref="ch5-eq-12"/> gives an example of a polynomial developed in terms of Legendre polynomials.
+            </p>
+            <p>
+                Functions which are entirely arbitrary, except for certain conditions of the nature of continuity, can be expressed, on the interval <m>(-1, 1)</m>, as convergent infinite series of Legendre polynomials with constant coefficients. We shall not attempt here to develop these conditions<!-- Original: footnote 1, page 129 --><fn>See, however, the end of § 4<!-- XREF: ch10, § 4 --> <xref ref="ch10" text="custom">Chapter X</xref>. See also Stone, <articletitle>Developments in Legendre Polynomials</articletitle>, <pubtitle>Annals of Mathematics</pubtitle>, 2d<!-- The d is a superscript on the page (2ᵈ). --> Ser., Vol. 27 (1926), pp. 315<ndash/>329.</fn>, but shall confine ourselves to showing how the series may be determined when the development is possible.
+            </p>
+            <p>
+                The simple method by which the coefficients of a Fourier series are determined is based on the fact that the functions
+                <md>
+                    1, \quad \cos x, \quad \sin x, \quad \cos 2x, \quad \sin 2x, \quad \dots
+                </md>
+                have the property that the integral of the product of any two of them,
+                <!-- page 130 (PDF 144) -->
+                over the interval <m>(0, 2\pi)</m>, is 0. A similar<fn xml:id="ch5-corrected-3">The original prints <q>similiar</q>, an apparent typo.</fn> situation is present in the case of the Legendre polynomials, for the interval <m>(-1, 1)</m>. In fact,
+                <!-- Original: (15) -->
+                <md xml:id="ch5-eq-15" number="yes">
+                    \int_{-1}^{1} P_m(u) P_n(u)\, du = 0, \quad m \neq n.
+                </md>
+                Because of this property two different Legendre polynomials are said to be <em>orthogonal</em> on the interval <m>(-1, 1)</m>, and the system of all Legendre polynomials is called an <em>orthogonal set</em> of functions on this interval. The above set of sines and cosines is an orthogonal set on the interval <m>(0, 2\pi)</m>.
+            </p>
+            <p>
+                The stated property of the Legendre polynomials can be derived from the differential equation <xref ref="ch5-eq-11"/>. If this be multiplied by <m>P_m(u)</m>, and integrated from <m>-1</m> to 1 with respect to <m>u</m>, the result is
+                <md>
+                    \int_{-1}^{1} P_m(u)\frac{d}{du}\left[(1 - u^2) P'_n(u)\right] du + n(n + 1)\int_{-1}^{1} P_m(u) P_n(u)\, du = 0.
+                </md>
+                In the first term, we employ integration by parts, and as the integrated term vanishes, we have
+                <md>
+                    -\int_{-1}^{1}(1 - u^2) P'_m(u) P'_n(u)\, du + n(n + 1)\int_{-1}^{1} P_m(u) P_n(u)\, du = 0.
+                </md>
+                If we subtract from this equation that obtained from it by interchanging <m>m</m> and <m>n</m>, we have
+                <md>
+                    [n(n + 1) - m(m + 1)]\int_{-1}^{1} P_m(u) P_n(u)\, du = 0.
+                </md>
+                From this the property of orthogonality <xref ref="ch5-eq-15"/> follows.
+            </p>
+            <p>
+                This orthogonality characterizes, among polynomials, those of Legendre. That is, apart from a non-vanishing constant factor in each, <em>the only system of polynomials containing one of each degree</em> (the 0th<!-- The "th" is a superscript on the page (0ᵗʰ). --> degree included), <em>orthogonal on the interval <m>(-1, 1)</m>, is the set of Legendre polynomials.</em> It is not difficult to verify this directly, but we shall give a proof from which will emerge a new and useful expression for the Legendre polynomials.
+            </p>
+            <p>
+                Let <m>f(x)</m> denote a polynomial of degree <m>n</m> which is orthogonal to a polynomial of each degree from 0 to <m>n - 1</m> inclusive. Then, since <m>f(x)</m> is orthogonal to a constant, it is orthogonal to 1, and since it is orthogonal to 1 and to a linear function, it is orthogonal to <m>x</m>, and so, by induction, to <m>x^2, x^3, \dots x^{n-1}</m>. Hence <m>f(x)</m> is orthogonal to every polynomial of degree less than <m>n</m>. In particular
+                <md>
+                    \int_{-1}^{1} f(x)(1 - x)^r\, dx = 0, \quad r = 0, 1, 2, \dots, n - 1.
+                </md>
+                <!-- page 131 (PDF 145) -->
+                We now integrate by parts, using as the integral of <m>f(x)</m> that from <m>-1</m> to <m>x</m>:
+                <md>
+                    \left[\int_{-1}^{x} f(x)\, dx\right](1 - x)^r \Big|_{-1}^{1} + r\int_{-1}^{1}\int_{-1}^{x} f(x)\, dx\,(1 - x)^{r-1}\, dx = 0.
+                </md>
+                The first term vanishes for <m>r \gt 0</m>, and we see that the integral of <m>f(x)</m> satisfies a set of orthogonality relations
+                <md>
+                    \int_{-1}^{1}\left[\int_{-1}^{x} f(x)\, dx\right](1 - x)^{r-1}\, dx = 0, \quad r = 1, 2, \dots, n - 1.
+                </md>
+                If the process of integration by parts be repeated, we see that the functions
+                <md>
+                    f(x), \quad \int_{-1}^{x} f(x)\, dx, \quad \int_{-1}^{x}\int_{-1}^{x} f(x)\, dx\, dx, \quad \int_{-1}^{x}\int_{-1}^{x}\dots\int_{-1}^{x} f(x)\, dx\, dx \dots dx,
+                </md>
+                the last integral being <m>(n - 1)</m>-fold, are all orthogonal to 1. In other words, the <m>n</m>-fold integral
+                <md>
+                    F(x) = \int_{-1}^{x}\int_{-1}^{x}\dots\int_{-1}^{x} f(x)\, dx\, dx \dots dx,
+                </md>
+                together with its first <m>n - 1</m> derivatives, vanishes for <m>x = 1</m>. But this function and its first <m>n - 1</m> derivatives obviously vanish for <m>x = -1</m>. Thus <m>F(x)</m>, a polynomial of degree <m>2n</m>, has an <m>n</m>-fold root at <m>-1</m> and an <m>n</m>-fold root at 1, and is therefore of the form
+                <md>
+                    F(x) = c(x^2 - 1)^n.
+                </md>
+                It is thus uniquely determined save for a constant factor, and therefore, so also is its derivative of <m>n</m>th<!-- The "th" is a superscript on the page (nᵗʰ). --> order
+                <md>
+                    f(x) = c\frac{d^n}{dx^n}(x^2 - 1)^n.
+                </md>
+                <!-- The x of dxⁿ is broken on the page and looks like λ; read as x. -->
+                This is what we set out to prove. As <m>P_n(x)</m> has the properties postulated for <m>f(x)</m>, <m>f(x)</m> must be proportional to this Legendre polynomial.
+            </p>
+            <p>
+                Let us now determine the constant of proportionality so that <m>f(x)</m> shall be <m>P_n(x)</m>. The coefficient of <m>x^n</m> in the above expression is
+                <md>
+                    2n(2n - 1)(2n - 2)\dots(n + 1)c = \frac{(2n)!}{n!}c,
+                </md>
+                whereas the coefficient of <m>x^n</m> in <m>P_n(x)</m> is, by the Exercise on <xref ref="ch5-ex-2-1" text="custom">page 125</xref>,
+                <md>
+                    \frac{1\cdot 3\cdot 5 \dots (2n - 1)}{n!} = \frac{(2n)!}{2^n (n!)^2}.
+                </md>
+                <!-- A dot to the right of this display, above the line, is a speck, not a mark of the text. -->
+                The two will be equal if <m>c = \frac{1}{2^n n!}</m>. We thus arrive at the formula of Rodrigues
+                <md>
+                    P_n(x) = \frac{1}{2^n n!}\frac{d^n}{dx^n}(x^2 - 1)^n.
+                </md>
+            </p>
+            <!-- page 132 (PDF 146) -->
+            <!-- Original: "Exercises." (bold italic heading), Exercise 6, § 3 (inline; see the comment before Exercise 1) -->
+            <exercise xml:id="ch5-ex-3-6">
+                <statement>
+                    <p>
+                        Show by means of the formula of Rodrigues that <m>P_n(x)</m> has <m>n</m> real distinct roots in the open interval <m>(-1, 1)</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 3 -->
+            <exercise xml:id="ch5-ex-3-7">
+                <statement>
+                    <p>
+                        Assuming the formula of Rodrigues, derive the equation <xref ref="ch5-eq-15"/>. Derive also the recursion formula <xref ref="ch5-eq-7"/> and the differential equation <xref ref="ch5-eq-11"/>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 3 -->
+            <exercise xml:id="ch5-ex-3-8">
+                <statement>
+                    <p>
+                        Derive the result
+                        <!-- Original: (16) -->
+                        <md xml:id="ch5-eq-16" number="yes">
+                            \int_{-1}^{1} P_n^2(u)\, du = \frac{2}{2n + 1},
+                        </md>
+                        first from Rodrigues' formula, and secondly, by deriving and then using the formula
+                        <md>
+                            \int_{-1}^{1}\frac{dx}{\sqrt{1 - 2x\lambda + \lambda^2}\sqrt{1 - 2x\mu + \mu^2}} = \frac{1}{\sqrt{\lambda\mu}}\log\frac{1 + \sqrt{\lambda\mu}}{1 - \sqrt{\lambda\mu}}.
+                        </md>
+                        Note that the second method gives also the relations of orthogonality <xref ref="ch5-eq-15"/>.
+                    </p>
+                </statement>
+            </exercise>
+            <p>
+                We are now in a position to determine the coefficients in the development of a given function in a series of Legendre polynomials, on the assumption that the series converges uniformly. If we are to have
+                <md>
+                    f(x) = c_0 P_0(x) + c_1 P_1(x) + c_2 P_2(x) + \dots,
+                </md>
+                multiplication by <m>P_r(x)</m> and integration from <m>-1</m> to 1 with respect to <m>x</m> gives
+                <md>
+                    \int_{-1}^{1} f(x) P_r(x)\, dx = c_r\int_{-1}^{1} P_r^2(x)\, dx = c_r\frac{2}{2r + 1},
+                </md>
+                so that the coefficients must be given by
+                <!-- Original: (17) -->
+                <md xml:id="ch5-eq-17" number="yes">
+                    c_r = \frac{2r + 1}{2}\int_{-1}^{1} f(x) P_r(x)\, dx
+                </md>
+                if the function is developable in a uniformly convergent series.
+            </p>
+            <!-- Original: "Exercises." (bold italic heading), Exercise 9, § 3 (inline; see the comment before Exercise 1) -->
+            <exercise xml:id="ch5-ex-3-9">
+                <statement>
+                    <p>
+                        Show that if <m>f(x) = x^n</m>,
+                        <md>
+                            c_r = (2r + 1)\frac{n(n - 1)\dots(n - r + 2)}{(n + r + 1)(n + r - 1)\dots(n - r + 3)}
+                        </md>
+                        if <m>n - r</m> is even, and not negative; otherwise, <m>c_r = 0</m>. Show, accordingly, that
+                        <md>
+                            <mrow>x^n = \frac{n!}{1\cdot 3\cdot 5 \dots (2n + 1)}\amp \left[(2n + 1) P_n + (2n - 3)\frac{2n + 1}{2} P_{n-2}\right.</mrow>
+                            <mrow>\amp \qquad \left. + (2n - 7)\frac{(2n + 1)(2n - 1)}{2\cdot 4} P_{n-4} + \dots\right].</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 133 (PDF 147) -->
+            <!-- Original: Exercise 10, § 3 -->
+            <exercise xml:id="ch5-ex-3-10">
+                <statement>
+                    <p>
+                        Show that <m>\int_0^1 P_n(x)\, dx = 0</m> if <m>n</m> is positive and even, and equal to
+                        <md>
+                            \frac{(-1)^{\frac{n-1}{2}}}{n + 1}\,\frac{(n - 2)(n - 4)\dots 1}{(n - 1)(n - 3)\dots 2}
+                        </md>
+                        if <m>n</m> is odd. Hence show that if the function
+                        <md>
+                            f(x) = 0, \quad -1 \leqq x \leqq 0, \quad f(x) = 1, \quad 0 \lt x \leqq 1,
+                        </md>
+                        has a development in series of Legendre polynomials which can be integrated termwise after multiplication by any polynomial, that development must be
+                        <md>
+                            <mrow>f(x) = \frac{1}{2} P_0(x) + \frac{3}{4}\alpha_0 P_1(x) - \frac{7}{8}\alpha_1 P_3(x) + \frac{11}{12}\alpha_2 P_5(x) - \cdots</mrow>
+                            <mrow>\qquad + (-1)^k\frac{4k + 3}{4k + 4}\alpha_k P_{2k+1}(x) + \cdots.</mrow>
+                        </md>
+                        Note that the value of the series at the point of discontinuity of <m>f(x)</m> is the arithmetic mean of the limits of <m>f(x)</m> as <m>x</m> approaches the point from either side.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 11, § 3 -->
+            <exercise xml:id="ch5-ex-3-11">
+                <statement>
+                    <p>
+                        Show that<!-- A speck after "that" is not a mark of the text. --> if the function
+                        <md>
+                            f(x) = 0, \quad -1 \leqq x \leqq 0, \quad f(x) = x, \quad 0 \leqq x \leqq 1,
+                        </md>
+                        has a uniformly convergent development, this development must be
+                        <md>
+                            <mrow>f(x) = \frac{1}{4} P_0(x) + \frac{1}{2} P_1(x) + \frac{5}{4}\frac{\alpha_0}{4} P_2(x) - \frac{9}{8}\frac{\alpha_1}{6} P_4(x) + \cdots</mrow>
+                            <mrow>\qquad + (-1)^{k-1}\frac{4k + 1}{4k}\frac{\alpha_{k-1}}{2k + 2} P_{2k}(x) + \cdots.</mrow>
+                        </md>
+                        <!-- The signs of equality after f(x) in the first line of the hypothesis and of the development are broken on the page; read as =. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 12, § 3 -->
+            <exercise xml:id="ch5-ex-3-12">
+                <statement>
+                    <p>
+                        Show that the above development is uniformly convergent, by showing that it is absolutely convergent for <m>x = 1</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 13, § 3; the paragraph "As it can be shown ..." is set after it in the same small type, and is kept in the exercise. -->
+            <exercise xml:id="ch5-ex-3-13">
+                <statement>
+                    <p>
+                        Show that if the series
+                        <md>
+                            S(x) = c_0 P_0(x) + c_1 P_1(x) + c_2 P_2(x) + \cdots, \quad c_r = \frac{2r + 1}{2}\int_{-1}^{1} f(x) P_r(x)\, dx,
+                        </md>
+                        is uniformly convergent, <m>f(x) - S(x)</m> is orthogonal to all the Legendre polynomials<!-- No point is visible at the end of this sentence. -->
+                    </p>
+                    <p>
+                        As it can be shown that a continuous function not identically 0 on the interval <m>(-1, 1)</m> cannot be orthogonal on that interval to every polynomial, this exercise contains the key to the proof that developments in series of Legendre polynomials actually represent the functions developed, under suitable conditions of the character of continuity.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 14, § 3 -->
+            <exercise xml:id="ch5-ex-3-14">
+                <statement>
+                    <p>
+                        Show that for real <m>a</m> and <m>b</m>,
+                        <md>
+                            \int_0^{2\pi}\frac{d\varphi}{a - ib\cos\varphi} = \int_0^{2\pi}\frac{a + ib\cos\varphi}{a^2 + b^2\cos^2\varphi} = \frac{2\pi}{\sqrt{a^2 + b^2}},
+                        </md>
+                        and hence derive Laplace's integral formula for the Legendre polynomials,
+                        <md>
+                            P_n(u) = \frac{1}{\pi}\int_0^{\pi}\left[u + i\sqrt{1 - u^2}\cos\varphi\right]^n d\varphi.
+                        </md>
+                        <!-- The middle integral is printed without dφ. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 134 (PDF 148) -->
+            <!-- Original: Exercise 15, § 3 -->
+            <exercise xml:id="ch5-ex-3-15">
+                <statement>
+                    <p>
+                        Show by Schwarz' inequality that
+                        <md>
+                            \int_{-1}^{1} |P_n(x)|\, dx \leqq \frac{2}{\sqrt{2n + 1}}.
+                        </md>
+                        Show that if <m>f(x)</m> is continuous with its first derivative, and has a piecewise continuous second derivative in <m>(-1, 1)</m>,<fn xml:id="ch5-reading-2">The original prints <m>c_r = \frac{2r + 1}{2r(r + 1)}\int_{-1}^{1}\dots</m>, perhaps a misprint for <m>c_r = -\frac{2r + 1}{2r(r + 1)}\int_{-1}^{1}\dots</m>. Putting <m>P_r = -\frac{1}{r(r+1)}\frac{d}{dx}[(1 - x^2)P_r']</m> from <xref ref="ch5-eq-11"/> into <xref ref="ch5-eq-17"/> and integrating by parts twice (the integrated terms vanish at <m>\pm 1</m>) gives the minus sign. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/20" visual="the question on GitHub">See the question on GitHub</url></fn>
+                        <md>
+                            c_r = \frac{2r + 1}{2r(r + 1)}\int_{-1}^{1}\frac{d}{dx}\left[(1 - x^2) f'(x)\right] P_r(x)\, dx,
+                        </md>
+                        and hence that the development in series of Legendre polynomials of <m>f(x)</m> is uniformly convergent.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 16, § 3 -->
+            <exercise xml:id="ch5-ex-3-16">
+                <statement>
+                    <p>
+                        Show that if <m>f(x)</m> is continuous on <m>(-1, 1)</m>, that polynomial <m>p(x)</m> of degree <m>n</m> is the best approximation to <m>f(x)</m> in the sense of least squares, <em>i. e.</em> such that
+                        <md>
+                            \int_{-1}^{1}[f(x) - p(x)]^2\, dx = \text{minimum},
+                        </md>
+                        which is given by
+                        <md>
+                            p(x) = c_0 P_0(x) + c_1 P_1(x) + \cdots + c_n P_n(x),
+                        </md>
+                        where the coefficients are given by <xref ref="ch5-eq-17"/>.
+                    </p>
+                </statement>
+            </exercise>
+            <p>
+                Gauss showed how the Legendre polynomials lend themselves in a peculiarly efficient way to the approximate computation of integrals. If <m>x_1, x_2 \dots x_n</m> are the roots of <m>P_n(x)</m>, there exists a set of points on the interval <m>(-1, 1)</m>, dividing it into sub-intervals, <m>A_1, A_2, \dots A_n</m>, each containing the corresponding <m>x_i</m>, such that
+                <md>
+                    \sum_1^n f(x_i) A_i
+                </md>
+                is a close approximation to
+                <md>
+                    \int_{-1}^{1} f(x)\, dx.
+                </md>
+                In fact, there is no polynomial <m>p(x)</m> of degree not greater than <m>2n - 1</m> such that
+                <md>
+                    \int_{-1}^{1} p(x)\, dx
+                </md>
+                gives a better approximation<!-- Original: footnote 1, page 134.  The footnote has two paragraphs; a PreTeXt fn holds only one, so they are joined.  Small capitals (GAUSS, HEINE, RIEMANN-WEBER, BYERLY, WHITTAKER, WATSON) are in ordinary case. --><fn>Gauss: <articletitle>Methodus nova integralium valores per approximationem inveniendi</articletitle>. <pubtitle>Comment. soc. reg. Gottingensis rec.</pubtitle> Vol. III, 1816; <pubtitle>Werke</pubtitle>, Vol. III, pp. 163<ndash/>196. Heine: <pubtitle>Handbuch der Kugelfunktionen</pubtitle>, Vol. II, Part. I. A brief exposition is to be found in Riemann-Weber: <pubtitle>Differential- und Integralgleichungen der Mechanik und Physik</pubtitle>, Braunschweig 1925, Vol. I, pp. 315<ndash/>318. For further study of Legendre polynomials, the reader may consult Byerly: <pubtitle>Fourier Series and Spherical Harmonics</pubtitle>, Boston, 1902; Whittaker and Watson: <pubtitle>A Course of Modern Analysis</pubtitle>, 4th<!-- The "th" is a superscript on the page (4ᵗʰ). --> Ed., Cambridge, 1927; and the books of Heine and Riemann-Weber, mentioned above.</fn>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 135 (PDF 149) -->
+    <!-- Original: 4. Analytic Character of Newtonian Potentials -->
+    <section xml:id="ch5-analytic">
+        <title>Analytic Character of Newtonian Potentials</title>
+        <p>
+            The formulas <xref ref="ch5-eq-3"/> and <xref ref="ch5-eq-5"/> give us the development of the potential of a particle of unit mass as a power series in <m>\varrho</m>:
+            <!-- Original: (18) -->
+            <md xml:id="ch5-eq-18" number="yes">
+                \frac{1}{r} = P_0(u)\frac{1}{\varrho'} + P_1(u)\frac{\varrho}{\varrho'^2} + P_2(u)\frac{\varrho^2}{\varrho'^3} + \cdots,
+            </md>
+            valid for <m>\frac{\varrho}{\varrho'} \lt \sqrt{2} - 1</m>. But the series continues to converge for <m>-1 \leqq u \leqq 1</m>, <m>\frac{\varrho}{\varrho'} \lt 1</m>, and to represent the same analytic function <m>\frac{1}{r}</m> of <m>\varrho</m> for such values of the variable (see <xref ref="ch5-convergence-all-mu" text="custom">page 128</xref>).
+        </p>
+        <p>
+            We note first that this series is a series of homogeneous polynomials, in <m>x</m>, <m>y</m>, and <m>z</m> of ascending degree. Consider, for instance,
+            <md>
+                H_n = P_n(u)\frac{\varrho^n}{\varrho'^{n+1}}, \quad u = \cos\gamma = \frac{\xi x + \eta y + \zeta z}{\varrho'\varrho}.
+            </md>
+            <m>P_n(u)</m><!-- The P is printed upright here, at the start of the sentence. --> contains only the powers <m>u^n, u^{n-2}, u^{n-4}, \dots</m> of <m>u</m>, and hence the radical <m>\varrho</m> only in the powers <m>\varrho^{-n}, \varrho^{-n+2}, \varrho^{-n+4}, \dots</m>. Hence <m>H_n</m> contains this radical only with exponents <m>0, 2, 4, \dots</m>, none greater than <m>n</m>. This function is therefore rational and integral in <m>x</m>, <m>y</m>, <m>z</m>. It is further homogeneous of degree <m>n</m>, since <m>u</m> is homogeneous and of degree 0 in <m>x</m>, <m>y</m>, <m>z</m>.
+        </p>
+        <p>
+            Let us now show that <m>\frac{1}{r}</m>, the potential of a unit particle at <m>Q</m>, is analytic at points other than <m>Q</m>. A function <m>F(x, y, z)</m> is said to be <em>analytic</em> at <m>(a, b, c)</m>, provided it can be developed in a power series
+            <md>
+                <mrow>\sum a_{ijk}(x - a)^i (y - b)^j (z - c)^k, \quad i = 0, 1, 2, \dots, \quad j = 0, 1, 2, \dots,</mrow>
+                <mrow>k = 0, 1, 2, \dots,</mrow>
+            </md>
+            which converges in a neighborhood of the point <m>(a, b, c)</m>. No definite order of the terms is specified, so that it follows for power series in more than one variable that convergence is synonymous with absolute convergence<!-- Original: footnote 1, page 135.  The small capitals of KNOPP are in ordinary case. --><fn>See, for instance, Knopp: <pubtitle>Theorie und Anwendung der unendlichen Reihen</pubtitle>. Berlin, 1922, pp. 132<ndash/>133.</fn>.
+        </p>
+        <p>
+            In considering the potential <m>\frac{1}{r}</m>, we may take the point <m>(a, b, c)</m> as origin. The series <xref ref="ch5-eq-18"/> is a series of homogeneous polynomials in <m>x</m>, <m>y</m>, <m>z</m>,
+            <md>
+                \frac{1}{r} = H_0(x, y, z) + H_1(x, y, z) + H_2(x, y, z) + \dots,
+            </md>
+            and if the parentheses about the groups of terms of the same degree be dropped, and the separate terms of the homogeneous polynomials be regarded as separate terms of the series, it becomes a power series in <m>x</m>, <m>y</m>, <m>z</m>
+            <!-- Original: (19) -->
+            <md xml:id="ch5-eq-19" number="yes">
+                \sum a_{ijk} x^i y^j z^k.
+            </md>
+            <!-- page 136 (PDF 150) -->
+            If we show that in some neighborhood of the origin this series converges and represents <m>\frac{1}{r}</m>, we shall have completed the proof that the potential <m>\frac{1}{r}</m> is analytic at the origin, that is, at any point other than <m>Q</m>.
+        </p>
+        <p>
+            We may do this by setting up a <em>dominant series</em> for the series <xref ref="ch5-eq-18"/>. A dominant series for a given series is one with positive terms, greater than or equal to the absolute values of the corresponding terms of the given series. Suppose that in <xref ref="ch5-eq-18"/> we replace <m>u</m> by
+            <md>
+                \bar{u} = \frac{|\xi||x| + |\eta||y| + |\zeta||z|}{\varrho'\varrho},
+            </md>
+            and then replace all minus signs in the Legendre polynomials by plus signs. The effect will be to give us a series of homogeneous polynomials in <m>|x|</m>, <m>|y|</m>, <m>|z|</m>, which, when the parentheses are dropped, becomes a dominant series (we are assuming that <m>x</m>, <m>y</m>, <m>z</m>, <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> are real) for <xref ref="ch5-eq-19"/>:
+            <!-- Original: (20) -->
+            <md xml:id="ch5-eq-20" number="yes">
+                \sum A_{ijk} |x|^i |y|^j |z|^k.
+            </md>
+        </p>
+        <p>
+            Let us consider the convergence of the dominant series. Before the dropping of parentheses, it may be written
+            <!-- Original: (21).  The full-size photograph shows no bar over any of the three u's of this display; they are kept as the page prints them, though the text puts ū here. -->
+            <md xml:id="ch5-eq-21" number="yes">
+                P_0(iu)\frac{1}{\varrho'} + \frac{1}{i}P_1(iu)\frac{\varrho}{\varrho'^2} + \frac{1}{i^2}P_2(iu)\frac{\varrho^2}{\varrho'^3} + \cdots.
+            </md>
+            The powers of <m>i</m> here enter only apparently, for they may be factored out, and it is understood that this is done. Now in a series of positive terms, parentheses may be introduced or dropped at pleasure, for the sum of the first <m>n</m> terms, <m>S_n</m> in the series with parentheses, and <m>s_n</m> in the series without, are both increasing functions of <m>n</m>, and any <m>S_n</m> is less than some <m>s_n</m>, any <m>s_n</m> is less than some <m>S_n</m>, and hence both series converge, or else both diverge. Hence the dominant series <xref ref="ch5-eq-20"/> will converge if <xref ref="ch5-eq-21"/> does. Now <m>|u|</m> is not greater than 1, since <m>|\bar{u}|</m> is the cosine of the angle between the directions <m>(|x|, |y|, |z|)</m> and <m>(|\xi|, |\eta|, |\zeta|)</m>.<!-- The full-size photograph shows no bar over the first |u| of this sentence, and a short bar, like that of |iū| below, over the second. --> Hence <m>|i\bar{u}| \leqq 1</m><!-- The bar over u is faint here, and the lower bar of the sign is worn. -->, and so by equation <xref ref="ch5-eq-14"/>,
+            <md>
+                \left|\frac{1}{i^n}P_n(i\bar{u})\right| \leqq (1 + \sqrt{2})^n.
+            </md>
+            Thus <xref ref="ch5-eq-21"/> converges for <m>(1 + \sqrt{2})\frac{\varrho}{\varrho'} \lt 1</m>, that is for <m>\varrho \lt (\sqrt{2} - 1)\varrho'</m>. The dominating series <xref ref="ch5-eq-20"/> then converges, as we have seen, in the same neighborhood of the origin.
+        </p>
+        <p>
+            This, of course, means that <xref ref="ch5-eq-19"/> converges in the same neighborhood. But more, it converges to <m>\frac{1}{r}</m>. For since <xref ref="ch5-eq-21"/> and <xref ref="ch5-eq-20"/> converge to<!-- The o of "to" is broken on the page ("tc"). --> the same limit, we can choose<fn xml:id="ch5-corrected-4">The original prints <q>chose</q>, an apparent typo.</fn> <m>N</m> so that for any <m>n</m> and <m>n'</m> greater than <m>N</m>, the difference between the first <m>n</m> terms of <xref ref="ch5-eq-21"/> and the first <m>n'</m> terms of <xref ref="ch5-eq-20"/> is less than any assigned positive quantity <m>\varepsilon</m>. This difference con<!-- page 137 (PDF 151) -->sists in a certain set of terms of <xref ref="ch5-eq-20"/>, and so dominates the corresponding difference in <xref ref="ch5-eq-18"/> and <xref ref="ch5-eq-19"/>. Accordingly the last two series must converge to the same limit. This completes the proof that the potential <m>\frac{1}{r}</m> is analytic.
+        </p>
+        <!-- Original: italic run-in head "Parenthetical Remarks on Power Series in Several Variables." -->
+        <paragraphs xml:id="ch5-power-series">
+            <title>Parenthetical Remarks on Power Series in Several Variables</title>
+            <p>
+                Before proceeding to extend the above result to the usual continuous distributions of matter, we state several properties of power series of which we shall have need, with brief indications as to the proofs. In the first place,
+            </p>
+            <!-- Original: unnumbered italic statement with no heading, page 137 -->
+            <theorem xml:id="ch5-theorem-uniform">
+                <statement>
+                    <p>
+                        If <m>F(x, y, z) = \sum a_{ijk} x^i y^j z^k</m> converges for <m>x = x_0</m>, <m>y = y_0</m>, <m>z = z_0</m>, it converges uniformly for <m>|x| \leqq \lambda|x_0|</m>, <m>|y| \leqq \lambda|y_0|</m>, <m>|z| \leqq \lambda|z_0|</m>, where <m>\lambda</m> is any fixed positive proper fraction.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                For, since a necessary condition that a series converge is that its terms approach 0, there is a number <m>B</m> such that
+                <md>
+                    |a_{ijk} x_0^i y_0^j z_0^k| \leqq B, \quad \text{i. e.} \quad |a_{ijk}| \leqq \frac{B}{|x_0|^i |y_0|^j |z_0|^k}.
+                </md>
+                Hence the series <m>F(x, y, z)</m> is dominated by
+                <md>
+                    \sum B\left|\frac{x}{x_0}\right|^i \left|\frac{y}{y_0}\right|^j \left|\frac{z}{z_0}\right|^k,
+                </md>
+                and this, in turn, by <m>\sum B\lambda^{i+j+k}</m>. That the last series is convergent is most easily seen by regarding it as the result of multiplying by itself, three times, the geometric series for <m>\frac{1}{(1 - \lambda)}</m>, for such a process is permitted in the case of convergent series with positive terms. Thus since the given series is dominated by a convergent series with constant terms, its convergence must be uniform.
+            </p>
+            <!-- Original: unnumbered italic statement with no heading, page 137 -->
+            <theorem xml:id="ch5-theorem-termwise">
+                <statement>
+                    <p>
+                        On the same hypothesis, any given partial derivative of <m>F(x, y, z)</m> is obtained by differentiating the series termwise. The resulting series converges uniformly for <m>|x| \leqq \lambda|x_0|</m>, <m>|y| \leqq \lambda|y_0|</m>, <m>|z| \leqq \lambda|z_0|</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Consider first the derivative of <m>F(x, y, z)</m> with respect to <m>x</m>. The result of termwise differentiation of the series is
+                <md>
+                    \sum i a_{ijk} x^{i-1} y^j z^k.
+                </md>
+                This is dominated by the series obtained by expanding
+                <md>
+                    B\left[\frac{d}{d\lambda}(1 - \lambda)^{-1}\right](1 - \lambda)^{-1}(1 - \lambda)^{-1}, \quad \text{or} \quad B(1 - \lambda)^{-4},
+                </md>
+                and as this is convergent, the series obtained by differentiating termwise that for <m>F(x, y, z)</m> is uniformly convergent in the region stated. It may therefore be integrated termwise, and we find in this way that it represents the derivative of <m>F(x, y, z)</m>.
+            </p>
+            <p>
+                The same is true for the derivatives with respect to <m>y</m> and <m>z</m>. By the same argument, the derivatives of these series may be found by
+                <!-- page 138 (PDF 152) -->
+                termwise differentiation, the resulting series converging uniformly for <m>|x| \leqq \lambda^2|x_0|</m>, <m>|y| \leqq \lambda^2|y_0|</m>, <m>|z| \leqq \lambda^2|z_0|</m>, and so on, the series for the derivatives of order <m>n</m> converging in a region given by the inequalities obtained by replacing <m>\lambda^2</m> by <m>\lambda^n</m>. But as <m>\lambda</m> is any positive number less than 1, <m>\lambda^n</m> may be replaced by <m>\lambda</m>.
+            </p>
+            <!-- Original: unnumbered italic statement with no heading, page 138 -->
+            <theorem xml:id="ch5-theorem-vanishing">
+                <statement>
+                    <p>
+                        If, on the same hypotheses, <m>F(x, y, z) = 0</m> throughout any neighborhood of the origin, the coefficients of the power series all vanish.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                For in this neighborhood, or the portion of it in the cuboid <m>|x| \leqq \lambda|x_0|</m>, <m>|y| \leqq \lambda|y_0|</m>, <m>|z| \leqq \lambda|z_0|</m>, any given derived series must converge to 0. Hence, as
+                <md>
+                    a_{ijk} = \frac{1}{i!\,j!\,k!}\left[\frac{\partial^{i+j+k}}{\partial x^i\,\partial y^j\,\partial z^k}F(x, y, z)\right]_{\substack{x = 0\\ y = 0\\ z = 0}},
+                </md>
+                <!-- The x of ∂xⁱ is broken on the page and looks like λ; read as x. -->
+                it follows that <m>a_{ijk} = 0</m>.
+            </p>
+        </paragraphs>
+        <!-- Original: italic run-in head "The Potentials of the Usual Distributions are Analytic at the Points of Free Space." -->
+        <paragraphs xml:id="ch5-usual-analytic">
+            <title>The Potentials of the Usual Distributions are Analytic at the Points of Free Space</title>
+            <p>
+                Let us now consider a distribution of continuous density <m>\varkappa</m>, occupying a volume <m>V</m>. Let the origin <m>O</m> be taken at a point of free space, and let <m>a</m> denote the distance from <m>O</m> to the nearest point of <m>V</m>. In the series <xref ref="ch5-eq-19"/> for <m>\frac{1}{r}</m>, the coefficients <m>a_{ijk}</m> are functions of <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, but the first <m>n</m> terms of that series are less in absolute value than a certain number of terms of the series <xref ref="ch5-eq-21"/>, which, in turn, is dominated by
+                <md>
+                    \sum (1 + \sqrt{2})^n\frac{\varrho^n}{a^{n+1}},
+                </md>
+                since <m>\varrho' \geqq a</m>. If <m>\varrho \leqq \lambda(\sqrt{2} - 1)a</m><fn xml:id="ch5-corrected-5">The original prints <m>\lambda(1 - \sqrt{2})a</m>, an apparent misprint. <m>1 - \sqrt{2}</m> is negative; the dominating series <m>\sum (1 + \sqrt{2})^n \varrho^n / a^{n+1}</m> is bounded by <m>\sum \lambda^n / a</m> exactly when <m>\varrho \leqq \lambda(\sqrt{2} - 1)a</m>, as in the condition <m>\varrho \lt (\sqrt{2} - 1)\varrho'</m> of page 136.</fn>, <m>0 \lt \lambda \lt 1</m>, this series is dominated by the convergent series with constant terms
+                <md>
+                    \sum\frac{1}{a}\lambda^n,
+                </md>
+                so that with the variables thus restricted, <xref ref="ch5-eq-19"/> is convergent <em>uniformly as to all its variables.</em>
+            </p>
+            <p>
+                The conditions on the variables are obviously met for <m>Q(\xi, \eta, \zeta)</m><!-- The tail of the Q is faint, so that it looks like O; read as Q, the point of integration. --> in <m>V</m> and <m>P(x, y, z)</m> in the cube <m>c</m>: <m>|x| \leqq .2a</m>, <m>|y| \leqq .2a</m>, <m>|z| \leqq .2a</m>.<!-- Printed with raised decimal points (·2a). --> The series <xref ref="ch5-eq-19"/> remains uniformly convergent in all its variables upon multiplication by <m>\varkappa = \varkappa(\xi, \eta, \zeta)</m>, and hence
+                <md>
+                    U = \iiint_V \varkappa\frac{1}{r}\, dV = \sum\left[\iiint_V \varkappa a_{ijk}\, dV\right]x^i y^j z^k,
+                </md>
+                the series being uniformly convergent in <m>c</m>. Thus the potential is analytic at the origin, that is, at any point of free space.
+            </p>
+            <!-- page 139 (PDF 153) -->
+            <p>
+                The same treatment holds for a surface distribution. When it comes to double distributions, we note that
+                <md>
+                    \frac{\partial}{\partial\xi}\frac{1}{r} = \frac{x - \xi}{r^3} = (x - \xi)\left[\sum a_{ijk} x^i y^j z^k\right]^3
+                </md>
+                and that in the region <m>c</m>, where the series is dominated by a convergent series with terms independent of the variables, the product on the right may be expanded and written as a single power series, uniformly convergent for <m>Q</m> in <m>V</m> and <m>P</m> in <m>c</m>. The same situation holds with respect to the linear combination of the partial derivatives with respect to <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, with continuous coefficients <m>l</m>, <m>m</m>, <m>n</m>:
+                <md>
+                    \frac{\partial}{\partial\nu}\frac{1}{r} = \left(\frac{\partial}{\partial\xi}\frac{1}{r}\right)l + \left(\frac{\partial}{\partial\eta}\frac{1}{r}\right)m + \left(\frac{\partial}{\partial\zeta}\frac{1}{r}\right)n
+                </md>
+                and the same process as before shows that the potential of a double distribution is analytic at the points of free space. Finally we remark that the potential of a distribution with piecewise continuous density is a sum of those with continuous densities. We thus have established
+            </p>
+        </paragraphs>
+        <!-- Original: Theorem III -->
+        <theorem xml:id="ch5-theorem-3">
+            <statement>
+                <p>
+                    The Newtonian potentials of particles and of the usual distributions of matter are analytic at the points of free space.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The same, as a consequence, is true of the derivatives of the potentials, of all orders.
+        </p>
+    </section>
+
+    <!-- Original: 5. Spherical Harmonics -->
+    <section xml:id="ch5-spherical-harmonics">
+        <title>Spherical Harmonics</title>
+        <p>
+            We have seen that the development <xref ref="ch5-eq-18"/> for <m>\frac{1}{r}</m> is equivalent to a development in terms of homogeneous polynomials
+            <!-- Original: (22) -->
+            <md xml:id="ch5-eq-22" number="yes">
+                \frac{1}{r} = H_0(x, y, z) + H_1(x, y, z) + H_2(x, y, z) + \cdots.
+            </md>
+            These polynomials are solutions of Laplace's equation. For, if the parentheses are omitted from the groups of terms of the same degree, we obtain a power series which is differentiable termwise in a neighborhood of the origin, and since the introduction of parentheses is always permitted, it follows that at least in the same region, the series of homogeneous polynomials is differentiable termwise. Hence, since <m>\frac{1}{r}</m> satisfies Laplace's equation,
+            <md>
+                0 = \nabla^2 H_0(x, y, z) + \nabla^2 H_1(x, y, z) + \nabla^2 H_2(x, y, z) + \cdots.
+            </md>
+            Since a power series cannot converge to 0 in a region containing the origin in its interior unless all its coefficients vanish, it follows that all the terms of the above series vanish, and thus
+            <md>
+                \nabla^2 H_n(x, y, z) = 0.
+            </md>
+            <!-- page 140 (PDF 154) -->
+            A solution of Laplace's equation is called a <em>harmonic function.</em> As the polynomials <m>H_n(x, y, z)</m> are peculiarly adapted to the treatment of problems connected with the sphere, they are called <em>spherical harmonics.</em> We shall understand by this term any homogeneous polynomial which satisfies Laplace's equation<!-- Original: footnote 1, page 140 --><fn>The term spherical harmonic is often applied to a broader class of functions, namely, to any homogeneous solution of Laplace's equation.</fn>.
+        </p>
+        <p>
+            Let us examine the spherical harmonics given by <xref ref="ch5-eq-22"/>. The first few terms are
+            <md>
+                <mrow>\frac{1}{r} = \frac{1}{\varrho'} + \frac{1}{\varrho'^3}[\xi x + \eta y + \zeta z] + \frac{1}{2\varrho'^5}\amp\left[\xi^2(2x^2 - y^2 - z^2) + \eta^2(2y^2 - z^2 - x^2)\right.</mrow>
+                <mrow>\amp + \zeta^2(2z^2 - x^2 - y^2) + 6\eta\zeta yz + 6\zeta\xi zx</mrow>
+                <mrow>\amp \left. + 6\xi\eta xy\right] + \cdots.</mrow>
+            </md>
+            The spherical harmonics thus depend on the parameters <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>. They remain spherical harmonics if the powers of <m>\varrho'</m> are dropped, and as the resulting polynomials satisfy Laplace's equation for all values of the parameters, it follows that the coefficients of the separate powers and products of these letters are also spherical harmonics. We thus can make a list of spherical harmonics of the first few orders:
+            <md>
+                <mrow>\amp 0^{\text{th}} \text{ order}, \quad 1,</mrow>
+                <mrow>\amp 1^{\text{st}} \text{ order}, \quad x, \ y, \ z,</mrow>
+                <mrow>\amp 2^{\text{d}} \text{ order}, \quad 2x^2 - y^2 - z^2, \quad 2y^2 - z^2 - x^2, \quad 2z^2 - x^2 - y^2,</mrow>
+                <mrow>\amp \phantom{2^{\text{d}} \text{ order}, \quad} yz, \qquad\qquad zx, \qquad\qquad xy.</mrow>
+            </md>
+            Those of the second order are not independent, for any one of those in the first line is the negative of the sum of the other two. The number of independent spherical harmonics of order <m>n</m> is <m>2n + 1</m>, that is, there exists a set of <m>2n + 1</m> spherical harmonics of order <m>n</m>, such that any other spherical harmonic of the same order is a linear homogeneous combination of them, with constant coefficients. We leave the proof to the reader in exercises.
+        </p>
+        <exercises xml:id="ch5-exercises-5">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 5 -->
+            <exercise xml:id="ch5-ex-5-1">
+                <statement>
+                    <p>
+                        Write a list of spherical harmonics of the third order obtained by finding the coefficients of the polynomial <m>\varrho'^7 H_3(x, y, z)</m> in <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>. Show that seven of them can be picked out in terms of which all the others can be expressed.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 5 -->
+            <exercise xml:id="ch5-ex-5-2">
+                <statement>
+                    <p>
+                        Writing
+                        <md>
+                            H_n(x, y, z) = a_n + a_{n-1}z + a_{n-2}z^2 + a_{n-3}z^3 + \cdots + a_0 z^n,
+                        </md>
+                        where <m>a_r</m> is a homogeneous polynomial of degree <m>r</m> in <m>x</m> and <m>y</m>, show that a necessary and sufficient condition that this be a spherical harmonic is that it have the form
+                        <md>
+                            <mrow>H_n(x, y, z) = a_n + a_{n-1}z - \frac{\nabla^2 a_n}{2!}z^2 - \frac{\nabla^2 a_{n-1}}{3!}z^3 + \frac{\nabla^2(\nabla^2 a_n)}{4!}z^4</mrow>
+                            <mrow>\qquad + \frac{\nabla^2(\nabla^2 a_{n-1})}{5!}z^5 - \cdots,</mrow>
+                        </md>
+                        <!-- page 141 (PDF 155) -->
+                        where <m>a_{n-1}</m> and <m>a_n</m>, are arbitrary<!-- No point is visible after "arbitrary". --> Thus prove the statement of the text that there are <m>2n + 1</m> independent spherical harmonics of order <m>n</m>, in terms of which all spherical harmonics of that order can be linearly expressed.<!-- A speck above the full stop makes it look like a colon or an apostrophe. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 5 -->
+            <exercise xml:id="ch5-ex-5-3">
+                <statement>
+                    <p>
+                        Show how an independent set of <m>2n + 1</m> spherical harmonics of order <m>n</m> can be determined, and apply it to the case <m>n = 3</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 5 -->
+            <exercise xml:id="ch5-ex-5-4">
+                <statement>
+                    <p>
+                        Using Euler's relation for a homogeneous function of degree <m>n</m>
+                        <md>
+                            x\frac{\partial}{\partial x}H_n + y\frac{\partial}{\partial y}H_n + z\frac{\partial}{\partial z}H_n = nH_n,
+                        </md>
+                        show that if <m>H_n</m> is a spherical harmonic of order <m>n</m>, then <m>\frac{H_n}{\varrho^{2n+1}}</m> is a solution of Laplace's equation for <m>\varrho \neq 0</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 5 -->
+            <exercise xml:id="ch5-ex-5-5">
+                <statement>
+                    <p>
+                        A spherical harmonic of order <m>n</m> can be expressed in the form
+                        <md>
+                            H_n(x, y, z) = \varrho^n S_n(\varphi, \vartheta).
+                        </md>
+                        <m>S_n(\varphi, \vartheta)</m> is called a <em>surface spherical harmonic</em> of order <m>n</m>. Taking from <xref ref="ch7" text="custom">Chapter VII</xref>, page 183<!-- XREF: ch7, page 183 (PDF 197), Laplace's equation in spherical coördinates -->, the expression for Laplace's equation in spherical coordinates, show that this surface spherical harmonic must satisfy the differential equation
+                        <md>
+                            \sin\vartheta\frac{\partial}{\partial\vartheta}\left(\sin\vartheta\frac{\partial S_n}{\partial\vartheta}\right) + \frac{\partial^2 S_n}{\partial\varphi^2} + n(n + 1)\sin^2\vartheta\, S_n = 0.
+                        </md>
+                        Note that the Legendre polynomial <m>P_n(u)</m> is a surface spherical harmonic of order <m>n</m>, and that if in <xref ref="ch5-eq-2"/> we put <m>\vartheta' = 0</m>, <m>u = \cos\vartheta</m>, and <m>P_n(u)</m> is independent of <m>\varphi</m>. Thus, assuming that <m>S_n(\varphi, \vartheta)</m> is independent of <m>\varphi</m>, and making the substitution <m>\cos\vartheta = u</m><!-- The sign of equality is broken on the page and looks like a dash. -->, find again the differential equation <xref ref="ch5-eq-11"/> satisfied by the Legendre polynomials.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 6. Developments in Series of Spherical Harmonics -->
+    <section xml:id="ch5-harmonic-developments">
+        <title>Developments in Series of Spherical Harmonics</title>
+        <p>
+            In <xref ref="ch5-eq-18"/>, we have the development of the potential of a particle in a series of spherical harmonics. Let us now consider the potential of a distribution of continuous density <m>\varkappa</m> occupying a volume <m>V</m>, and let the origin <m>O</m> be taken at any point of free space. Let <m>a</m> denote the distance from <m>O</m> of the nearest boundary point of <m>V</m>. Then, with <m>Q(\xi, \eta, \zeta)</m> in <m>V</m> and <m>P(x, y, z)</m> in the sphere <m>\varrho \leqq \lambda a</m>, <m>0 \lt \lambda \lt 1</m>, the series <xref ref="ch5-eq-18"/> is dominated by the geometric series for <m>(1 - \lambda)^{-1}</m>, and thus is uniformly convergent in all its variables. Hence we may multiply by <m>\varkappa</m> and integrate. We find
+            <md>
+                U = \iiint_V \varkappa\frac{1}{r}\, dV = H_0(x, y, z) + H_1(x, y, z) + H_2(x, y, z) \dots,
+            </md>
+            where <m>H_n(x, y, z)</m> is the spherical harmonic of degree <m>n</m>
+            <md>
+                H_n(x, y, z) = \iiint_V \varkappa P_n(u)\frac{\varrho^n}{\varrho'^{n+1}}\, dV = \varrho^n\iiint_V \varkappa\frac{P_n(u)}{\varrho'^{n-1}}\sin\vartheta'\, d\varrho'\, d\varphi'\, d\vartheta'.
+            </md>
+            where <m>u = \cos\gamma</m> has the value given in equation <xref ref="ch5-eq-2"/>.
+        </p>
+        <p>
+            Thus this potential is developable in a series of spherical harmonics, convergent at any interior point of the sphere about the origin through the nearest point of the distribution, and uniformly convergent in any
+            <!-- page 142 (PDF 156) -->
+            smaller concentric sphere. The same is clearly true of surface distributions, and in the cases in which the densities are piecewise continuous.
+        </p>
+        <p>
+            When it comes to double distributions, we need to consider for a moment the potential of a doublet, or magnetic particle. We have
+            <md>
+                \frac{\partial}{\partial\xi}\frac{1}{r} = -\frac{\partial}{\partial x}\frac{1}{r} = \sum_1^{\infty} -\frac{1}{\varrho'^{n+1}}\frac{\partial[P_n(u)\varrho^n]}{\partial x},
+            </md>
+            the termwise differentiation being permitted, at least in a sufficiently small neighborhood of the origin. For the derivative, we have
+            <md>
+                \frac{\partial}{\partial x}P_n(u)\varrho^n = P'_n(u)\frac{\partial u}{\partial x}\varrho^n + P_n(u)\, n\varrho^{n-2}x,
+            </md>
+            or, making use of the expression for <m>u</m> in terms of cartesian coördinates, and the relation <xref ref="ch5-eq-9"/>,
+            <md>
+                \frac{\partial}{\partial x}P_n(u)\varrho^n = \left[P'_n(u)\frac{\varrho\xi}{\varrho'} - P'_{n-1}(u)x\right]\varrho^{n-2}.
+            </md>
+            Hence
+            <md>
+                \frac{\partial}{\partial\xi}\frac{1}{r} = \sum_1^{\infty}\left[P'_{n-1}(u)x - P'_n(u)\frac{\varrho\xi}{\varrho'}\right]\frac{\varrho^{n-2}}{\varrho'^{n+1}}.
+            </md>
+            It will be noticed that the general term of this series is a homogeneous polynomial in <m>x</m>, <m>y</m>, <m>z</m>, and it may be proved to be harmonic just as were the separate terms in the development of <m>\frac{1}{r}</m>. The series is dominated, as may be seen by referring to Exercise <xref ref="ch5-ex-3-4" text="custom">4</xref> (<xref ref="ch5-ex-3-4" text="custom">p. 128</xref>) by
+            <md>
+                \sum_0^{\infty}\frac{1}{\varrho'^2}\left[\frac{n(n - 1)}{2} + \frac{n(n + 1)}{2}\right]\frac{\varrho^{n-1}}{\varrho'^{n-1}},
+            </md>
+            since <m>|\xi| \leqq \varrho'</m> and <m>|x| \leqq \varrho</m>. If <m>Q</m> is in <m>V</m>, and <m>P</m> in the sphere <m>\varrho \leqq \lambda a</m>, this series is in turn dominated by the series
+            <md>
+                \sum_0^{\infty}\frac{1}{\varrho'^2}n^2\lambda^{n-1},
+            </md>
+            which the ratio test shows to be convergent. Thus the potential of the doublet can be expanded in a series of spherical harmonics convergent in the sphere about the origin of radius <m>\lambda a</m>, uniformly as to the coördinates of both <m>P</m> and <m>Q</m>. The rest of the treatment follows that for the volume distribution.
+        </p>
+        <!-- Original: Theorem IV.  The words "(which may be taken at any point of free space)" are printed in roman type inside the italic statement. -->
+        <theorem xml:id="ch5-theorem-4">
+            <statement>
+                <p>
+                    The potential of any of the usual distributions is developable in a series of spherical harmonics, convergent at any interior point of the sphere about the origin (which may be taken at any point of free space), through the nearest point of the distribution, and uniformly convergent in any concentric smaller sphere.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- page 143 (PDF 157) -->
+    <!-- Original: 7. Developments Valid at Great Distances -->
+    <section xml:id="ch5-great-distance-developments">
+        <title>Developments Valid at Great Distances</title>
+        <p>
+            We may also develop the potential of a particle as a series in negative powers of <m>\varrho</m>. All we need do is interchange <m>P</m> and <m>Q</m>, or, since <m>u</m> is symmetric, <m>\varrho</m> and <m>\varrho'</m> in <xref ref="ch5-eq-18"/>. We have
+            <md>
+                \frac{1}{r} = P_0(u)\frac{1}{\varrho} + P_1(u)\frac{\varrho'}{\varrho^2} + P_2(u)\frac{\varrho'^2}{\varrho^3} + \cdots.
+            </md>
+            If <m>a</m> is the distance from the origin of the most distant point of a given distribution, say in a volume <m>V</m>, so that when <m>Q</m> is in <m>V</m>, <m>\varrho' \leqq a</m>, then this series is uniformly convergent in all six variables when <m>P</m> is outside the sphere <m>\varrho = \lambda a</m>, <m>\lambda \gt 1</m>. It may be multiplied by a continuous, or piecewise continuous density and integrated termwise over <m>V</m>, and thus gives an expansion of the potential <m>U</m> of the volume distribution, valid at all points outside any sphere containing the whole distribution, and uniformly convergent if that sphere contains the distribution in its interior. The term arising from <m>\frac{P_n(u)\varrho'^n}{\varrho^{n+1}}</m> is seen to become a homogeneous polynomial of degree <m>n</m> in <m>x</m>, <m>y</m>, <m>z</m> on multiplication by <m>\varrho^{2n+1}</m>. The other types of distribution may be treated in a similar way, and we arrive at the result
+        </p>
+        <!-- Original: Theorem V -->
+        <theorem xml:id="ch5-theorem-5">
+            <statement>
+                <p>
+                    The potential of any of the usual distributions is developable in a series of which the general term is a spherical harmonic of order <m>n</m> divided by <m>\varrho^{2n+1}</m>. This series is convergent outside any sphere about the origin and containing the distribution, and uniformly convergent outside such a sphere if it contains the distribution in its interior. The same is true of the partial derivatives of first order of these potentials.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The last statement of the theorem can be verified by the process used in considering the development of the potential of a double distribution. In the case of the derivative of the potential of a double distribution, another differentiation will be necessary, but the treatment of this case presents no new difficulties. Later we shall see that the theorem is true for derivatives of the potential of any order<!-- Original: footnote 1, page 143 --><fn>This follows from <xref ref="ch8" text="custom">Chapter VIII</xref> (p. 211<!-- XREF: ch8, page 211 (PDF 225), the beginning of the chapter -->), the fact that the derivative of a harmonic function is harmonic, and from <xref ref="ch10" text="custom">Chapter X</xref>, § 2<!-- XREF: ch10, § 2 -->. See also Exercise 4<!-- XREF: ch8, Exercise 4 of the exercises at the end of the chapter, page 228 (PDF 242) -->, at the end of <xref ref="ch8" text="custom">Chapter VIII</xref>, page 228<!-- XREF: ch8, page 228 (PDF 242), the exercises at the end of the chapter -->.</fn>.
+        </p>
+        <exercises xml:id="ch5-exercises-7">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 7 -->
+            <exercise xml:id="ch5-ex-7-1">
+                <statement>
+                    <p>
+                        A homogeneous cube of side <m>2a</m> and center at the origin, has its sides parallel to the coordinate axes. Show that its potential has the development:<fn xml:id="ch5-corrected-6">The original prints <m>\frac{7Ma}{60\varrho^9}</m>, an apparent misprint. The bracket is of degree 4, so the term is of order <m>\varrho^{-5}</m> and needs <m>a^4</m> to have the dimensions of <m>M/\varrho</m>; with <m>a^4</m> the second term at the distance of the diagonal is <m>7/4320</m> of the first, less than 0.2 per cent, as the exercise states.</fn>
+                        <md>
+                            U = \frac{M}{\varrho} + \frac{7Ma^4}{60\varrho^9}\left[3\varrho^4 - 5(x^4 + y^4 + z^4)\right] + \cdots.
+                        </md>
+                        Show that at distances from the center exceeding the length of the diagonal of the cube, the second term is less than 0.2<!-- Printed with a raised decimal point (0·2). --> per cent of the first. Show that the potential is less than that of a sphere of equal mass and the same center, at distant points on the axes, and more on the diagonals. Does this seem reasonable?
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 144 (PDF 158) -->
+            <!-- Original: Exercise 2, § 7 -->
+            <exercise xml:id="ch5-ex-7-2">
+                <statement>
+                    <p>
+                        Given a distribution whose density is nowhere negative, show that if the origin of coordinates is taken at the center of mass, the development in falling powers of the distance lacks the terms of order <m>-1</m> in <m>x</m>, <m>y</m>, <m>z</m>, and if, in addition, the axes are taken along the principal<fn xml:id="ch5-corrected-7">The original prints <q>principle</q>, an apparent typo.</fn> axes of inertia of the distribution, the initial terms of the development are
+                        <md>
+                            U = \frac{M}{\varrho} + \frac{(B + C - 2A)x^2 + (C + A - 2B)y^2 + (A + B - 2C)z^2}{2\varrho^5} + \cdots,
+                        </md>
+                        where <m>A</m>, <m>B</m>, <m>C</m> are the moments of inertia about the axes.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 7 (the page shows no point after the numeral) -->
+            <exercise xml:id="ch5-ex-7-3">
+                <statement>
+                    <p>
+                        Show that if the development of the potential of a distribution be broken off,
+                        <md>
+                            U = \frac{M}{\varrho} + \frac{H_1(x, y, z)}{\varrho^3} + \cdots + \frac{H_n(x, y, z)}{\varrho^{2n+1}} + R_n,
+                        </md>
+                        <!-- The ϱ³ of the second term is broken on the page and looks like Q³; read as ϱ³. -->
+                        the remainder <m>R_n</m> is subject to the inequality
+                        <md>
+                            |R_n| \leqq \frac{\frac{M}{b}\left(\frac{a}{b}\right)^{n+1}}{1 - \frac{a}{b}},
+                        </md>
+                        <!-- The sign of inequality is broken on the page; its angle and part of the two bars below it show, read as ≦. -->
+                        where <m>a</m> is the radius of a sphere about the origin containing all the masses, and <m>b</m> is the radius of a larger concentric sphere, to the exterior of which <m>P(x, y, z)</m> is confined.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 7 -->
+            <exercise xml:id="ch5-ex-7-4">
+                <statement>
+                    <p>
+                        Show that at distances from the center of mass of<!-- The f of "of" is broken on the page and prints like t ("ot"). --> a body, greater than ten times the radius of a sphere about the center of mass and containing the body, the equipotential surfaces vary in distance from the center of mass by less than 1.2 per cent. Show that the equipotentials of bounded distributions of positive mass approach spheres as they recede from the distribution.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 8. Behavior of Newtonian Potentials at Great Distances -->
+    <section xml:id="ch5-great-distance-behavior">
+        <title>Behavior of Newtonian Potentials at Great Distances</title>
+        <p>
+            We have seen that at great distances, developments hold for the potential of bounded distributions,<fn xml:id="ch5-corrected-8">The original prints <m>H_1(a, y, z)</m>, an apparent misprint. The terms of the development are spherical harmonics in <m>x</m>, <m>y</m>, <m>z</m>, written <m>H_1(x, y, z)</m> in Exercise 3 just above and <m>H_2(x, y, z)</m> in the same display.</fn>
+            <md>
+                U = \frac{M}{\varrho} + \frac{H_1(x, y, z)}{\varrho^3} + \cdots, \qquad \frac{\partial U}{\partial x} = -\frac{Mx}{\varrho^3} + \frac{H_2(x, y, z)}{\varrho^5} + \cdots,
+            </md>
+            the termwise differentiation<fn xml:id="ch5-corrected-9">The original prints <q>differentation</q>, an apparent typo.</fn> being permitted because the resulting series is uniformly convergent. Similar expressions exist for the other partial derivatives of the first order. From these we derive the important properties of the usual potentials at great distances:
+        </p>
+        <!-- Original: Theorem V.  As printed: the number V repeats that of the theorem in § 7; this is the sixth theorem of the chapter and looks like a misprint for VI.  The reference "Theorem V" on page 145 is to this theorem. -->
+        <theorem xml:id="ch5-theorem-6">
+            <statement>
+                <p>
+                    If <m>U</m> is the potential of any bounded distribution of one of the usual types, then at a great distance <m>\varrho</m> from any fixed point, the quantities
+                    <md>
+                        \varrho U, \quad \varrho^2\frac{\partial U}{\partial x}, \quad \varrho^2\frac{\partial U}{\partial y}, \quad \varrho^2\frac{\partial U}{\partial z}
+                    </md>
+                    are all bounded. As <m>P(x, y, z)</m> recedes to infinity in any direction, <m>\varrho U</m> approaches the total mass of the distribution.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 145 (PDF 159) -->
+        <p>
+            The limits of the quantities
+            <md>
+                \varrho^2\frac{\partial U}{\partial x}, \quad \varrho^2\frac{\partial U}{\partial y}, \quad \varrho^2\frac{\partial U}{\partial z}
+            </md>
+            as <m>\varrho</m> becomes infinite<fn xml:id="ch5-corrected-10">The original prints <q>inifinite</q>, an apparent typo.</fn> do not exist, in general. If, however, the direction in which <m>P</m> recedes to infinity is restricted, say so as to approach a limiting direction with direction cosines <m>l</m>, <m>m</m>, <m>n</m>, then these quantities approach limits
+            <md>
+                -Ml, \quad -Mm, \quad -Mn,
+            </md>
+            respectively. In other words, the force becomes more and more nearly that due to a particle, situated at a fixed point, and having as mass that of the distribution. We have used this as a check in the exercises of <xref ref="ch1" text="custom">Chapter I</xref>, assuming it at that point as reasonable.
+        </p>
+        <p>
+            In the development of the potential of a double distribution, valid for great distances, it turns out that the term in <m>\frac{1}{\varrho}</m> is lacking. To say that the total mass of a double distribution is 0 is entirely reasonable, in view of its possible interpretation as the limit of two equal and opposite distributions on parallel surfaces, as these surfaces approach coincidence. This holds whether the total moment vanishes or not. It is to be noted that this circumstance of a vanishing total mass does not impair <xref ref="ch5-theorem-6" text="custom">Theorem V</xref>; it enables us to make supplementary statements. In this case the four quantities there given approach the limit 0.
+        </p>
+        <exercises xml:id="ch5-exercises-8">
+            <title>Exercises on the Logarithmic Potential</title>
+            <!-- Original: Exercise 1, § 8 -->
+            <exercise xml:id="ch5-ex-8-1">
+                <statement>
+                    <p>
+                        Show that the partial derivatives of order <m>n</m> of the logarithmic potential of a particle
+                        <md>
+                            U = \log\frac{1}{r}
+                        </md>
+                        are homogeneous polynomials in <m>x</m>, <m>y</m>, <m>\xi</m>, and <m>\eta</m>, of degree <m>n</m>, divided by <m>r^{2n}</m><fn xml:id="ch5-corrected-11">The original prints <m>\varrho^{2n}</m>, an apparent misprint. The derivatives of <m>\log\frac{1}{r}</m> for a particle at <m>(\xi, \eta)</m> have denominators powers of <m>r</m>, beginning with <m>-\frac{x - \xi}{r^2}</m>, and only with <m>r^{2n}</m> are the numerators polynomials in <m>x</m>, <m>y</m>, <m>\xi</m>, <m>\eta</m> of degree <m>n</m>, as in § 1 where they are divided by <m>r^{2n+1}</m>.</fn>. Show also that the potentials of the usual distributions satisfy Laplace's equation in two dimensions
+                        <md>
+                            \nabla^2 U = \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2}.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 8 -->
+            <exercise xml:id="ch5-ex-8-2">
+                <statement>
+                    <p>
+                        Show that
+                        <md>
+                            <mrow>\log\frac{1}{r} = \log\frac{1}{\varrho'} + \cos(\varphi - \varphi')\frac{\varrho}{\varrho'} + \frac{1}{2}\cos 2(\varphi - \varphi')\frac{\varrho^2}{\varrho'^2}</mrow>
+                            <mrow>\qquad + \frac{1}{3}\cos 3(\varphi - \varphi')\frac{\varrho^3}{\varrho'^3} + \cdots,</mrow>
+                        </md>
+                        and that the terms of this series are homogeneous polynomials in <m>x</m> and <m>y</m> which satisfy Laplace's equation.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 8 -->
+            <exercise xml:id="ch5-ex-8-3">
+                <statement>
+                    <p>
+                        Derive developments in terms of homogeneous polynomials satisfying Laplace's equation, and in terms of such polynomials divided by appropriate powers of <m>\varrho</m>, for the potentials of the usual logarithmic distributions.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 8 -->
+            <exercise xml:id="ch5-ex-8-4">
+                <statement>
+                    <p>
+                        Show that there are only two independent homogeneous polynomials of each order (<m>n \geqq 1</m>)<!-- The sign is worn: the angle of > shows clearly and only broken traces of the bars below it, at 600 dpi; read as ≧, the book's non-strict sign. --> which satisfy Laplace's equation, and that these may be taken as the
+                        <!-- page 146 (PDF 160) -->
+                        real and imaginary parts of <m>(x + iy)^n</m>. Show also that they are the numerators in certain derivatives of the logarithmic potential of a unit particle at the origin, when these are expressed as homogeneous polynomials divided by the proper powers of <m>\varrho</m>. Explain why only two of the <m>n + 1</m> derivatives of order <m>n</m> are independent.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 8 -->
+            <exercise xml:id="ch5-ex-8-5">
+                <statement>
+                    <p>
+                        Show that if <m>U</m> is the logarithmic potential of one of the usual distributions, contained in a bounded portion of the plane, and of total mass <m>M</m>,
+                        <md>
+                            U - M\log\frac{1}{\varrho}
+                        </md>
+                        approaches 0 as <m>\varrho</m> becomes infinite, in fact, that <m>\varrho</m> times this difference is bounded for large <m>\varrho</m>. Show also that
+                        <md>
+                            \varrho\frac{\partial U}{\partial x}, \quad \varrho\frac{\partial U}{\partial y}
+                        </md>
+                        are bounded for large <m>\varrho</m>. Make sharper statements for the case where <m>M = 0</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>
