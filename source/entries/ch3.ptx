@@ -2,7 +2,1586 @@
 <!-- Original: III. The Potential -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Potential</title>
-    <p>
-        Not yet transcribed (printed pages 48-84).
-    </p>
+
+    <!-- page 48 (PDF 62): the chapter begins below the equation of continuity that ends Chapter II. -->
+    <!-- Original: 1. Work and Potential Energy -->
+    <section xml:id="ch3-work">
+        <title>Work and Potential Energy</title>
+        <p>
+            The properties of fields of force developed in the last chapter grouped themselves naturally about the divergence, and were concerned especially with solenoidal fields, among which are the fields due to matter acting in accordance with Newton's law. We are now to develop a second property of Newtonian fields and study its implications.
+        </p>
+        <p>
+            A particle of mass <m>m</m>, subject only to the force of a specific field <m>X, Y, Z)</m><!-- As printed: the opening parenthesis before X is missing; (X, Y, Z) is meant. --> will move in accordance with Newton's second law of motion
+            <md>
+                m\frac{d^2 x}{dt^2} = \lambda m X, \quad m\frac{d^2 y}{dt^2} = \lambda m Y, \quad m\frac{d^2 z}{dt^2} = \lambda m Z,
+            </md>
+            where <m>\lambda</m> is a constant depending on the units used. If these equations be multiplied by <m>\frac{dx}{dt}</m>, <m>\frac{dy}{dt}</m> and <m>\frac{dz}{dt}</m>, respectively, and added, the result is
+            <md>
+                \frac{1}{2} m \frac{d}{dt}\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2 + \left(\frac{dz}{dt}\right)^2\right] = \lambda m \left(X\frac{dx}{dt} + Y\frac{dy}{dt} + Z\frac{dz}{dt}\right).
+            </md>
+            <!-- In the first numerator dx/dt the x is broken (its lower left stroke has not printed), so that it looks like λ; read as x. -->
+            The left hand member of this equation is the time derivative of the kinetic energy of the particle, <m>T = \frac{1}{2} m v^2</m>. If we integrate both sides of the equation with respect to <m>t</m> from <m>t_0</m> to <m>t</m>, we have
+            <!-- page 49 (PDF 63) -->
+            <md>
+                <mrow>T - T_0 \amp = \lambda m \int_{t_0}^{t} \left(X\frac{dx}{dt} + Y\frac{dy}{dt} + Z\frac{dz}{dt}\right) dt</mrow>
+                <mrow>\amp = \lambda m \int_{P_0}^{P} (X\, dx + Y\, dy + Z\, dz)</mrow>
+                <mrow>\amp = \lambda m W(P, P_0; C),</mrow>
+            </md>
+            <m>C</m> being the path of the particle. The expressions on the right,<mdash/>the last a notation<mdash/>, are known as the <em>work</em> done on the particle by the field during the motion, and the equation states that <em>the change in kinetic energy during a time interval is equal to the work done by the forces of the field during the motion in that interval.</em>
+        </p>
+        <p xml:id="ch3-energy-equation">
+            Let us examine whether the result is of value in determining the character of the motion. In order to determine the work done, we must evaluate the integral on the right. At first sight, it would seem that we must know the velocity of the particle at every instant of the motion. But the second expression shows that this is not necessary. It does, however, demand a knowledge of the path travelled by the particle, and this, as a rule, is not known in advance. We can, however, dispense with a knowledge of the path in the important special case in which the field is such that the integral is <em>independent of the path</em>, <em>i. e.</em> has the same values when taken over any two paths<!-- Original: footnote 1, page 49 --><fn>Any two <em>regular</em> curves, in the sense of <xref ref="ch4" text="custom">Chapter IV</xref>.</fn> connecting <m>P_0</m> with <m>P</m> which can be continuously deformed one into the other, and this for any pair of points <m>P_0</m>, <m>P</m>. The work is then merely a function of the positions of <m>P_0</m> and <m>P</m>, and we may drop the argument <m>C</m> in the notation. Under these circumstances, the field is called <em>conservative</em>, or <em>lamellar</em>. <m>P_0</m> being thought of as a fixed point, the function of <m>P (x, y, z)</m>, <m>-\lambda m W(P, P_0)</m>, is called the <em>potential energy</em> of the particle at <m>P</m>, and the above equation states that the total energy is constant during the motion. The energy equation, or the principle of the conservation of energy, is most useful in problems of mechanics, and the fact lends a special interest to conservative fields.
+        </p>
+        <p>
+            Let us now consider conservative fields. Furthermore, let us confine ourselves to a region in which the force is continuous, and which is <em>simply connected</em>, <em>i. e.</em> such that any two paths with the same end-points may be continuously deformed one into the other without leaving the region<!-- Original: footnote 2, page 49 --><fn>See <xref ref="ch3-stokes"/>, <xref ref="ch3-multiply-connected" text="custom">page 74</xref>.</fn>. We take units for which <m>\lambda = 1</m>. The function
+            <!-- Original: (1) -->
+            <md xml:id="ch3-eq-1" number="yes">
+                W(P, P_0) = \int_{P_0}^{P} (X\, dx + Y\, dy + Z\, dz)
+            </md>
+            <!-- page 50 (PDF 64) -->
+            is determined by the field only, and we may speak of it as the work per unit of mass, or the work of the specific field. We shall not even have to bother with its dependence on <m>P_0</m>. A change in the position of this point will merely mean adding a constant to the function, namely, the work between the two positions of <m>P_0</m>, taken with the proper sign.
+        </p>
+        <p>
+            We shall now show that the work function completely determines the field, assuming that it arises from a continuous field of force. But two preliminary remarks should be made.
+        </p>
+        <p>
+            The first is concerned with the notion of <em>directional</em> derivative. Let <m>W(P)</m> be a function of the coördinates <m>(x, y, z)</m> of <m>P</m>, defined in a neighborhood of <m>P_1</m>, and let <m>\alpha</m> denote a ray, or a directed straight line segment, issuing from <m>P_1</m>. We define the derivative of <m>W</m> in the direction <m>\alpha</m> by
+            <md>
+                \frac{\partial W}{\partial \alpha} = \lim \frac{W(P) - W(P_1)}{P P_1}
+            </md>
+            as <m>P</m> approaches <m>P_1</m> along the ray, provided this limit exists. The directional derivative is thus a <em>one-sided derivative</em>, since <m>P</m> is confined to the ray, which extends from <m>P_1</m> in only one sense. The reader may show that if <m>\alpha</m> has the direction cosines <m>l, m, n</m>, the derivative of <m>W</m> in the direction <m>\alpha</m> has the value
+            <md>
+                \frac{\partial W}{\partial \alpha} = \frac{\partial W}{\partial x} l + \frac{\partial W}{\partial y} m + \frac{\partial W}{\partial z} n,
+            </md>
+            provided the derivatives which appear are continuous. He may also show that on the same hypothesis, the directional derivatives at <m>P_1</m> in two opposite directions are numerically equal and opposite in sign.
+        </p>
+        <p>
+            The second remark is to the effect that the work integral <xref ref="ch3-eq-1"/> is independent of the coördinate system involved in its definition. Since it is the limit of a sum of terms of the form
+            <md>
+                X_k \Delta x_k + Y_k \Delta y_k + Z_k \Delta z_k,
+            </md>
+            it is only necessary to show that this expression can be given a form independent of the coördinate system. It is, in fact, a combination of two vectors, <m>(X_k, Y_k, Z_k)</m> and <m>(\Delta x_k, \Delta y_k, \Delta z_k)</m>, known as their <em>scalar product</em><!-- Original: footnote 1, page 50 --><fn>See the footnote, page 123<!-- XREF: ch5, page 123 (PDF 137), the footnote on that page -->.</fn>, and whose value is the product of their magnitudes times the cosine of the angle between them. For if <m>F_k</m> is the magnitude, and <m>l, m, n</m>, are the direction cosines of the first vector, and if <m>\Delta s_k</m> and and<!-- As printed: "and" is repeated across the line end ("and" / "and l′"). --> <m>l', m', n'</m> are the corresponding quantities for the second, the above expression is equal to
+            <md>
+                F_k \Delta s_k (l l' + m m' + n n') = F_k \Delta s_k \cos(F_k, \Delta s_k),
+            </md>
+            as stated. Incidentally, we see that the expression for the work may be written
+            <md>
+                W(P, P_0) = \int_{P_0}^{P} F \cos\vartheta\, ds,
+            </md>
+            <!-- page 51 (PDF 65) -->
+            where <m>\vartheta</m> is the angle between the force and the forward direction of the tangent to the path.
+        </p>
+        <p>
+            Let us suppose now that the work function is known, and that it belongs to a continuous field <m>(X, Y, Z)</m>. We compute its derivative in the direction of the <m>x</m>-axis at <m>P_1</m>. We take the path from <m>P_0</m> to <m>P_1 (x, y, z)</m> along any convenient curve, and the path from <m>P_0</m> to <m>P (x + \Delta x, y, z)</m> along the same curve to <m>P_1</m>, and then along the straight line to <m>P</m>. Then, by <xref ref="ch3-eq-1"/>,
+            <md>
+                <mrow>\frac{W(P) - W(P_1)}{P P_1} = \frac{1}{\Delta x}\int_{x}^{x + \Delta x} X(x, y, z)\, dx = X(x + \vartheta \Delta x, y, z),</mrow>
+                <mrow>0 \lt \vartheta \lt 1, \quad \Delta x \gt 0,</mrow>
+            </md>
+            <!-- The lower limit of the integral is faint and prints like a dotless ι; read as x. -->
+            by the law of the mean. This gives in the limit, as <m>P P_1 = \Delta x</m> approaches 0,
+            <md>
+                X = \frac{\partial W}{\partial x}.
+            </md>
+            Since the work is independent of the axis system, it follows that the above result holds for any direction, that is, that <em>the component of the field in any direction is equal to the derivative of the work in that direction.</em> In particular,
+            <md>
+                X = \frac{\partial W}{\partial x}, \quad Y = \frac{\partial W}{\partial y}, \quad Z = \frac{\partial W}{\partial z}.
+            </md>
+            Thus a great advantage of a conservative field is that it can be specified by a single function <m>W</m>, whereas the general field requires three functions, <m>X</m>, <m>Y</m>, and <m>Z</m>, or their equivalents, to determine it. Because it determines the field in this way, the work is sometimes called the <em>force function</em>.
+        </p>
+        <p>
+            Any field which has a force function with continuous derivatives is obviously conservative. For if the field <m>(X, Y, Z)</m> has the force function <m>\Phi</m> with continuous derivatives,
+            <md>
+                X = \frac{\partial \Phi}{\partial x}, \quad Y = \frac{\partial \Phi}{\partial y}, \quad Z = \frac{\partial \Phi}{\partial z},
+            </md>
+            and
+            <md>
+                W(P, P_0) = \int_{P_0}^{P} \left(\frac{\partial \Phi}{\partial x} dx + \frac{\partial \Phi}{\partial y} dy + \frac{\partial \Phi}{\partial z} dz\right) = \int_{P_0}^{P} d\Phi = \Phi(P) - \Phi(P_0),
+            </md>
+            and the integral is independent of the path because the last expression depends only on the end points.
+        </p>
+        <p>
+            Thus the notions of work and force function are equivalent, and both are essentially,<mdash/><em>i. e.</em> except for a positive constant factor, depending on the mass of the particle acted on and the units employed,<mdash/>the negative of the potential energy. Hereafter, we shall consider the mass of the particle acted on as unity, and assume that the units have been so
+            <!-- page 52 (PDF 66) -->
+            chosen that the potential energy is equal to the negative of the force function.
+        </p>
+        <p>
+            It is now easy to verify that <em>Newtonian fields have force functions</em><!-- Original: footnote 1, page 52 --><fn>This fact was first noticed by Lagrange, <pubtitle>Mémoires de l'Académie Royale des Sciences de Paris, Savants étrangèrs</pubtitle>, Vol. VII (1773); <pubtitle>Oeuvres</pubtitle>, Vol. VI, p. 348.<!-- The dots of several i's in this footnote have not printed ("Academie", "Sciences", "Paris"); read as i. --></fn>. Taking first a unit particle at <m>Q (\xi, \eta, \zeta)</m>, we see that the force due to it at <m>P (x, y, z)</m> is given by
+            <md>
+                X = \frac{\xi - x}{r^3} = \frac{\partial}{\partial x}\frac{1}{r}, \quad Y = \frac{\eta - y}{r^3} = \frac{\partial}{\partial y}\frac{1}{r}, \quad Z = \frac{\zeta - z}{r^3} = \frac{\partial}{\partial z}\frac{1}{r},
+            </md>
+            so that <m>\frac{1}{r}</m> is a force function. It follows also that the field of a system of a finite number of particles has a force function, namely the sum of the force functions of the fields due to the separate particles. Also, the fields of all the distributions we have studied have force functions, namely the integrals of the products of the density by <m>\frac{1}{r}</m>, provided it is permitted to differentiate under the signs of integration, and we know that this is the case at all points outside the masses. As a matter of fact, we shall see that in the case of the usual volume distributions, the force function continues to be available at interior points of the distribution (p. 152<!-- XREF: ch6, page 152 (PDF 166), the force function at interior points of volume distributions -->).
+        </p>
+        <p>
+            If a field had two force functions, the derivatives of their difference with respect to <m>x</m>, <m>y</m> and <m>z</m> would vanish, so that this difference would be constant. Hence the force function of any field which has one, is determined to within an additive constant.
+        </p>
+        <p>
+            We now introduce the idea of <em>potential</em><!-- Original: footnote 2, page 52 --><fn>Called <em>potential function</em> by Green, l. c. footnote, page 38<!-- XREF: ch2, § 5, page 38 (PDF 52), the footnote citing Green's Essay -->, <em>potential</em> by Gauss, <articletitle>Allgemeine Lehrsätze in Beziehung auf die im verkehrten Verhältnis des Quadrates der Entfernung wirkenden Anziehungs- und Abstoßungskräfte</articletitle>, <pubtitle>Werke</pubtitle>, Bd. V, p. 200ff.<!-- The i-dots of this footnote have mostly not printed ("Beziehung", "im", "Verhältnis", "Anziehungs"), nor the dots over the a of "Lehrsätze" and "Abstoßungskräfte"; ä kept, as on page 83. --></fn> of a field, which in some cases coincides with the force function, and in others with the negative of the force function. In the case of general fields of force not specifically due to elements attracting or repelling according to Newton's law, there is a lack of agreement of writers, some defining it as the work done by the field, and thus making it the same as the force function and so the negative of potential energy, while others define it as the work done <em>against</em> the field, and so identifying it with potential energy and the negative of the force function. In vector analysis, whenever abstract fields are considered, the first definition is usual. The field <m>(X, Y, Z)</m> is then called the <em>gradient</em> of the potential <m>U</m>,
+            <md>
+                (X, Y, Z) = \operatorname{grad} U = \left(\frac{\partial U}{\partial x}, \frac{\partial U}{\partial y}, \frac{\partial U}{\partial z}\right).
+            </md>
+            We shall adopt this definition in the case of abstract fields, general force fields, and velocity fields.
+        </p>
+        <p>
+            On the other hand, in the theory of Newtonian potentials, authori<!-- page 53 (PDF 67) -->ties are in substantial agreement, defining the potential of a positive unit particle, point charge, or magnetic pole, as <m>\frac{1}{r}</m>, and the potentials of various distributions as the corresponding integrals of the densities times <m>\frac{1}{r}</m> (see Exercise <xref ref="ch3-ex-1-4" text="custom">4</xref>, below). This convention has as consequence the great convenience of a uniformity of sign in the formulas for the potentials of all the various types of distributions. It does result, however, in a difference in the relation of the potential to the field, according as the force between elements of like sign is attractive or repulsive. Because of the puzzling confusion which is likely to meet the reader, we summarize the conventions as follows.
+        </p>
+        <!-- The summary is set off by space above and below on the page.  A pencil stroke after it is a reader's mark. -->
+        <p>
+            In abstract fields, <m>(X, Y, Z) = \operatorname{grad} U</m>; the potential corresponds to the force function and the negative of potential energy.
+        </p>
+        <p>
+            In Newtonian fields, the potential at <m>P</m> due to a unit element at <m>Q</m> is <m>\frac{1}{r}</m>, and
+            <ol marker="a)">
+                <li>
+                    <p>
+                        if elements of like sign attract, as in gravitation, <m>(X, Y, Z) = \operatorname{grad} U</m>; the potential is the force function, and the negative of potential energy,
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        if elements of like sign repel, as in electricity and magnetism, <m>(X, Y, Z) = -\operatorname{grad} U</m>; the potential is the negative of the force function, and is identical with potential energy.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            Furthermore, in the theory of Newtonian potentials, it is customary to fix the additive constant which enters, by some convenient convention. In case the distribution is such that the potential approaches a limit as <m>P</m> recedes indefinitely far, no matter in what direction, the constant is fixed so that this limit shall be 0; in other words, so that the zero of potential shall be at infinity. This is always possible where the masses are confined to a bounded portion of space. Cases arise, especially in connection with the logarithmic potential (see <xref ref="ch3-log-zero" text="custom">page 63</xref>) where this is not the situation, and the convention must be modified.
+        </p>
+        <exercises xml:id="ch3-exercises-1">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 1 -->
+            <exercise xml:id="ch3-ex-1-1">
+                <statement>
+                    <p>
+                        Show that a constant force field <m>(0, 0, -g)</m> is conservative, a) by exhibiting a force function, and b) by showing that the work is independent of the path.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 1 -->
+            <exercise xml:id="ch3-ex-1-2">
+                <statement>
+                    <p>
+                        The same for any central force field (see Exercise <xref ref="ch2-ex-4-3" text="custom">3</xref>, <xref ref="ch2-ex-4-3" text="custom">page 37</xref>).
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 1 -->
+            <exercise xml:id="ch3-ex-1-3">
+                <statement>
+                    <p>
+                        The same for any axial force field (see Exercise <xref ref="ch2-ex-4-4" text="custom">4</xref>, <xref ref="ch2-ex-4-4" text="custom">page 37</xref>).
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 1 -->
+            <exercise xml:id="ch3-ex-1-4">
+                <statement>
+                    <p>
+                        Show that the work done by the field in bringing a unit particle from <m>P_0</m> to <m>P</m>, in the field of a unit particle at <m>Q</m>, is <m>\frac{1}{r} + C</m>. Show that as the distance of <m>P_0</m> from <m>Q</m> becomes infinite, <m>C</m> tends toward 0.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 1 -->
+            <exercise xml:id="ch3-ex-1-5">
+                <statement>
+                    <p>
+                        Show that if the components of a field have continuous partial derivatives, a necessary condition that it be conservative is
+                        <md>
+                            \frac{\partial Z}{\partial y} = \frac{\partial Y}{\partial z}, \quad \frac{\partial X}{\partial z} = \frac{\partial Z}{\partial x}, \quad \frac{\partial Y}{\partial x} = \frac{\partial X}{\partial y}.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 54 (PDF 68) -->
+            <!-- Original: Exercise 6, § 1 -->
+            <exercise xml:id="ch3-ex-1-6">
+                <statement>
+                    <p>
+                        Show that the condition that a field be conservative in a region in which it is continuous is equivalent to this, that the work integral <xref ref="ch3-eq-1"/>, taken over any closed path in the region, which can be continuously shrunk to a point without leaving the region, shall vanish.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 1 -->
+            <exercise xml:id="ch3-ex-1-7">
+                <statement>
+                    <p>
+                        Apply the result of Exercise <xref ref="ch3-ex-1-5" text="custom">5</xref> to the field <m>X = \frac{-y}{\varrho^2}</m>, <m>Y = \frac{x}{\varrho^2}</m>, <m>Z = 0</m>, where <m>\varrho = \sqrt{x^2 + y^2}</m><!-- The radical is printed short (no bar over the radicand); it covers x² + y², as the sense requires. -->. Then show that the work done by the field in carrying a unit particle over the circle <m>x^2 + y^2 = a^2</m>, <m>z = 0</m>, in the counter clockwise sense, is <m>2\pi</m>. Does any contradiction arise? Show that the work over any closed path which does not make a loop around the <m>z</m>-axis, is 0.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 1 (the page shows no point after the numeral) -->
+            <exercise xml:id="ch3-ex-1-8">
+                <statement>
+                    <p>
+                        Find the work done by the field <m>(y, 0, 0)</m> in moving a unit particle from <m>(0, 0, 0)</m> to <m>(1, 1, 0)</m> over the following paths in the <m>(x, y)</m>-plane: a) the broken line with vertices <m>(0, 0)</m>, <m>(0, 1)</m>, <m>(1, 1)</m>, b) the broken line with vertices <m>(0, 0)</m>, <m>(1, 0)</m>, <m>(1, 1)</m>, c) the parabolic arc <m>y = x^2</m>. Show how a path can be assigned which will give as large a value to the work as we please.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 9, § 1 -->
+            <exercise xml:id="ch3-ex-1-9">
+                <statement>
+                    <p>
+                        Show that the gradient of a function is the vector which points in the direction of the maximum rate of increase of the function, and whose magnitude is the rate of increase, or the directional derivative of the function, in this direction.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 2. Equipotential Surfaces -->
+    <section xml:id="ch3-equipotentials">
+        <title>Equipotential Surfaces</title>
+        <!-- A pencil tick beside the heading is a reader's mark. -->
+        <p>
+            We are now in a position to form a second kind of picture of a force field in case it is conservative. If <m>U</m> denote the potential of the field, the surfaces <m>U = \text{const.}</m> are called <em>equipotential surfaces</em> or equipotentials. At every point of the field (assumed continuous), its direction is normal to the equipotential surface through the point. For the equipotential surface has, as direction ratios of its normal, the partial derivatives of <m>U</m> with respect to <m>x</m>, <m>y</m>, <m>z</m>, and these are the components of the force. An exception arises only at the points where the three partial derivatives all vanish. Here the field cannot be said to have a direction. Such points are points of equilibrium.
+        </p>
+        <p>
+            But more than this, the equipotential surfaces give an idea of the intensity of the force. Let us imagine a system of equipotential surfaces, <m>U = k</m>, <m>U = k + c</m>, <m>U = k + 2c, \dots</m> corresponding to constant differences of the potential. Let <m>P</m> be a point on one of these surfaces, and let <m>N</m> denote the magnitude of the force at <m>P</m>. Then, since the force is normal to the equipotential surface, <m>N</m> is also the component of the force normal to the surface, and as such
+            <md>
+                \frac{\partial U}{\partial n} = N,
+            </md>
+            the normal being taken in the sense of increasing potential. If <m>\Delta n</m> is the distance along the normal from <m>P</m> to the next equipotential surface of the set constructed, the corresponding <m>\Delta U</m> is <m>c</m>, and we have
+            <md>
+                N \Delta n = c + \zeta
+            </md>
+            where the ratio of <m>\zeta</m> to <m>c</m> approaches 0, when <m>c</m> is given values approaching 0.
+            <!-- page 55 (PDF 69) -->
+            We see, then, from the approximate equation <m>N = \frac{c}{\Delta n}</m>, that the smaller <m>c</m>, the more accurate is the statement: <em>the intensity of the field is inversely proportional to the distance between equipotential surfaces.</em> Crowded equipotentials mean great force, and sparse equipotentials, slight force. The reliability of such a picture in a given region is the greater the more the equipotentials approximate, in the region, a system of equally spaced planes.
+        </p>
+        <p xml:id="ch3-meridian-section">
+            In certain cases, simple graphical representations of the equipotential surfaces are possible. If the direction of the field is always parallel to a fixed plane, the equipotential surfaces will be cylindrical, and the curves in which they cut the fixed plane will completely characterize them. Again, if the field has an axis of symmetry, such that the force at any point lies in the plane through that point and the axis, and such that a rotation through any angle about the axis carries the field into itself, the equipotential surfaces will be surfaces of revolution, with the axis of symmetry of the field as axis. A meridian section of an equipotential surface will then characterize it<!-- Original: footnote 1, page 55 --><fn>For a method of construction of equipotentials in certain cases of this sort, see Maxwell, <pubtitle>A Treatise on Electricity and Magnetism</pubtitle>, 3d<!-- The d is a superscript on the page (3ᵈ). --> Ed., Oxford, 1892, Vol. I, § 123. Interesting plates are to be found at the end of the volume.<!-- A pencil stroke runs over "sort" and over the place between "Oxford" and "1892"; the comma there is not visible. --></fn>.
+        </p>
+        <exercises xml:id="ch3-exercises-2">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 2 -->
+            <exercise xml:id="ch3-ex-2-1">
+                <statement>
+                    <p>
+                        Draw equipotentials and lines of force for the pairs of particles in Exercises <xref ref="ch2-ex-2-3" text="custom">3</xref>, <xref ref="ch2-ex-2-4" text="custom">4</xref> and <xref ref="ch2-ex-2-5" text="custom">5</xref> (<xref ref="ch2-exercises-2" text="custom">page 31</xref>). Describe the character of the equipotential surfaces in the neighborhood of points of equilibrium, particularly of those which pass through such points. Show that in Exercise <xref ref="ch2-ex-2-4" text="custom">4</xref>, one of the equipotential surfaces is a sphere.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 2 -->
+            <exercise xml:id="ch3-ex-2-2">
+                <statement>
+                    <p>
+                        In the above exercise, any closed equipotential surface containing the two particles, may be regarded as the surface of a charged conductor, and the field outside the surface will be the field of the charge. Inside the conductor there is no force (see <xref ref="ch7" text="custom">Chapter VII</xref>, § 1, page 176<!-- XREF: ch7, § 1, page 176 (PDF 190), conductors -->), so that the lines of the diagram would have to be erased. Describe, at least qualitatively, the shapes of certain conductors the electrostatic field of charges on which are thus pictured.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 2 -->
+            <exercise xml:id="ch3-ex-2-3">
+                <statement>
+                    <p>
+                        Draw equipotentials and lines of force for the field obtained by superimposing the field of a particle on a constant field.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 3. Potentials of Special Distributions -->
+    <section xml:id="ch3-special-distributions">
+        <title>Potentials of Special Distributions</title>
+        <!-- A pencil tick beside the heading is a reader's mark. -->
+        <p>
+            We saw, in the last section, that the potentials of line, surface and volume distributions are
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch3-eq-2" number="yes">U = \int_C \frac{\lambda}{r}\, ds,</mrow>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch3-eq-3" number="yes">U = \iint_S \frac{\sigma}{r}\, dS,</mrow>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch3-eq-4" number="yes">U = \iiint_V \frac{\varkappa}{r}\, dV,</mrow>
+            </md>
+            <!-- page 56 (PDF 70) -->
+            valid at points of free space. The same integrals are regarded as defining the potential at points of the distributions, provided they converge. This is generally the case for surface and volume distributions, but not for line distributions. But the formulation and proof of theorems of this sort, and of theorems assuring us that the force components are still the derivatives of the potential at interior points, is a task which had better be postponed for a systematic study in a later chapter. We shall content ourselves for the present with the verification of certain facts of this sort in connection with the study of the potentials of special bodies in the following exercises.
+        </p>
+        <exercises xml:id="ch3-exercises-3">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 3 -->
+            <exercise xml:id="ch3-ex-3-1">
+                <statement>
+                    <p>
+                        Find the potential of a homogeneous straight wire segment. Answer, the value of the potential in the <m>(x, z)</m>-plane is
+                        <md>
+                            U = \lambda \log \frac{\sqrt{x^2 + (c_2 - z)^2} + c_2 - z}{\sqrt{x^2 + (c_1 - z)^2} + c_1 - z},
+                        </md>
+                        <!-- In the numerator the x is broken and prints like λ; read as x, as in the denominator. -->
+                        where <m>(0, 0, c_1)</m> and <m>(0, 0, c_2)</m> are the ends of the wire. Show also that this result may be given the form
+                        <md>
+                            U = \frac{2M}{l} \coth^{-1} \frac{r_1 + r_2}{l},
+                        </md>
+                        where <m>l</m> is the length of the wire, and <m>r_1</m> and <m>r_2</m> are the distances from <m>P</m> to its ends. Thus show that the equipotential surfaces are ellipsoids of revolution with their foci at the ends of the wire.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 3 (the page shows no point after the numeral) -->
+            <exercise xml:id="ch3-ex-3-2">
+                <statement>
+                    <p>
+                        Show that at a point of its axis, a homogeneous circular wire has the potential <m>U = \frac{M}{d}</m>, where <m>d</m> is the distance of <m>P</m> from a point of the wire. Check the result of Exercise <xref ref="ch1-ex-5-4" text="custom">4</xref> (<xref ref="ch1-ex-5-4" text="custom">p. 10</xref>), by differentiating <m>U</m> in the direction of the axis.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 3, with parts a) to d) -->
+            <exercise xml:id="ch3-ex-3-3">
+                <statement>
+                    <p>
+                        Reverting to the potential of the straight wire of Exercise <xref ref="ch3-ex-3-1" text="custom">1</xref>, verify the following facts: a) as <m>P</m> approaches a point of the wire, <m>U</m> becomes infinite; b) <m>P</m>, the density, and the line of the wire remaining fixed, <m>U</m> becomes infinite as the length of the wire becomes infinite in both directions. Note that in this case, the demand that the potential vanish at infinity is not a possible one. Show, however, that c) if the potential of the wire segment is first altered by the subtraction of a suitable constant (i. e. a number independent of the position of <m>P</m>), say the value of the potential at some fixed point at a unit distance from the line of the wire, the potential thus altered will approach a finite limit as the wire is prolonged infinitely in both directions, independently of the order in which <m>c_2</m> and <m>-c_1</m> become infinite. Show that this limit is
+                        <md>
+                            2\lambda \log \left(\frac{1}{r}\right),
+                        </md>
+                        where <m>r</m> is the distance of <m>P</m> from the wire. Finally, show d) that this is the value obtained for the work done by the force field of the infinite wire (see Exercise <xref ref="ch1-ex-5-5" text="custom">5</xref>, <xref ref="ch1-ex-5-5" text="custom">page 10</xref>) in moving a unit particle from <m>P_0</m>, at a unit distance from the wire, to <m>P</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 3 -->
+            <exercise xml:id="ch3-ex-3-4">
+                <statement>
+                    <p>
+                        Find the potential at a point of its axis of a homogeneous circular disk. Verify the following facts: a) the integral for the potential at the center of the disk<!-- The k of "disk" has not printed clearly; the page shows "dis" and a speck. --> is convergent; b) the potential is everywhere continuous on the axis; c) the derivative of the potential in the direction of the axis, with a fixed sense, experiences an abrupt change of <m>-4\pi\sigma</m> as <m>P</m> passes through the disk in the direction of differentiation (compare with <xref ref="ch1-material-surfaces"/>, <xref ref="ch1-material-surfaces" text="custom">page 11</xref>).
+                    </p>
+                </statement>
+            </exercise>
+            <!-- page 57 (PDF 71) -->
+            <!-- Original: Exercise 5, § 3 -->
+            <exercise xml:id="ch3-ex-3-5">
+                <statement>
+                    <p>
+                        Find the potential of a homogeneous plane rectangular lamina at a point of the normal to the lamina through one corner. If <m>O</m> denotes this corner, <m>B</m> and <m>C</m> adjacent corners distant <m>b</m> and <m>c</m> from it, and <m>D</m> the diagonally opposite corner, the answer may be written
+                        <md>
+                            U = \sigma\left[c \log \frac{b + d_3}{d_2} + b \log \frac{c + d_3}{d_1} - x \tan^{-1} \frac{bc}{x d_3}\right],
+                        </md>
+                        where <m>x = \overline{PO}</m>, <m>d_1 = \overline{PB}</m>, <m>d_2 = \overline{PC}</m>, and <m>d_3 = \overline{PD}</m>.
+                    </p>
+                    <p>
+                        Note. In obtaining this result, the following formula of integration will prove useful:
+                        <md>
+                            <mrow>\int \log\left(b + \sqrt{x^2 + b^2 + \zeta^2}\right) d\zeta = \zeta \log\left(b + \sqrt{x^2 + b^2 + \zeta^2}\right) +</mrow>
+                            <mrow>+ b \log\left(\zeta + \sqrt{x^2 + b^2 + \zeta^2}\right) - \zeta + x \tan^{-1}\frac{\zeta}{x} - x \tan^{-1}\frac{bx}{x\sqrt{x^2 + b^2 + \zeta^2}}.</mrow>
+                        </md>
+                        <!-- As printed: the numerator of the last fraction is b x; the derivative of the right-hand side gives the left only if it is b ζ, so b ζ is probably meant.  The x of the first radicand is broken and prints like λ. -->
+                        It may be verified by differentiation, or derived by integration by parts.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 3 -->
+            <exercise xml:id="ch3-ex-3-6">
+                <statement>
+                    <p>
+                        By the addition or subtraction of rectangles, the preceding exercise gives, without further integrations, the potential at any point due to a homogeneous rectangular lamina. Let us suppose, however, that we have a rectangular lamina whose density is a different constant in each of four rectangles into which it is divided by parallels to its sides. Show that the potential is continuous on the normal through the common corner of the four rectangles of constant density, and that the derivative in the direction of the normal with a fixed sense changes abruptly by <m>-4\pi</m> times the average of the densities, as <m>P</m> passes through the lamina in the direction of differentiation.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 3 -->
+            <exercise xml:id="ch3-ex-3-7">
+                <statement>
+                    <p>
+                        Study the potential of an infinite homogeneous plane lamina, following the lines of Exercise <xref ref="ch3-ex-3-3" text="custom">3</xref>. Take as a basis a plane rectangular lamina, and check the results by a circular lamina. The potential should turn out to be <m>2\pi\sigma(1 - |x|)</m>, if the lamina lies in the <m>(y, z)</m>-plane.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 3 -->
+            <exercise xml:id="ch3-ex-3-8">
+                <statement>
+                    <p>
+                        Show that the potential of a homogeneous spherical lamina is, at exterior points, the same as if the shell were concentrated at its center, and at interior points, constant, and equal to the limiting value of the potential at exterior points. Determine the behavior with respect to continuity of the derivatives of the potential, in the directions of a radius and of a tangent, at a point of the lamina.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 9, § 3 -->
+            <exercise xml:id="ch3-ex-3-9">
+                <statement>
+                    <p>
+                        Find the potential of a homogeneous solid sphere at interior and exterior points. Show that the potential and all of its partial derivatives of the first order are continuous throughout space, and are always equal to the corresponding components of the force. Show, on the other hand, that the derivative, in the direction of the radius, of the radial component of the force, experiences a break at the surface of the sphere. Show, finally, that
+                        <md>
+                            \operatorname{div}(X, Y, Z) = \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2}
+                        </md>
+                        is 0 at exterior points, and <m>-4\pi\varkappa</m> at interior points.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 10, § 3 -->
+            <exercise xml:id="ch3-ex-3-10">
+                <statement>
+                    <p>
+                        Given a homogeneous hollow sphere, draw graphs of the potential, its derivative in the direction of a radius, and of its second derivative in this direction, as functions of the distance from the center on this radius. Describe the character of these curves from the standpoint of the continuity of ordinates, slopes and curvatures.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 11, § 3 -->
+            <exercise xml:id="ch3-ex-3-11">
+                <statement>
+                    <p>
+                        The density of a certain sphere is a continuous function, <m>\varkappa(s)</m> of the distance <m>s</m> from the center. Show that its potential is
+                        <!-- page 58 (PDF 72) -->
+                        <md>
+                            <mrow>U \amp = 4\pi\left[\frac{1}{s}\int_0^s \varkappa(\varrho)\, \varrho^2\, d\varrho + \int_s^a \varkappa(\varrho)\, \varrho\, d\varrho\right], \amp \amp 0 \lt s \leqq a,</mrow>
+                            <mrow>\amp = 4\pi \frac{1}{s}\int_0^a \varkappa(\varrho)\, \varrho^2\, d\varrho = \frac{M}{s}, \amp \amp a \leqq s.</mrow>
+                        </md>
+                        Show that at any interior point,
+                        <md>
+                            \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2} = -4\pi\varkappa.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 12, § 3 -->
+            <exercise xml:id="ch3-ex-3-12">
+                <statement>
+                    <p>
+                        Show that in any Newtonian field of force in which the partial derivatives of the components of the force are continuous, the last equation of the preceding exercise holds.<!-- The point after "holds" is not visible on the page; supplied, since a sentence ends there. --> Use Gauss' theorem.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 13, § 3 -->
+            <exercise xml:id="ch3-ex-3-13">
+                <statement>
+                    <p>
+                        In a gravitational field, potential and potential energy are proportional, with a negative constant of proportionality, and the equation of energy of <xref ref="ch3-work"/> (<xref ref="ch3-energy-equation" text="custom">p. 49</xref>) becomes <m>T - kU = C</m>, where <m>k \gt 0</m>, or
+                        <md>
+                            \frac{1}{2} m v^2 = kU + C.
+                        </md>
+                        The constant <m>k</m> can be determined, if the force at any point is known, by differentiating this equation, and equating mass times acceleration to the proper multiple of the force, according to the units employed.<!-- The point after "employed" is not visible on the page; supplied, since a sentence ends there. --> Thus if the unit of mass is the pound, of length, the foot, of time, the second, and of force, the poundal, then the mass times the vector acceleration is equal to the vector force, by Newton's second law of motion.
+                    </p>
+                    <p>
+                        This being given, determine the velocity with which a meteor would strike the earth in falling from a very great distance (i. e. with a velocity corresponding to a limiting value 0 as the distance from the earth becomes infinite). Show that if the meteor fell from a distance equal to that of the moon, it would reach the earth with a velocity about <m>1/60</m><!-- Printed as a split fraction ¹/₆₀. --> less. The radius of the earth may be taken as 3955 miles, and the distance of the moon as 238000 miles. The answer to the first part of the problem is about 36700 feet per second. Most meteors, as a matter of fact, are dissipated before reaching the earth's surface because of the heat generated by friction with the earth's atmosphere.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 14, § 3 -->
+            <exercise xml:id="ch3-ex-3-14">
+                <statement>
+                    <p>
+                        Joule demonstrated the equivalence of heat with mechanical energy. The heat which will raise the temperature of a pound of water one degree Farenheit<!-- As printed: "Farenheit"; the same exercise spells it "Fahrenheit" below. --> is equivalent to 778 foot pounds of energy. A mass of <m>m</m> pounds, moving with a velocity of <m>v</m> feet per second, has <m>\frac{1}{2} m v^2</m> foot poundals, or <m>\frac{\frac{1}{2} m v^2}{g}</m> <m>(g = 32.2)</m><!-- The decimal point is a raised point in the print (32·2). --> foot pounds of kinetic energy.
+                    </p>
+                    <p>
+                        Show that if all the energy of the meteor in the last exercise were converted into heat, and this heat retained in the meteor, it would raise its temperature by about 178000<degree/> Fahrenheit. Take as the specific heat of the meteor (iron), 0.15.<!-- The decimal point is a raised point in the print (0·15). -->
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 4. The Potential of a Homogeneous Circumference -->
+    <section xml:id="ch3-circumference">
+        <title>The Potential of a Homogeneous Circumference</title>
+        <p>
+            The attraction and potential of a homogeneous circular wire have been found, so far, only at points of the axis of the wire. While the potential at a general point may be expressed simply in terms of elliptic integrals, we pause for a moment to give a treatment of the problem due to Gauss, partly because of the inherent elegance of his method, and partly because of incidental points of interest which emerge.
+        </p>
+        <p>
+            <!-- page 59 (PDF 73) -->
+            Let the <m>(x, y)</m>-plane be taken as the plane of the wire, with origin at the center, and with the <m>(x, z)</m>-plane through the attracted particle <m>P</m> (<xref ref="ch3-figure-8" text="custom">fig. 8</xref>). Let <m>a</m> denote the radius of the wire, and <m>\vartheta</m> the usual polar coördinate of the variable point <m>Q</m>. The coördinates of <m>P</m> and <m>Q</m> are <m>(x, 0, z)</m> and <m>(a\cos\vartheta, a\sin\vartheta, 0)</m>, so that the distance <m>r = \overline{PQ}</m> is given by
+            <md>
+                r^2 = x^2 + a^2 + z^2 - 2ax\cos\vartheta.
+            </md>
+            Accordingly,
+            <!-- Original: (5) -->
+            <md xml:id="ch3-eq-5" number="yes">
+                U = 2a\lambda \int_0^{\pi} \frac{d\vartheta}{\sqrt{x^2 + a^2 + z^2 - 2ax\cos\vartheta}}.
+            </md>
+        </p>
+        <!-- Original: Fig. 8, page 59 -->
+        <figure xml:id="ch3-figure-8">
+            <caption/>
+            <image source="ch3-figure-8" width="40%">
+                <description>
+                    <p>The circular wire drawn in perspective as a flat ellipse, with a horizontal line through its center along the diameter and a vertical line rising from the center. A radius labelled <m>a</m> runs from the center to a point of the wire, making the angle <m>\vartheta</m> with the horizontal diameter. The point <m>P</m> lies above and to the right of the wire; segments join it to the far end of the diameter (labelled <m>p</m>), to the end point of the radius (labelled <m>r</m>), and to the near end of the diameter (labelled <m>q</m>).</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            We now express <m>r</m> in terms of its greatest value <m>p</m> for any position of <m>Q</m>, and its least value <m>q</m>. As
+            <md>
+                p^2 = (x + a)^2 + z^2, \quad q^2 = (x - a)^2 + z^2,
+            </md>
+            we find, on forming half the sum and half the difference of these quantities, that
+            <md>
+                r^2 = \frac{p^2 + q^2}{2} - \frac{p^2 - q^2}{2}\cos\vartheta = p^2 \sin^2\frac{\vartheta}{2} + q^2 \cos^2\frac{\vartheta}{2}.
+            </md>
+            If this expression is substituted for the radicand in <xref ref="ch3-eq-5"/>, and a new variable of integration introduced by the substitution <m>\vartheta = \pi - 2\varphi</m>, the result is
+            <!-- Original: (6) -->
+            <md xml:id="ch3-eq-6" number="yes">
+                U = 4a\lambda \int_0^{\frac{\pi}{2}} \frac{d\varphi}{\sqrt{p^2\cos^2\varphi + q^2\sin^2\varphi}} = \frac{4a\lambda}{p}\int_0^{\frac{\pi}{2}} \frac{d\varphi}{\sqrt{\cos^2\varphi + \frac{q^2}{p^2}\sin^2\varphi}}.
+            </md>
+        </p>
+        <p>
+            The last integral depends only on the ratio <m>\frac{q}{p}</m>. Hence, if we can find the potential at any point where this ratio has a given value, we can find it at all points where it has this value. Now the locus of points of the <m>(x, z)</m>-plane for which <m>\frac{q}{p}</m> is constant is a circle with respect to which the two points in which the wire cuts the <m>(x, z)</m>-plane are inverse<!-- Original: footnote 1, page 59 --><fn>We shall have use again for the fact that the locus of points in a plane, the ratio of whose distances from two points <m>A</m> and <m>B</m> of the plane is constant, is a circle with respect to which <m>A</m> und<!-- As printed: "und"; "and" is meant. --> <m>B</m> are inverse points, <em>i. e.</em> points on the same ray from the center, the product of whose distances from the center is the square of the radius of the circle. The reader should make himself familiar with this theorem if he is not so already.</fn>. Let <m>P_1</m> be the point of this circle in the <m>(x, y)</m>-plane and interior to the circle of the wire. Then if <m>p_1</m> denotes the maximum distance of <m>P_1</m>
+            <!-- page 60 (PDF 74) -->
+            from the wire, we see from <xref ref="ch3-eq-6"/> that <m>p U(P) = p_1 U(P_1)</m>, so that
+            <!-- Original: (7) -->
+            <md xml:id="ch3-eq-7" number="yes">
+                U(P) = \frac{p_1}{p} U(P_1).
+            </md>
+            Thus the problem is reduced to finding the potential at the points of a radius of the wire.
+        </p>
+        <!-- Original: Fig. 9, page 60 -->
+        <figure xml:id="ch3-figure-9">
+            <caption/>
+            <image source="ch3-figure-9" width="27%">
+                <description>
+                    <p>A circle with center <m>O</m> and a horizontal radius extended beyond the circle to a point labelled <m>X</m>. On this radius, at the distance <m>x</m> from <m>O</m>, is the point <m>P_1</m>. A point <m>Q</m> on the circle, up and to the right, is joined to <m>O</m> by a radius labelled <m>a</m>, which makes the angle <m>\vartheta</m> with <m>OX</m>, and to <m>P_1</m> by a segment labelled <m>r</m>, which makes the angle <m>\psi</m> with <m>P_1 X</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            To do this, we return to the expression <xref ref="ch3-eq-5"/>, where <m>z</m> is now 0, and <m>0 \leqq x \lt a</m>. We introduce as new variable of integration the angle <m>\psi = \sphericalangle X P_1 Q</m> (<xref ref="ch3-figure-9" text="custom">fig. 9</xref>). By the sine law of trigonometry,
+            <md>
+                a\sin(\psi - \vartheta) = x\sin\psi.
+            </md>
+            Differentiating this, we find
+            <md>
+                <mrow>a\cos(\psi - \vartheta)\,(d\psi - d\vartheta) = x\cos\psi\, d\psi,</mrow>
+                <mrow>\text{or,}\quad [a\cos(\psi - \vartheta) - x\cos\psi]\, d\psi = a\cos(\psi - \vartheta)\, d\vartheta.</mrow>
+            </md>
+            The coefficient of <m>d\psi</m> is the projection of <m>P_1 O Q</m> on <m>P_1 Q</m>, and is therefore equal to <m>P_1 Q</m>, or <m>r</m>. Thus
+            <md>
+                r\, d\psi = a\cos(\psi - \vartheta)\, d\vartheta,
+            </md>
+            and
+            <md>
+                <mrow>\frac{d\vartheta}{r} = \frac{d\psi}{a\cos(\psi - \vartheta)} = \frac{d\psi}{\sqrt{a^2 - a^2\sin^2(\psi - \vartheta)}} = \frac{d\psi}{\sqrt{a^2 - x^2\sin^2\psi}}</mrow>
+                <mrow>= \frac{d\psi}{\sqrt{a^2\cos^2\psi + (a^2 - x^2)\sin^2\psi}}.</mrow>
+            </md>
+            <!-- In this display and the next, the x in x² is broken and prints like λ; read as x. -->
+            The limits of integration for <m>\psi</m> are again 0 and <m>\pi</m>, but the substitution <m>\psi' = \pi - \psi</m> shows that the integral from <m>\frac{\pi}{2}</m> to <m>\pi</m> is equal to that from 0 to <m>\frac{\pi}{2}</m>, so we may write
+            <md>
+                U(P_1) = 4a\lambda \int_0^{\frac{\pi}{2}} \frac{d\psi}{\sqrt{a^2\cos^2\psi + (a^2 - x^2)\sin^2\psi}}.
+            </md>
+            If we introduce the maximum and minimum distances, <m>p_1</m> and <m>q_1</m> of <m>P_1</m> from the wire, since <m>p_1 = a + x</m> and <m>q_1 = a - x</m>, we see that
+            <md>
+                a = \frac{p_1 + q_1}{2} = p_2, \quad\text{and}\quad \sqrt{a^2 - x^2} = \sqrt{p_1 q_1} = q_2
+            </md>
+            are the arithmetic and geometric means of <m>p_1</m> and <m>q_1</m>, and
+            <md>
+                U(P_1) = 4a\lambda \int_0^{\frac{\pi}{2}} \frac{d\psi}{\sqrt{p_2^2\cos^2\psi + q_2^2\sin^2\psi}}.
+            </md>
+            <!-- page 61 (PDF 75) -->
+            Comparing this value with that given by <xref ref="ch3-eq-6"/>, which is valid for <m>P = P_1</m>, <m>p = p_1</m>, <m>q = q_1</m>, we see that <em>the integral is unchanged by the substitution for <m>p_1</m> of the arithmetic mean <m>p_2</m> of <m>p_1</m> and <m>q_1</m>, and for <m>q_1</m> of the geometric mean <m>q_2</m> of <m>p_1</m> and <m>q_1</m>.</em> The substitution may now be repeated, with the result that <m>U(P_1)</m> remains unchanged if we substitute
+            <md>
+                p_{n+1} = \frac{p_n + q_n}{2} \text{ for } p_n, \quad\text{and}\quad q_{n+1} = \sqrt{p_n q_n} \text{ for } q_n,
+            </md>
+            for <m>n = 1, 2, 3 \dots</m>,. The significance of this remark lies in the fact that the sequences <m>[p_n]</m> and <m>[q_n]</m> tend to a common limit <m>\alpha</m> as <m>n</m> becomes infinite, so that
+            <!-- Original: (8) -->
+            <md xml:id="ch3-eq-8" number="yes">
+                U(P_1) = 4a\lambda \int_0^{\frac{\pi}{2}} \frac{d\psi}{\sqrt{\alpha^2\cos^2\psi + \alpha^2\sin^2\psi}} = \frac{4a\lambda}{\alpha}\cdot\frac{\pi}{2} = \frac{M}{\alpha}.
+            </md>
+        </p>
+        <p>
+            To demonstrate the stated convergence, we observe first that <m>p_2</m> lies midway between <m>p_1</m> and <m>q_1</m>, and secondly that <m>q_2</m> lies between <m>q_1</m> and <m>p_2</m>, for
+            <md>
+                \frac{q_2}{q_1} = \sqrt{\frac{p_1}{q_1}} \gt 1, \quad\text{and}\quad p_2 - q_2 = \frac{(p_1 + q_1 - 2\sqrt{p_1 q_1})}{2} = \frac{(\sqrt{p_1} - \sqrt{q_1})^2}{2} \gt 0.
+            </md>
+            Thus <m>q_2</m> lies in the interval <m>(q_1, p_2)</m>, whose length is half that of <m>(q_1, p_1)</m>, and so <m>0 \lt p_2 - q_2 \lt \frac{(p_1 - q_1)}{2}</m>. As the same inequalities hold when the indices 1 and 2 are replaced by <m>n</m> and <m>n + 1</m>, we conclude that
+            <md>
+                0 \lt p_{n+1} - q_{n+1} \lt \frac{p_1 - q_1}{2^n}.
+            </md>
+            The sequences <m>[q_n]</m> and <m>[p_n]</m> are always increasing and always decreasing, respectively. The first is bounded above by <m>p_1</m> and the second is bounded below by <m>q_1</m>. Hence they converge. The last inequality shows that their limits coincide. This limit <m>\alpha</m> is called the <em>arithmetico-geometric</em> mean of the two positive quantities <m>q_1</m>, <m>p_1</m>. We have supposed <m>q_1</m> and <m>p_1</m> unequal. If they are equal, <m>P_1</m> is at the center of the wire, and the potential at that point is <m>\frac{M}{a}</m>.
+        </p>
+        <p>
+            To determine the potential at <m>P</m>, then, we first determine the extreme values <m>p</m> and <m>q</m> of <m>r</m>. We then determine the numbers <m>p_1</m> and <m>q_1</m> by the equations <m>p_1 + q_1 = 2a</m>, <m>\frac{p_1}{q_1} = \frac{p}{q}</m>,
+            <md>
+                p_1 = \frac{2ap}{p + q}, \quad q_1 = \frac{2aq}{p + q}.
+            </md>
+            We then determine the arithmetico-geometric mean of <m>p_1</m> and <m>q_1</m>, to a suitable degree of accuracy, and this gives us the potential at <m>P_1</m> to a corresponding degree of accuracy, by <xref ref="ch3-eq-8"/>. Then <xref ref="ch3-eq-7"/> gives the potential at <m>P</m>.
+        </p>
+        <p>
+            <!-- page 62 (PDF 76) -->
+            Thus the problem is solved. The potential of a homogeneous circular wire will be found in another way in <xref ref="ch10" text="custom">Chapter X</xref>, § 3<!-- XREF: ch10, § 3 -->.
+        </p>
+        <exercises xml:id="ch3-exercises-4">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 4 -->
+            <exercise xml:id="ch3-ex-4-1">
+                <statement>
+                    <p>
+                        Interpret the process of substituting means, as the reduction of the potential of the wire to that of a wire of the same mass and smaller radius, at a point relatively nearer the center, yielding in the limit, the potential at the center of a wire of radius <m>\alpha</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 4 -->
+            <exercise xml:id="ch3-ex-4-2">
+                <statement>
+                    <p>
+                        The last inequality given shows that the sequences of means converge at least as rapidly as a geometric sequence with common ratio <m>\frac{1}{2}</m>. Show, in fact, that the convergence is considerably more rapid by deriving the equation
+                        <md>
+                            p_{n+1} - q_{n+1} = \frac{p_n - q_n}{2}\cdot\frac{1 - \sqrt{\frac{q_n}{p_n}}}{1 + \sqrt{\frac{q_n}{p_n}}},
+                        </md>
+                        and noticing that <m>\frac{q_n}{p_n}</m> is approaching 1.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 4 -->
+            <exercise xml:id="ch3-ex-4-3">
+                <statement>
+                    <p>
+                        Calculate the potential of a circular wire of unit radius and unit mass, at a point 2 units from the center in the plane of the wire. Answer, 0.5366.<!-- The decimal point is a raised point in the print (0·5366). -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 4 -->
+            <exercise xml:id="ch3-ex-4-4">
+                <statement>
+                    <p>
+                        From the equation <xref ref="ch3-eq-6"/>, show that
+                        <md>
+                            U(P) = \frac{2M}{p} K(k), \quad k^2 = 1 - \frac{q^2}{p^2},
+                        </md>
+                        where <m>p</m> is the greatest, and <m>q</m> the least, distance of <m>P</m> from the wire, and where <m>K(k)</m> is the complete elliptic integral of the first kind with modulus <m>k</m><!-- Original: footnote 1, page 62 --><fn>See B. O. Peirce, <pubtitle>A short Table of Integrals</pubtitle>, Boston, 1929, p. 66 and 121.</fn>. Check in this way, by means of tables, the result of Exercise <xref ref="ch3-ex-4-3" text="custom">3</xref>. Show also that the potential becomes infinite as <m>P</m> approaches a point of the wire.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 5. Two Dimensional Problems; The Logarithmic Potential -->
+    <!-- In the heading, a speck over the o of "Problems" makes it look accented; the running head on page 63 reads "Problems". -->
+    <section xml:id="ch3-logarithmic">
+        <title>Two Dimensional Problems; The Logarithmic Potential</title>
+        <p>
+            A problem involving the position of a point in space may be regarded as two dimensional whenever it may be made to depend on two real coördinates. Two cases of this sort have been mentioned in <xref ref="ch3-equipotentials"/>, <xref ref="ch3-meridian-section" text="custom">page 55</xref>. However, it is usual, in speaking of potential theory in two dimensions to understand the theory of potentials of fields of force which depend on only two of the <em>cartesian</em> coördinates of a point, and in which the directions of the field are always parallel to the plane of the corresponding coördinate axes. Then if these coördinates are taken as <m>x</m> and <m>y</m>, the components of the force will be independent of <m>z</m>, <m>Z</m> will be 0, and the whole field is characterized by the field in the <m>(x, y)</m>-plane.
+        </p>
+        <p>
+            The simplest distribution which produces such a field is the infinite straight wire, of constant density. We have seen (<xref ref="ch1-ex-5-5" text="custom">p. 10</xref>, Exercise <xref ref="ch1-ex-5-5" text="custom">5</xref>) that the attraction of such a wire is perpendicular to it, and that its magnitude in attraction units is <m>\frac{2\lambda}{r}</m>, where <m>r</m> is the distance of the attracted unit particle from the wire. Confining ourselves to a normal plane, we may think
+            <!-- page 63 (PDF 77) -->
+            of the point where the wire cuts the plane as the seat of a new sort of particle, of mass equal to that of two units of length of the wire, and attracting according to the law of the inverse <em>first</em> power of the distance. The potential of such a particle we have seen (<xref ref="ch3-ex-3-3" text="custom">p. 56</xref>, Exercise <xref ref="ch3-ex-3-3" text="custom">3</xref>) to be <m>2\lambda \log\left(\frac{1}{r}\right)</m>. The constant, which may always be added to the potential, was here determined so that the potential vanishes at a unit distance from the particle. Continuous distributions of matter, attracting in accordance with this law of the inverse first power, are at once interpretable as distributions of matter attracting according to Newton's law on infinite cylinders, or throughout the volumes bounded by infinite cylinders, the densities being the same at all points of the generators of the cylinders, or of lines parallel to them.
+        </p>
+        <p xml:id="ch3-log-zero">
+            The potentials of such distributions, if their total mass<!-- Original: footnote 1, page 63 --><fn>The total mass means the integral of the density of the distribution in the plane, on a curve, or over an area, or, what is the same thing, the mass of the distribution on the surface or within a cylindrical surface, between two planes, perpendicular to their generators, and two units apart.</fn> does not vanish, will become infinite as the attracted particle recedes infinitely far. This deprives us of the possibility of making the convention that the potential shall vanish at infinity. The customary procedure is to allow the zero of the potential to be defined in the case of a particle, by making it at a unit distance from the particle, and in continuous distributions, by integrating the potential of a unit particle, thus fixed, multiplied by the density, over the curve or area occupied by matter. In other words, the potential is <em>defined</em> by the integrals
+            <!-- Original: (9) -->
+            <md xml:id="ch3-eq-9" number="yes">
+                U = \int_C \lambda \log \frac{1}{r}\, ds, \quad U = \iint_A \sigma \log \frac{1}{r}\, dS,
+            </md>
+            for distributions on curves and over areas, respectively. To distinguish these potentials, regarded as due to plane material curves, or plane laminas, whose elements attract according to the law of the inverse first power, from the potentials of curves and laminas whose elements attract according to Newton's law, it is customary to call them <em>logarithmic potentials</em>. We shall also speak of <em>logarithmic particles</em>, when the law of attraction is that of the inverse first power.
+        </p>
+        <exercises xml:id="ch3-exercises-5">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 5 -->
+            <exercise xml:id="ch3-ex-5-1">
+                <statement>
+                    <p>
+                        Write the components of the force at <m>P(x, y)</m> due to a logarithmic particle of mass <m>m</m> at <m>Q(\xi, \eta)</m>. Show that they are the derivatives of the potential in the corresponding directions.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 5 -->
+            <exercise xml:id="ch3-ex-5-2">
+                <statement>
+                    <p>
+                        Find the equations of the lines of force due to a logarithmic particle of mass <m>m_1</m> at <m>Q_1(-a, 0)</m> and one of mass <m>m_2</m> at <m>Q_2(a, 0)</m>. Answer, <m>m_1\vartheta_1 + m_2\vartheta_2 = \text{const.}</m>, where <m>\vartheta_1 = \sphericalangle X Q_1 P</m> and <m>\vartheta_2 = \sphericalangle X Q_2 P</m>. Plot these lines, and also the equipotential lines for <m>m_2 = m_1</m>, and for <m>m_2 = -m_1</m>. Show that in the first case the lines of force are equilateral hyperbolas through <m>Q_1</m> and <m>Q_2</m> and in the second case,
+                        <!-- page 64 (PDF 78) -->
+                        circles. The equipotentials are <em>Cassinian ovals</em> in the first case. What are they in the second?
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 5 -->
+            <exercise xml:id="ch3-ex-5-3">
+                <statement>
+                    <p>
+                        Determine the rate of expansion, or the total divergence, for a region of the plane, in a plane velocity field. Interpret the result in terms of a field in three dimensions whose directions are always parallel to a fixed plane and whose components are independent of the distance from this plane.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 5 -->
+            <exercise xml:id="ch3-ex-5-4">
+                <statement>
+                    <p>
+                        State the divergence theorem for plane fields, and deduce it from equation <xref ref="ch2-eq-9" text="custom">(9)</xref> of <xref ref="ch2" text="custom">Chapter II</xref>, (<xref ref="ch2-eq-9" text="custom">page 39</xref>).
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 5 (the page shows no point after the numeral) -->
+            <exercise xml:id="ch3-ex-5-5">
+                <statement>
+                    <p>
+                        By means of the divergence theorem for the plane, find two expressions for the area bounded by a plane curve, in terms of integrals around the curve.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 5 -->
+            <exercise xml:id="ch3-ex-5-6">
+                <statement>
+                    <p>
+                        Show that the fields of force due to logarithmic distributions are solenoidal at points distinct from those occupied by the distribution.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 5 -->
+            <exercise xml:id="ch3-ex-5-7">
+                <statement>
+                    <p>
+                        Determine the flux of force through a closed curve enclosing a logarithmic particle, and write the form which Gauss' theorem (<xref ref="ch2-gauss-integral" text="custom">p. 43</xref>) takes. Consider the possibility of deriving Gauss' theorem in the plane from Gauss' theorem in space.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 5 -->
+            <exercise xml:id="ch3-ex-5-8">
+                <statement>
+                    <p>
+                        Find the logarithmic potential of a straight homogeneous line segment. Answer,
+                        <md>
+                            U = \lambda\left[y_2 \log \frac{1}{d_2} - y_1 \log \frac{1}{d_1} + y_2 - y_1 - x \tan^{-1} \frac{(y_2 - y_1)\, x}{x^2 + y_1 y_2}\right],
+                        </md>
+                        <!-- The minus sign in (y₂ − y₁) is faint; the x's of the last fraction are broken and print like λ. -->
+                        where <m>(0, y_1)</m> and <m>(0, y_2)</m> are the end-points of the segment, and <m>d_1</m> and <m>d_2</m> are the distances of <m>P(x, 0)</m> from them.
+                    </p>
+                    <p>
+                        Show that the improper integral for the potential at a point of the segment is convergent, and that the potential is continous<!-- As printed: "continous" (for "continuous"). --> throughout the plane. Show that its normal derivative drops by <m>2\pi\lambda</m> as <m>P</m> passes through the segment in the direction of differentiation. Does this result harmonize with that of Exercise <xref ref="ch1-ex-6-4" text="custom">4</xref>, (<xref ref="ch1-ex-6-4" text="custom">p. 12</xref>), when the densities of the four rectangles there considered are the same?
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 9, § 5 (the page shows no point after the numeral) -->
+            <exercise xml:id="ch3-ex-5-9">
+                <statement>
+                    <p>
+                        Find the logarithmic potential of a homogeneous circumference, at interior and exterior points. Note the formula of integration
+                        <md>
+                            \int_0^{2\pi} \log(1 - e\cos\vartheta)\, d\vartheta = 2\pi \log \frac{1 + \sqrt{1 - e^2}}{2}, \quad 0 \leqq e \lt 1, \quad \text{(Chap. XII, § 5).}
+                        </md>
+                        <!-- XREF: ch12, § 5 (the reference "Chap. XII, § 5" is inside the display above) -->
+                        The desired potential is
+                        <md>
+                            <mrow>U \amp = M \log\left(\frac{1}{a}\right), \amp \amp x^2 \lt a^2,</mrow>
+                            <mrow>\amp = M \log\left(\frac{1}{|x|}\right), \amp \amp x^2 \gt a^2.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 10, § 5 -->
+            <exercise xml:id="ch3-ex-5-10">
+                <statement>
+                    <p>
+                        Define the components of force due to logarithmic distributions on curves and over areas, as integrals. Find in this way the force due to the circumference in the above exercise. From the force, determine the potential to within an additive constant, on the assumption that the potential is everywhere continuous. The above formula of integration may be evaluated in this way, the additive constant in the potential being determined by its value at the center, for which point the integral for the potential can easily be evaluated.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 11, § 5 -->
+            <exercise xml:id="ch3-ex-5-11">
+                <statement>
+                    <p>
+                        Find the logarithmic potential of a homogeneous circular lamina at interior and exterior points. Show that this potential and its derivatives of the first order are everywhere continuous, but that
+                        <md>
+                            \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2}
+                        </md>
+                        is 0 at exterior points, and <m>-2\pi\sigma</m> at interior points.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 12, § 5 -->
+            <exercise xml:id="ch3-ex-5-12">
+                <statement>
+                    <p>
+                        Generalize the results of the above problem to the case in which the density is a continuous function of the distance from the center.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 65 (PDF 79) -->
+    <!-- Original: 6. Magnetic Particles -->
+    <section xml:id="ch3-magnetic-particles">
+        <title>Magnetic Particles</title>
+        <p>
+            We are familiar with the attractions and repulsions which the poles of magnets exert on each other. The ordinary compass is a magnet, one pole, the positive, or north-seeking, being attracted toward the north magnetic pole of the earth, and the negative, or south-seeking pole being attracted toward the south magnetic pole of the earth. Couloumb<!-- As printed: "Couloumb" (for "Coulomb"). --> established the fact that two unlike poles attract, and two like poles repel, according to Newton's law for particles, the masses of the particles being replaced by the <em>strengths</em> of the poles. The sense of the forces must be reversed, in the statement of this law, if, as is customary, the strengths of positive poles are regarded as positive quantities, and the strengths of negative poles as negative quantities.
+        </p>
+        <p>
+            It is found that the strengths of the poles of a single magnet are equal and opposite. If a long thin magnet is broken at any point, it is found that the two pieces are magnets, each with positive and negative poles, of strengths sensibly equal to the strengths of the original magnet. It is therefore natural to think of a magnet as made up of minute parts, themselves magnets, arranged so that their axes, or lines from negative to positive poles, are all approximately in the same direction. Then, at moderate distances from the magnet, the effects of the positive and negative poles in the interior of the magnet will very nearly counterbalance eachother<!-- As printed: "eachother" (for "each other"). -->. But at the ends, there will be unbalanced poles, and these will give to the magnet as a whole its ability to attract and repel. This view is further strengthened by a consideration of the process of magnetizing a piece of iron. Before magnetization, the particles may be thought of as having random orientations, and therefore no appreciable effect. Magnetization consists in giving them an orderly orientation.
+        </p>
+        <p>
+            The question which now confronts us, is to find a simple analytical equivalent for the field of this magnetic particle. Just as we idealize the element of mass in the notion of particle, we shall try to formulate a corresponding idealization of the minute magnet, or <em>magnetic particle</em>, as we shall call it. Actual magnets can then be built up of these magnetic particles by the process of integration. The natural thing to do is, perhaps, to take the field of two particles of equal and opposite mass, and interpret this as the field of a magnetic particle. But here, the distance between the particles seems to be an extraneous element. If we allow the distance to approach 0, the field approaches zero. We can, however, prevent this if at the same time we allow the masses to become infinite, in such a way that the product of mass by distance, or <em>moment</em>, approaches a limit, or more simply, remains constant. Let us try this. We are to have a mass <m>-m</m> at <m>Q</m>, and a mass <m>m</m> at <m>Q'</m> on a ray from <m>Q</m> with a given direction <m>\alpha</m>. The potential at <m>P</m> of the pair of masses is
+            <md>
+                U' = \frac{m}{r'} - \frac{m}{r},
+            </md>
+            <!-- page 66 (PDF 80) -->
+            or, in terms of the moment <m>\mu = mQQ'</m>,
+            <md>
+                U' = \mu\frac{\frac{1}{r'} - \frac{1}{r}}{QQ'}.
+            </md>
+            But the limit of this, as <m>Q'</m> approaches <m>Q</m> is nothing other than the directional derivative of the function <m>\frac{\mu}{r}</m> of <m>\xi, \eta, \zeta</m> in the direction <m>\alpha</m>. Hence we find for the potential of the magnetic particle
+            <md>
+                U = \mu\frac{\partial}{\partial\alpha}\frac{1}{r} = \mu\left[l\frac{\partial}{\partial\xi}\frac{1}{r} + m\frac{\partial}{\partial\eta}\frac{1}{r} + n\frac{\partial}{\partial\zeta}\frac{1}{r}\right],
+            </md>
+            <m>l</m>, <m>m</m>, <m>n</m> being the direction cosines of the direction <m>\alpha</m>. The direction is called the <em>axis</em> of the magnetic particle, and <m>\mu</m> is called its <em>moment</em>. The components of the field of the magnetic particle are obtained at once by forming the derivatives of the potential with respect to <m>x</m>, <m>y</m> and <m>z</m>.
+        </p>
+        <p>
+            The field of a magnetic particle also plays a role when interpreted as a flow field in hydrodynamics or in the conduction of heat. It is then referred to as the field of a <em>doublet</em>.
+        </p>
+        <exercises xml:id="ch3-exercises-6">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 6 -->
+            <exercise xml:id="ch3-ex-6-1">
+                <statement>
+                    <p>
+                        Write the components of the force due to a magnetic molecule of moment 1 situated at the origin and having as axis the direction of the <m>x</m>-axis. Find the lines of force. Show that they consist of plane sets of similar and similarly placed curves, those in the <m>(x, y)</m>-plane having the equation <m>r = c\sin^2\varphi</m>. Compare these lines of force at a considerable distance from the origin with those due to two particles of equal and opposite mass, drawn in connection with Exercise <xref ref="ch2-ex-2-5" text="custom">5</xref> (<xref ref="ch2-ex-2-5" text="custom">p. 31</xref>).
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 6 -->
+            <exercise xml:id="ch3-ex-6-2">
+                <statement>
+                    <p>
+                        On a straight line segment of length <m>a</m> is a continuous distribution of magnetic particles of constant moment density <m>\mu</m> per unit of length, and with axes along the line segment, all in the same sense. Show that the distribution has the same field as a single magnet, with poles at the ends of the segment, of strength <m>-\mu</m> and <m>\mu</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 6 -->
+            <exercise xml:id="ch3-ex-6-3">
+                <statement>
+                    <p>
+                        Find the potential of a quadruplet, formed by placing poles of strength <m>m</m> at <m>(a, a, 0)</m>, <m>-m</m> at <m>(-a, a, 0)</m>, <m>m</m> at <m>(-a, -a, 0)</m> and <m>-m</m> at <m>(a, -a, 0)</m>, and taking the limit of their combined potential as <m>a</m> approaches 0, while their strengths increase in such a way that <m>\mu = 4ma^2</m> remains constant. Indicate an interpretation of any partial derivative of <m>\frac{1}{r}</m> with respect to the coördinates <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 6 -->
+            <exercise xml:id="ch3-ex-6-4">
+                <statement>
+                    <p>
+                        Define a logarithmic doublet in the potential theory of two dimensions, and determine its equipotentials and lines of flow, supplying a figure.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 7. Magnetic Shells, or Double Distributions -->
+    <section xml:id="ch3-magnetic-shells">
+        <title>Magnetic Shells, or Double Distributions</title>
+        <p>
+            By means of magnetic particles or doublets, we may build up magnets or distributions of doublets of quite varied character. We confine ourselves<!-- The first letters of "ourselves" are damaged on the page ("ou: selves"). --> here to one of particular usefulness. It may be regarded as the limiting form of a set magnetic<!-- As printed: "a set magnetic particles"; "a set of magnetic particles" is meant. --> particles distributed over a surface, with their axes always normal to the surface and pointing to one and the
+            <!-- page 67 (PDF 81) -->
+            same<!-- Original: footnote 1, page 67.  The footnote has three paragraphs on the page; a PreTeXt fn holds no p, so they are joined here. --><fn>The reader is doubtless aware that there exist surfaces for which it is not possible to speak of two distinct sides. One such is the Mobius<!-- So printed, here and below, without dots over the o; the i-dots of this footnote have also failed to print, so the umlaut may have been lost. --> strip. If a long, narrow rectangle of paper with corners <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, in order, have its ends pasted together, so that <m>B</m> coincides with <m>C</m> and <m>A</m> with <m>D</m>, we have, approximately, a cylindrical surface, which is two sided. But if the ends are joined after turning one end through 180<degree/> in a plane roughly perpendicular to the initial plane of the paper, so that <m>B</m> falls on <m>D</m> and <m>A</m> on <m>C</m>, we have the Mobius strip, which is one sided. If we fix on a positive sense for the normal at some point <m>P</m> of the paper, and if we then pass once around the strip, keeping the sense of the normal so that its direction changes continuously, when we arrive at <m>P</m> again, we find the positive sense of the normal reversed. Any convention as to a positive side of the strip is thus impossible <mdash/> at least as long as such circuits are allowed. It is of interest to notice that the strip also has but one edge. It is also amusing to ask someone unacquainted with the situation to predict what will happen if the strip is cut along the line which in the original rectangle lay half way between the long sides until the cut closes. And similarly, if the cut be along a line which in the rectangle was one third the way from one long side to the other. We shall understand, throughout, that one-sided surfaces are excluded, unless the contrary is distinctly stated.</fn> side, as the particles become more and more densely distributed and their moments decrease. We proceed as follows. Let a surface <m>S</m> be given, with a continuously turning tangent plane, and a continuous function <m>\mu</m> of the position on the surface of a variable point <m>Q</m>. Let <m>S</m> be divided into elements <m>\Delta S</m>. At some point of each such element, let a magnetic particle be placed, whose moment is the product of the value of the function <m>\mu</m> at that point by the area of the element <m>\Delta S</m> and whose axis has the direction of the positive normal <m>\nu</m>. Let the potential of the field of these particles be denoted by <m>U'</m>:
+            <md>
+                U' = \sum \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, \Delta S.
+            </md>
+            The limit of such a distribution, as the maximum chord of the elements <m>\Delta S</m> approaches 0, is a <em>magnetic shell</em> or <em>double distribution</em>. Its potential is
+            <!-- Original: (10) -->
+            <md xml:id="ch3-eq-10" number="yes">
+                U = \iint_S \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS.
+            </md>
+            Here <m>\mu</m> is called the <em>density of magnetization</em> of the magnetic shell, or the <em>moment</em> of the double distribution.
+        </p>
+        <!-- Original: Fig. 10, page 67 -->
+        <figure xml:id="ch3-figure-10">
+            <caption/>
+            <image source="ch3-figure-10" width="42%">
+                <description>
+                    <p>A curved piece of surface <m>S</m>, drawn as a warped quadrilateral sheet at the upper right, with a small shaded element <m>\Delta S</m> on it. From a point <m>P</m> at the lower left, straight rays run to the corners of the element, forming a thin cone; part of the cone behind the sheet is dashed. Near <m>P</m> the cone is cut by a small shaded piece of the unit sphere about <m>P</m>, labelled <m>\Delta\Omega</m>, at the distance marked 1 from <m>P</m>. The printed label <q>Fig. 10.</q> stands under the drawing, beside <m>P</m>, and is part of the crop.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The potential can be given another form in the case of simple surfaces, which better reveals some of its properties. We shall think of <m>P</m> as fixed, for the moment, and suppose that in addition to having a continuously turning tangent plane, the surface <m>S</m> is cut by no ray from <m>P</m> more than once, and is tangent to no such ray (<xref ref="ch3-figure-10" text="custom">fig. 10</xref>). Let
+            <!-- page 68 (PDF 82) -->
+            <m>\Delta S</m> be an element of <m>S</m>. We apply the divergence theorem to the region <m>T</m> bounded by <m>\Delta S</m>, the conical surface joining the boundary of <m>\Delta S</m> to <m>P</m>, and a small sphere <m>\sigma</m> about <m>P</m> to which <m>S</m> is exterior. We take
+            <md>
+                X = \frac{\partial}{\partial\xi}\frac{1}{r}, \quad Y = \frac{\partial}{\partial\eta}\frac{1}{r}, \quad Z = \frac{\partial}{\partial\zeta}\frac{1}{r},
+            </md>
+            the variables being <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, and <m>x</m>, <m>y</m>, <m>z</m> being held constant. We have, then
+            <md>
+                \iiint_T \left(\frac{\partial^2}{\partial\xi^2}\frac{1}{r} + \frac{\partial^2}{\partial\eta^2}\frac{1}{r} + \frac{\partial^2}{\partial\zeta^2}\frac{1}{r}\right) dV = \iint_{S'} \frac{\partial}{\partial\nu}\frac{1}{r}\, dS,
+            </md>
+            <m>S'</m> being the boundary of <m>T</m>. As <m>r</m> does not vanish in <m>T</m>, the integrand in the volume integral vanishes, as may be seen by carrying out the differentiations. Moreover, the surface integral vanishes on the conical portion of the boundary because <m>\frac{1}{r}</m> is constant in the direction of differentiation. Hence
+            <md>
+                \iint_{\Delta S} \frac{\partial}{\partial\nu}\frac{1}{r}\, dS + \iint_{\Delta\sigma} \frac{\partial}{\partial\nu}\frac{1}{r}\, dS = 0,
+            </md>
+            <m>\Delta\sigma</m> being the projection of <m>\Delta S</m> on the sphere <m>\sigma</m>. The sense of the normal is outward from <m>T</m>. On the sphere,
+            <md>
+                \frac{\partial}{\partial\nu}\frac{1}{r} = -\frac{\partial}{\partial\nu}\frac{1}{r} = \frac{1}{r^2},
+            </md>
+            <!-- As printed: the middle member has ∂/∂ν again; since it must equal 1/r², −∂/∂r (1/r) is probably meant. -->
+            so that
+            <md>
+                \iint_{\Delta S} \frac{\partial}{\partial\nu}\frac{1}{r}\, dS = -\iint_{\Delta\sigma} \frac{dS}{r^2} = -\Delta\Omega,
+            </md>
+            where <m>\Delta\Omega</m> is the solid angle subtended at <m>P</m> by <m>\Delta S</m>, to be regarded as positive when the positive normals to <m>S</m> make acute angles with the rays from <m>P</m>, and negative when these angles are obtuse.
+        </p>
+        <p>
+            We thus have a geometric interpretation of the double distribution in the case of a unit moment, namely the solid angle subtended at <m>P</m> by the surface on which the distribution is placed. To generalize the result, we apply the law of the mean to the above integral, and find
+            <md>
+                \left[\frac{\partial}{\partial\nu}\frac{1}{r}\right]_{Q'} \Delta S = -\Delta\Omega,
+            </md>
+            where <m>Q'</m> lies on <m>\Delta S</m>. If now we multiply the two sides of this equation by the value of the moment <m>\mu</m> at <m>Q'</m>, sum over <m>S</m>, and pass to the limit as the maximum chord of the elements <m>\Delta S</m> approaches 0, we obtain
+            <md>
+                U = \iint_S \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS = -\iint_{\Omega} \mu\, d\Omega,
+            </md>
+            where <m>\Omega</m> is the solid angle subtended at <m>P</m> by <m>S</m>.
+        </p>
+        <p>
+            <!-- page 69 (PDF 83) -->
+            This equation holds even if the rays from <m>P</m> are tangent to <m>S</m> at points of the curve bounding <m>S</m>, provided they are not tangent at interior points, as may be seen by applying it to an interior portion of <m>S</m> and allowing this portion to expand to the whole of <m>S</m>. Then by addition of portions, it can be extended to the case where <m>P</m> has any position off the surface <m>S</m>, provided there is a limit to the number of times any straight line cuts <m>S</m>. For such surfaces, then, <m>U</m> may be written
+            <!-- Original: (11) -->
+            <md xml:id="ch3-eq-11" number="yes">
+                U = -\iint_{\Omega} \mu\, d\Omega.
+            </md>
+        </p>
+        <exercises xml:id="ch3-exercises-7">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 7 -->
+            <exercise xml:id="ch3-ex-7-1">
+                <statement>
+                    <p>
+                        Find the potential at interior and exterior points of a closed magnetic shell of constant moment density for which the representation <xref ref="ch3-eq-11"/> is valid. Show that this potential has a sudden increase of <m>4\pi\mu</m> as <m>P</m> moves out through the surface.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 7 -->
+            <exercise xml:id="ch3-ex-7-2">
+                <statement>
+                    <p>
+                        Show that the representation is valid for ellipsoids, right circular cones and cylinders, and polyhedra.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 7 -->
+            <exercise xml:id="ch3-ex-7-3">
+                <statement>
+                    <p>
+                        Compare the potential of a homogeneous double distribution on a plane area with the component, normal to the plane, of the force due to a homogeneous plane lamina occupying the same area (see Exercise <xref ref="ch1-ex-6-2" text="custom">2</xref>, <xref ref="ch1-ex-6-2" text="custom">page 12</xref>).
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 7 -->
+            <exercise xml:id="ch3-ex-7-4">
+                <statement>
+                    <p>
+                        Show that the potential of a double distribution of constant moment on an open surface may be regarded as everywhere continous<!-- As printed: "continous" (for "continuous"). -->, except on the edges of the surface, provided we admit multiply valued potentials, and that, in this case, the surface may be replaced, without changing the potential, by any other surface with the same boundary, into which it can be continuously warped. It is understood that we are restricting ourselves to surfaces for which the representation <xref ref="ch3-eq-11"/> is valid.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 7 -->
+            <exercise xml:id="ch3-ex-7-5">
+                <statement>
+                    <p>
+                        Define double distributions in the theory of logarithmic potentials, and develop their properties analogous to those of the double distributions considered in the text and exercises of this section.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 7 -->
+            <exercise xml:id="ch3-ex-7-6">
+                <statement>
+                    <p>
+                        Show that the double distribution may be interpreted in the following way. We draw the normals to the continuously curved surface <m>S</m>. On the normals we measure off the same distance <m>a</m>, to the same side of <m>S</m>, and call the locus of the points so constructed, <m>S'</m>. On <m>S'</m> we construct a simple distribution of density <m>\sigma</m>. On <m>S</m> we construct a simple distribution whose density at any point is the negative <m>-\sigma</m> of the density of the distribution on <m>S'</m> at the point on the same normal. Let <m>U'</m> be the combined potential of these two spreads. Forming the function <m>\mu = a\sigma</m>, we now allow <m>a</m> to approach 0, <m>\sigma</m> increasing in such a way that <m>\mu</m> keeps its value at each point. The limit <m>U</m> of <m>U'</m> is the potential of the double distribution on <m>S</m> of moment <m>\mu</m>. This interpretation indicates the significance of the name double distribution.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 8. Irrotational Flow -->
+    <section xml:id="ch3-irrotational">
+        <title>Irrotational Flow</title>
+        <p>
+            We have considered the fields of flow which correspond to solenoidal fields of force. What are the characteristics of flows corresponding to conservative, or lamellar fields of force? The line integral <m>\int (X\, dx + Y\, dy + Z\, dz)</m> whose vanishing when taken over all closed paths defines a lamellar field, and which in a field of force means work, does not, in a field of flow, correspond to any concept familiar in elementary mechan<!-- page 70 (PDF 84) -->ics. It does, however, indicate the degree to which the general motion of the fluid is along the curve, and if its value when the curve is closed is different from 0, it indicates that there is a rotatory element in the motion, or a character of vortex motion. In a field of flow, the integral is called the <em>circulation</em> along the curve. If the integral vanishes when extended to all closed curves in a region, which can be shrunk to a point without leaving that region, the motion is said to be <em>irrotational</em>, or <em>free from vortices</em>, in the region.
+        </p>
+        <p>
+            Irrotational flows are characterized by the fact that they have a potential, that is, that the components of the velocity are the corresponding derivatives of one and the same function, called the <em>velocity potential</em>.
+        </p>
+        <p>
+            We have seen that a necessary condition for the existence of a potential is that
+            <md>
+                \frac{\partial Z}{\partial y} = \frac{\partial Y}{\partial z}, \quad \frac{\partial X}{\partial z} = \frac{\partial Z}{\partial x}, \quad \frac{\partial Y}{\partial x} = \frac{\partial X}{\partial y},
+            </md>
+            but is<!-- As printed: "but is has not yet appeared"; "it" is meant. --> has not yet appeared that this condition is sufficient. It was the divergence theorem which showed us that the vanishing of the divergence of a field was necessary and sufficient that it be solenoidal. There is a corresponding integral identity which will answer in a similar way the question which now confronts us. The divergence theorem may be thought of as stating that the total divergence for a region is equal to the integral of the divergence at a point, over the region. Can we, in order to follow the analogy, define such a thing as the circulation at a point?
+        </p>
+        <p>
+            Let us consider first the case of a very simple flow, namely one in which the velocities are those of a rigid body rotating with unit angular velocity about the <m>z</m>-axis. The circulation around a circle about the origin in the <m>(x, y)</m>-plane, of radius <m>a</m>, is readily found to be <m>2\pi a^2</m>. Naturally, as <m>a</m> approaches 0, the circulation approaches 0, as it would in any continuous field. But if we first divide by the area of the circle, the limit is 2, and we should find this same limit if we followed the same process with any simple closed curve surrounding the origin in the <m>(x, y)</m>-plane. Suppose, however, that we take a closed curve in a vertical plane. The velocity is everywhere perpendicular to such a curve, and the circulation is 0. Thus we should get different values for the circulation at <m>O</m> according to the orientation of the plane in which the curves were drawn. Now when a concept seems to be bound up with a direction, it is natural to ask whether it has not the character of a vector. It turns out that this is the key to the present situation. The circulation at the origin in our case is a vector, whose component perpendicular to the <m>(x, y)</m>-plane is 2, and whose component in any direction in this plane is 0<mdash/>it is the vector <m>(0, 0, 2)</m>.
+        </p>
+        <p>
+            <!-- page 71 (PDF 85) -->
+            We now formulate the definition of the circulation at a point, or as it is called, the <em>curl</em> of a field at a point. Let <m>P</m> denote a point, and <m>n</m> a direction (<xref ref="ch3-figure-11" text="custom">fig. 11</xref>). Through <m>P</m> we take a smooth surface <m>S</m>, whose normal at <m>P</m> has the direction <m>n</m>. On <m>S</m> we draw a simple closed curve <m>C</m> enclosing <m>P</m>, and compute the circulation around <m>C</m>, the sense of integration being counter-clockwise<!-- Original: footnote 1, page 71 --><fn>This convention is the one adopted when the system of coördinate axes is a right-hand system, <em>i. e.</em> such that a counter-clockwise rotation about the <m>z</m>-axis, as seen from the side of positive <m>z</m>, through an angle 90<degree/> carries the positive <m>x</m>-axis into the positive <m>y</m>-axis. For a left-hand system of axes, the convention as to the sense of integration around <m>C</m> is usually the opposite of that given above.</fn> as seen from the side of <m>S</m> toward which <m>n</m> points. We divide the value of the circulation by the area of the portion of <m>S</m> bounded by <m>C</m>, and allow the maximum chord of <m>C</m> to approach 0. <em>The limit defines the component of the curl in the direction <m>n</m>:</em>
+            <!-- Original: (12) -->
+            <md xml:id="ch3-eq-12" number="yes">
+                \operatorname{curl}_n (X, Y, Z) = \lim \frac{\int_C (X\, dx + Y\, dy + Z\, dz)}{A}.
+            </md>
+        </p>
+        <!-- Original: Fig. 11, page 71 -->
+        <figure xml:id="ch3-figure-11">
+            <caption/>
+            <image source="ch3-figure-11" width="25%">
+                <description>
+                    <p>A curved sheet of surface labelled <m>S</m>. On it a small closed curve <m>C</m>, drawn as an oval, encloses the point <m>P</m>; an arrow labelled <m>n</m> rises from <m>P</m>, the normal to the surface there.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            This definition contains a double proviso. The limit of the ratio of circulation to area must exist<mdash/>and it is understood that it shall be independent of the particular form of <m>S</m> and of <m>C</m><mdash/>and the components defined by the limits for various directions of <m>n</m> must actually be the components of a single vector (see <xref ref="ch3-ex-8" text="custom">the exercise, below</xref>). If these conditions are not fulfilled, the curl simply does not exist at <m>P</m>. But we shall see that they are fulfilled whenever the components of the field have continuous derivatives.
+        </p>
+        <p>
+            Let us now find an expression for the curl, on the hypothesis that it exists. This means, among other things, that we may specialize the curves <m>C</m> so that they have any convenient shape. We take the point <m>P</m> as origin of coördinates, and compute the <m>x</m>-component of<!-- The page prints a stray comma or speck after "of" ("of, the curl"). --> the curl. We find first the circulation around the square in the <m>(y, z)</m>-plane which is bounded by the lines <m>y = \pm a</m>, <m>z = \pm a</m> (<xref ref="ch3-figure-12" text="custom">fig. 12</xref>). It is
+            <md>
+                <mrow>\int_{-a}^{a} Z(0, a, z)\, dz + \int_{a}^{-a} Y(0, y, a)\, dy + \int_{a}^{-a} Z(0, -a, z)\, dz</mrow>
+                <mrow>+ \int_{-a}^{a} Y(0, y, -a)\, dy.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 12, page 71 -->
+        <figure xml:id="ch3-figure-12">
+            <caption/>
+            <image source="ch3-figure-12" width="28%">
+                <description>
+                    <p>Coördinate axes <m>Y</m> (horizontal) and <m>Z</m> (vertical) crossing at <m>P</m>. A square <m>C</m> centred at <m>P</m>, traversed counter-clockwise as the arrows show. Its sides are labelled with the values of the field on them: the right side <m>Z(0, a, z)</m>, the top <m>Y(0, y, a)</m>, the left side <m>Z(0, -a, z)</m>, the bottom <m>Y(0, y, -a)</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            We assemble the two integrals with respect to <m>z</m> and the two with respect to <m>y</m>, and apply the law of the mean:
+            <md>
+                <mrow>\int_{-a}^{a} [Z(0, a, z) - Z(0, -a, z)]\, dz - \int_{-a}^{a} [Y(0, y, a) - Y(0, y, -a)]\, dy</mrow>
+                <mrow>= [Z(0, a, z') - Z(0, -a, z')]\, 2a - [Y(0, y', a) - Y(0, y', -a)]\, 2a.</mrow>
+            </md>
+            <!-- page 72 (PDF 86) -->
+            Applying the law of the mean for differences, we find for the circulation around the square <m>C</m>
+            <md>
+                \left[\left.\frac{\partial Z}{\partial y}\right|_{P'} - \left.\frac{\partial Y}{\partial z}\right|_{P''}\right] 4a^2,
+            </md>
+            where <m>P'</m> and <m>P''</m> are points of the surface of the square. If we divide by the area <m>4a^2</m> of the square, and pass to the limit as <m>a</m> approaches 0, we find
+            <md>
+                \operatorname{curl}_x (X, Y, Z) = \frac{\partial Z}{\partial y} - \frac{\partial Y}{\partial z}.
+            </md>
+            By cyclic interchanges we find the two other components. The result is that <em>if the components of the field have continuous derivatives, and if the curl exists, it must be given correctly by</em>
+            <!-- Original: (13) -->
+            <md xml:id="ch3-eq-13" number="yes">
+                \operatorname{curl} (X, Y, Z) = \left(\frac{\partial Z}{\partial y} - \frac{\partial Y}{\partial z}, \frac{\partial X}{\partial z} - \frac{\partial Z}{\partial x}, \frac{\partial Y}{\partial x} - \frac{\partial X}{\partial y}\right).
+            </md>
+        </p>
+        <p>
+            In the case of an irrotational field, the curl of course exists, and vanishes. We thus find again the necessary condition for an irrotational field given at the beginning of the section.
+        </p>
+        <exercises xml:id="ch3-exercises-8">
+            <title>Exercise</title>
+            <!-- Original: Exercise, § 8 (unnumbered) -->
+            <exercise xml:id="ch3-ex-8">
+                <statement>
+                    <p>
+                        Show that a necessary and sufficient condition that a set of vectors, finite or infinite in number, drawn from a point <m>O</m>, shall be the components of one and the same vector is that they shall all be chords of the same sphere.<!-- A pencil mark crosses "vector is" on the page; it is a reader's mark. -->
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 9. Stokes' Theorem -->
+    <section xml:id="ch3-stokes">
+        <title>Stokes' Theorem</title>
+        <p>
+            We next ask, whether, knowing the curl at every point, we can reconstruct the circulation around a smooth curve <m>C</m>. We suppose <m>C</m> such that it can be spanned by a smooth simple surface <m>S</m>. Let a positive sense for the normals to <m>S</m> be decided upon, and let <m>S</m> be divided into elements by a net-work of simple curves. Then if the boundary of each element <m>\Delta S_k</m> be given a sense, such that it is counter-clockwise when seen from the side of the positive normal to <m>S</m>, the sum of the circulations around the boundaries of the elements will be the circulation around <m>C</m>. For the parts of this sum that correspond to the common boundary to two adjacent elements will destroy each other, because this common boundary is described twice in opposite senses, and what remains after these common boundaries have been accounted for, is simply the curve <m>C</m>, described in a counter-clockwise sense as seen from the positive side of <m>S</m>. But, if the curl exists, the circulation around the boundary of an element <m>\Delta S_k</m> is approximately equal to the normal component of the curl at one of the points of the element, multiplied by tha<!-- As printed: "tha" (for "the"). --> area of the element.<!-- The point after "element" looks like a comma, with a pencil stroke beside it; a sentence ends there, and the next word is capitalized. --> For the equation <xref ref="ch3-eq-12"/> may be written
+            <md>
+                \operatorname{curl}_n (X, Y, Z) = \frac{\int_{C_k} (X\, dx + Y\, dy + Z\, dz)}{\Delta S_k} + \zeta_k,
+            </md>
+            <!-- page 73 (PDF 87) -->
+            <m>C_k</m> being the boundary of <m>\Delta S_k</m> and <m>\zeta_k</m> a quantity which approaches 0 with the maximum chord of <m>\Delta S_k</m>. If this equation be multiplied by <m>\Delta S_k</m>, and the result summed over the whole of <m>S</m>, we have
+            <md>
+                \int_C (X\, dx + Y\, dy + Z\, dz) = \sum \operatorname{curl}_n (X, Y, Z)\, \Delta S_k - \sum \zeta_k \Delta S_k.
+            </md>
+            This gives, in the limit, as the maximum chord of the elements approaches 0, the equation
+            <md>
+                \int_C (X\, dx + Y\, dy + Z\, dz) = \iint_S \operatorname{curl}_n (X, Y, Z)\, dS.
+            </md>
+        </p>
+        <p>
+            We are thus led, granting any assumptions necessary to justify the reasoning, to the identity known as <term>Stokes' theorem</term><!-- Original: footnote 1, page 73 --><fn>Stokes, G., <pubtitle>A Smith's Prize Paper</pubtitle>. <pubtitle>Cambridge University Calendar</pubtitle>, 1854.</fn>, which may be stated in various ways
+            <md>
+                <mrow number="no">\iint_S \operatorname{curl}_n V\, dS = \int_C V_s\, ds,</mrow>
+                <!-- The V after curl_n is a light italic, like that of V_s, not the bold vector letter of pages 76 and 48. -->
+                <!-- Original: (14), printed beside the middle line -->
+                <mrow xml:id="ch3-eq-14" number="yes">\iint_S \left[\left(\frac{\partial Z}{\partial y} - \frac{\partial Y}{\partial z}\right) l + \left(\frac{\partial X}{\partial z} - \frac{\partial Z}{\partial x}\right) m + \left(\frac{\partial Y}{\partial x} - \frac{\partial X}{\partial y}\right) n\right] dS</mrow>
+                <mrow number="no">= \int_C (X\, dx + Y\, dy + Z\, dz),</mrow>
+            </md>
+            <!-- Pencil marks at the right of this display are a reader's. -->
+            or, in words, <em>the circulation around a simple closed curve is equal to the integral over any simple surface spanning the curve, of the normal component of the curl, the positive sense on the curve being the counter-clockwise sense as seen from the side of the surface toward which the positive normal points.</em> This is on the assumption that <m>X</m>, <m>Y</m>, <m>Z</m> are the components of the field referred to a right-hand set of axes. If a left hand set of axes is used, the sense of integration around the curve must be reversed, or else a minus sign introduced on one side of the equation.
+        </p>
+        <p>
+            A rigorous establishment of Stokes' theorem will be given in the next chapter. Assuming that it has been established, let us make some applications. First, as to the existence of the curl. Taking the definition <xref ref="ch3-eq-12"/>, we express the curvelinear<!-- As printed: "curvelinear" (usually "curvilinear"). --> integral as a surface integral over the portion of <m>S</m> within <m>C</m>, by means of Stokes' theorem. We then apply the law of the mean to the surface integral, divide by the area of the portion of <m>S</m> within <m>C</m>, and pass to the limit as the maximum chord of <m>C</m> approaches 0. Because of the continuity of the derivatives of the components of the field, and of the direction cosines <m>l</m>, <m>m</m>, <m>n</m> of the normal, this limit exists, and is the value of
+            <md>
+                \left(\frac{\partial Z}{\partial y} - \frac{\partial Y}{\partial z}\right) l + \left(\frac{\partial X}{\partial z} - \frac{\partial Z}{\partial x}\right) m + \left(\frac{\partial Y}{\partial x} - \frac{\partial X}{\partial y}\right) n
+            </md>
+            at <m>P</m>. That is, the component of the curl in any direction is the component in that same direction of the vector given by the right hand
+            <!-- page 74 (PDF 88) -->
+            member of <xref ref="ch3-eq-13"/>. Thus the components of the curl as given by <xref ref="ch3-eq-12"/> do exist, they are the components in various directions of one and the same vector, and the equation <xref ref="ch3-eq-13"/> is valid.
+        </p>
+        <p>
+            Secondly, we may show that the vanishing of the curl at every point of a region is a sufficient condition<mdash/>as we have seen it to be a necessary condition<mdash/>that the field be irrotational, at least on the hypothesis of a field with continuously differentiable components. For if <m>C</m> is any smooth curve that can be continuously shrunk to a point without leaving the region, it can be spanned by a simple smooth surface <m>S</m>, and applying Stokes' theorem we see that the vanishing of the curl at every point has as consequence the vanishing of the circulation around <m>C</m>.
+        </p>
+        <paragraphs xml:id="ch3-multiply-connected">
+            <title>Multiply connected regions</title>
+            <p>
+                Both in the present section, and in <xref ref="ch3-work"/>, we have mentioned curves which can be shrunk to a point without leaving a given region. A region such that any simple closed curve in it can be shrunk to a point without leaving the region is called <em>simply connected</em>. Such, for example, are the regions bounded by a sphere, a cube, a right circular cylinder, and the region between two concentric spheres. On the other hand, a torus, or anchor ring, is not simply connected. For the circle <m>C</m>, which is the locus of the midpoints of the meridian sections of the torus cannot be continuously shrunk to a point without leaving the region. What peculiarities are presented by conservative, or irrotational fields in such <em>multiply connected</em> regions? Let us take the region <m>T</m>, occupied by a torus, as an example. Suppose we cut it, from the axis outward, by a meridian curve, and regard the portion of this plane within the torus as a barrier, or <em>diaphragm</em>, and denote the new region with this diaphragm as part of its boundary, which must not be crossed, by <m>T'</m>. In <m>T'</m>, the circulation around any closed curve is 0, for the field is irrotational, and any closed curve in <m>T'</m> may be continuously shrunk to a point without leaving <m>T'</m>. We shall later see in exercises that the circulation in <m>T</m> around the circle <m>C</m> need not vanish. What we can say, however, is that the circulation in <m>T</m> around all curves which can be continuously warped into <m>C</m> without leaving <m>T</m>, is the same, it being understood, of course, that the senses on these curves go over continuously into the sense on <m>C</m>. We may see this as follows. Let the point where <m>C</m> cuts the diaphragm have two designations, <m>A</m>, regarded as the point where <m>C</m> leaves the diaphragm, and <m>A'</m>, the point where it arrives at the diaphragm (<xref ref="ch3-figure-13" text="custom">fig. 13</xref>). Let <m>C'</m> be a curve which can be continuously deformed into <m>C</m>, and let <m>B</m> and <m>B'</m> be notations for the point at which it leaves and arrives at the diaphragm. Consider the following circuit: the curve <m>C</m> from <m>A</m> to <m>A'</m> in the positive sense, the straight line segment
+                <!-- page 75 (PDF 89) -->
+                in the diaphragm from <m>A'</m> to <m>B'</m>, the curve <m>C'</m> in the negative sense from <m>B'</m> to <m>B</m>, the straight line segment from <m>B</m> to <m>A</m>. The circulation around this circuit vanishes. For, although it is true that it does not lie in <m>T'</m>, the slightest separation of the segment <m>A'B' \equiv AB</m> into two segments, one on either side of the diaphragm, will reduce the circuit to one in <m>T'</m>, and since the circulation around such circuits vanishes, it vanishes also in the limiting case of the circuit <m>AA'B'BA</m>. But since the circulations along <m>A'B'</m> and <m>AB</m> destroy each other, it follows that the circulation around <m>C</m> and that around <m>C'</m> in the negative sense have the sum 0, that is, that the circulations around the two curves in the same sense are equal. This is what we wished to prove.
+            </p>
+            <!-- Original: Fig. 13, page 74 -->
+            <figure xml:id="ch3-figure-13">
+                <caption/>
+                <image source="ch3-figure-13" width="27%">
+                    <description>
+                        <p>A torus seen from above as two concentric circles, its inner and outer boundary. Between them two more concentric circles, the curves <m>C</m> and <m>C'</m>, each broken at the bottom right to show its sense. A short radial segment at the upper right, the diaphragm, crosses them; the points where <m>C</m> meets it are labelled <m>A</m> and <m>A'</m>, those where <m>C'</m> meets it <m>B</m> and <m>B'</m>.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                In <m>T'</m>, the field has a potential <m>U</m>. It is determined save for an additive constant, as the work over any path in <m>T'</m> connecting <m>P_0</m> with <m>P</m>. What we have just seen amounts to this, that in the case of fields with vanishing curl, the differences of the values which the potential approaches, as <m>P</m> approaches a point on the diaphragm from opposite sides, is one and the same constant <m>k</m>, over the whole diaphragm, namely, the circulation around <m>C</m>. But the diaphragm is after all an artificial thing, and might have had other shapes and positions. So the potential <m>U</m> may be continued across it in either direction. Only, the function so determined is not uniquely determined at each point, but its values will differ by <m>k</m>, the value of the circulation around <m>C</m>. If the potential be continued along a circuit cutting the diaphragm a number of times, always in the same sense, its values will increase by an integral multiple of <m>k</m>. It is thus infinitely many valued, its branches at any point differing by integral multiples of <m>k</m>. This number <m>k</m> is called the <em>modulus</em> of the diaphragm (or of any equivalent diaphragm). Of course <m>k</m> may be 0 for the given field, in which case the potential is one-valued.
+            </p>
+            <p>
+                The torus is typical of regions which can be rendered simply connected by the introduction of a single diaphragm. Such regions are called <em>doubly connected</em>. If a bar runs across the hole in the ring, so as to form a sort of link like those used in some heavy anchor chains, two diaphragms will be necessary in order to reduce the region to a simply connected one. An irrotational field in such a region will have a potential which, in general, is multiple value<!-- As printed: "multiple value" ("multiple valued" is probably meant). --> with two moduli. It is clear how the situation is generalized to regions of higher connectivity. In a multiply connected region, fields whose potentials have moduli different from 0 are called <em>cyclic</em>, whereas those whose moduli all vanish are called <em>acyclic</em>.
+            </p>
+        </paragraphs>
+        <exercises xml:id="ch3-exercises-9">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 9 -->
+            <exercise xml:id="ch3-ex-9-1">
+                <statement>
+                    <p>
+                        Show, by means of <xref ref="ch3-eq-13"/>, that for a velocity field given by the velocities of the points of a rigid body, rotating with constant angular velocity about a fixed axis, the curl is twice the vector angular velocity.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 9, with fields a) and b) -->
+            <exercise xml:id="ch3-ex-9-2">
+                <statement>
+                    <p>
+                        The curl can be different from 0 in a field of constant direction, and can vanish in a field in which the particles all move in the same sense along circles
+                        <!-- page 76 (PDF 90) -->
+                        with a common axis. Show that these situations occur in the fields a) <m>(y, 0, 0)</m> and b) <m>\left(\frac{-y}{\varrho^2}, \frac{x}{\varrho^2}, 0\right)</m>, respectively.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 9 -->
+            <exercise xml:id="ch3-ex-9-3">
+                <statement>
+                    <p>
+                        The field (b) of Exercise <xref ref="ch3-ex-9-2" text="custom">2</xref> is not everywhere continuous. If the discontinuities are excluded by an appropriate enveloping surface, show that the rest of space is not a simply connected region. Introduce a diaphragm to produce a simply connected region, and find the corresponding modulus and the potential.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 9 -->
+            <exercise xml:id="ch3-ex-9-4">
+                <statement>
+                    <p>
+                        Show that in two dimensions, the divergence theorem and Stokes' theorem are identical in content, <em>i. e.</em> that they differ only in notation.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 9 -->
+            <exercise xml:id="ch3-ex-9-5">
+                <statement>
+                    <p>
+                        Show that in a field whose components have continuous partial derivatives of the first order, the integral of the normal component of the curl over a closed region vanishes. Again, assuming sufficient differentiability, show that <m>\operatorname{div} \operatorname{curl} \mathbf{V} = 0</m> and <m>\operatorname{curl} \operatorname{grad} U = 0</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 9 -->
+            <exercise xml:id="ch3-ex-9-6">
+                <statement>
+                    <p>
+                        Granting always sufficient differentiability, show that any solenoidal field is the curl of some field. Suggestion. Let <m>(F, G, H)</m> denote the given solenoidal field. The desired end will be attained if we can find a field <m>(X, Y, Z)</m> whose curl is <m>(F, G, H)</m>. Write down the differential equations for <m>X</m>, <m>Y</m> and <m>Z</m>, and attempt to integrate them on the hypothesis <m>Z = 0</m>. It will be found to be possible. What is the most general solution?
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 9 -->
+            <exercise xml:id="ch3-ex-9-7">
+                <statement>
+                    <p>
+                        Show that any field, sufficiently differentiable, is the sum of a gradient and a curl.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 9 (the page shows no point after the numeral) -->
+            <exercise xml:id="ch3-ex-9-8">
+                <statement>
+                    <p>
+                        Show that an open magnetic shell, of constant moment-density, not 0, produces an irrotational cyclic field, and determine the modulus. Construct in a similiar<!-- As printed: "similiar" (for "similar"). --> fashion an irrotational cyclic field with several moduli.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 9, § 9 -->
+            <exercise xml:id="ch3-ex-9-9">
+                <statement>
+                    <p>
+                        In Exercise <xref ref="ch2-ex-4-6" text="custom">6</xref> (<xref ref="ch2-ex-4-6" text="custom">p. 37</xref>), it was shown that the divergence of a field with continuous derivatives was invariant under a rigid motion of the axes. Show in the same way that <m>\operatorname{grad} U</m> and <m>\operatorname{curl} \mathbf{V}</m> are invariant under a rigid motion of the axes.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 10, § 9 -->
+            <exercise xml:id="ch3-ex-9-10">
+                <statement>
+                    <p>
+                        Discuss the relation of the problem of integrating the differential equation <m>X\, dx + Y\, dy + Z\, dz = 0</m> to the theory of irrotational fields. In particular, give the geometric significance of the usual condition for integrability
+                        <md>
+                            X\left(\frac{\partial Z}{\partial y} - \frac{\partial Y}{\partial z}\right) + Y\left(\frac{\partial X}{\partial z} - \frac{\partial Z}{\partial x}\right) + Z\left(\frac{\partial Y}{\partial x} - \frac{\partial X}{\partial y}\right) = 0.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 11, § 9 -->
+            <exercise xml:id="ch3-ex-9-11">
+                <statement>
+                    <p>
+                        In footnote 2, page 40<!-- XREF: ch2, § 6, page 40 (PDF 54), footnote 2 on that page, on surfaces orthogonal to a field -->, the question was raised as to when a field admitted surfaces orthogonal to it. Show that any Newtonian field does, and find a condition that is at once necessary and sufficient.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 10. Flow of Heat -->
+    <section xml:id="ch3-heat">
+        <title>Flow of Heat</title>
+        <p>
+            Suppose we have a solid all of whose points are not at the same temperature. The cooler parts become warmer, and the warmer parts become cooler, and it is possible to picture what goes on as a flow of heat from the warmer to the cooler parts. The rate of flow may be represented as a vector <m>(u, v, w)</m>, whose direction at any point is that in which heat is flowing, and whose magnitude is obtained by taking an element <m>\Delta S</m> of the plane through the point <m>P</m> in question, normal to the direction of<!-- The o of "of" is broken on the page. --> flow, determining the number of calories per second flowing through this element, dividing this number by the area of <m>\Delta S</m>, and taking the limit of this quotient as the maximum chord of <m>\Delta S</m> approaches 0. It is natural to assume that the velocity of flow is proportional to the rate
+            <!-- page 77 (PDF 91) -->
+            of fall of temperature, <m>U</m>, at <m>P</m>. The constant of proportionality would depend on the character of the material of the solid, and would measure its <em>conductivity</em>. In certain bodies, like crystals, the conductivity may differ in different directions at one and the same point. We shall avoid such materials, and confine ourselves to bodies that are <em>thermally isotropic</em>. Then we should expect the flow vector to have the same direction as the gradient of the temperature, and, of course, the opposite sense:
+            <!-- Original: (15) -->
+            <md xml:id="ch3-eq-15" number="yes">
+                u = -k\frac{\partial U}{\partial x}, \quad v = -k\frac{\partial U}{\partial y}, \quad w = -k\frac{\partial U}{\partial z}.
+            </md>
+            These equations constitute our first physical assumption, for which there is ample experimental justification. Though <m>k</m> may vary from point to point, and even vary with the temperature, it is determinate at any point when the temperature is known, and may usually be regarded as constant for homogeneous bodies and moderate ranges of temperature. The flow field is obviously always normal to the <em>isothermal surfaces</em> <m>U = \text{const.}</m> and, if <m>k</m> is constant, lamellar.
+        </p>
+        <p>
+            We are led to a second physical assumption by considering a region <m>T</m> in the body, and balancing the rate of flow of heat into it against the rise in temperature. The rate of flow into <m>T</m> in calories per second, is the negative of the flux of the field <m>(u, v, w)</m> out from the bounding surface, or
+            <md>
+                -\iint_S V_n\, dS = -\iint_S (ul + vm + wn)\, dS.
+            </md>
+            A calorie of heat will raise a unit mass of the body <m>c</m> degrees, if <m>c</m> is the <em>specific heat</em> of the material. Thus the number of calories per second received per unit of mass is measured by
+            <md>
+                c\frac{\partial U}{\partial t},
+            </md>
+            and the number of calories per second received by the whole mass in <m>T</m> is
+            <md>
+                \iiint_T c\varrho \frac{\partial U}{\partial t}\, dV.
+            </md>
+            We now equate these two expressions for the rate of flow of heat into <m>T</m>, transforming the first to a volume integral by the divergence theorem;
+            <md>
+                \iiint_T \left[c\varrho\frac{\partial U}{\partial t} + \frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z}\right] dV = 0.
+            </md>
+            Assuming that the integrand is continuous, we conclude by reasoning now familiar, that the integrand must vanish, since the integral vanishes for every region <m>T</m>. Hence we have our second physical assumption,
+            <!-- Original: (16) -->
+            <md xml:id="ch3-eq-16" number="yes">
+                \frac{\partial U}{\partial t} = -\frac{1}{c\varrho}\left(\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z}\right).
+            </md>
+        </p>
+        <p>
+            <!-- page 78 (PDF 92) -->
+            The flow of heat in a body may be <em>stationary</em>, <em>i. e.</em> such that the temperature at each point is independent of the time. Such, for instance, might be the situation in a bar, wrapped with insulating material, one end of which was kept in boiling water, and the other end in ice-water. Though heat would be constantly flowing, the temperatures might not vary sensibly with the time. If the flow is stationary, the equation <xref ref="ch3-eq-16"/> shows that it is solenoidal. Thus the fields of stationary flows of heat in isotropic bodies of constant conductivity have two important properties of Newtonian fields. We shall see later that these two properties characterize Newtonian fields, so that the theory of stationary flows of heat in isotropic bodies of constant conductivity and the theory of Newtonian fields is identical.
+        </p>
+        <p>
+            We may eliminate the components of the field between the equations <xref ref="ch3-eq-15"/> and <xref ref="ch3-eq-16"/>, and obtain the differential equation which the temperature must satisfy:
+            <!-- Original: (17) -->
+            <md xml:id="ch3-eq-17" number="yes">
+                \frac{\partial U}{\partial t} = \frac{1}{c\varrho}\left[\frac{\partial}{\partial x} k\frac{\partial U}{\partial x} + \frac{\partial}{\partial y} k\frac{\partial U}{\partial y} + \frac{\partial}{\partial z} k\frac{\partial U}{\partial z}\right].
+            </md>
+            If <m>k</m>, <m>c</m> and <m>\varrho</m> are constant, this reduces to
+            <!-- Original: (18) -->
+            <md xml:id="ch3-eq-18" number="yes">
+                \frac{\partial U}{\partial t} = a^2\left[\frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2}\right], \qquad a^2 = \frac{k}{c\varrho},
+            </md>
+            and if the flow is stationary,
+            <!-- Original: (19) -->
+            <md xml:id="ch3-eq-19" number="yes">
+                \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2} = 0.
+            </md>
+        </p>
+        <p>
+            The situation is similar in the stationary flow of electric current in a conductor. In such a flow, we have
+            <md>
+                <mrow>\mathbf{i} \amp = -\lambda \operatorname{grad} U,</mrow>
+                <mrow>\operatorname{div} \mathbf{i} \amp = 0,</mrow>
+            </md>
+            where <m>\mathbf{i}</m> is the current vector, <m>\lambda</m> the electrical conductivity, and <m>U</m> the potential. In particular, if the conductivity is constant the potential satisfies Laplace's equation <xref ref="ch3-eq-19"/>.
+        </p>
+        <exercises xml:id="ch3-exercises-10">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 10 -->
+            <exercise xml:id="ch3-ex-10-1">
+                <statement>
+                    <p>
+                        Show that in a stationary flow of heat in an isotropic solid with constant conductivity, the only distribution of temperatures depending on a single cartesian coördinate<!-- The page shows "coordinate" without the diaeresis here (the i-dots of this line are also faint); "coördinate" at the end of the sentence has it. --> is one in which <m>U</m> is a linear function of that coördinate.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 10 -->
+            <exercise xml:id="ch3-ex-10-2">
+                <statement>
+                    <p>
+                        If the stationary temperatures in a spherical solid of the same material depend only on the distance from the center, show that they must be constant. Determine the possibilities in a hollow sphere for temperatures depending only on the distance from the center.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 10 -->
+            <exercise xml:id="ch3-ex-10-3">
+                <statement>
+                    <p>
+                        Describe the flow of heat in an isotropic solid of constant conductivity when the temperatures are given by <m>U = \frac{1}{r}</m>. Determine the strength of such a source
+                        <!-- page 79 (PDF 93) -->
+                        of heat in calories per second. Interpret as fields of flow of heat the fields of the exercises of <xref ref="ch2-lines-of-force"/> (<xref ref="ch2-exercises-2" text="custom">p. 31</xref>).
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 10 -->
+            <exercise xml:id="ch3-ex-10-4">
+                <statement>
+                    <p>
+                        Determine the relation which takes the place of <xref ref="ch3-eq-16"/> when continuously distributed sources are present, and find also the corresponding differential equation for the temperatures.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 11. The Energy of Distributions -->
+    <section xml:id="ch3-energy">
+        <title>The Energy of Distributions</title>
+        <p>
+            If a distribution of matter, of electricity, or of magnetism, is altered, work will, in general, be done, and there will result a change in the energy of the system. Such changes can readily be computed if we know the energy of a distribution compared with some standard distribution. The standard distribution which is most convenient is one of infinite dispersion of all its elements. The energy change in assembling the distribution from such a state of infinite distribution is known as the energy of the distribution. We proceed to show how it may be found.
+        </p>
+        <p>
+            Let us first take the case of <m>n</m> distinct particles. There being no field of force to start with, no work is done in bringing the first particle, of mass <m>m_1</m> to <m>P_1</m>. There is now a field of force whose potential is <m>\frac{m_1}{r}</m> and this potential is the work done by the field of force in bringing a unit particle from an infinite distance to <m>P</m>. The work done in bringing a particle of mass <m>m_2</m> to <m>P_2</m> will therefore be
+            <md>
+                \frac{m_1 m_2}{r_{12}}
+            </md>
+            where <m>r_{12}</m> is the distance <m>\overline{P_1 P_2}</m>. The two particles now produce a field whose potential is
+            <md>
+                \frac{m_1}{r_1} + \frac{m_2}{r_2} \qquad r_1 = \overline{P_1 P}, \quad r_2 = \overline{P_2 P}.
+            </md>
+            and the work done in bringing the third particle of mass <m>m_3</m> from infinity to <m>P_3</m> is <m>m_3</m> times the value of this potential at <m>P_3</m>. Thus, the total amount of work done in assembling the three particles is
+            <md>
+                \frac{m_1 m_2}{r_{12}} + \frac{m_1 m_3}{r_{13}} + \frac{m_2 m_3}{r_{23}}.
+            </md>
+            Proceeding in this way, we find for the work done in assembling the <m>n</m> particles
+            <md>
+                W = \sum \frac{m_i m_j}{r_{ij}}
+            </md>
+            where the first index runs through all integral values from 1 to <m>n</m> and the second runs through all greater values to <m>n</m>. It is convenient to remove the restriction on the indices. If we do so, and let <m>i</m> and <m>j</m> run through
+            <!-- page 80 (PDF 94) -->
+            all pairs of different values, we simply count each term twice, and we have
+            <md>
+                W = \frac{1}{2}\sum \frac{m_i m_j}{r_{ij}},
+            </md>
+            where <m>i</m> and <m>j</m> run through all pairs of different integers from 1 to <m>n</m>.
+        </p>
+        <p>
+            Since the fields are conservative, the work done in changing the configuration of the particles is simply <m>W_2 - W_1</m>, where <m>W_1</m> and <m>W_2</m> are the values of the above sum in the first and second positions of the particles. The expression <m>W</m> is called the <em>self-potential</em> of the system of particles. If the field is interpreted as a gravitational field, so that the particles attract, the work is done <em>by</em> the field, and is the <em>negative</em> of the potential energy. If the field is an electrostatic or magnetic field, <m>W</m> is the work done against the field, and is equal to the potential energy. Of course, a positive factor of proportionality, depending on the units used, may enter. For instance, in order to express <m>W</m> in foot pounds, we should have to multiply the above sum, the masses being measured in pounds and the distances in feet, by <m>\frac{\gamma}{g}</m> where <m>\gamma</m> is the constant of gravitation (see Exercise <xref ref="ch1-ex-2-1" text="custom">1</xref>, <xref ref="ch1-ex-2-1" text="custom">page 3</xref>), and <m>g</m> the acceleration due to gravity at the earth's surface, measured in the foot pound second system.
+        </p>
+        <p>
+            When it comes to determining the work done in assembling a continuous distribution, something of the nature of an additional hypothesis is inevitable. For no matter how small the masses of the elements brought up to their final positions from infinity, they are brought up as wholes, and the work of assembling each of them is ignored. We do not even know in advance that this work is a finite quantity, to say nothing of being able to neglect, as an error which vanishes in the limit, the sum of all such elements of work. We shall therefore set down <em>as the hypothesis itself</em> that the work is the expression, analogous to that found for particles,
+            <!-- Original: (20) -->
+            <md xml:id="ch3-eq-20" number="yes">
+                W = \frac{1}{2}\int\!\!\int\!\!\int\!\!\int\!\!\int\!\!\int_{(TT)} \frac{\varkappa(P)\,\varkappa(Q)}{r}\, d(VV).
+            </md>
+            The test of the hypothesis, like all others of a physical nature, rests on the consistency of its consequences with measurements. By this test, the hypothesis is satisfactory.
+        </p>
+        <p>
+            The integral <xref ref="ch3-eq-20"/> is improper. Because it is sextuple, the verification that it converges involves either a geometric intuition concerning regions of six dimensions, or else dealing with systems of inequalities which would vex rather than enlighten the reader at this point, unless he happened to have an interest for this very sort of problem, in which case he would be able to supply the reasoning. We therefore ask him to accept the facts, first that the integral is convergent when the density is continuous, or bounded, and continuous in a finite number of re<!-- page 81 (PDF 95) -->gions into which <m>T</m> can be divided; and secondly, that it is equal to the iterated integral, obtained first by integrating over the region <m>T</m> with respect to the coördinates <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> of <m>Q</m>, and then over <m>T</m> with respect to the coördinates <m>x</m>, <m>y</m>, <m>z</m> of <m>P</m>. It may then be expressed in the form
+            <!-- Original: (21) -->
+            <md xml:id="ch3-eq-21" number="yes">
+                W = \frac{1}{2}\iiint_T \varkappa U\, dV,
+            </md>
+            where <m>U</m> is the potential of the distribution.
+        </p>
+        <exercises xml:id="ch3-exercises-11">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 11 -->
+            <exercise xml:id="ch3-ex-11-1">
+                <statement>
+                    <p>
+                        Show that the energy of a charge <m>e</m> in equilibrium (<em>i. e.</em> distributed with constant density) on a conducting sphere of radius <m>a</m> is <m>\frac{\frac{1}{2} e^2}{a}</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 11 -->
+            <exercise xml:id="ch3-ex-11-2">
+                <statement>
+                    <p>
+                        Show that the work done by the field in assembling from a state of infinite dispersion a homogeneous sphere of mass <m>m</m> and radius <m>a</m> is <m>\frac{\frac{3}{5} m^2}{a}</m>. Note that this is also the work done when the sphere contracts from one of infinite radius to one of radius <m>a</m>, always remaining homogeneous.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 11 -->
+            <exercise xml:id="ch3-ex-11-3">
+                <statement>
+                    <p>
+                        Show that the energy expended in drawing together into a sphere of radius one foot, of the density of lead, its material, from a very finely divided and diffused state, is about 0.000177<!-- The page shows "0 000177": the raised decimal point has not printed. --> foot pounds.<!-- The point after "pounds" is not visible on the page; supplied, since a sentence ends there. --> Lead weighs about 710 pounds per cubic foot.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 11 -->
+            <exercise xml:id="ch3-ex-11-4">
+                <statement>
+                    <p>
+                        If the sun were homogeneous, the shrinkage of its radius by one foot would release about <m>7.24 \times 10^{31}</m> foot pounds of energy. Verify this statement, using the following data: the radius of the sun is about 432200 miles, its mean density is about 1.4<!-- The page shows "1 4": the raised decimal point has not printed. --> times that of water, one cubic foot of water weighs 62.4 pounds.<!-- The decimal points of 7·24 and 62·4 are raised points in the print. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 11 -->
+            <exercise xml:id="ch3-ex-11-5">
+                <statement>
+                    <p>
+                        The heat annually radiated from the sun has been estimated, on the basis of the heat received by the earth, as <m>6 \times 10^{30}</m> times the amount which will raise one pound of water one degree centigrade<!-- Original: footnote 1, page 81 --><fn>See Thomson and Tait, <pubtitle>Natural Philosophy</pubtitle>, Vol. I, Part. II, Appendix E. More recent estimates somewhat exceed this figure.</fn>.<!-- No point is visible after the footnote mark; supplied, since a sentence ends there. -->
+                    </p>
+                    <p>
+                        Show that the sun's age cannot have exceeded 20000000 years, on the assumption that it is homogeneous. The energy whose equivalent in heat will raise the temperature of a pound of water one degree centigrade is at least 1400 foot pounds. Geological evidence is to the effect that the age of the earth is at least 60 times the above figure for the sun, and for this, among other reasons, the theory which accounts for the energy radiated by the sun on the basis of its contraction is no longer regarded as satisfactory<!-- Original: footnote 2, page 81 --><fn>See Eddington, <pubtitle>Stars and Atoms</pubtitle>, New Haven, 1927, pp. 96<ndash/>98.</fn>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 11 -->
+            <exercise xml:id="ch3-ex-11-6">
+                <statement>
+                    <p>
+                        If two bodies are brought, without change of form, from an infinite distance apart to a given position, show that the work done, or their <em>mutual potential</em>, is the integral over either body of the product of its density by the potential of the other. Show that the self-potential of the system of the two bodies is the sum of the self potentials of the bodies separately and their mutual potential.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 11 -->
+            <exercise xml:id="ch3-ex-11-7">
+                <statement>
+                    <p>
+                        Two straight homogeneous wires of length <m>l</m> and masses <m>m_1</m> and <m>m_2</m> form two parallel sides of a rectangle of width <m>x_1</m>.<!-- The point after x₁ is not visible on the page; supplied, since a sentence ends there. --> Show that the work necessary to increase the width of the rectangle to <m>x_2</m> is
+                        <md>
+                            \frac{2 m_1 m_2}{l}\left[\frac{\sqrt{x^2 + l^2} - x}{l} - \log \frac{\sqrt{x^2 + l^2} + l}{x}\right]_{x = x_1}^{x = x_2}.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 82 (PDF 96) -->
+    <!-- Original: 12. Reciprocity; Gauss' Theorem of the Arithmetic Mean -->
+    <section xml:id="ch3-reciprocity">
+        <title>Reciprocity; Gauss' Theorem of the Arithmetic Mean</title>
+        <p>
+            The property that two bodies attract each other with equal and opposite forces is reflected in the potential. The potential is symmetric in the coördinates of the two points involved, so that the potential at <m>Q</m> of a unit particle at <m>P</m> is the same as the potential at <m>P</m> of a unit particle at <m>Q</m>. From this fact a number of theorems follow, which are of great use in the theory and applications of the potential. We shall now derive two of them, and suggest further consequences in exercises.
+        </p>
+        <p>
+            The potential
+            <md>
+                U(P) = \frac{1}{4\pi a^2}\iint_S \frac{dS}{r}
+            </md>
+            of a homogeneous spherical shell of radius <m>a</m> and total mass 1, is, as we have seen, equal at exterior points to the potential of the unit particle at the center, that is, to <m>\frac{1}{\varrho}</m>, while at interior points it is constant and equal to <m>\frac{1}{a}</m>. But we see from the formula that this potential can also be interpreted as the average, or arithmetic mean<!-- Original: footnote 1, page 82.  The footnote sets three formulas on lines of their own; a PreTeXt fn holds no display, so they are inline here. --><fn>The arithmetic mean of a set of numbers is their sum divided by the number of them, or <m>m = \dfrac{a_1 + a_2 + a_3 + \dots + a_n}{1 + 1 + 1 + \dots + 1}</m>. If, instead of a finite set of numbers, we have a function <m>f</m> defined on a surface (and the process would be the same for other regions of definition), we may divide the surface into <m>n</m> equal portions, take a value of the function at some point of each portion, and form the arithmetic mean of these values, which we may write <m>m' = \dfrac{f_1 \Delta S + f_2 \Delta S + f_3 \Delta S + \dots + f_n \Delta S}{\Delta S + \Delta S + \Delta S + \dots + \Delta S}</m>. We may eliminate the arbitrariness in the choice of the points in the regions at which the values of <m>f</m> are taken, by passing to the limit as the maximum chord of the elements <m>\Delta S</m> approaches 0: <m>m = \dfrac{\iint_S f\, dS}{S}</m>. This constitutes the usual definition of the arithmetic mean of a function <m>f</m> on a surface <m>S</m>.</fn>, over the surface of the sphere, of the potential at <m>Q</m> of a unit particle at <m>P</m>. Thus, remembering the values of <m>U(P)</m> at exterior and interior points, the above equation has the interpretations
+            <ol marker="a)">
+                <li>
+                    <p>
+                        the average over the surface of a sphere of the potential of a unit particle outside the sphere, is equal to the value of that potential at the center of the sphere <m>\left(\text{namely } \frac{1}{\varrho}\right)</m>, and
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <!-- page 83 (PDF 97) -->
+                        the average over the surface of a sphere of the potential of a unit particle within the sphere, is independent of the position of the particle within the sphere, and is equal to the value at any point of the surface of the potential of the particle when located at the center <m>\left(\text{namely } \frac{1}{a}\right)</m>.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            Suppose now that we have a number of particles, or even one of the usual continuous distributions of matter either entirely exterior or entirely interior to the sphere. We have merely to sum the equations stated above in words, or in case of continuous distributions, sum and pass to the limit, in order to have the two following generalizations:
+        </p>
+        <!-- Original: a) Gauss' theorem of the Arithmetic Mean (bold name, italic statement, no number) -->
+        <theorem xml:id="ch3-theorem-arithmetic-mean">
+            <title>Gauss' theorem of the Arithmetic Mean</title>
+            <statement>
+                <p>
+                    the average over the surface of a sphere of the potential of masses lying entirely outside of the sphere is equal to the value of that potential at the center of the sphere, and
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: b) A Second Average Value Theorem (bold name, italic statement, no number) -->
+        <theorem xml:id="ch3-theorem-second-average">
+            <title>A Second Average Value Theorem</title>
+            <statement>
+                <p>
+                    the average over the surface of a sphere of the potential of masses lying entirely inside of the sphere is independent of their distribution within the sphere, and is equal to their total mass divided by the radius of the sphere<!-- Original: footnote 1, page 83 --><fn>The first of these theorems is given in Gauss' <articletitle>Allgemeine Lehrsätze</articletitle>, <pubtitle>Collected Works</pubtitle>, Vol. V, p. 222; reprinted in Ostwalds <pubtitle>Klassiker der Exacten Wissenschaften</pubtitle>, No. 2. We shall meet with it again (<xref ref="ch8" text="custom">Chap. VIII</xref>, § 6<!-- XREF: ch8, § 6 -->). The second theorem is less current, although also in Gauss' work (l. c.).</fn>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The second theorem gives a means of determining the total mass of a bounded distribution when its potential is known. It therefore plays a role similar to that of Gauss' integral (<xref ref="ch2-gauss-integral" text="custom">p. 43</xref>). As a rule, however, it is less convenient than Gauss' integral, since the surface of integration must be a sphere.
+        </p>
+        <exercises xml:id="ch3-exercises-12">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 12 -->
+            <exercise xml:id="ch3-ex-12-1">
+                <statement>
+                    <p>
+                        Show that the value of a Newtonian potential (not a constant) at a point <m>P</m> of free space is strictly intermediate between the extreme values which it has on the surface of any sphere about <m>P</m> which has no masses within it or on its surface.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 12 -->
+            <exercise xml:id="ch3-ex-12-2">
+                <statement>
+                    <p>
+                        Show that a Newtonian potential can have neither maximum or minimum in free space, and deduce a theorem due to Earnshaw with respect to the possibility of points of stable equilibrium in a Newtonian field of force.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 12 -->
+            <exercise xml:id="ch3-ex-12-3">
+                <statement>
+                    <p>
+                        According to the second average value theorem,
+                        <md>
+                            \iint_S U(P)\, dS = 4\pi m a,
+                        </md>
+                        where <m>U(P)</m> is the potential of a distribution of total mass <m>m</m> within the sphere <m>S</m> of radius <m>a</m>. Write a similar equation for the concentric sphere of radius <m>a + \Delta a</m>, and from the two deduce Gauss' integral (<xref ref="ch2-gauss-integral" text="custom">p. 43</xref>) for spheres.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 12 -->
+            <exercise xml:id="ch3-ex-12-4">
+                <statement>
+                    <p>
+                        Charges in equilibrium on conductors are always so distributed that the potential throughout each conductor is a constant (p. 176<!-- XREF: ch7, § 1, page 176 (PDF 190), conductors -->). Suppose that we have a set of conductors, <m>B_1, B_2, \dots B_n</m>, and that charges <m>e_1, e_2, \dots e_n</m> are imparted to them. Let the potential of these charges when in equilibrium have the values <m>V_1, V_2, \dots V_n</m> on the conductors. Show that if a different system of charges,
+                        <!-- page 84 (PDF 98) -->
+                        <m>e_1', e_2', \dots e_n'</m> produce a potential with values <m>V_1', V_2', \dots V_n'</m> on the conductors, then
+                        <md>
+                            \sum_i e_i V_i' = \sum_i e_i' V_i.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 12 -->
+            <exercise xml:id="ch3-ex-12-5">
+                <statement>
+                    <p>
+                        State a theorem on the average value on a sphere of the potential due to masses both within and without (but not on) the sphere. Apply it to prove that if a spherical conductor is brought into the presence of various charges, the value on its surface of the resulting potential is the sum of the potential due to the initial charge of the conductor, and the value at its center of the potential of the field into which it was introduced.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 6, § 12, with parts a), b), c) -->
+            <exercise xml:id="ch3-ex-12-6">
+                <statement>
+                    <p>
+                        Assuming the applicability of Gauss' theorem (<xref ref="ch2-gauss-integral" text="custom">p. 43</xref>), <mdash/> as is often done in text books, without justification <mdash/> derive the following results, already verified in certain special cases:
+                        <md>
+                            \text{a)}\quad \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2} = -4\pi\varkappa
+                        </md>
+                        where <m>\varkappa</m> is the density of the distribution whose potential is <m>U</m>,
+                        <md>
+                            \text{b)}\quad \frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-} = -4\pi\sigma
+                        </md>
+                        where these derivatives represent the limits of the derivatives of the potential of a surface distribution with density <m>\sigma</m>, in the direction of the positive normal at <m>P_0</m>, as the point <m>P</m> approaches <m>P_0</m> along the normal, from the positive and from the negative side, respectively.
+                    </p>
+                    <p>
+                        c) the corresponding results in the theory of logarithmic potentials.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 12 -->
+            <exercise xml:id="ch3-ex-12-7">
+                <statement>
+                    <p>
+                        Write an exposition of the theory of potentials in one dimension, starting with the force due to an infinite plane. Derive a standard form for the potential, consider continuous distributions on a line segment, consider solenoidal and lamellar fields, derive an analogue of Gauss' integral, consider the analogue of the divergence theorem, and consider mean value theorems.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 12 (the page shows no point after the numeral) -->
+            <exercise xml:id="ch3-ex-12-8">
+                <statement>
+                    <p>
+                        Write an exposition of the theory of potentials in <m>n</m> dimensions, determining the law of force in a way analogous to the method of Exercise <xref ref="ch2-ex-4-3" text="custom">3</xref> (<xref ref="ch2-ex-4-3" text="custom">p. 37</xref>).
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+    <!-- The chapter ends above the heading of Chapter IV on page 84 (PDF 98). -->
 </chapter>
