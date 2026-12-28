@@ -157,7 +157,7 @@
             contains interior points, since the volumes (that is, the integrals of the function <m>f = 1</m>) of <m>\sigma</m> and <m>v</m> are equal. If neither <m>\sigma</m> or <m>v</m> have interior points, it follows at once that <m>V</m> coincides with <m>\Sigma</m>. Part (a) of the lemma is thus established, and similar reasoning establishes part (b).
         </p>
         <p>
-            Some equations and inequalities are of such frequent occurence<!-- As printed: "occurence"; it should be "occurrence". --> in what follows that we add them as
+            Some equations and inequalities are of such frequent occurrence<fn xml:id="ch6-corrected-1">The original prints <q>occurence</q>, an apparent typo.</fn> in what follows that we add them as<fn xml:id="ch6-corrected-2">The original prints <m>\sum_1^4</m>, an apparent misprint. The factorization of <m>\frac{1}{r^5} - \frac{1}{r_0^5}</m> needs the five terms <m>i = 0, \dots, 4</m>; from <m>i = 1</m> the term <m>\frac{1}{r^4}</m> is missing.</fn>
         </p>
         <!-- Original: Lemma IV (the heading stands alone on its line, the three formulas below it) -->
         <lemma xml:id="ch6-lemma-4">
@@ -166,10 +166,10 @@
                     <md>
                         <mrow>\text{(a)}\quad 2|ab| \leqq a^2 + b^2, \quad a, b \text{ real.}</mrow>
                         <mrow>\text{(b)}\quad \frac{1}{r} - \frac{1}{r_0} = \frac{r_0^2 - r^2}{r r_0 (r + r_0)},</mrow>
-                        <mrow>\text{(c)}\quad \frac{1}{r^3} - \frac{1}{r_0^3} = \left(\frac{1}{r} - \frac{1}{r_0}\right)\left(\frac{1}{r^2} + \frac{1}{r r_0} + \frac{1}{r_0^2}\right), \quad \frac{1}{r^5} - \frac{1}{r_0^5} = \left(\frac{1}{r} - \frac{1}{r_0}\right) \sum_1^4 \frac{1}{r^{4-i} r_0^i}.</mrow>
+                        <mrow>\text{(c)}\quad \frac{1}{r^3} - \frac{1}{r_0^3} = \left(\frac{1}{r} - \frac{1}{r_0}\right)\left(\frac{1}{r^2} + \frac{1}{r r_0} + \frac{1}{r_0^2}\right), \quad \frac{1}{r^5} - \frac{1}{r_0^5} = \left(\frac{1}{r} - \frac{1}{r_0}\right) \sum_0^4 \frac{1}{r^{4-i} r_0^i}.</mrow>
                     </md>
                     <!-- In (b) the r of the second denominator has lost its left stroke (it prints like ı); read as r. -->
-                    <!-- As printed: the lower limit of the sum in (c) is 1; the identity needs the terms from i = 0 to 4, so the lower limit should be 0. The exponent of r in the denominator is broken in the print (a small 4, a dash, an i); read as 4 - i. -->
+                    <!-- The exponent of r in the denominator of the sum in (c) is broken in the print (a small 4, a dash, an i); read as 4 - i. -->
                 </p>
             </statement>
         </lemma>
@@ -344,7 +344,7 @@
             <md>
                 \frac{1}{h}\left(\frac{\zeta - h}{r^3} - \frac{\zeta}{r_0^3}\right) = -\frac{1}{r^3} + \frac{\zeta}{h}\left(\frac{1}{r^3} - \frac{1}{r_0^3}\right),
             </md>
-            and so, using Lemma III (c) and (b)<!-- As printed: "Lemma III (c) and (b)"; the identities (c) and (b) are those of Lemma IV, so it should probably read "Lemma IV (c) and (b)". -->, and the values <m>r_0^2 = \xi^2 + \eta^2 + \zeta^2</m>, <m>r^2 = \xi^2 + \eta^2 + (\zeta - h)^2</m>, we see that
+            and so, using Lemma III<fn xml:id="ch6-reading-1">The original prints <q>Lemma III (c) and (b)</q>, perhaps a misprint for <q>Lemma IV (c) and (b)</q>. Lemma III has only parts (a) and (b), about convergent integrals; the identities (b) and (c) used here are those of Lemma IV. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/23" visual="the question on GitHub">See the question on GitHub</url></fn> (c) and (b), and the values <m>r_0^2 = \xi^2 + \eta^2 + \zeta^2</m>, <m>r^2 = \xi^2 + \eta^2 + (\zeta - h)^2</m>, we see that
             <md>
                 I = \iiint_\Sigma \varkappa \left[-\frac{1}{r^3} + \frac{\zeta(2\zeta - h)}{r r_0 (r + r_0)}\left(\frac{1}{r^2} + \frac{1}{r r_0} + \frac{1}{r_0^2}\right) - \frac{3\zeta^2}{r_0^5} + \frac{1}{r_0^3}\right] dV.
             </md>
@@ -399,7 +399,7 @@
         <theorem xml:id="ch6-theorem-3">
             <statement>
                 <p>
-                    Let <m>U</m> be the potential of a distribution with piecewise continuous density <m>\varkappa</m> in a regular region <m>V</m>. Then at any interior point <m>P_0</m> of <m>V</m>, at which <m>\varkappa</m> satisfies a Hölder condition, the derivatives of second order of <m>U</m> exist and satisfy Poissons'<!-- As printed: "Poissons'"; it should be "Poisson's", as in the text before and after the theorem. --> equation
+                    Let <m>U</m> be the potential of a distribution with piecewise continuous density <m>\varkappa</m> in a regular region <m>V</m>. Then at any interior point <m>P_0</m> of <m>V</m>, at which <m>\varkappa</m> satisfies a Hölder condition, the derivatives of second order of <m>U</m> exist and satisfy Poisson's<fn xml:id="ch6-corrected-3">The original prints <q>Poissons'</q>, an apparent typo.</fn> equation
                     <md>
                         \nabla^2 U = -4\pi\varkappa.
                     </md>
@@ -548,11 +548,10 @@
     <section xml:id="ch6-surface-potentials">
         <title>The Potentials of Surface Distributions</title>
         <p>
-            Let <m>S</m> denote a surface subject to the restrictions of the last section, and let the density be piecewise continuous on <m>S</m>; that is, let it be a piecewise continuous function of the coördinates <m>x</m> and <m>y</m> of the projection of <m>q</m> on the <m>(x, y)</m>-plane of the standard representation of <m>S</m>, in the region <m>R</m>. We consider the potential
+            Let <m>S</m> denote a surface subject to the restrictions of the last section, and let the density be piecewise continuous on <m>S</m>; that is, let it be a piecewise continuous function of the coördinates <m>x</m> and <m>y</m> of the projection of <m>q</m> on the <m>(x, y)</m>-plane of the standard representation of <m>S</m>, in the region <m>R</m>. We consider the potential<fn xml:id="ch6-corrected-4">The original prints <m>\frac{\sigma}{r^3}</m> and <m>\sigma\sec\gamma\frac{1}{r^3}</m>, an apparent misprint. The potential of a surface distribution is <m>\iint_S \frac{\sigma}{r}\, dS</m>, and its convergence by Lemma III (b) needs an exponent less than 2.</fn>
             <md>
-                U = \iint_S \frac{\sigma}{r^3}\, dS = \iint_{S'} \sigma\sec\gamma \frac{1}{r^3}\, dS',
+                U = \iint_S \frac{\sigma}{r}\, dS = \iint_{S'} \sigma\sec\gamma \frac{1}{r}\, dS',
             </md>
-            <!-- As printed: both integrands have r^3 in the denominator; the potential of the surface distribution is the integral of σ/r, so it should probably read σ/r and σ sec γ (1/r). Zoomed at 500 dpi: the exponent 3 is clear in both. -->
             where <m>S'</m> is the projection of <m>S</m> on the <m>(x, y)</m>-plane of the standard representation of <m>S</m> as a whole. As the distance <m>r</m> between <m>P(x, y, z)</m> and the variable point <m>q(\xi, \eta, \zeta)</m> of <m>S</m> is never less than its projection <m>r'</m> on the <m>(x, y)</m>-plane, we see at once that the integral for <m>U</m> is convergent, by the Lemmas <xref ref="ch6-lemma-2" text="custom">II</xref> and <xref ref="ch6-lemma-3" text="custom">III</xref> (b). And by reasoning similar to that applied to the volume distributions, we see that <m>U</m> is continuous. This holds for boundary points of <m>R</m> as well as for interior points, for we may extend the region <m>S'</m>, defining <m>\sigma</m> as 0 at the points annexed. Thus we have
         </p>
         <!-- Original: Theorem IV -->
@@ -707,7 +706,7 @@
                 <md>
                     \iint_{S'} \sigma\sec\gamma \frac{\zeta}{r^3}\, dS' = \iint_S \sigma \frac{\zeta}{r^3}\, dS = \iint_S \sigma \left(\frac{\partial}{\partial z}\frac{1}{r}\right)_p dS,
                 </md>
-                which integral is obviously convergent, since <m>\left|\frac{\zeta}{r^3}\right| \leqq \frac{M}{r'}</m>. Hence we have for the limits of <m>\frac{\partial U'}{\partial z}</m><!-- As printed: the text has ∂U'/∂z, but the limits found in the display are those of ∂U/∂z, the derivative of the potential of the curved lamina; it should probably read ∂U/∂z. --> as <m>z</m> approaches 0 from above and below respectively,
+                which integral is obviously convergent, since <m>\left|\frac{\zeta}{r^3}\right| \leqq \frac{M}{r'}</m>. Hence we have for the limits of <m>\frac{\partial U}{\partial z}</m><fn xml:id="ch6-corrected-5">The original prints <m>\frac{\partial U'}{\partial z}</m>, an apparent misprint. The display that follows gives the limits of <m>\frac{\partial U}{\partial z}</m> for the curved lamina, those of <m>\frac{\partial U'}{\partial z}</m> having been found before.</fn> as <m>z</m> approaches 0 from above and below respectively,
                 <md>
                     \left(\frac{\partial U}{\partial z}\right)_+ + 2\pi\sigma(p) = \left(\frac{\partial U}{\partial z}\right)_- - 2\pi\sigma(p) = \iint_S \sigma \left(\frac{\partial}{\partial z}\frac{1}{r}\right)_p dS.
                 </md>
@@ -950,12 +949,12 @@
             <md>
                 X = \mu \frac{\partial}{\partial\xi}\frac{1}{r}, \quad Y = \mu \frac{\partial}{\partial\eta}\frac{1}{r}, \quad Z = \mu \frac{\partial}{\partial\zeta}\frac{1}{r},
             </md>
-            the letters <m>x</m>, <m>y</m>, <m>z</m> entering <m>r</m> being regarded as fixed. The function <m>\mu</m> is regarded as defined in <m>V</m> by means of its values on <m>S</m>, and the con<!-- page 171 (PDF 185) -->vention that it shall be independent of <m>\zeta</m>. It then has continuous partial derivatives of the second order in the closed region <m>V</m>. If <m>P(x, y, z)</m> is in <m>V</m>, <m>\frac{1}{r}</m> becomes infinite in <m>V</m>, and it is necessary to cut it out from the field of integration. We surround <m>P</m> by a small sphere <m>\sigma</m>, with center at <m>P</m>. The divergence theorem then gives, since <m>\frac{1}{r}</m> satisfies Laplace's equation in <m>V - v</m>,
+            the letters <m>x</m>, <m>y</m>, <m>z</m> entering <m>r</m> being regarded as fixed. The function <m>\mu</m> is regarded as defined in <m>V</m> by means of its values on <m>S</m>, and the con<!-- page 171 (PDF 185) -->vention that it shall be independent of <m>\zeta</m>. It then has continuous partial derivatives of the second order in the closed region <m>V</m>. If <m>P(x, y, z)</m> is in <m>V</m>, <m>\frac{1}{r}</m> becomes infinite in <m>V</m>, and it is necessary to cut it out from the field of integration. We surround <m>P</m> by a small sphere <m>\sigma</m>, with center at <m>P</m>. The divergence theorem then gives, since <m>\frac{1}{r}</m> satisfies Laplace's equation in <m>V - v</m>,<fn xml:id="ch6-corrected-6">The original prints <m>\iint_{V - v}</m>, an apparent misprint. The integral over the region <m>V - v</m> with <m>dV</m> is a volume integral, written with three signs in the display that follows.</fn>
             <md>
-                <mrow>\iint_{V - v} \left[\frac{\partial\mu}{\partial\xi}\frac{\partial}{\partial\xi}\frac{1}{r} + \frac{\partial\mu}{\partial\eta}\frac{\partial}{\partial\eta}\frac{1}{r} + \frac{\partial\mu}{\partial\zeta}\frac{\partial}{\partial\zeta}\frac{1}{r}\right] dV</mrow>
+                <mrow>\iiint_{V - v} \left[\frac{\partial\mu}{\partial\xi}\frac{\partial}{\partial\xi}\frac{1}{r} + \frac{\partial\mu}{\partial\eta}\frac{\partial}{\partial\eta}\frac{1}{r} + \frac{\partial\mu}{\partial\zeta}\frac{\partial}{\partial\zeta}\frac{1}{r}\right] dV</mrow>
                 <mrow>\qquad = \iint_S \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS + \iint_\sigma \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS,</mrow>
             </md>
-            <!-- As printed: the volume integral over V - v is set with two integral signs (zoomed at 600 dpi); it is a triple integral, written with three signs in the corresponding display below. The subscript of the first surface integral prints as S, without the bar of the S̄ named in the next sentence. -->
+            <!-- The subscript of the first surface integral prints as S, without the bar of the S̄ named in the next sentence. -->
             where <m>v</m> denotes the region within <m>\sigma</m>, and <m>\bar{S}</m> is the surface bounding <m>V</m>. Let us investigate the integral over <m>\sigma</m>. As the normal is understood to be directed outward from the region of integration, it is here into the sphere <m>\sigma</m>, <em>i. e.</em> toward the point <m>P</m> from which <m>r</m> is measured. Hence the normal derivative is the negative of the derivative with respect to <m>r</m>, and so is <m>\frac{1}{r^2}</m>. Accordingly
             <md>
                 \iint_\sigma \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS = \mu \iint_\Omega d\Omega = 4\pi\bar{\mu}.
