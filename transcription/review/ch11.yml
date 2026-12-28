@@ -1,0 +1,292 @@
+entry: ch11
+decisions:
+  - pdf_page: 294
+    where: "§ 1, footnote 1 to Weierstrass (\"Encyklopadie\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Encyklopadie'
+    corrected: 'Encyklopädie'
+    prints: '"Encyklopadie"'
+    means: '"Encyklopädie"'
+    note: "300 dpi zoom: no dots over the a, the line is clean; the same title is printed Encyklopädie on PDF 351"
+  - pdf_page: 295
+    where: "§ 1, footnote 2 to Neumann (\"Koniglich\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'Koniglich'
+    corrected: 'Königlich'
+    prints: '"Koniglich"'
+    means: '"Königlich"'
+    note: "300 dpi zoom: no umlaut on the o, while über and Sächsischen in the same line have clear umlauts"
+  - pdf_page: 297
+    where: "§ 1, \"felt to be an artifical one\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'artifical'
+    corrected: 'artificial'
+    prints: '"artifical"'
+    means: '"artificial"'
+    note: "the page clearly prints artifical"
+  - pdf_page: 297
+    where: "§ 1, footnote 1 to Poincaré (\"Théorie du Potential Newtonien\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'Potential Newtonien'
+    corrected: 'Potentiel Newtonien'
+    prints: '"Potential"'
+    means: '"Potentiel"'
+    note: "the page prints Potential in a French title; Poincaré's book is Théorie du potentiel newtonien"
+  - pdf_page: 301
+    where: "§ 2, first line: \"In the equation (1)\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'In the equation (1)'
+    corrected: 'In the equation (3)'
+    prints: '"(1)"'
+    means: '"(3)"'
+    reason: 'The sentence describes the integral equation [[ch11-eq-3]] just given; equation [[ch11-eq-1]] defines the sequence of double distributions and contains no unknown function under an integral.'
+    note: "zoom shows (1) clearly; the sentence is about f(p), K(p,q) known and φ(p) unknown, which is (3), named again in the next paragraph"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 301
+    where: "§ 2, \"were distroyed\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'distroyed'
+    corrected: 'destroyed'
+    prints: '"distroyed"'
+    means: '"destroyed"'
+    note: "the page prints distroy-ed across a line end"
+  - pdf_page: 303
+    where: "§ 3, Exercise 2, answer b)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '\frac{3}{3 - \lambda}\, s'
+    corrected: '\frac{3\lambda}{3 - \lambda}\, s'
+    prints: '$\frac{3}{3-\lambda}$'
+    means: '$\frac{3\lambda}{3-\lambda}$'
+    reason: 'With $K(s,t) = st$, putting $A = \int_0^1 \varphi(t)\, t\, dt$ gives $A = \frac{3}{3-\lambda}\int_0^1 f(t)\, t\, dt$ and $\varphi(s) = f(s) + \lambda s A$, so the factor is $\frac{3\lambda}{3-\lambda}$, as answer c) has $12\lambda$.'
+    note: "300 dpi zoom: the numerator is 3 alone; the λ to the right is the one in the denominator 3 − λ"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 314
+    where: "§ 9, proof of Lemma I, display ∫_{S−σ} φ(q)[K(p,q) − K(p,q)] dq"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: '[K(p, q) - K(p, q)]'
+    corrected: '[K(p, q) - K(p_0, q)]'
+    prints: '$K(p, q) - K(p, q)$'
+    means: '$K(p, q) - K(p_0, q)$'
+    reason: 'The proof estimates $\Phi(p) - \Phi(p_0)$ by splitting the integral of $\varphi(q)[K(p,q) - K(p_0,q)]$ over $S - \sigma$ and $\sigma$; the bound used is that of the display before, and the integral over $\sigma$ that follows has $K(p_0, q)$.'
+    note: "zoom shows no subscript on the second p; as printed the integrand is 0"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 315
+    where: "§ 9, first line: \"since η < c < ½√2\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\eta \lt c \lt \frac{1}{2}\sqrt{2}'
+    corrected: '\eta \lt c \lt \frac{1}{2\sqrt{2}}'
+    prints: '$c < \frac{1}{2}\sqrt{2}$'
+    means: '$c < \frac{1}{2\sqrt{2}}$'
+    reason: 'On the page before, $c$ was taken less than $\frac{1}{2\sqrt{2}}$, and the inequality $\frac{\eta}{(\eta^{1/3} - \eta)^2} \leqq 4\eta^{1/3}$ that this line justifies holds exactly when $\eta \leqq \frac{1}{2\sqrt{2}}$.'
+    note: "PDF 315 prints ½√2 clearly; PDF 314 prints 1/(2√2), and only that bound gives η^{1/3} − η ≥ η^{1/3}/2 Left as printed: a second reviewer is not certain of the correction (The step η/(η^{1/3} − η)² ≦ 4η^{1/3} is equivalent to (1 − η^{2/3})² ≧ 1/4, that is, η ≦ 2^{-3/2} = 1/(2√2), which is the bound put on c on the page before. ½√2 = 1/√2 is too large to justify the step. Still, the printed chain is true as a statement, since c < 1/(2√2) < ½√2. The fix could also be written ¼√2 (the same number, and only one digit changed) instead of repeating the earlier 1/(2√2), so I can't say which exact text is meant)."
+    reading: 1
+    reader_note: The original prints $c < \frac{1}{2}\sqrt{2}$, perhaps a misprint for $c < \frac{1}{2\sqrt{2}}$. On the page before, $c$ was taken less than $\frac{1}{2\sqrt{2}}$, and the inequality $\frac{\eta}{(\eta^{1/3} - \eta)^2} \leqq 4\eta^{1/3}$ that this line justifies holds exactly when $\eta \leqq \frac{1}{2\sqrt{2}}$.
+  - pdf_page: 317
+    where: "§ 9, proof of Lemma II: \"a sphere of radius α < a/z\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: '\alpha \lt \frac{a}{z}'
+    corrected: '\alpha \lt \frac{a}{2}'
+    prints: '$\alpha < \frac{a}{z}$'
+    means: '$\alpha < \frac{a}{2}$'
+    reason: 'No quantity $z$ occurs in the argument; the estimate (32) it relies on was obtained for $r \leqq \frac{a}{2}$.'
+    note: "243 dpi zoom: an italic z (wrong sort for the figure 2) in the denominator"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 322
+    where: "§ 10, \"when these equations are multipled\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'multipled'
+    corrected: 'multiplied'
+    prints: '"multipled"'
+    means: '"multiplied"'
+    note: "the page prints multipled"
+  - pdf_page: 328
+    where: "§ 12, third boundary value problem: the factor h(p)/2 in the integral equation (and in the term on PDF 329)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Possible mathematical error: with this chapter's normalisation V = (1/2π)∫ψ(q)(1/r)dq (§ 2 and § 11), the boundary term h(p)V₋ equals (h(p)/2π)∫ψ(q)(1/r)dq, so the kernel of the integral equation should carry h(p)/(2π), not h(p)/2. The page prints h(p)/2 on PDF 328 and again on PDF 329, so this looks like the author's own slip; the existence argument (Hölder continuity, uniqueness) is unaffected by the constant. A mathematician should decide whether readers get a note. The text is left as printed. Full-size photograph (zoom p328-hp-over-2d): the denominator under h(p) is a lone bold figure 2 with nothing after it before the 1/r. The 1/2π of § 11 on PDF 323 (p323-one-over-2pi-b) prints a clear π after its 2, and the (1 + λ)/2 of (41) there (p323-halves-b) has the same lone 2 as here. PDF 329 (p329-hp-over-2) prints h(p)/2 the same way. So the page prints h(p)/2 beyond doubt. The question is not about what is printed but whether the author erred, which only the mathematics can decide, and the photograph cannot settle that."
+  - pdf_page: 328
+    where: "§ 12, result IV"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: structure
+    note: "only the first sentence of IV. is italic; the two roman sentences after it now follow the theorem as a paragraph, as Theorem V's roman sentences do (PDF 349)"
+  - pdf_page: 329
+    where: "§ 12, display (h(p)/2) ∫ ψ(p) (1/r) dq"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 12
+    source: page
+    printed: '\int \psi(p) \frac{1}{r}'
+    corrected: '\int \psi(q) \frac{1}{r}'
+    prints: '$\int \psi(p) \frac{1}{r}\, dq$'
+    means: '$\int \psi(q) \frac{1}{r}\, dq$'
+    reason: 'The term is the one in the integral equation just above, where the density is integrated over $q$; $\psi(p)$ would be a constant factor outside the integral.'
+    note: "278 dpi zoom: ψ(p) under the integral with dq"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 330
+    where: "§ 13, property 3"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "the roman middle sentence and \"Conversely,\" stand between two italic parts of one statement; moving them out would cut the converse off from its block, and PreTeXt cannot set roman text inside a statement. The existing comment records what the page shows."
+  - pdf_page: 337
+    where: "§ 15, Theorem I: \"harmonic in the interior or R\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 13
+    source: page
+    printed: 'harmonic in the interior or'
+    corrected: 'harmonic in the interior of'
+    prints: '"interior or R"'
+    means: '"interior of R"'
+    note: "the page prints or"
+  - pdf_page: 338
+    where: "§ 16, display G'(P) = [G(P) − Mϱ²/6], G''(P) = [−M²/6]"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 14
+    source: page
+    printed: '\left[-\frac{M^2}{6}\right]'
+    corrected: '\left[-\frac{M\varrho^2}{6}\right]'
+    prints: '$G''''(P) = \left[-\frac{M^2}{6}\right]$'
+    means: '$G''''(P) = \left[-\frac{M\varrho^2}{6}\right]$'
+    reason: 'Only with $G''''(P) = -\frac{M\varrho^2}{6}$ is $G = G'' - G''''$, and $\nabla^2 G'''' = -M \leqq 0$, as the next line states.'
+    note: "216 dpi zoom: M² over 6, no ϱ; the G' beside it has Mϱ²"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 339
+    where: "§ 16: \"this shows that the sequence W₀', W₁', W₂', … converges uniformly in R'\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 15
+    source: page
+    printed: 'the sequence <m>W_0'', W_1'', W_2'', \dots</m>'
+    corrected: 'the sequence <m>W_0, W_1, W_2, \dots</m>'
+    prints: '$W_0'', W_1'', W_2'', \dots$'
+    means: '$W_0, W_1, W_2, \dots$'
+    reason: 'The convergence of the primed sequence is the hypothesis taken from Theorem I two lines above; the inequality $|W_m - W_n| < \varepsilon$ just derived is the Cauchy condition for the unprimed sequence.'
+    note: "zoom shows the primes clearly; the conclusion is about W_n"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 340
+    where: "§ 16, last paragraph: \"Thus Theorems I und II\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 16
+    source: page
+    printed: 'I</xref> und'
+    corrected: 'I</xref> and'
+    prints: '"und"'
+    means: '"and"'
+    note: "the page prints und"
+  - pdf_page: 343
+    where: "§ 18, first barrier: V(P, q) = 1/r − 1/a"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 17
+    source: page
+    printed: 'V(P, q) = \frac{1}{r} - \frac{1}{a}'
+    corrected: 'V(P, q) = \frac{1}{a} - \frac{1}{r}'
+    prints: '$\frac{1}{r} - \frac{1}{a}$'
+    means: '$\frac{1}{a} - \frac{1}{r}$'
+    reason: 'Every point of $T$ lies outside $\sigma''$, so $r \geqq a$ with equality only at $q$; a barrier must have a positive lower bound in $T$ away from $q$ (§ 17), which $\frac{1}{a} - \frac{1}{r}$ has and $\frac{1}{r} - \frac{1}{a} \leqq 0$ does not.'
+    note: "300 dpi zoom: 1/r − 1/a clearly; the terms are swapped, which gives the wrong sign"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 345
+    where: "§ 19, Exercise 3: \"the set of spheres of Exercise 1\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 18
+    source: page
+    printed: 'spheres of Exercise 1'
+    corrected: 'spheres of Exercise 2'
+    prints: '"Exercise 1"'
+    means: '"Exercise 2"'
+    reason: 'The set of equal spheres is introduced in Exercise 2; Exercise 1 is about the capacity of a sum of two sets and has no spheres.'
+    note: "the page prints Exercise 1"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 347
+    where: "§ 19, proof of Wiener's theorem, display V_{m,m'} = λ(1 − λ^{k−1})V_{m,m'} / (1 + Σ γ_{ki}/λ^{ki})"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 19
+    source: page
+    printed: 'V_{m,m''} = \frac{\lambda(1 - \lambda^{k-1}) V_{m,m''}}'
+    corrected: 'V_{m,m''}'' = \frac{\lambda(1 - \lambda^{k-1}) V_{m,m''}}'
+    prints: '$V_{m,m''} = \dots$'
+    means: '$V''_{m,m''} = \dots$'
+    reason: 'As printed the display defines $V_{m,m''}$ in terms of itself; the next sentence calls this new function $V''_{m,m''}$ ($V_\alpha \geqq V''_{m,m''}$).'
+    note: "278 dpi zoom: no prime on the left-hand member"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 350
+    where: "§ 19, footnote 1: 2√π c(E) ≥ √A (the \\geq flagged by the checks)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "300 dpi zoom: the sign in the small type of the footnote has a single bar under the angle, unlike the ≧ of the text; it is written \\geq to keep the printed form, as the conventions do for ≦ and ≧ (see the comment at the spot)."
+  - pdf_page: 351
+    where: "§ 20, Literature, Fredholm's paper (\"Vetenscaps Akademiens Förhandingar\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 20
+    source: page
+    printed: 'Vetenscaps Akademiens Förhandingar'
+    corrected: 'Vetenskaps Akademiens Förhandlingar'
+    prints: '"Vetenscaps Akademiens Förhandingar"'
+    means: '"Vetenskaps Akademiens Förhandlingar"'
+    note: "216 dpi zoom: Vetenscaps and Förhandingar clearly; the same title is printed correctly on PDF 299"
+summary: "The transcription matches the scan throughout. Result IV of § 12 has been fixed: its roman sentences now follow the theorem block. Twenty slips of the original are marked for correction: nine word slips (artifical, distroyed, multipled, or, und, and the German, French and Swedish titles), two wrong references ((1) for (3), Exercise 1 for 2), and nine formulas (3λ in Exercise 2 b, K(p₀,q), 1/(2√2), a/2, ψ(q), Mϱ²/6, the barrier 1/a − 1/r, W for W′, and the missing prime on V′). The factor h(p)/2 in the third boundary value problem is left as a question: it is a possible mathematical error by the author. The structure of property 3 and the single-barred ≥ are rejected."
