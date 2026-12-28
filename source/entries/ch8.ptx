@@ -55,10 +55,10 @@
         </p>
         <!-- page 213 (PDF 227) -->
         <p>
-            We next identify <m>V</m> with <m>U</m>, still supposing <m>U</m> harmonic. Green's identity then becomes
+            We next identify <m>V</m> with <m>U</m>, still supposing <m>U</m> harmonic. Green's identity then becomes<fn xml:id="ch8-corrected-1">The original prints <m>(\nabla V)^2</m>, an apparent misprint. The text has just identified <m>V</m> with <m>U</m>, the right member contains only <m>U</m>, and the next paragraph speaks of <m>(\nabla U)^2</m>.</fn>
             <md>
-                <!-- Original: (2).  The page prints (∇V)² on the left, with V, not U, although V has just been identified with U; kept as printed. -->
-                <mrow xml:id="ch8-eq-2" number="yes">\iiint_R (\nabla V)^2\, dV = \iint_S U\frac{\partial U}{\partial n}\, dS.</mrow>
+                <!-- Original: (2). -->
+                <mrow xml:id="ch8-eq-2" number="yes">\iiint_R (\nabla U)^2\, dV = \iint_S U\frac{\partial U}{\partial n}\, dS.</mrow>
             </md>
             If <m>U</m> is the velocity potential of a flow of fluid of density 1, the left hand member of this equation represents twice the kinetic energy of that part of the fluid in <m>R</m>, and hence so does the right hand member. If the right hand member vanishes, the kinetic energy in <m>R</m> vanishes, and there should be no motion. The equation thus yields several theorems, which we proceed to formulate.
         </p>
@@ -403,7 +403,7 @@
             </statement>
         </theorem>
         <p>
-            The extraordinary fact thus emerges that if a function has continuous derivatives of the second order in a domain, the circumstance that the sum of a certain three of these derivatives vanishes throughout the domain, has as consequence, not only the existence and continuity of the derivatives of all orders, but also that the function is analytic throughout the domain. This striking property of Laplace's equation, <em>that it has only analytic solutions</em>, is shared by a class of partial differential equations, namely those of elliptic type<!-- Original: footnote 1, page 220.  Small capitals (LICHTENSTEIN) in ordinary case. --><fn>See <pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, II C 12, Lichtenstein, <articletitle>Neuere Entwickelung der Theorie partieller Differentialgleichungen zweiter Ordnung vom elliptischen Typus</articletitle>, pp. 1320<ndash/>1324.<!-- The dots over the a of "Encyklopädie" have not printed (the page shows "Encyklopadie"); written ä, as the same work is spelled in other entries. --></fn>.
+            The extraordinary fact thus emerges that if a function has continuous derivatives of the second order in a domain, the circumstance that the sum of a certain three of these derivatives vanishes throughout the domain, has as consequence, not only the existence and continuity of the derivatives of all orders, but also that the function is analytic throughout the domain. This striking property of Laplace's equation, <em>that it has only analytic solutions</em>, is shared by a class of partial differential equations, namely those of elliptic type<!-- Original: footnote 1, page 220.  Small capitals (LICHTENSTEIN) in ordinary case. --><fn>See <pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, II C 12, Lichtenstein, <articletitle>Neuere Entwickelung der Theorie partieller Differentialgleichungen zweiter Ordnung vom elliptischen Typus</articletitle>, pp. 1320<ndash/>1324.</fn><fn xml:id="ch8-corrected-2">The original prints <q>Encyklopadie</q>, an apparent typo.</fn>.
         </p>
     </section>
 
@@ -434,7 +434,7 @@
             <md>
                 U_3 = \frac{1}{4\pi}\iint_S (U_+ - U_-)\frac{\partial}{\partial\nu}\frac{1}{r}\, dS
             </md>
-            are harmonic except on <m>S</m>. Because of the hypotheses on <m>U</m>, it is not difficult to verify that the density and moment of these distributions admit derivatives of the first and second orders respectively, so that the results of Chapter V<!-- As printed: "Chapter V"; the theorems cited (IV, VI, VIII, XI, on the behaviour of the potentials of surface and double distributions at the surface) are those of Chapter VI, and Chapter V has only six theorems. Probably a misprint for Chapter VI. --> (Theorems IV, VI, VIII, XI<!-- XREF: ch6, Theorems IV, VI, VIII, XI (probably; the page prints Chapter V) -->) are applicable. Hence
+            are harmonic except on <m>S</m>. Because of the hypotheses on <m>U</m>, it is not difficult to verify that the density and moment of these distributions admit derivatives of the first and second orders respectively, so that the results of Chapter VI<fn xml:id="ch8-corrected-3">The original prints <q>Chapter V</q>, an apparent typo. Chapter V has only six theorems; Theorems IV, VI, VIII and XI on the surface behaviour of potentials of simple and double distributions are those of Chapter VI.</fn> (Theorems IV, VI, VIII, XI<!-- XREF: ch6, Theorems IV, VI, VIII, XI -->) are applicable. Hence
             <md>
                 <mrow>U_{2+} - U_{2-} \amp = 0, \amp \frac{\partial U_2}{\partial n_+} - \frac{\partial U_2}{\partial n_-} \amp = \frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-},</mrow>
                 <mrow>U_{3+} - U_{3-} \amp = U_+ - U_-, \amp \frac{\partial U_3}{\partial n_+} - \frac{\partial U_3}{\partial n_-} \amp = 0,</mrow>
@@ -616,13 +616,12 @@
                 <!-- Original: (12) -->
                 <mrow xml:id="ch8-eq-12" number="yes">\frac{V(P') - V(P)}{h} = \frac{3}{4\pi a^3 h}\left[\iiint_B V(Q)\, dV - \iiint_A V(Q)\, dV\right] + \psi_1(h),</mrow>
             </md>
-            where <m>\psi_1(h)</m> vanishes with <m>h</m>, and <m>A</m> is the part of <m>\Sigma</m> in <m>C</m> but not in <m>\Sigma'</m>, and <m>B</m> is the part of <m>\Sigma'</m> in <m>C</m> but not in <m>\Sigma</m>. We now express the volume integrals as iterated integrals with respect to <m>z</m> and the surface of the projection <m>\sigma</m> of <m>A</m> and <m>B</m> on the <m>(x, y)</m>-plane. Let <m>z_1(x, y)</m> and <m>z_2(x, y)</m> denote the values of <m>z</m> on the lower surfaces of <m>A</m>, and <m>B</m>, respectively. Then <m>z_1(x, y) + h</m> and <m>z_2(x, y) + h</m> are the values of <m>z</m> on the upper surfaces of <m>A</m> and <m>B</m>. The bracket in <xref ref="ch8-eq-12"/> can then be written
+            where <m>\psi_1(h)</m> vanishes with <m>h</m>, and <m>A</m> is the part of <m>\Sigma</m> in <m>C</m> but not in <m>\Sigma'</m>, and <m>B</m> is the part of <m>\Sigma'</m> in <m>C</m> but not in <m>\Sigma</m>. We now express the volume integrals as iterated integrals with respect to <m>z</m> and the surface of the projection <m>\sigma</m> of <m>A</m> and <m>B</m> on the <m>(x, y)</m>-plane. Let <m>z_1(x, y)</m> and <m>z_2(x, y)</m> denote the values of <m>z</m> on the lower surfaces of <m>A</m>, and <m>B</m>, respectively. Then <m>z_1(x, y) + h</m> and <m>z_2(x, y) + h</m> are the values of <m>z</m> on the upper surfaces of <m>A</m> and <m>B</m>. The bracket in <xref ref="ch8-eq-12"/> can then be written<fn xml:id="ch8-corrected-4">The original prints <m>[V(x, y, z_2(x, y)) + V(x, y, z_1(x, y))]</m>, an apparent misprint. The line before is a difference <m>V(x, y, z_2 + \vartheta_2 h) - V(x, y, z_1 + \vartheta_1 h)</m>, and the next display uses <m>[V(x, y, z_2) - V(x, y, z_1)]</m>.</fn>
             <md>
                 <mrow>\amp \iint_\sigma \left[\int_{z_2}^{z_2 + h} V\, dz - \int_{z_1}^{z_1 + h} V\, dz\right] d\sigma</mrow>
                 <mrow>\amp = h\iint_\sigma [V(x, y, z_2 + \vartheta_2 h) - V(x, y, z_1 + \vartheta_1 h)]\, d\sigma,</mrow>
                 <mrow>\amp \hspace{12em} (0 \lt \vartheta_1 \lt 1,\ 0 \lt \vartheta_2 \lt 1),</mrow>
-                <!-- As printed: "+ V(x, y, z_1(x, y))"; the sign must be minus, as in the next display and in the line before. -->
-                <mrow>\amp = h\iint_\sigma [V(x, y, z_2(x, y)) + V(x, y, z_1(x, y))]\, d\sigma + \psi_2(h)\, h</mrow>
+                <mrow>\amp = h\iint_\sigma [V(x, y, z_2(x, y)) - V(x, y, z_1(x, y))]\, d\sigma + \psi_2(h)\, h</mrow>
             </md>
             where we have first used the law of the mean, and secondly the fact that the values of <m>V</m> at points a distance <m>h</m> or less apart is a uniform infinitesimal in <m>h</m>, so that <m>\psi_2(h)</m> vanishes with <m>h</m>. Thus
             <md>
