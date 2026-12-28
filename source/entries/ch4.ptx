@@ -2,7 +2,1401 @@
 <!-- Original: IV. The Divergence Theorem -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Divergence Theorem</title>
-    <p>
-        Not yet transcribed (printed pages 84-121).
-    </p>
+
+    <!-- page 84 (PDF 98): the chapter begins below Exercise 8 of § 12 that ends Chapter III. -->
+    <!-- A pencil tick before the chapter title and a pencil bracket before the second paragraph are a reader's marks. -->
+    <!-- Original: 1. Purpose of the Chapter -->
+    <section xml:id="ch4-purpose">
+        <title>Purpose of the Chapter</title>
+        <p>
+            We have already seen something of the role of the divergence theorem and of Stokes' theorem in the study of fields of force and other vector fields; we shall also find them indispensable tools in later work. Our first task will be to prove them under rather restrictive assumptions, so that the proofs will not have their essential features buried in the minutiae which are unescapable if general results are to be attained.
+        </p>
+        <p>
+            The theorems will thus be established under circumstances making them available for fairly large classes of problems, although not without the possibility of difficulty in verifying the fulfillment of the hypotheses. Both because of this situation, and because of the desirability of being
+            <!-- page 85 (PDF 99) -->
+            able to enunciate in simple terms general results based on these theorems, it is important that they be demonstrated under broad conditions the applicability of which is immediately evident. The later sections of this chapter will therefore be concerned with the exact formulation of certain essential geometric concepts, and then with the desired general proofs.
+        </p>
+        <p>
+            In the preceding chapters, we have used certain geometric concepts, like curve and surface, as if they were familiar and sharply defined ideas. But this is not the case, and at times we have had to specify that they should have certain properties, like continuously turning tangent lines or planes. This was not done with meticulousness, because such a procedure would have obscured the main results in view at the time. The results however, subsist. We shall have only to understand by curve, regular curve, by surface, regular surface, and by region, regular region, as these concepts are defined in the present chapter.
+        </p>
+        <p>
+            The reader approaching the subject for the first time will do well to study carefully only the first four sections of the chapter. The rest should be read rapidly, without attention to details of proof, but with the object merely of obtaining adequate ideas of the definitions and the content of the theorems. When he comes to a realization of the need of a more critical foundation of the theorems, and hardly before then, the reader should study the whole chapter for a mastery of its contents.
+        </p>
+    </section>
+
+    <!-- Original: 2. The Divergence Theorem for Normal Regions -->
+    <section xml:id="ch4-normal-regions">
+        <title>The Divergence Theorem for Normal Regions</title>
+        <p>
+            The divergence theorem involves two things, a certain region, or portion of space, and a vector field, or set of three functions <m>X</m>, <m>Y</m>, <m>Z</m> of <m>x</m>, <m>y</m>, <m>z</m>, defined in this region.
+        </p>
+        <p xml:id="ch4-normal-conditions">
+            The regions which we shall consider are those which we shall call <em>normal regions</em>. A region <m>N</m> is normal if it is a convex polyhedron, or if it is bounded by a surface <m>S</m> consisting of a finite number of parts of planes and one curved surface <m>F</m>, and is such that for some orientation of the coördinate axes, the following conditions are fulfilled (<xref ref="ch4-figure-14" text="custom">fig. 14</xref>):
+            <ol marker="a)">
+                <li>
+                    <p>
+                        the projection <m>\bar{F}</m> of <m>F</m> on the <m>(x, y)</m>-plane is bounded by a simple closed curve consisting of a finite number of arcs, each with continuously turning tangent; the projection of all the edges of <m>S</m> on the <m>(x, y)</m>-plane divide that plane into a finite number of regions, each bounded by a simple closed curve;
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        any parallel to the <m>z</m>-axis containing an interior point of <m>N</m> has in common with <m>N</m> a single segment and no other point, and <m>F</m> is given by
+                        <!-- page 86 (PDF 100) -->
+                        an equation of the form <m>z = f(x, y)</m>, where <m>f(x, y)</m> is one-valued and continuous, together with its partial derivatives of the first order, in <m>\bar{F}</m>;
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        these same conditions are fulfilled when the <m>x</m>, <m>y</m> and <m>z</m>-axes are interchanged in any way.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <!-- Original: Fig. 14, page 85 -->
+        <figure xml:id="ch4-figure-14">
+            <caption/>
+            <image source="ch4-figure-14" width="38%">
+                <description>
+                    <p>A normal region drawn in perspective above a horizontal plane, with a vertical axis at the left. The region is a solid whose sides are vertical planes and whose top is a curved surface labelled <m>F</m>, shaded; one of the plane faces is labelled <m>S</m> and the interior <m>N</m>. Dashed vertical lines drop from the edges of the region to the horizontal plane, where the projection of the top surface is drawn shaded and labelled <m>\bar{F}</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            A sphere is not a normal region, because it does not satisfy condition (b). But it is made up of a finite number of normal regions. For the region bounded by a spherical triangle and the planes through its sides and the center of the sphere will be normal if the angular measures of the sides are sufficiently small. The situation is similar for the usual surfaces met with, and we shall see that the divergence theorem is applicable to regions made up of normal pieces.
+        </p>
+        <p>
+            As to the field <m>(X, Y, Z)</m> we shall assume that its components and their partial derivatives of the first order are continuous within and on the boundary of <m>N</m>.
+        </p>
+        <!-- Original: unnumbered italic statement, page 86 (a paragraph of its own, ending with equation (1)); a pencil stroke beside it is a reader's mark -->
+        <theorem xml:id="ch4-theorem-normal-regions">
+            <statement>
+                <p>
+                    For a normal region <m>N</m> and a field satisfying the above requirements in <m>N</m>, the divergence theorem holds:
+                    <!-- Original: (1) -->
+                    <md xml:id="ch4-eq-1" number="yes">
+                        \iiint_N \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) dV = \iint_S (Xl + Ym + Zn)\, dS.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>\bar{\sigma}</m> denote one of the regions into which the projection of the edges of <m>S</m> divides the <m>(x, y)</m>-plane, and let <m>v</m> denote the portion of <m>N</m> whose projection is <m>\bar{\sigma}</m>; <m>v</m> will be bounded by a surface <m>\sigma</m> consisting of a vertical cylindrical surface through the boundary of <m>\bar{\sigma}</m>, and by two surfaces <m>z = \varphi(x, y)</m> and <m>z = f(x, y)</m>, <m>\varphi(x, y) \leqq f(x, y)</m>, one of them being plane, and thus both satisfying condition (b). We start by establishing the divergence theorem for the region <m>v</m> and the field <m>(0, 0, Z)</m>:
+            <!-- Original: (2) -->
+            <md xml:id="ch4-eq-2" number="yes">
+                \iiint_v \frac{\partial Z}{\partial z}\, dV = \iint_\sigma Z n\, d\sigma.
+            </md>
+            By the theorem on the equivalence of multiple and iterated integrals<!-- Original: footnote 1, page 86 --><fn>See, for instance, Osgood, <pubtitle>Advanced Calculus</pubtitle>, p. 90.<mdash/>Courant, <pubtitle>Differential- und Integralrechnung</pubtitle>, Bd. II, pp. 175<ndash/>183.</fn> we have
+            <!-- The double integrals of (3) carry the subscript sigma; no bar can be seen over it at 464 dpi, though the text integrates over the projection sigma-bar (the differentials are d sigma-bar). Written as the page shows it. -->
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch4-eq-3" number="yes">\iiint_v \frac{\partial Z}{\partial z}\, dV \amp = \iint_\sigma \left[\int_{\varphi(x, y)}^{f(x, y)} \frac{\partial Z}{\partial z}\, dz\right] d\bar{\sigma}</mrow>
+                <mrow>\amp = \iint_\sigma Z[x, y, f(x, y)]\, d\bar{\sigma} - \iint_\sigma Z[x, y, \varphi(x, y)]\, d\bar{\sigma}.</mrow>
+            </md>
+            We now change the field of integration in the surface integrals from the projection <m>\bar{\sigma}</m> to the surface <m>\sigma</m> bounding <m>v</m>. If <m>\Delta\sigma</m> is an element of the upper portion <m>z = f(x, y)</m> of <m>\sigma</m>, and <m>\Delta\bar{\sigma}</m> the corresponding portion of <m>\bar{\sigma}</m>, <em>i. e.</em>
+            <!-- page 87 (PDF 101) -->
+            its projection, we have, by the familiar formula for areas,
+            <!-- The subscript of the double integral prints Delta sigma with no bar visible at 600 dpi. -->
+            <!-- As printed: the last equation reads Delta sigma = cos gamma' Delta sigma, with no bar on either side (zoomed at 600 dpi); from the first equation it should probably be Delta sigma-bar = cos gamma' Delta sigma. -->
+            <md>
+                \Delta\sigma = \iint_{\Delta\sigma} \sec\gamma\, d\bar{\sigma} = \sec\gamma' \Delta\bar{\sigma}, \qquad \Delta\sigma = \cos\gamma' \Delta\sigma.
+            </md>
+            <m>\gamma'</m> being a mean value of the acute angle between the normal to the surface and the <m>z</m>-axis. The application of the law of the mean is justified because of the condition (b) on <m>f(x, y)</m>. Thus the first integral on the right of <xref ref="ch4-eq-3"/> may be written
+            <md>
+                <mrow>\lim \sum_k Z[x_k, y_k, f(x_k, y_k)]\, \Delta\bar{\sigma}_k \amp = \lim \sum_k Z[x_k, y_k, f(x_k, y_k)] \cos\gamma_k\, \Delta\sigma_k</mrow>
+                <mrow>\amp = \iint_{\sigma''} Z \cos\gamma\, d\sigma,</mrow>
+            </md>
+            where <m>\sigma''</m> is the portion of <m>\sigma</m> in the surface <m>z = f(x, y)</m>. The second integral on the right in <xref ref="ch4-eq-3"/> may be transformed in the same way. On <m>\sigma''</m>, <m>\cos\gamma</m> is exactly the direction cosine <m>n</m>, since here the outward normal makes an acute angle with the <m>z</m>-axis. On the portion <m>\sigma'</m> of <m>\sigma</m> in the surface <m>z = \varphi(x, y)</m>, however, the outward normal makes an obtuse angle with the <m>z</m>-axis, namely the supplement of <m>\gamma</m>, and hence <m>\cos\gamma = -n</m>. We therefore obtain
+            <md>
+                \iiint_v \frac{\partial Z}{\partial z}\, dV = \iint_{\sigma''} Z n\, d\sigma + \iint_{\sigma'} Z n\, d\sigma.
+            </md>
+            The parts of <m>\sigma</m> not comprised in <m>\sigma'</m> and <m>\sigma''</m> are vertical cylindrical walls. On them <m>n = 0</m>, so the last equation is equivalent to <xref ref="ch4-eq-2"/>.
+        </p>
+        <p>
+            We may now establish the corresponding equation for the region <m>N</m>. For, if we add equations <xref ref="ch4-eq-2"/> corresponding to the finite number (by condition (a)) of regions of type <m>v</m> into which <m>N</m> is divided, the sum of the left hand members is exactly
+            <md>
+                \iiint_N \frac{\partial Z}{\partial z}\, dV,
+            </md>
+            while the surface integrals have as sum the integral over the surface <m>S</m> of <m>N</m>, the surface integrals over the vertical walls being 0. Thus
+            <md>
+                \iiint_N \frac{\partial Z}{\partial z}\, dV = \iint_S Z n\, dS.
+            </md>
+            Now, because of condition (c), we can derive in the same way, the equations
+            <md>
+                \iiint_N \frac{\partial X}{\partial x}\, dV = \iint_S X l\, dS, \qquad \iiint_N \frac{\partial Y}{\partial y}\, dV = \iint_S Y m\, dS,
+            </md>
+            and the sum of the last three equations gives the divergence theorem <xref ref="ch4-eq-1"/> for <m>N</m> and for the particular orientation of the axes involved in the hypo<!-- page 88 (PDF 102) -->thesis on <m>N</m>. However, from the first form of the divergence theorem in equation <xref ref="ch2-eq-9" text="custom">(9)</xref>, <xref ref="ch2-eq-9" text="custom">page 39</xref>, we know that both sides are invariant under a rigid motion of the axes, so that it holds for <m>N</m> with any position of the axes (see also Exercise <xref ref="ch2-ex-4-6" text="custom">6</xref>, <xref ref="ch2-ex-4-6" text="custom">page 37</xref>).
+        </p>
+    </section>
+
+    <!-- Original: 3. First Extension Principle -->
+    <section xml:id="ch4-first-extension">
+        <title>First Extension Principle</title>
+        <p>
+            Any region which can be cut into normal regions by a finite number of planes, is also one for which the divergence theorem holds, the hypotheses on the field being maintained. For if the equations expressing the divergence theorem for the parts are added, the left hand members add up to the integral, over the whole region, of the divergence. The surface integrals add up to the integral of the normal component of the field over the surface of the whole region, plus integrals over surfaces each of which is part of the boundary of two adjacent partial regions. As the normal is outward from each, it is in opposite senses on such a surface, according as the surface is regarded as bounding one or the other of the partial regions. The surface integrals over such common boundaries therefore destroy each other, leaving only the outer surface of the whole region.
+        </p>
+        <p>
+            <em>Thus the divergence theorem holds for any region which, in this sense, is the sum of normal regions.</em> The principle of adding regions in this way we call the first extension principle.
+        </p>
+        <!-- Original: Exercise 1, § 3, under the heading "Exercise." (bold italic), in small type -->
+        <exercise xml:id="ch4-ex-3-1">
+            <statement>
+                <p>
+                    Show that a right circular cylinder, an ellipsoid, a torus, a truncated right circular cone, are all sums of normal regions. Show, on the other hand, that any portion of a right circular cone containing the vertex is not the sum of normal regions.
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            By means of the first extension principle, we may assert the validity of the divergence theorem for a broad class of regions. It is easy to show that it holds also for right circular cones. It is the vertex which causes the difficulty. But the vertex can be cut out by means of a plane near to it, and normal to the axis, and the divergence theorem holds for what is left. Then, as the plane is made to approach the vertex, the divergence theorem for the truncated cone has as limiting form, the same theorem for the full cone. This is a special case of the second extension principle which we shall meet later.
+        </p>
+        <exercises xml:id="ch4-exercises-3">
+            <title>Exercises</title>
+            <!-- Original: Exercise 2, § 3 -->
+            <exercise xml:id="ch4-ex-3-2">
+                <statement>
+                    <p>
+                        Show that the divergence theorem in two dimensions
+                        <md>
+                            \iint_S \left(\frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y}\right) dS = \int_C (Pl + Qm)\, ds = \int_C (P\, dy - Q\, dx)
+                        </md>
+                        holds, provided <m>P</m> and <m>Q</m> are continuous, together with their partial derivatives of the first order, in <m>S</m> and on its boundary <m>C</m>, and if <m>S</m> is the sum of a finite number
+                        <!-- page 89 (PDF 103) -->
+                        of polygons and regions bounded by simple closed curves, each of which consists of a finite number of straight sides and one curved side with continuously turning tangent, the tangent never turning through as much as a right angle.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 3 -->
+            <exercise xml:id="ch4-ex-3-3">
+                <statement>
+                    <p>
+                        Show that the hypothesis on the field <m>(X, Y, Z)</m> in the divergence theorem may be lightened as follows. <m>X</m>, <m>Y</m> and <m>Z</m> shall be continuous in the region <m>R</m>, and on its boundary, and <m>R</m> can be broken up into a finite number of regions for which the divergence theorem holds, and in each of which <m>X</m>, <m>Y</m> and <m>Z</m> have derivatives which are continuous, the boundary included. This means that as <m>P</m> approaches the boundary from the interior of one of the partial regions, each derivative approaches a limit, and that these limits together with the values in the interior form a continuous function. The limits, however, need not be the same as <m>P</m> approaches a common boundary of two partial regions from the two sides.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- A pencil tick before the heading of § 4 is a reader's mark. -->
+    <!-- Original: 4. Stokes' Theorem -->
+    <section xml:id="ch4-stokes-normal">
+        <title>Stokes' Theorem</title>
+        <p>
+            Stokes' theorem deals with an open, two sided surface <m>S</m> (see the footnote, p. 67<!-- XREF: ch3, § 7, page 67 (PDF 81), footnote 1 on that page, on one-sided and two-sided surfaces -->), bounded by a simple closed curve <m>C</m>, and with a field <m>X, Y, Z)</m><!-- As printed: no opening parenthesis (zoomed at 400 dpi: the line begins with X); the field is written (X, Y, Z) elsewhere. -->. A positive sense is assigned to the normal to <m>S</m>, and the direction cosines of the normal with this sense are assumed to vary continuously with the position of the foot of the normal on <m>S</m>. A positive sense is assigned to the curve <m>C</m> in accordance with the conventions of <xref ref="ch3-stokes"/>, <xref ref="ch3-stokes" text="custom">page 72</xref>. The condition on the continuity of the direction of the normal will be lightened.
+        </p>
+        <p>
+            We first prove Stokes' theorem for a simple class of surfaces <m>S</m>, corresponding to the normal regions for the divergence theorem. We assume, namely, that <m>S</m> satisfies the conditions imposed on the curved face <m>F</m> of a normal region, in (a), (b), and (c) of <xref ref="ch4-normal-regions"/>, <xref ref="ch4-normal-conditions" text="custom">page 85</xref>, and that its projection on each of the coördinate planes is a region for which the divergence theorem in two dimensions holds.
+        </p>
+        <p>
+            As to the field, we assume that in a region of space with <m>S</m> in its interior, <m>X</m>, <m>Y</m>, <m>Z</m> and their partial derivatives of the first order are continuous.
+        </p>
+        <p>
+            For surfaces <m>S</m> and fields <m>(X, Y, Z)</m> satisfying these requirements, Stokes theorem<!-- As printed: "Stokes theorem", without the apostrophe (zoomed). --> holds:
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch4-eq-4" number="yes">\iint_S \left[\left(\frac{\partial Z}{\partial y} - \frac{\partial Y}{\partial z}\right) l + \left(\frac{\partial X}{\partial z} - \frac{\partial Z}{\partial x}\right) m + \left(\frac{\partial Y}{\partial x} - \frac{\partial X}{\partial y}\right) n\right] dS</mrow>
+                <mrow>= \int_C (X\, dx + Y\, dy + Z\, dz).</mrow>
+            </md>
+            Considering first the terms involving <m>X</m>, we shall show that
+            <!-- Original: (5) -->
+            <md xml:id="ch4-eq-5" number="yes">
+                \iint_S \left(\frac{\partial X}{\partial z} m - \frac{\partial X}{\partial y} n\right) dS = \int_C X\, dx.
+            </md>
+            Here <m>X</m> is given as a function of <m>x</m>, <m>y</m> and <m>z</m>, but as its values on the sur<!-- page 90 (PDF 104) -->face <m>S</m>, <m>z = f(x, y)</m>, are all that are involved, we may substitute for it the function
+            <md>
+                X[x, y, f(x, y)] = \Phi(x, y).
+            </md>
+            Then
+            <md>
+                \frac{\partial\Phi}{\partial y} = \frac{\partial X}{\partial y} + \frac{\partial X}{\partial z}\frac{\partial f}{\partial y} = \frac{\partial X}{\partial y} - \frac{\partial X}{\partial z} \cdot \frac{m}{n},
+            </md>
+            since
+            <md>
+                \frac{-\dfrac{\partial f}{\partial x}}{l} = \frac{-\dfrac{\partial f}{\partial y}}{m} = \frac{1}{n}.
+            </md>
+            Hence
+            <md>
+                <mrow>\iint_S \left(\frac{\partial X}{\partial z} m - \frac{\partial X}{\partial y} n\right) dS \amp = -\iint_S \left(\frac{\partial X}{\partial y} - \frac{\partial X}{\partial z} \cdot \frac{m}{n}\right) n\, dS = -\iint_S \frac{\partial\Phi}{\partial y} n\, dS</mrow>
+                <mrow>\amp = -\iint_{\bar{S}} \frac{\partial\Phi}{\partial y}\, d\bar{S},</mrow>
+            </md>
+            where <m>\bar{S}</m> is the projection of <m>S</m> on the <m>(x, y)</m>-plane. The last integral we now transform into a line integral over the curve <m>\gamma</m> which is the projection of <m>C</m> on the <m>(x, y)</m>-plane, by means of the divergence theorem in two dimensions<!-- Original: footnote 1, page 90 --><fn>See Exercise <xref ref="ch4-ex-3-2" text="custom">2</xref> of the last section. The formula is derived in Osgood's <pubtitle>Advanced Calculus</pubtitle>, pp. 222<ndash/>223.</fn>. Writing <m>P = 0</m>, <m>Q = \Phi</m>, we see that the last integral is equal to
+            <md>
+                \int_\gamma \Phi(x, y)\, dx,
+            </md>
+            and since the values of <m>\Phi</m> on <m>\gamma</m> are identical with those of <m>X</m> at the corresponding points of <m>C</m>, this integral is equal to
+            <md>
+                \int_C X\, dx,
+            </md>
+            so that the identity <xref ref="ch4-eq-5"/> is established. Since the conditions on <m>S</m> hold also when the axes are interchanged, we have two similar identities, found from <xref ref="ch4-eq-5"/> by cyclic permutation of the letters, the sum of which yields Stokes' theorem <xref ref="ch4-eq-4"/>, for the particular orientation of the axes used. But by the first formula <xref ref="ch3-eq-14" text="custom">(14)</xref>, <xref ref="ch3-eq-14" text="custom">page 73</xref>, we see that the two members of the equation expressing Stokes' theorem are independent of an axis system, and hence <xref ref="ch4-eq-4"/> holds for any orientation of the axes.
+        </p>
+        <p>
+            The theorem may now be extended. Let us call surfaces satisfying the conditions imposed on <m>S</m> <em>normal surface elements</em>. Then if a surface can be resolved, by means of a system of curves, into a finite number of normal surface elements, and if senses are assigned to the normals and bounding curves of these elements in according<!-- As printed: "in according to the convention"; "in accordance with" or "according to" is meant. --> to the convention we
+            <!-- page 91 (PDF 105) -->
+            have established, the convention for two adjacent elements being such that their common boundaries are described in opposite senses, the sum of the identities <xref ref="ch4-eq-4"/> for the separate normal surface elements will yield the identity <xref ref="ch4-eq-4"/> for the whole surface. It is not necessary that <m>S</m> should have continuously changing normal directions throughout. This direction may break on the common boundary of two of the normal surface elements. The connection between the sense of the normal and the bounding curve permits us to decide on how the convention as to the positive side of <m>S</m> is to be continued from one element to the next. Only, the surface must be two sided, or a contradiction may be arrived at.
+        </p>
+        <p>
+            The result is that <em>we may now assert the validity of Stokes' theorem under the following conditions: the surface <m>S</m> is two sided, and can be resolved into a finite number of normal surface elements. The functions <m>X</m>, <m>Y</m>, <m>Z</m> are continuous at all points of <m>S</m>, and their partial derivatives are continuous at all points of the normal surface elements into which <m>S</m> is divided</em> (see Exercise <xref ref="ch4-ex-3-3" text="custom">3</xref> of the last section, <xref ref="ch4-ex-3-3" text="custom">page 89</xref>).
+        </p>
+    </section>
+
+    <!-- Original: 5. Sets of Points -->
+    <section xml:id="ch4-sets-of-points">
+        <title>Sets of Points</title>
+        <p>
+            We turn now to the discussion of the geometric concepts which underlie any theory of integration, and which are especially important in the cases of line, surface, and volume integrals. Curves, volumes and portions of space are certain specified collections of points. By a <em>set of points</em>, we mean the aggregate of all points which are given by a definite law or condition, and only those points. Some examples of sets of points are given in Exercise <xref ref="ch4-ex-5-1" text="custom">1</xref>, below.
+        </p>
+        <p>
+            If the points of a set <m>E</m> lie in a plane, <m>E</m> is called a <em>plane</em> set of points, and if the points of <m>E</m> lie on a straight line, <m>E</m> is called a <em>linear</em> set of points. Of course plane and linear sets of points lie in space, and it is sometimes important to know whether such sets are to be regarded as parts of space, or as parts of the planes or lines in which they lie. We shall point out the cases in which such distinctions arise.
+        </p>
+        <p>
+            A set of points is said to be <em>finite</em> or <em>infinite</em> according as it contains a finite or an infinite number of distinct points.
+        </p>
+        <p>
+            A set of points is said to be <em>bounded</em> if all of its points lie in some sphere.
+        </p>
+        <p>
+            A point <m>P</m> is said to be a <em>limit point</em> of the set <m>E</m> provided there are points of <m>E</m>, other than <m>P</m>, in every sphere with <m>P</m> as center. A limit point may belong to the set, or it may not. Thus if <m>E</m> consists of all the points within a given sphere, but not on its surface, all the points of the sphere, including its surface, are limit points of <m>E</m>. Thus some of its limit points belong to <m>E</m> and some do not.
+        </p>
+        <p>
+            Finite sets do not have limit points. On the other hand, an impor<!-- page 92 (PDF 106) -->tant theorem known as the <term>Bolzano-Weierstrass Theorem</term> assures us that <em>every bounded infinite set of points has at least one limit point</em><!-- Original: footnote 1, page 92 --><fn>For a proof, see Osgood, <pubtitle>Funktionentheorie</pubtitle>, Leipzig, 1923 4th ed., p. 38, 5th ed. 1928, p. 35.<!-- The "th" of 4th and 5th are set as superscripts. --></fn>.
+        </p>
+        <p>
+            The set of points consisting of all the limit points of <m>E</m> is called the <em>derivative</em> of <m>E</m>, and is denoted by <m>E'</m>. Thus if <m>E</m> is the set within a sphere, <m>E'</m> consists of the points of the sphere, the boundary included. The derivative of a finite set is <em>empty</em>, that is, it contains no points.
+        </p>
+        <p>
+            A point <m>P</m> of <m>E</m> is said to be an <em>interior</em> point of <m>E</m>, provided there is a sphere about <m>P</m> all the points in which belong to <m>E</m>.
+        </p>
+        <p>
+            A point <m>P</m> of a plane set of points <m>E</m> is said to be an <em>interior</em> point of <m>E</m> <em>with respect to the plane</em> (or, if we are dealing only with a single plane, and misunderstanding is precluded, simply an interior point of <m>E</m>), provided there is a circle in the plane with center at <m>P</m> all the points in which belong to <m>E</m>.
+        </p>
+        <p>
+            Thus, if <m>E</m> consists of the points of the <m>(x, y)</m>-plane for which <m>-a \lt x \lt a</m>, <m>-a \lt y \lt a</m>, any of its points is interior with respect to the plane. But none of its points are interior when it is considered a set of points in space.
+        </p>
+        <p>
+            A point <m>P</m> of a linear set of points <m>E</m> is said to be an <em>interior</em> point of <m>E</m> <em>with respect to the line</em> (or, if misunderstanding is precluded, simply an interior point of <m>E</m>) provided it is the mid-point of a segment of the line, all the points of the segment belonging to <m>E</m>.
+        </p>
+        <p>
+            A point <m>P</m> is said to be <em>exterior</em> to a set <m>E</m> provided it is the center of a sphere none of whose points belong to <m>E</m>.
+        </p>
+        <p>
+            The <em>boundary</em> of a set of points <m>E</m> is the set of all limit points of <m>E</m> which are not interior to <m>E</m>. As this definition involves the notion of interior points, we must know in the case of plane and linear sets whether they are being considered as parts of space, or of the planes or lines in which they lie. Thus the set of points in a plane consisting of the surface of a circle, if regarded as a set in the plane, would have as boundary the circumference of the circle. If it is regarded as a set in space, all its points are boundary points, since it has no interior points. Unless explicit statement is made to the contrary, we shall understand that the word interior, when used in connection with a plane set, means interior with respect to the plane, and similarly with respect to linear sets.
+        </p>
+        <p>
+            The <em>frontier</em> of a set <m>E</m> is the set of points which are not exterior to <m>E</m> but are limit points of exterior points. Thus if <m>E</m> consists of the points interior to a circle and not on a given radius, the circumference of the circle belongs both to the boundary and to the frontier. The points of the radius, other than the extremity, belong to the boundary, but not the frontier.
+        </p>
+        <p>
+            <!-- page 93 (PDF 107) -->
+            A <em>closed</em> set of points is one which contains all its limit points.
+        </p>
+        <p>
+            An <em>open</em> set of points is one all of whose points are interior points. The set <m>x^2 + y^2 + z^2 \leqq a^2</m> is closed. If we suppress the sign of equality, the set becomes open. The set of all points whose coördinates are positive proper rational fractions is neither open nor closed.
+        </p>
+        <p>
+            A function of one or more variables is defined for certain values of the variable or variables, and these values constitute the coördinates of the points of a set. Such sets, in the case of functions occurring in mathematical physics, are of somewhat special character, and the names <em>region</em> and <em>domain</em> are employed for them. The usage is not uniformly established; we shall employ the words as follows.
+        </p>
+        <p>
+            A <em>domain</em>, or <em>open continuum</em> is an open set, any two of whose points can be joined by a polygonal line, of a finite number of sides, all of whose points belong to the set.
+        </p>
+        <p xml:id="ch4-region-def">
+            A <em>region</em> is either a domain, or a domain together with some or all of its boundary points. It is thus a broader term than domain. Usually it will be a domain with <em>all</em> its boundary points, in which case it will be called, as a rule, a <em>closed region</em>.
+        </p>
+        <p>
+            A <em>neighborhood</em> of a point is a domain containing that point.
+        </p>
+        <p>
+            Any bounded set <m>S</m> of numbers has a <em>least upper bound</em>. This is a number with the properties, that it is exceeded by no number of the set, while in any neighborhood of it, there is at least one number of the set. The existence of the least upper bound may be proved as follows. Let <m>a_0</m> denote a number less than some number of <m>S</m>, and <m>b_0</m> a number which exceeds all the numbers of <m>S</m>. We form the arithmetic mean of <m>a_0</m> and <m>b_0</m>, and define <m>a_1</m> and <m>b_1</m> as follows:
+            <md>
+                a_1 = \frac{a_0 + b_0}{2}, \quad b_1 = b_0, \qquad \text{or} \qquad a_1 = a_0, \quad b_1 = \frac{a_0 + b_0}{2},
+            </md>
+            according as this mean is exceeded by some number of <m>S</m> or not. Similary<!-- As printed: "Simi-lary" (across the line end); "Similarly" is meant. -->, we define <m>a_2, b_2, a_3, b_3, \dots,</m>. In general
+            <md>
+                a_n = \frac{a_{n-1} + b_{n-1}}{2}, \quad b_n = b_{n-1}, \qquad \text{or} \qquad a_n = a_{n-1}, \quad b_n = \frac{a_{n-1} + b_{n-1}}{2},
+            </md>
+            according as <m>\frac{a_{n-1} + b_{n-1}}{2}</m> is exceeded by some number of <m>S</m> or not. We thus construct two sequences
+            <md>
+                <!-- Original: (a) -->
+                <mrow xml:id="ch4-eq-a">a_0, a_1, a_2, a_3, \dots \tag{a}</mrow>
+                <!-- Original: (b) -->
+                <mrow xml:id="ch4-eq-b">b_0, b_1, b_2, b_3, \dots. \tag{b}</mrow>
+            </md>
+            The first is never decreasing and bounded by <m>b_0</m>, and the second is never increasing and bounded below by <m>a_0</m>. Both therefore converge, and since <m>b_n - a_n</m> approaches 0, to the same limit <m>l</m>. It is easily verified that <m>l</m> is the least upper bound of <m>S</m>.
+        </p>
+        <!-- page 94 (PDF 108) -->
+        <exercises xml:id="ch4-exercises-5">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 5, with parts a) to i), each on a line of its own -->
+            <exercise xml:id="ch4-ex-5-1">
+                <statement>
+                    <p>
+                        Examine the following sets of points as to whether they are finite, bounded, open, closed, domains, regions. Specify also their limit points, derivatives, their interior points, their exterior points, and their boundaries and frontiers. The answers can be given conveniently in tabular form.
+                        <ol marker="a)">
+                            <li>
+                                <p>
+                                    the points whose coördinates are integers less in absolute value than 10,
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    the points whose coördinates<!-- The diaeresis of "coördinates" is not visible here (nor in h) below); in this small type the i-dots fail to print as well. Written as in a) and c). --> are integers,
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    the points whose coördinates are rational numbers less in absolute value than 10,
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    the points of the <m>x</m>-axis given by <m>0 \lt x \leqq 1</m>,
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    the same, with the point <m>x = \frac{1}{2}</m> removed,
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    the points of the <m>x</m>-axis given by <m>x = \frac{1}{n}</m>, where <m>n</m> assumes all integral values,
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    the points of the plane given by <m>\varrho^2 \leqq a^2 \cos 2\varphi</m>,
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    the points whose coördinates satisfy either of the inequalities <m>(x - 2)^2 + y^2 \lt 1</m>, <m>(x + 2)^2 + y^2 \lt 1</m><!-- So printed, with no punctuation at the end of the line. -->
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    the points <m>x^2 + y^2 + z^2 \leqq 1</m> and the points <m>x = 0</m>, <m>y = 0</m>, <m>1 \leqq z \leqq 2</m>.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 5 -->
+            <exercise xml:id="ch4-ex-5-2">
+                <statement>
+                    <p>
+                        Prove that the boundary of any set of points is closed.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 5 -->
+            <exercise xml:id="ch4-ex-5-3">
+                <statement>
+                    <p>
+                        Show that if any two points <m>A</m> and <m>B</m> of an open set <m>E</m> can be connected by a continuous curve (see <xref ref="ch4-ex-7-5" text="custom">page 98</xref>, Exercise <xref ref="ch4-ex-7-5" text="custom">5</xref>) lying in <m>E</m>, they can also be connected by a polygonal line with a finite number of sides, also lying in <m>E</m>. Thus in the definition of domain, we may replace the polygonal line by any continuous curve in <m>E</m>.
+                    </p>
+                    <p>
+                        Suggestion. About the point <m>A</m> there is a sphere, entirely in <m>E</m>. Consider the last point of the curve which belongs to this sphere. About it there is a second sphere in <m>E</m>. Thus a chain of spheres can be constructed, finite in number, in the last of which the point <m>B</m> lies. Having proved this, construct the polygon. The reasoning can be abbreviated by use of the Heine-Borel theorem of the next section.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 5 -->
+            <exercise xml:id="ch4-ex-5-4">
+                <statement>
+                    <p>
+                        If <m>R</m> is a closed region, and <m>E</m> is a set of points in <m>R</m>, containing at least one, but not all, of the interior points of <m>R</m>; show that there must be a frontier point of <m>E</m> in the interior of <m>R</m><!-- No point can be seen after the final R. -->
+                    </p>
+                    <p>
+                        Suggestion. Let <m>P_1</m> and <m>P_2</m> be interior points of <m>R</m>, <m>P_1</m> belonging to <m>E</m>, and <m>P_2</m> not. Consider a polygonal line connecting <m>P_1</m> and <m>P_2</m>, and let <m>l</m> denote the least upper bound of the values of the length <m>s</m> of arc, measured from <m>P_1</m>, corresponding to points in <m>E</m>. Show that <m>s = l</m> gives a frontier point of <m>E</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 6. The Heine-Borel Theorem -->
+    <section xml:id="ch4-heine-borel">
+        <title>The Heine-Borel Theorem</title>
+        <p>
+            The idea of uniformity is fundamental in analysis, and the reader who has not a clear appreciation of this concept should lose no time in obtaining one<!-- Original: footnote 1, page 94 --><fn>See the first eight sections of Chapter III of Osgood's <pubtitle>Funktionentheorie</pubtitle>, or Courant's <pubtitle>Differential- und Integralrechnung</pubtitle>, under the heading <em>Gleichmäßige Annäherung</em> etc., in the index.<!-- The dots of the a in "Annäherung" are not visible (the page shows "Annaherung"), as the i-dots of this footnote fail to print; written with ä. --></fn>. Generally speaking, a function is said to possess a certain property <em>uniformly</em>, or uniformly with respect to a certain variable, when the inequalities defining that property can be so chosen as to hold independently of that variable. Thus the series
+            <md>
+                u_1(x) + u_2(x) + u_3(x) + \cdots
+            </md>
+            <!-- page 95 (PDF 109) -->
+            defines, by means of the sum of its first <m>n</m> terms, a function <m>s_n(x)</m>. To say merely that the series converges, in the interval <m>a \leqq x \leqq b</m>, to <m>l(x)</m>, means that to any <m>x</m> in the interval, and to any <m>\varepsilon \gt 0</m>, there corresponds an <m>N</m> such that for this value of <m>x</m>,
+            <md>
+                |s_n(x) - l(x)| \lt \varepsilon,
+            </md>
+            provided <m>n \gt N</m>.
+        </p>
+        <p>
+            To say that the series converges <em>uniformly</em> in the interval to <m>l(x)</m> means that to any number <m>\varepsilon \gt 0</m>, there corresponds a number <m>N</m> <em>independent of <m>x</m></em>, such that
+            <md>
+                |s_n(x) - l(x)| \lt \varepsilon,
+            </md>
+            for <em>all</em> <m>x</m> in the interval, provided <m>n \gt N</m>.
+        </p>
+        <p>
+            To say that a function <m>f(P)</m> of the coördinates of <m>P</m>, defined in a region <m>R</m>, is continuous in the region, means that to any point <m>P</m> of <m>R</m> and any <m>\varepsilon \gt 0</m>, there corresponds a <m>\delta \gt 0</m>, such that
+            <md>
+                |f(Q) - f(P)| \lt \varepsilon,
+            </md>
+            provided <m>Q</m> is in <m>R</m> and the distance <m>\overline{QP}</m> is less than <m>\delta</m>.
+        </p>
+        <p>
+            To say that the above function is <em>uniformly</em> continuous in <m>R</m> means that to any <m>\varepsilon \gt 0</m> there corresponds a <m>\delta \gt 0</m>, <em>independent of <m>P</m></em>, such that
+            <md>
+                |f(Q) - f(P)| \lt \varepsilon,
+            </md>
+            where <m>P</m> and <m>Q</m> are <em>any</em> points of <m>R</m>, provided the distance <m>\overline{PQ}</m> is less than <m>\delta</m>.
+        </p>
+        <p>
+            The reasoning establishing many theorems on uniformity has a common part which can be formulated as a theorem on sets of points and proved once for all. This theorem is known as
+        </p>
+        <!-- Original: bold run-in head "The Heine-Borel Theorem¹:" with an italic statement, unnumbered.  PreTeXt allows no footnote in a title, so footnote 1 of page 95 is hung on the first word of the statement. -->
+        <theorem xml:id="ch4-theorem-heine-borel">
+            <title>The Heine-Borel Theorem</title>
+            <statement>
+                <p>
+                    Let<!-- Original: footnote 1, page 95 (its mark follows the bold title on the page) --><fn>Borel, <pubtitle>Annales de l'Ecole Normale Supérieure</pubtitle>, 3d Ser. Vol. 12 (1895) p. 51. Heine, <articletitle>Die Elemente der Funktionentheorie</articletitle>, <pubtitle>Journal für Mathematik und Physik</pubtitle>, Vol. 74 (1872), p. 188.<!-- The "d" of 3d is a superscript. The dots of the u in "für" are not visible (the page shows "fur"), as the i-dots of this footnote fail to print; written with ü. --></fn> <m>E</m> be any closed bounded set of points, and <m>S</m> a set of domains, such that each point <m>p</m> of <m>E</m> is in one of the domains <m>T_p</m> of the set. Then there is a subset <m>S'</m>, consisting of a <em>finite</em> number of the domains <m>T_p</m>, such that every point of <m>E</m> lies in one of the domains of <m>S'</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To prove this, we show first that there is a number <m>\alpha \gt 0</m>, such that each point of <m>E</m> lies in one of the domains of <m>S</m> whose boundary points all have a distance from that point greater than <m>\alpha</m>. Suppose this were not the case. Then for each positive integer <m>n</m>, there would be a point <m>p_n</m> such that all the domains of the set <m>S</m> containing <m>p_n</m> had boundary points within a distance of <m>\frac{1}{n}</m> from <m>p_n</m>. An infinite sequence of such points, since <m>E</m> is bounded, would have at least one limit point <m>p_0</m>, by
+            <!-- page 96 (PDF 110) -->
+            the Bolzano-Weierstrass theorem. And as <m>E</m> is closed, <m>p_0</m> would be a point of <m>E</m>. It would therefore lie in one of the domains <m>T_0</m> of <m>S</m>. We have here a contradiction. For if <m>\delta</m> were the radius of a sphere about <m>p_0</m>, lying entirely in <m>T_0</m>, there would be points in the sequence <m>p_1, p_2, p_3, \dots</m> lying within a distance <m>\frac{\delta}{3}</m> of <m>p_0</m>, with index <m>n</m> such that <m>\frac{1}{n} \lt \frac{\delta}{3}</m>. For such a point there was no domain of <m>S</m> which did not have boundary points within a distance <m>\frac{1}{n}</m> of <m>p_n</m>. But <m>T_0</m> would be a domain whose boundary points all lay at a greater distance from <m>p_n</m>, and this is the contradiction. Hence the number <m>\alpha</m> exists.
+        </p>
+        <p>
+            Suppose now that <m>e</m> is a set of a finite number of the points of <m>E</m>, with the property that each point of <m>E</m> has a distance less than <m>\alpha</m> from some point of <m>e</m>. Then for each point <m>p</m> of <m>e</m> there is a domain of the set <m>S</m> whose boundary points are all at a distance greater than <m>\alpha</m> from <m>p</m>. The set of domains consisting of one such for each point of <m>e</m> is a set <m>S'</m> of a finite number of domains, such that each point of <m>E</m> is in one of them, and it has therefore the character demanded by the theorem.
+        </p>
+        <p>
+            Should there be any doubts about the existence of the set <m>e</m>, they may be set at rest by the following considerations. Let space be divided into cubes with diagonals of length <m>\frac{\alpha}{2}</m>, by three systems of parallel planes. The points of <m>E</m> can lie in but a finite number of these cubes, since <m>E</m> is bounded. Any set <m>e</m> consisting of one point of <m>E</m> in each cube which contains points of <m>E</m>, within it or on its boundary, has the required properties.
+        </p>
+        <p>
+            This proof of the Heine-Borel theorem has been given for sets in space. The changes to be made for plane or linear sets of points are only of a formal nature.
+        </p>
+        <p>
+            As an application, we prove the theorem <em>if <m>f(P)</m> is continuous in the closed region <m>R</m>, then it is uniformly continuous in <m>R</m></em>. Let <m>\varepsilon \gt 0</m> be given. By hypothesis, there is a sphere <m>\sigma(P)</m> about each point <m>P</m> of <m>R</m>, such that for any point <m>Q</m> of <m>R</m> in the sphere,
+            <md>
+                |f(Q) - f(P)| \lt \frac{\varepsilon}{2}.
+            </md>
+            Consider the domains attached to the points of <m>R</m>, defined thus: the domain corresponding to <m>P</m> is the interior of the sphere about <m>P</m> whose radius is half that of <m>\sigma(P)</m>. By the Heine-Borel theorem, every point of <m>R</m> is interior to one of a finite number of these domains. If <m>\delta</m> denotes the least of their radii, then
+            <md>
+                |f(Q) - f(P)| \lt \varepsilon
+            </md>
+            if <m>P</m> and <m>Q</m> are <em>any</em> two points of <m>R</m> whose distance apart is less than <m>\delta</m>. For <m>P</m> lies in one of the finite set of domains, say that about <m>P_0</m>. Hence
+            <!-- page 97 (PDF 111) -->
+            both <m>P</m> and <m>Q</m> lie in the sphere <m>\sigma(P_0)</m>, of radius at least <m>2\delta</m>. Thus both <m>f(P)</m> and <m>f(Q)</m> differ from <m>f(P_0)</m> by less than <m>\frac{\varepsilon}{2}</m>, and so differ from each other by less than <m>\varepsilon</m>. The above inequality therefore holds independently of the positions of <m>P</m> and <m>Q</m>, and the continuity is uniform.
+        </p>
+    </section>
+
+    <!-- Original: 7. Functions of one Variable; Regular Curves -->
+    <section xml:id="ch4-one-variable">
+        <title>Functions of one Variable; Regular Curves</title>
+        <p>
+            We shall be concerned with one-valued functions, defined for values of variables which are the coördinates of points of domains or regions. In the case of functions of one variable, the domains or regions are intervals, without, or with, their end-points.
+        </p>
+        <p>
+            Let <m>I</m> denote a closed interval <m>a \leqq x \leqq b</m> of the <m>x</m>-axis. We say that <m>f(x)</m> is <em>continous in <m>I</m></em><!-- As printed: "continous" (zoomed); "continuous" is meant, as in the rest of the sentence. --> if it is continuous at every point of <m>I</m>.
+        </p>
+        <p>
+            We say that <m>f(x)</m> has a <em>continuous derivative</em>, or is <em>continuously differentiable in <m>I</m></em> provided it is continuous in <m>I</m> and its derivative exists at all interior points of <m>I</m>, and coincides at all such points with a function which is continuous in <m>I</m>.
+        </p>
+        <p>
+            Some such definition is necessary, if we are to speak of the derivative in a <em>closed</em> interval, for the ordinary definition of the derivative is not applicable at the endpoints of an interval in which a function is defined (see Exercise <xref ref="ch4-ex-7-2" text="custom">2</xref>, below).
+        </p>
+        <p>
+            We say that <m>f(x)</m> is <em>piecewise continuous in <m>I</m></em> provided there is a finite set of points of division, <m>a = a_0 \lt a_1 \lt a_2 \cdots \lt a_n = b</m>, of the interval <m>I</m>, such that in the interior of each of the intervals <m>(a_i, a_{i+1})</m>, <m>f(x)</m> coincides with a function which is continuous in the closed sub-interval.
+        </p>
+        <p>
+            We say that <m>f(x)</m> is <em>piecewise differentiable in <m>I</m></em> provided there is a set of sub-intervals of <m>I</m> of the above sort in each of which it has a continuous derivative (the sub-intervals being regarded as closed).
+        </p>
+        <!-- Original: Exercise 1, § 7, under the heading "Exercises." (bold italic) that covers Exercises 1 and 2, in small type -->
+        <exercise xml:id="ch4-ex-7-1">
+            <statement>
+                <p>
+                    Characterize, with respect to the above definitions, the following functions: a) <m>f(x) = \sqrt{a^2 - x^2}</m>, on <m>(-a, a)</m>, on <m>\left(-\frac{a}{2}, \frac{a}{2}\right)</m>; b) <m>f(x) = [x]</m>, where <m>[x]</m> means the greatest integer not exceeding <m>x</m>, on various intervals; c) <m>f(x) = \int_0^x [x]\, dx</m>, on various intervals.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 7 -->
+        <exercise xml:id="ch4-ex-7-2">
+            <statement>
+                <p>
+                    Show that the above definition of continuously differentiable functions is equivalent to the following: a) <m>f(x)</m> shall have a derivative at every interior point of <m>I</m>, and one-sided derivatives at the end-points, and the function thus defined shall be continuous in the closed interval <m>I</m>; b) the derivative is continuous in the open interval, and approaches limits at the end-points.
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            A <em>regular arc</em> is a set of points which, for some orientation of the axes, admits a representation
+            <md>
+                y = f(x), \qquad z = \varphi(x), \qquad a \leqq x \leqq b \quad (I),
+            </md>
+            <!-- page 98 (PDF 112) -->
+            where <m>f(x)</m> and <m>\varphi(x)</m> are continuous and have continuous derivatives in <m>I</m>. We call such a representation a <em>standard representation</em> of the arc.
+        </p>
+        <p>
+            We shall need several facts about regular arcs, some of which will be left to the reader as exercises, and some of which we shall prove as theorems.
+        </p>
+        <!-- Original: Exercise 3, § 7, under the heading "Exercises." (bold italic) that covers Exercises 3, 4, 5, in small type -->
+        <exercise xml:id="ch4-ex-7-3">
+            <statement>
+                <p>
+                    A regular arc admits a parametric representation in terms of the length of arc <m>s</m>, <m>x = x(s)</m>, <m>y = y(s)</m>, <m>z = z(s)</m>, <m>0 \leqq s \leqq l</m>, where <m>x(s)</m>, <m>y(s)</m>, <m>z(s)</m> are continuous and continuously differentiable in <m>0 \leqq s \leqq l</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 4, § 7 (the page shows no point after the numeral) -->
+        <exercise xml:id="ch4-ex-7-4">
+            <statement>
+                <p>
+                    A curve <m>x = x(s)</m>, <m>y = y(s)</m>, <m>z = z(s)</m>, <m>0 \leqq s \leqq l</m>, where <m>x(s)</m>, <m>y(s)</m>, <m>z(s)</m> are continuous and continuously differentiable in the interval <m>0 \leqq s \leqq l</m>, admits a standard representation provided there is an orientation of the axes for which no tangent to the curve is perpendicular to the <m>x</m>-axis. The curve is then a regular arc.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 5, § 7 -->
+        <exercise xml:id="ch4-ex-7-5">
+            <statement>
+                <p>
+                    A <em>continuous curve</em> is a set of points given by <m>x = x(t)</m>, <m>y = y(t)</m>, <m>z = z(t)</m>, <m>a \leqq t \leqq b</m>, where <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> are continuous functions of <m>t</m> in the closed interval <m>(a, b)</m>. Show that such a curve is a closed bounded set of points. Show hence that a function which is continuous in a closed interval actually takes on, at points in the interval, its least upper bound, its greatest lower bound, and any intermediate value. Notice that the bounds are not necessarily taken on if the interval is open.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Theorem I -->
+        <theorem xml:id="ch4-theorem-1">
+            <statement>
+                <p>
+                    Given a regular arc <m>C</m>, and a number <m>\alpha \gt 0</m>, there exists a number <m>\delta \gt 0</m>, such that no two tangents to <m>C</m> at points on any portion of length less than <m>\delta</m>, make with each other an angle greater than <m>\alpha</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By Exercise <xref ref="ch4-ex-7-3" text="custom">3</xref> the direction cosines <m>x'(s)</m>, <m>y'(s)</m>, <m>z'(s)</m> of the tangent to <m>C</m> at the point <m>s</m> are continuous in the closed interval <m>(0, l)</m>, and hence are uniformly continuous. There is therefore a number <m>\delta \gt 0</m> such that if <m>s</m> and <m>t</m> are any two points for which <m>|s - t| \lt \delta</m>,
+            <md>
+                [x'(s) - x'(t)]^2 + [y'(s) - y'(t)]^2 + [z'(s) - z'(t)]^2 \lt 4 \sin^2 \frac{\alpha}{2}.
+            </md>
+            If the parentheses are expanded, we find for the cosine of the acute angle <m>(s, t)</m> between the tangents at <m>s</m> and <m>t</m>
+            <!-- Original: (6) -->
+            <md xml:id="ch4-eq-6" number="yes">
+                \cos(s, t) = x'(s)\, x'(t) + y'(s)\, y'(t) + z'(s)\, z'(t) \gt \cos\alpha,
+            </md>
+            and this angle is therefore less than <m>\alpha</m> on any portion of <m>C</m> of length less than <m>\delta</m>.
+        </p>
+        <p>
+            For plane regular arcs, we could infer that the tangents at such a portion of <m>C</m> make angles less than <m>\alpha</m> with the chord joining the end-points of the portion, for one of these tangents is parallel to the chord. But for arcs which are not plane, there need not be a tangent parallel to a chord, as may be seen by considering several turns of a helix. The fact subsists however as we now prove.
+        </p>
+        <!-- Original: Theorem II -->
+        <theorem xml:id="ch4-theorem-2">
+            <statement>
+                <p>
+                    Given a regular arc <m>C</m>, and a number <m>\alpha \gt 0</m>, there is a number <m>\delta \gt 0</m>, such that the tangent to <m>C</m> at any point of a portion of length less than <m>\delta</m>, makes with the chord joining the end-points of that portion an angle less than <m>\alpha</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- page 99 (PDF 113) -->
+            The same <m>\delta</m> as that determined in the proof of the previous theorem will serve. In fact, if we integrate both sides of the inequality <xref ref="ch4-eq-6"/> with respect to <m>s</m> from <m>s_1</m> to <m>s_2</m>, <m>0 \lt s_2 - s_1 \lt \delta</m>, we find
+            <md>
+                (x_2 - x_1)\, x'(t) + (y_2 - y_1)\, y'(t) + (z_2 - z_1)\, z'(t) \gt (s_2 - s_1) \cos\alpha.
+            </md>
+            If we divide by <m>c</m>, the length of the chord joining <m>s_1</m> and <m>s_2</m>, we have on the left the cosine of the acute angle <m>(c, t)</m> between the chord and the tangent at <m>t</m>, and on the right something not less than <m>\cos\alpha</m>. Hence if <m>s_1 \leqq t \leqq s_2</m>, the angle <m>(c, t)</m> is less than <m>\alpha</m>, as was to be proved.
+        </p>
+        <!-- Original: Theorem III -->
+        <theorem xml:id="ch4-theorem-3">
+            <statement>
+                <p>
+                    The projection of a regular arc on a plane to which it is nowhere perpendicular consists of a finite number of regular arcs.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We take for the regular arc <m>C</m> the parametric representation of Exercise <xref ref="ch4-ex-7-3" text="custom">3</xref>, the plane of projection being the <m>(x, y)</m>-plane. This is possible, since the properties there given for <m>x(s)</m>, <m>y(s)</m>, <m>z(s)</m> subsist if the axes are subjected to a rigid displacement. Since the arc is nowhere perpendicular to the <m>(x, y)</m>-plane, <m>|z'(s)| \lt 1</m>, and hence, by Exercise <xref ref="ch4-ex-7-5" text="custom">5</xref><!-- Original: footnote 1, page 99 --><fn>Or, see Osgood, <pubtitle>Funktionentheorie</pubtitle>, Chap. I, § 4, Theorem 2.</fn>, the maximum <m>\mu</m> of <m>|z'(s)|</m> is less than 1. Then, if <m>\sigma</m> is the length of arc of the projection <m>C_1</m> of <m>C</m>,
+            <md>
+                \sigma'^2(s) = x'^2(s) + y'^2(s) = 1 - z'^2(s) \geqq 1 - \mu^2.
+            </md>
+            Hence, with the proper sense chosen for the positive direction on <m>C_1</m>, <m>\sigma</m> is an always increasing function of <m>s</m> for <m>0 \leqq s \leqq l</m>, with continuous, nowhere vanishing derivative. The inverse function <m>s(\sigma)</m> therefore exists, and if 0 and <m>\lambda</m> are the values of <m>\sigma</m> corresponding to 0 and <m>l</m> of <m>s</m>, <m>s(\sigma)</m> is continuous and has a continuous derivative <m>\left(\text{namely } \frac{1}{\sigma'(s)}\right)</m> in the closed interval <m>(0, \lambda)</m>. Hence <m>C_1</m> is given by <m>x = x[s(\sigma)]</m>, <m>y = y[s(\sigma)]</m>, <m>z = 0</m>, the coördinates being continuous and continuously differentiable functions of <m>\sigma</m> on the closed interval <m>(0, \lambda)</m>.
+        </p>
+        <p>
+            It remains to show that <m>C_1</m> can be divided into a finite number of pieces on each of which the tangent turns by less than a right angle, for corresponding to each such piece there will be an orientation of the axes such that no tangent to the piece is perpendicular to the <m>x</m>-axis. The pieces will then be regular arcs, by Exercise <xref ref="ch4-ex-7-4" text="custom">4</xref>. But the coördinates of <m>C_1</m> expressed as functions of <m>\sigma</m> fulfill the conditions used in the proof of <xref ref="ch4-theorem-1"/>, hence that theorem is applicable to <m>C_1</m>, and <m>C_1</m> has the required property for <m>\alpha = \frac{\pi}{2}</m>.
+        </p>
+        <p>
+            A <em>regular curve</em> is a set of points consisting of a finite number of regular arcs arranged in order, and such that the terminal point of each arc (other than the last) is the initial point of the next following arc. The arcs have no other points in common, except that the terminal point
+            <!-- page 100 (PDF 114) -->
+            of the last arc may be the initial point of the first. In this case, the regular curve is a <em>closed curve</em>. Otherwise it is an <em>open curve</em>. Regular curves have no double points. This means that if <m>x = x(s)</m>, <m>y = y(s)</m>, <m>z = z(s)</m>, <m>0 \leqq s \leqq l</m>, is a parametric representation of the curve in terms of its length of arc, the equations
+            <md>
+                x(s) = x(t), \qquad y(s) = y(t), \qquad z(s) = z(t)
+            </md>
+            have no solutions other than <m>s = t</m> for <m>s</m> and <m>t</m> in the closed interval <m>(0, l)</m> if the curve is open, and only the two additional solutions <m>s = 0</m>, <m>t = l</m>, and <m>s = l</m>, <m>t = 0</m>, if the curve is closed. A curve without double points is called a <em>simple</em> curve.
+        </p>
+        <exercises xml:id="ch4-exercises-7">
+            <title>Exercise</title>
+            <!-- Original: Exercise 6, § 7 -->
+            <exercise xml:id="ch4-ex-7-6">
+                <statement>
+                    <p>
+                        Show that the following is an equivalent definition of regular curve: a regular curve is a set of points which admits a representation <m>x = x(t)</m>, <m>y = y(t)</m>, <m>z = z(t)</m>, <m>a \leqq t \leqq b</m>, where <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> are continuous and have piecewise continuous derivatives in the closed interval <m>(a, b)</m>, these derivatives never vanishing simultaneously, and where the equations <m>x(s) = x(t)</m>, <m>y(s) = y(t)</m>, <m>z(s) = z(t)</m> have no common solutions for <m>a \leqq s \lt t \leqq b</m>, except possibly the solution <m>s = a</m>, <m>t = b</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 8. Functions of Two Variables; Regular Surfaces -->
+    <section xml:id="ch4-two-variables">
+        <title>Functions of Two Variables; Regular Surfaces</title>
+        <p>
+            Functions of two variables will usually be defined at the points of plane regions. Of primary importance will be regular regions.
+        </p>
+        <p xml:id="ch4-regular-region-plane">
+            A <em>regular region</em> of the plane is a bounded closed region whose boundary is a closed regular curve.
+        </p>
+        <!-- Original: Exercise 1, § 8, page 100, under the heading "Exercise." (bold italic), in small type.  § 8 numbers its exercises 1 (page 100), 1, 2 (page 106), 2 (page 112). -->
+        <exercise xml:id="ch4-ex-8-100-1">
+            <statement>
+                <p>
+                    Which of the following are regular regions? a) the surface and circumference of a circle; b) the points exterior to and on the boundary of a circle; c) the points between two concentric circles, with the circumferences; d) the points <m>e^{\vartheta} \leqq \varrho \leqq e^{\vartheta + \pi}</m>, <m>\vartheta \geqq 0</m>; e)<!-- The letter is broken and prints like c; read as e, the next in the series. --> the region <m>x^2 + y^2 \leqq 4</m>, <m>y \geqq x \sin \frac{1}{x}</m> for <m>x \neq 0</m>, <m>y \geqq 0</m> for <m>x = 0</m>.<!-- The not-equal sign is the old form, an equals sign crossed by a vertical stroke. -->
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            A regular region <m>R</m> is the <em>sum</em> of the regular regions <m>R_1, R_2, \dots R_n</m>, provided every point of <m>R</m> is in one of the regions <m>R_i</m>, every point of each <m>R_i</m> is in <m>R</m>, and no two of the regions <m>R_i</m> have common points other than as follows: a regular arc of the boundary of one of these regions and a regular arc of the boundary of another may either coincide, or have one or both end points in common.
+        </p>
+        <p>
+            Let <m>R</m> denote a regular region of the <m>(x, y)</m>-plane. We say that <m>f(x, y)</m> is <em>continuous in <m>R</m></em> provided it is continuous at every point of <m>R</m>.
+        </p>
+        <p>
+            We say that <m>f(x, y)</m> is <em>continuously differentiable in <m>R</m></em>, or has <em>continuous partial derivatives of the first order in <m>R</m></em>, provided it is continuous in <m>R</m> and provided its partial derivatives of the first order with respect to <m>x</m> and <m>y</m> exist at all interior points of <m>R</m> and there coincide each with a function which is continuous in <m>R</m>.
+        </p>
+        <p>
+            <!-- page 101 (PDF 115) -->
+            We say that <m>f(x, y)</m> is <em>piecewise continuous</em> in <m>R</m>, provided <m>R</m> is the sum of a finite number of regular regions in the interior of each of which <m>f(x, y)</m> coincides with a function which is continuous in that sub-region. It may be noted that on the common boundary of two sub-regions, <m>f(x, y)</m> need not be defined. A function which is 1 for <m>x^2 + y^2 \leqq a^2</m>, <m>y \gt 0</m>, and <m>-1</m> for <m>x^2 + y^2 \leqq a^2</m>, <m>y \lt 0</m>, is piecewise continuous in the circle.
+        </p>
+        <p>
+            We say that <m>f(x, y)</m> <em>is piecewise differentiable</em>, or <em>has piecewise continuous partial derivatives of the first order</em> in <m>R</m>, provided <m>R</m> is the sum of a finite number of regular regions in each of which <m>f(x, y)</m> is continuously differentiable.
+        </p>
+        <p>
+            The above definitions concerning functions depend on a system of axes in the <m>(x, y)</m>-planes, although they deal with functions defined on sets of points whose coördinates may well be measured from other axes. It is important for us to know that a function satisfying any of these definitions continues to do so when the axes undergo a rigid displacement. This is the case. For if we make such a change of axes
+            <md>
+                <mrow>x \amp = a + \xi\cos\alpha - \eta\sin\alpha,</mrow>
+                <mrow>y \amp = b + \xi\sin\alpha + \eta\cos\alpha,</mrow>
+            </md>
+            <m>f(x, y)</m> will become a function <m>\Phi(\xi, \eta)</m>. If <m>f(x, y)</m> is continuous in any region, <m>\Phi(\xi, \eta)</m> will be continuous in that region. If <m>f(x, y)</m> has continuous partial derivatives of the first order in the interior of any region, <m>\Phi(\xi, \eta)</m> will have the derivatives
+            <md>
+                <mrow>\frac{\partial\Phi}{\partial\xi} \amp = \frac{\partial f}{\partial x}\cos\alpha + \frac{\partial f}{\partial y}\sin\alpha,</mrow>
+                <mrow>\frac{\partial\Phi}{\partial\eta} \amp = -\frac{\partial f}{\partial x}\sin\alpha + \frac{\partial f}{\partial y}\cos\alpha,</mrow>
+            </md>
+            in the interior of that region, and they will also be continuous there. If in one case the derivatives coincide with functions which are continuous in the closed region, they will also in the other case.
+        </p>
+        <!-- Original: italic run-in head "The Triangulation of Regular Regions." -->
+        <paragraphs xml:id="ch4-triangulation">
+            <title>The Triangulation of Regular Regions</title>
+            <p>
+                A regular region may be complicated in character, and it will be useful to have a means of dividing it into simple parts. We proceed to a consideration of this question.
+            </p>
+            <!-- Original: Theorem IV -->
+            <theorem xml:id="ch4-theorem-4">
+                <statement>
+                    <p>
+                        Given a regular region <m>R</m>, and a number <m>\delta \gt 0</m>, it is possible to resolve <m>R</m> into a sum of regular sub-regions <m>\sigma</m> with the properties
+                        <ol marker="a)">
+                            <li>
+                                <p>
+                                    each sub-region is bounded by three regular arcs,
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    no sub-region has a reëntrant vertex,
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    the maximum chord of the sub-regions is less than <m>\delta</m>.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                A regular region has a <em>reëntrant vertex</em> at <m>P</m> if, as its boundary is traversed with the region to the left, the forward pointing tangent vector has at <m>P</m> an abrupt change in direction toward the right. The process
+                <!-- page 102 (PDF 116) -->
+                of resolving <m>R</m> into the sub-regions of the theorem will be referred to as the <em>triangulation</em> of <m>R</m>.
+            </p>
+            <p>
+                The triangulation is accomplished by first cutting off triangular regions at the vertices of <m>R</m>, and then cutting out triangular regions along the edges, so that what is left of <m>R</m> is bounded by straight lines. The polygonal region is then easily triangulated.
+            </p>
+            <p>
+                We first interpolate vertices on the boundary <m>C</m> of <m>R</m>, finite in number, and such that between two adjacent vertices, <m>C</m> turns by less than 15<degree/> (<xref ref="ch4-figure-15a" text="custom">fig. 15a</xref>). This is possible, by <xref ref="ch4-theorem-1"/>. We then determine a number <m>\eta \gt 0</m>, which does not exceed the minimum distance between any two non-adjacent arcs of <m>C</m>, the arcs being regarded as terminated by the original and the interpolated vertices. With a radius <m>r</m>, less than either <m>\delta</m> or <m>\frac{\eta}{3}</m>, we describe about each vertex a circle. These circles will have no points in common, and each will be cut by no arcs of <m>C</m> other than the two terminating at its center.
+            </p>
+            <!-- Original: Figs. 15a, 15b, 15c, page 102, side by side -->
+            <figure xml:id="ch4-figure-15a">
+                <caption/>
+                <image source="ch4-figure-15a" width="31%">
+                    <description>
+                        <p>A regular region <m>R</m>, hatched, whose upper boundary is a curved line running from left to right and then turning down at the right. Small circles are drawn about vertices placed along the boundary, each circle centered on the boundary curve.</p>
+                    </description>
+                </image>
+            </figure>
+            <figure xml:id="ch4-figure-15b">
+                <caption/>
+                <image source="ch4-figure-15b" width="35%">
+                    <description>
+                        <p>A circle about a vertex where two boundary arcs meet at a small angle, entering from the left; a horizontal line, the bisector of the angle, runs from the left through the vertex at the center of the circle. A short line perpendicular to the bisector cuts off the narrow region near the vertex, labelled <m>\sigma</m>. The part of the region to the left is hatched.</p>
+                    </description>
+                </image>
+            </figure>
+            <figure xml:id="ch4-figure-15c">
+                <caption/>
+                <image source="ch4-figure-15c" width="30%">
+                    <description>
+                        <p>A circle about a vertex where two boundary arcs meet at a large angle. Two radii drawn from the vertex into the region divide it; two small triangles labelled <m>\sigma</m> are cut off next to the arcs, and the rest of the region inside the circle is hatched.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Suppose the arcs entering one of these circles meet at an angle not greater than 60<degree/> (<xref ref="ch4-figure-15b" text="custom">fig. 15b</xref>). Then the tangents to these arcs at points within the circle will make with the bisector of the angle at the vertex, angles which never exceed 45<degree/>. A perpendicular to the bisector, at a distance <m>\frac{r}{2}</m> from the vertex, will cut off from <m>R</m> a region <m>\sigma</m> with the required properties. The rest of <m>R</m> will have a straight line segment as a portion of its boundary, met by the adjacent arcs at angles differing from a right angle by not more than 45<degree/>.
+            </p>
+            <p>
+                If the arcs entering a circle meet at an angle greater than 60<degree/>, we draw from the vertex into <m>R</m> two radii, each making an angle 30<degree/> with one of the arcs at the center (<xref ref="ch4-figure-15c" text="custom">fig. 15c</xref>). We then cut off from <m>R</m> two triangles <m>\sigma</m> in the way just indicated, each bounded by an arc and two straight lines. The rest of <m>R</m> in the neighborhood of the vertex has a polygonal boundary.
+            </p>
+            <p>
+                After all such triangular regions have been removed from <m>R</m> at its vertices, the boundary <m>C'</m> of the portion <m>R'</m> of <m>R</m> which remains has the property that such of its arcs as remain never turn by more than 15<degree/>, and are flanked by straight lines which meet them at angles which are not reëntrant and differ from right angles by not more than 45<degree/>. No two curved arcs of <m>C'</m> have common points. No curved arc has points
+                <!-- page 103 (PDF 117) -->
+                other than its end-points in common with a straight line segment of <m>C'</m> because all such segments are interior to the circles, and the construction within the circles has avoided this. Hence there is a number <m>\eta' \gt 0</m>, such that any curved arc of <m>C'</m> has a distance greater than <m>\eta'</m> from any non-adjacent arc of <m>C'</m>, curved or straight.
+            </p>
+            <p>
+                We now interpolate on the curved arcs of <m>C'</m> a finite number of vertices so that these arcs are divided into parts whose chords never exceed the smaller of the numbers <m>\frac{\eta'}{3}</m> or <m>\delta</m>. With the chords of the sub-arcs as diagonals, we construct rhombuses whose sides make with the chords angles of 30<degree/> (<xref ref="ch4-figure-15d" text="custom">fig. 15d</xref>). As the arcs do not differ in direction from their chords by more than 15<degree/>, the rhombuses do not contain points of the straight line segments of <m>C'</m> in their interiors. As each rhombus lies within a distance <m>\frac{\eta'}{3}</m> of its arc, none has points in common with another belonging to a different arc of <m>C'</m>. Finally, the rhombuses belonging to a single arc of <m>C'</m> have no interior points in common, since that arc, on which their longer diagonals lie, turns by less than 15<degree/>.
+            </p>
+            <!-- Original: Fig. 15d, page 103 -->
+            <figure xml:id="ch4-figure-15d">
+                <caption/>
+                <image source="ch4-figure-15d" width="47%">
+                    <description>
+                        <p>A curved arc of the boundary, the region above it hatched, flanked at both ends by straight lines rising outward. Along the arc a row of rhombuses is drawn, their longer diagonals the chords of the sub-arcs; the lower halves of the rhombuses are dashed. The parts of the rhombuses inside the region are labelled <m>\sigma</m>.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                The regions common to <m>R'</m> and the rhombuses are regular regions <m>\sigma</m>. After their removal, the rest of <m>R'</m> is bounded by a finite number of straight line segments. If the lines of these segments are prolonged through <m>R'</m>, they cut the polygonal region into a finite number of convex polygons. Each of these may then be triangulated by joining its vertices to an interior point. If the resulting triangles are too large, they may be quartered by joining the mid-points of their sides, and this process repeated, if necessary, until their maximum chord is less than <m>\delta</m>. The triangulation of <m>R</m> is thus accomplished.
+            </p>
+            <p>
+                The triangular regions <m>\sigma</m> have further properties, one of which we shall need. It is as follows.
+            </p>
+            <!-- Original: Theorem V -->
+            <theorem xml:id="ch4-theorem-5">
+                <statement>
+                    <p>
+                        If <m>A</m> and <m>B</m> are any two points of an arbitrary one of the regions <m>\sigma</m>, they can be connected by a regular curve <m>\gamma</m>, all of whose points, with the possible exception of <m>A</m> and <m>B</m>, are interior to this region <m>\sigma</m>, and whose length does not exceed <m>2c</m>, where <m>c</m> is the length of the chord <m>AB</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The regions <m>\sigma</m> are of three types, the construction of <m>\gamma</m> varying according to the type. First, there are the regions cut out, from the region <m>R</m> which was triangulated, at the vertices (<xref ref="ch4-figure-16a" text="custom">fig. 16a</xref>). These can be characterized as follows, the <m>x</m>-axis being taken along the bisector of the angle at the vertex:
+                <md>
+                    <mrow>\text{a)} \amp \qquad f(x) \leqq y \leqq \varphi(x), \quad 0 \leqq x \leqq a,</mrow>
+                    <mrow>\text{where} \amp \qquad f(0) = \varphi(0) = 0, \quad f(x) \lt \varphi(x) \quad \text{for} \quad 0 \lt x \leqq a,</mrow>
+                </md>
+                <!-- page 104 (PDF 118) -->
+                and where <m>f(x)</m> and <m>\varphi(x)</m> are continuously differentiable in the closed interval <m>(0, a)</m>. Moreover, the curves <m>y = f(x)</m> and <m>y = \varphi(x)</m> turn by less than 15<degree/>.
+            </p>
+            <p>
+                Secondly, we have the parts of rhombuses (<xref ref="ch4-figure-16b" text="custom">fig. 16b</xref>). Choosing the chord of the curved side as <m>x</m>-axis, we may characterize <m>\sigma</m> as follows:
+                <!-- A speck stands after the comma at the end of the first line. -->
+                <md>
+                    <mrow>\text{b)} \amp \qquad f(x) \leqq y \leqq \frac{1}{\sqrt{3}} x, \quad 0 \leqq x \leqq \frac{a}{2},</mrow>
+                    <mrow>\amp \qquad f(x) \leqq y \leqq \frac{1}{\sqrt{3}} (a - x), \quad \frac{a}{2} \leqq x \leqq a,</mrow>
+                </md>
+                where
+                <md>
+                    f(0) = f(a) = 0, \quad f(x) \lt \frac{1}{\sqrt{3}} x, \quad f(x) \lt \frac{1}{\sqrt{3}} (a - x) \quad \text{for} \quad 0 \lt x \lt a,
+                </md>
+            </p>
+            <!-- Original: Figs. 16a, 16b, page 104, side by side -->
+            <figure xml:id="ch4-figure-16a">
+                <caption/>
+                <image source="ch4-figure-16a" width="28%">
+                    <description>
+                        <p>A region of type a) cut off at a vertex. From the origin <m>O</m> at the left, an upper curve labelled <m>y = f(x)</m> and a lower curve labelled <m>y = \varphi(x)</m> spread to the right, where they are joined by a vertical segment labelled <m>x = a</m>; a horizontal line, the <m>x</m>-axis, runs from <m>O</m> between them. A vertical axis rises at the left.</p>
+                    </description>
+                </image>
+            </figure>
+            <figure xml:id="ch4-figure-16b">
+                <caption/>
+                <image source="ch4-figure-16b" width="58%">
+                    <description>
+                        <p>A region of type b), part of a rhombus. From the origin <m>O</m> a line labelled <m>y = \frac{1}{\sqrt{3}} x</m> rises to an apex, from which a line labelled <m>y = \frac{1}{\sqrt{3}} (a - x)</m> falls to the point <m>(a, 0)</m> on the <m>x</m>-axis. A wavy curve labelled <m>y = f(x)</m> runs from <m>O</m> to <m>(a, 0)</m> close to the axis, first above and then below it. A vertical axis rises at <m>O</m>.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                and where <m>f(x)</m> is continuously differentiable in the closed interval <m>(0, a)</m>. Moreover, the curve <m>y = f(x)</m> turns by less than 15<degree/>.
+            </p>
+            <p>
+                Finally, we have the type
+            </p>
+            <p>
+                c) <m>\sigma</m> is bounded by three straight lines.
+            </p>
+            <p>
+                We first reduce the problem of constructing <m>\sigma</m> to the case in which <m>A</m> and <m>B</m> are interior to <m>\sigma</m>, if they are not so at the outset. Suppose <m>A</m> is a boundary point. Unless it is a vertex at which the sides are tangent, we can draw a straight line segment into <m>\sigma</m>, and take on it an interior point <m>A'</m> distant from <m>A</m> less than <m>0.1c</m><!-- The decimal points of 0.1c, 1.2c, 1.8c and 1.5c here and on page 105 are raised points in the print (0·1c). -->. If <m>A</m> is a vertex where the sides are tangent, <m>\sigma</m> must be of type (a), and <m>A</m> must be the origin in the representation given. We may then draw into <m>\sigma</m> the regular curve
+                <md>
+                    y = \frac{f(x) + \varphi(x)}{2},
+                </md>
+                and take upon it a point <m>A'</m> whose distance from <m>A</m> along the curve is less than <m>0.1c</m>. If <m>B</m> is also a boundary point, we construct in the same way an interior point <m>B'</m>. The chord <m>c' = A'B'</m> cannot then exceed <m>1.2c</m>. The theorem will be proved when it has been shown possible to connect <m>A'</m> and <m>B'</m> by a curve <m>\gamma'</m> whose length does not exceed <m>1.8c</m>, and this will be the case if its length does not exceed <m>1.5c'</m>. Let us therefore drop the primes, and show that any two interior points <m>A</m> and <m>B</m> of <m>\sigma</m> can be connected by a regular curve <m>\gamma</m> entirely interior to <m>\sigma</m> and of length not more than <m>1.5c</m>, <m>c</m> being the distance <m>AB</m>.
+            </p>
+            <p>
+                <!-- page 105 (PDF 119) -->
+                If <m>\sigma</m> is of type (c), the chord <m>AB</m> will serve for <m>\gamma</m>. If <m>\sigma</m> is of type (b), the chord <m>AB</m> cannot have points in common with the upper, or straight line parts of the boundary, and hence will again serve as <m>\gamma</m> unless it meets the curve <m>y = f(x)</m>. This cannot occur if <m>AB</m> is vertical, so that <m>AB</m> has a representation <m>y = ax + b</m>, <m>x_1 \leqq x \leqq x_2</m>. Now the distance <m>ax + b - f(x)</m> of a point of <m>AB</m> above the lower boundary of <m>\sigma</m>, measured vertically, is positive at <m>x_1</m> and <m>x_2</m>. Let <m>\eta \gt 0</m> be less than the smaller of the values of this function at <m>x_1</m> and <m>x_2</m>, and also less than the minimum of the differences
+                <md>
+                    \frac{1}{\sqrt{3}} x - f(x) \quad \text{and} \quad \frac{1}{\sqrt{3}} (a - x) - f(x) \quad \text{for} \quad x_1 \leqq x \leqq x_2.
+                </md>
+                Then the curve <m>y = f(x) + \eta</m> is interior to <m>\sigma</m> for <m>x_1 \leqq x \leqq x_2</m>, and lies below <m>A</m> and <m>B</m>, but above <m>AB</m> at some intermediate points. Let <m>A'</m> and <m>B'</m> be its intersections with <m>AB</m> with least and greatest <m>x</m>, respectively. We take as <m>\gamma</m> the straight piece <m>AA'</m>, the arc of <m>y = f(x) + \eta</m> between <m>A'</m> and <m>B'</m>, and the straight piece <m>B'B</m>. Then <m>\gamma</m> is regular, is entirely interior to <m>\sigma</m>, and its direction never deviates from that of the <m>x</m>-axis by more than 15<degree/>, because <m>AB</m> is a secant of the curve <m>y = f(x)</m>, and so is parallel to a tangent, and the same is true of the <m>x</m>-axis. Hence the length of <m>\gamma</m> does not exceed <m>c \sec 15^{\circ} \lt 1.5c</m>, as required.
+            </p>
+            <p>
+                If <m>\sigma</m> is of type (a), the chord will again serve unless it meets one or both of the arcs <m>y = f(x)</m>, <m>y = \varphi(x)</m>. If it meets the first, say, a portion of the chord <m>AB</m> may be replaced by a curve <m>y = f(x) + \eta</m>, between the points <m>A'</m> and <m>B'</m> of <m>AB</m>. If the chords <m>AA'</m> or <m>B'B</m> or both, are met by the curve <m>y = \varphi(x)</m>, portions of such a chord may be replaced by a curve <m>y = \varphi(x) - \eta</m>. We shall then have a regular curve <m>\gamma</m>, entirely within <m>\sigma</m>, connecting <m>A</m> and <m>B</m>, whose direction never deviates from that of the <m>x</m>-axis by more than 45<degree/>, and whose length therefore does not exceed <m>\sqrt{2} c \lt 1.5c</m>. The theorem is thus established.
+            </p>
+        </paragraphs>
+        <!-- Original: italic run-in head "Regular Surface Elements." -->
+        <paragraphs xml:id="ch4-regular-surface-elements">
+            <title>Regular Surface Elements</title>
+            <p>
+                We now turn to the definition and the consideration of the more important properties of regular surface elements, from which regular surfaces are built as were regular curves from regular arcs.
+            </p>
+            <p>
+                A <em>regular surface element</em> is a set of points which, for some orientation of the axes, admits a representation
+                <!-- Original: (7) -->
+                <md xml:id="ch4-eq-7" number="yes">
+                    z = f(x, y), \qquad (x, y) \text{ in } R,
+                </md>
+                where <m>R</m> is a regular region of the <m>(x, y)</m>-plane, and where <m>f(x, y)</m> is continuously differentiable in <m>R</m>.
+            </p>
+            <p>
+                We call such a representation a <em>standard representation</em>. The <em>boundary</em> of the regular surface element is the set of those of its points <m>(x, y, z)</m> for which <m>(x, y)</m> is on the boundary of <m>R</m>.
+            </p>
+            <!-- page 106 (PDF 120) -->
+            <!-- Original: Exercise 1, § 8, page 106, under the heading "Exercises." (bold italic) that covers Exercises 1, 2, in small type -->
+            <exercise xml:id="ch4-ex-8-106-1">
+                <statement>
+                    <p>
+                        Let <m>\gamma</m> be a plane regular arc all of whose points are interior to <m>R</m>. Show that <m>\gamma</m> is the projection of a regular arc on the regular surface element<!-- So printed, with no point at the end. -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 8, page 106 -->
+            <exercise xml:id="ch4-ex-8-106-2">
+                <statement>
+                    <p>
+                        Show that the direction cosines of the upward pointing normal to the regular surface element are continuous functions of <m>(x, y)</m> in <m>R</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Theorem VI -->
+            <theorem xml:id="ch4-theorem-6">
+                <statement>
+                    <p>
+                        The boundary of a regular surface element <m>E</m> is a regular curve <m>C</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Consider one of the regular arcs of the boundary of <m>R</m>. As <m>f(x, y)</m> remains continuously differentiable when the axes of <m>x</m> and <m>y</m> are rotated, we may assume that this arc <m>\gamma</m> has the standard representation
+                <md>
+                    y = \varphi(x), \qquad 0 \leqq x \leqq a,
+                </md>
+                where <m>\varphi(x)</m> has a continuous derivative in the closed interval <m>(0, a)</m>. The corresponding portion of <m>C</m> is given by
+                <md>
+                    y = \varphi(x), \qquad z = f[x, \varphi(x)], \qquad 0 \leqq x \leqq a,
+                </md>
+                and <m>f[x, \varphi(x)]</m> is clearly continuous. It must be shown to have a continuous derivative in the closed interval <m>(0, a)</m>.
+            </p>
+            <!-- Original: Fig. 17, page 106 -->
+            <figure xml:id="ch4-figure-17">
+                <caption/>
+                <image source="ch4-figure-17" width="48%">
+                    <description>
+                        <p>A boundary arc <m>\gamma</m> of the region <m>R</m>, labelled <m>y = \varphi(x)</m>, running nearly horizontally, with the point <m>(x_0, y_0)</m> on it and a nearby point <m>(x_1, y_1)</m>. A U-shaped curve <m>\gamma'</m>, labelled <m>y = \varphi(x) + (x - x_0)^2</m>, touches the arc at <m>(x_0, y_0)</m> and rises above it on both sides. A vertical segment joins <m>(x_1, y_1)</m> to the point <m>(x_1, y_2)</m> of <m>\gamma'</m> above it. A vertical line is drawn at the left.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Let <m>(x_0, y_0)</m> be a point of <m>\gamma</m>, for the present not an end point, and let us suppose the axes chosen so that <m>R</m> lies above <m>\gamma</m> in the neighborhood of <m>(x_0, y_0)</m> (<xref ref="ch4-figure-17" text="custom">fig. 17</xref>). Then, since the boundary of <m>R</m> is free from double points, the curve <m>\gamma'</m>
+                <md>
+                    y = \varphi(x) + (x - x_0)^2,
+                </md>
+                lies, for sufficiently small <m>|x - x_0|</m>, within <m>R</m> except for <m>x = x_0</m>. Now let <m>(x_1, y_1)</m> be a second point of <m>\gamma</m>, near <m>(x_0, y_0)</m>, and let <m>(x_1, y_2)</m> be the point of <m>\gamma'</m> with the same abscissa. Let <m>z_0 = f(x_0, y_0)</m>, <m>z_1 = f(x_1, y_1)</m>, and <m>z_2 = f(x_1, y_2)</m>. Then
+                <md>
+                    z_1 - z_2 = \int_{y_2}^{y_1} \frac{\partial f(x_1, y)}{\partial y}\, dy = f_y(x_1, y')(y_1 - y_2) = -f_y(x_1, y')(x_1 - x_0)^2,
+                </md>
+                where we have used the law of the mean and the values <m>y_1 = \varphi(x_1)</m> and <m>y_2 = \varphi(x_1) + (x_1 - x_0)^2</m>. Also, integrating along <m>\gamma'</m>, we find
+                <md>
+                    <mrow>z_2 - z_0 \amp = \int_{x_0}^{x_1} \frac{df}{dx}\, dx = \int_{x_0}^{x_1} \left\{\frac{\partial f}{\partial x} + \frac{\partial f}{\partial y}[\varphi'(x) + 2(x - x_0)]\right\} dx</mrow>
+                    <mrow>\amp = f_x(x'', y'')(x_1 - x_0) + f_y(x'', y'')[\varphi'(x'') + 2(x'' - x_0)](x_1 - x_0).</mrow>
+                </md>
+                Adding the last two equations and dividing by <m>x_1 - x_0</m>, we find
+                <md>
+                    \frac{z_1 - z_0}{x_1 - x_0} = f_x(x'', y'') + f_y(x'', y'')[\varphi'(x'') + 2(x'' - x_0)] - f_y(x_1, y')(x_1 - x_0).
+                </md>
+                <!-- page 107 (PDF 121) -->
+                As <m>x_1</m> approaches <m>x_0</m> the points at which mean values are taken approach <m>(x_0, y_0)</m>, and since <m>f(x, y)</m> is continuously differentiable, its partial derivatives approach values which we may regard as defining these derivatives on the boundary of <m>R</m>. The result is
+                <md>
+                    \frac{dz}{dx} = \frac{\partial f}{\partial x} + \frac{\partial f}{\partial y}\varphi'(x).
+                </md>
+                Thus at points of <m>\gamma</m> other than end-points, <m>z</m> has a derivative with respect to <m>x</m> which is given by the ordinary rules for composite functions. From the form of the result, it is clear that this derivative coincides in the interior of <m>(0, a)</m> with a function which is continuous in the closed interval. Hence <m>z</m> has a continuous derivative with respect to <m>x</m> in the closed interval and the part of <m>C</m> corresponding to <m>\gamma</m> is a regular arc. As <m>C</m> is made up of a finite number of regular arcs, suitably ordered, with only end points in common, it is a regular curve, as was to be proved.
+            </p>
+            <p>
+                We have seen that a regular arc admits a standard representation with any orientation of the axes such that the curve is nowhere perpendicular to the <m>x</m>-axis (Exercises <xref ref="ch4-ex-7-3" text="custom">3</xref> and <xref ref="ch4-ex-7-4" text="custom">4</xref>, <xref ref="ch4-ex-7-3" text="custom">p. 98</xref>). A similar situation is not present in the case of regular surface elements. Consider, for example, the helicoidal surface
+                <md>
+                    z = \tan^{-1}\frac{y}{x}, \qquad -\pi \lt z \leqq \pi, \qquad (x, y) \text{ in } R,
+                </md>
+                where <m>R</m> is given in polar coördinates by
+                <md>
+                    -\pi + \alpha \leqq \varphi \leqq \pi - \alpha, \quad 1 \leqq \varrho \leqq 2, \qquad (0 \lt \alpha).
+                </md>
+                If <m>\alpha</m> is very small, it is possible to tilt the axes very slightly in such a way that the new <m>z</m>-axis cuts the surface element twice, so that a standard representation is not possible with the new orientation of the axes. It is true, however, that any regular surface element can be divided into a finite number of regular surface elements, such that each admits a standard representation, with much latitude of choice in the orientation of the axes. We proceed to a study of this question, deriving first a lemma which will be of repeated use to us.
+            </p>
+            <!-- Original: bold run-in head "Schwarz' Inequality." with an italic statement, unnumbered; the text calls it a lemma -->
+            <lemma xml:id="ch4-lemma-schwarz">
+                <title>Schwarz' Inequality</title>
+                <statement>
+                    <p>
+                        Let <m>f(x)</m> and <m>\varphi(x)</m> be two real functions, piecewise continuous on <m>(a, b)</m>. Then
+                        <!-- Original: (8) -->
+                        <md xml:id="ch4-eq-8" number="yes">
+                            \left[\int_a^b f(x)\, \varphi(x)\, dx\right]^2 \leqq \int_a^b f^2(x)\, dx \int_a^b \varphi^2(x)\, dx.
+                        </md>
+                    </p>
+                </statement>
+            </lemma>
+            <p>
+                A similar relation holds for functions of several variables, and functions less restricted than the above. But for present needs the formulation given is sufficient. To derive the inequality, we introduce two real parameters, <m>\lambda</m> and <m>\mu</m>, and observe that the integral
+                <md>
+                    \int_a^b [\lambda f(x) + \mu\varphi(x)]^2\, dx
+                </md>
+                <!-- page 108 (PDF 122) -->
+                is never negative, the integrand being the square of a real function. Accordingly, the quadratic function of <m>\lambda</m> and <m>\mu</m> obtained by expanding the integrand,
+                <md>
+                    \lambda^2 \int_a^b f^2(x)\, dx + 2\lambda\mu \int_a^b f(x)\, \varphi(x)\, dx + \mu^2 \int_a^b \varphi^2(x)\, dx
+                </md>
+                cannot have real distinct factors, for otherwise <m>\lambda</m> and <m>\mu</m> could be chosen so that these factors would have opposite signs. Hence the square of the coefficient of <m>\lambda\mu</m> is less than or equal to the product of the coefficients of <m>\lambda^2</m> and <m>\mu^2</m>, and this gives the desired relation.
+            </p>
+            <!-- Original: Theorem VII -->
+            <theorem xml:id="ch4-theorem-7">
+                <statement>
+                    <p>
+                        Any regular surface element <m>E</m> can be divided into a finite number of regular surface elements <m>e</m>, each with the property that if any system of coördinate axes be taken, in which the <m>z</m>-axis does not make an angle of more than 70<degree/> with any normal to <m>e</m>, <m>e</m> admits a standard representation with this system of axes.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Starting with the standard representation <xref ref="ch4-eq-7"/> for <m>E</m>, we determine a number <m>\delta \gt 0</m>, such that if <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> are any two points of <m>R</m> whose distance apart does not exceed <m>\delta</m>,
+                <!-- Original: (9) -->
+                <!-- UNREADABLE: PDF 122, equation (9): the subscript of the first f has not printed (a blank space follows the f, zoomed at 800 dpi). Supplied as x_2, which the second term (f_{y_2} - f_{y_1}) and the use of (9) on page 109 require. -->
+                <md xml:id="ch4-eq-9" number="yes">
+                    (f_{x_2} - f_{x_1})^2 + (f_{y_2} - f_{y_1})^2 \lt \frac{1}{16}\cos^2 75^{\circ}.
+                </md>
+                This is possible since the partial derivatives of <m>f(x, y)</m> are uniformly continuous in <m>R</m>. We then triangulate <m>R</m> in accordance with <xref ref="ch4-theorem-4"/>, so that the maximum chord of the sub-regions <m>\sigma</m> of <m>R</m> is less than <m>\delta</m>. Then the surface element <m>e</m>
+                <md>
+                    z = f(x, y), \qquad (x, y) \text{ in } \sigma
+                </md>
+                is regular, <m>\sigma</m> being any one of the sub-regions of <m>R</m> given by the triangulation. We shall show that <m>e</m> has the properties required by the theorem.
+            </p>
+            <p>
+                We first seek limits to the angle which any chord <m>AB</m> of <m>e</m> makes with the normal to <m>e</m> at <m>A</m>. Let <m>A</m> have the coördinates <m>(x_1, y_1, z_1)</m> and <m>B</m>, <m>(x_2, y_2, z_2)</m>, and let <m>c</m> denote the length of the chord. The direction cosines of the chord, and of the normal to <m>e</m> at <m>A</m> are
+                <md>
+                    \frac{x_2 - x_1}{c}, \quad \frac{y_2 - y_1}{c}, \quad \frac{z_2 - z_1}{c},
+                </md>
+                and
+                <md>
+                    \frac{-f_{x_1}}{\sqrt{1 + f_{x_1}^2 + f_{y_1}^2}}, \quad \frac{-f_{y_1}}{\sqrt{1 + f_{x_1}^2 + f_{y_1}^2}}, \quad \frac{1}{\sqrt{1 + f_{x_1}^2 + f_{y_1}^2}},
+                </md>
+                so that the acute angle <m>(c, n)</m> between chord and normal is given by
+                <md>
+                    \cos(c, n) = \left|\frac{(z_2 - z_1) - f_{x_1}(x_2 - x_1) - f_{y_1}(y_2 - y_1)}{c\sqrt{1 + f_{x_1}^2 + f_{y_1}^2}}\right|.
+                </md>
+                The points <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> can be connected, by <xref ref="ch4-theorem-5"/>, by a regular curve <m>\gamma</m>, interior, except possibly for its end-points, to <m>\sigma</m>, and of
+                <!-- page 109 (PDF 123) -->
+                length not more than twice the distance of these points, and so certainly not more than <m>2c</m>. Let <m>x = x(s)</m>, <m>y = y(s)</m> be the parametric equations of <m>\gamma</m>, the length of arc <m>s</m> being measured from <m>(x_1, y_1)</m>. Then <m>x(s)</m>, <m>y(s)</m> and <m>z = f[x(s), y(s)]</m> are continuously differentiable in the closed interval <m>(0, l)</m>, <m>l</m> being the length of <m>\gamma</m>. Hence
+                <md>
+                    z_2 - z_1 = \int_0^l \frac{dz}{ds}\, ds = \int_0^l [f_x x'(s) + f_y y'(s)]\, ds.
+                </md>
+                The remaining terms in the numerator of the expression for <m>\cos(c, n)</m> can also be expressed as an integral over <m>\gamma</m>. For <m>f_{x_1}</m> and <m>f_{y_1}</m> are constants, and
+                <md>
+                    x_2 - x_1 = \int_0^l x'(s)\, ds, \qquad y_2 - y_1 = \int_0^l y'(s)\, ds,
+                </md>
+                so that
+                <md>
+                    f_{x_1}(x_2 - x_1) + f_{y_1}(y_2 - y_1) = \int_0^l [f_{x_1} x'(s) + f_{y_1} y'(s)]\, ds,
+                </md>
+                and
+                <md>
+                    \cos(c, n) = \frac{\left|\displaystyle\int_0^l [(f_x - f_{x_1})\, x'(s) + (f_y - f_{y_1})\, y'(s)]\, ds\right|}{c\sqrt{1 + f_{x_1}^2 + f_{y_1}^2}}.
+                </md>
+                Applying Schwarz' inequality to the integral of the first term in the numerator, we find
+                <md>
+                    \left[\int_0^l (f_x - f_{x_1})\, x'(s)\, ds\right]^2 \leqq \int_0^l (f_x - f_{x_1})^2\, ds \int_0^l x'^2(s)\, ds \lt \frac{1}{16}\cos^2 75^{\circ}\, l \cdot l,
+                </md>
+                because of the inequality <xref ref="ch4-eq-9"/> and the fact that <m>|x'(s)| \leqq 1</m>. Hence
+                <md>
+                    \left|\int_0^l (f_x - f_{x_1})\, x'(s)\, ds\right| \lt \frac{l}{4}\cos 75^{\circ}.
+                </md>
+                A similar inequality holds for the integral of the second term, and hence
+                <md>
+                    \cos(c, n) \lt \frac{l}{2c}\cos 75^{\circ} \leqq \cos 75^{\circ},
+                </md>
+                since <m>l \leqq 2c</m>. <em>Thus the angle between any chord of <m>e</m> and the normal to <m>e</m> at one end of the chord differs from a right angle by less than 15<degree/>.</em>
+            </p>
+            <p>
+                Suppose now that the axes of the system of coördinates <m>(\xi, \eta, \zeta)</m> are selected in any way subject to the restriction that the <m>\zeta</m>-axis does not make an angle of more than 70<degree/> with any normal to <m>e</m> (<xref ref="ch4-figure-18" text="custom">fig. 18</xref>). Then no chord of <m>e</m> can make with the <m>\zeta</m>-axis an angle of less than 5<degree/>, and hence <em>no parallel to the <m>\zeta</m>-axis can meet <m>e</m> twice.</em>
+            </p>
+            <p>
+                <!-- page 110 (PDF 124) -->
+                This means that if <m>\tau</m> is the set of points which is the projection of <m>e</m> on the <m>(\xi, \eta)</m>-plane, and <m>(\xi, \eta, \zeta)</m> are the coördinates of a variable point on <m>e</m>, <m>\zeta = \varphi(\xi, \eta)</m> is a one valued function of <m>\xi</m> and <m>\eta</m> in <m>\tau</m>.
+            </p>
+            <!-- Original: Fig. 18, page 110 -->
+            <figure xml:id="ch4-figure-18">
+                <caption/>
+                <image source="ch4-figure-18" width="53%">
+                    <description>
+                        <p>Two systems of axes drawn in perspective: the <m>z</m>-axis vertical with the <m>y</m>-axis to the right and the <m>x</m>-axis toward the viewer, and a tilted system with axes <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>. The surface element <m>e</m>, a curved shaded patch with the point <m>p</m> on it, is drawn at the upper right. Dashed vertical lines project it onto the <m>(x, y)</m>-plane, where its projection <m>\sigma</m> carries the point <m>(x, y)</m>; dashed lines parallel to the <m>\zeta</m>-axis project it onto the <m>(\xi, \eta)</m>-plane at the lower left, where its projection <m>\tau</m> carries the point <m>(\xi, \eta)</m>. The segments from <m>p</m> are labelled <m>z</m> and <m>\zeta</m>.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Our object is now to show that
+                <md>
+                    \zeta = \varphi(\xi, \eta), \qquad (\xi, \eta) \text{ in } \tau
+                </md>
+                is a standard representation of <m>e</m>.
+            </p>
+            <p>
+                The correspondence between the points <m>P(x, y)</m> of <m>\sigma</m> and the points <m>P'(\xi, \eta)</m> of <m>\tau</m> which are the projections of the same point <m>p</m> of <m>e</m>, is one-to-one, since parallels to the <m>z</m>-axis and the <m>\zeta</m>-axis each meet <m>e</m> but once. It is also continuous. First, <m>\xi</m> and <m>\eta</m> are continuous functions of <m>x</m> and <m>y</m>, because <m>z = f(x, y)</m> is continuous, and <m>\xi</m> and <m>\eta</m> are continuous functions of <m>x</m>, <m>y</m> and <m>z</m>. Conversely, <m>x</m> and <m>y</m> are continuous functions of <m>\xi</m> and <m>\eta</m>. This will follow in a similar way if it is shown that <m>\zeta = \varphi(\xi, \eta)</m> is continuous in <m>\tau</m>. Suppose this were not the case. This would mean that there was a point <m>P_0(\xi_0, \eta_0)</m>, and a number <m>\alpha \gt 0</m>, such that in every neighborhood of <m>P_0</m> there would be points at which <m>\varphi(\xi, \eta)</m> differed from <m>\zeta_0 = \varphi(\xi_0, \eta_0)</m> by more than <m>\alpha</m>. Let <m>P_1, P_2, P_3, \dots</m> be an infinite sequence of such points with <m>P_0</m> as limit point. The corresponding points of <m>e</m> would have at least one limit point, by the Bolzano-Weierstrass theorem. This limit point would lie on <m>e</m>, since <m>e</m> is closed, and its ordinate <m>\zeta'</m> would differ from <m>\zeta_0</m> by at least <m>\alpha</m>. Thus <m>e</m> would have a chord parallel to the <m>\zeta</m>-axis, namely that joining <m>(\xi_0, \eta_0, \zeta_0)</m> to <m>(\xi_0, \eta_0, \zeta')</m>. This we know does not happen. Hence <m>\varphi(\xi, \eta)</m> is continuous in <m>\tau</m>, and the correspondence is continuous in both senses.
+            </p>
+            <p>
+                In such a correspondence between the closed bounded sets <m>\sigma</m> and <m>\tau</m>, interior points correspond to interior points. Thus, let <m>P_0</m> be an interior point of <m>\sigma</m>, and let <m>\gamma</m> be a circle about <m>P_0</m>, lying, with its interior, in <m>\sigma</m>. As the correspondence is continous<!-- As printed: "continous" (zoomed); "continuous" is meant. --> and one-to-one, <m>\gamma</m> corresponds to a simple closed curve <m>\gamma'</m> in <m>\tau</m>. By the Jordan theorem<!-- Original: footnote 1, page 110 --><fn xml:id="ch4-fn-jordan">See Osgood, <pubtitle>Funktionentheorie</pubtitle>, Chap. V, §§ 4<ndash/>6. For the sake of simplicity of proof, the theorem there given is restricted to regular curves. References to the more general theorem are given.</fn>, such a curve separates the plane into two domains, a bounded interior one, and an infinite one. The points within <m>\gamma</m> all correspond to points in one of these domains only, for otherwise the continuity of the correspondence would be violated. This domain cannot be the infinite one, because <m>\tau</m> being bounded, the set of points corresponding to the interior of <m>\gamma</m> would have
+                <!-- page 111 (PDF 125) -->
+                to have boundary points other than those of <m>\gamma'</m>, and this would violate the one-to-one character of the correspondence. For the same reason, the points corresponding to the interior of <m>\gamma</m> must fill the whole interior of <m>\gamma'</m>. As the point <m>P_0'</m> corresponding to <m>P_0</m> must lie in the interior of <m>\gamma'</m>, it is interior to <m>\tau</m>. Similarly, interior points of <m>\sigma</m> correspond to interior points of <m>\tau</m>.<!-- As printed (zoomed): "interior points of sigma correspond to interior points of tau", which repeats what has just been shown; the converse, interior points of tau corresponding to interior points of sigma, is probably meant. --> It follows that the boundary points of <m>\sigma</m> and <m>\tau</m> also correspond.
+            </p>
+            <p>
+                Because of the correspondence of interior points, the interior of <m>\tau</m> is a domain, and hence <m>\tau</m> is a closed region. From <xref ref="ch4-theorem-3"/>, it follows that the boundary of <m>\tau</m> is made up of regular arcs, finite in number. These are ordered, corresponding to the boundary of <m>e</m>, in such a way that each has an end-point in common with the next following, and none has any other point in common with any other, since <m>e</m> has no chords parallel to the <m>\zeta</m>-axis. Hence <m>\tau</m> is a regular region.
+            </p>
+            <p>
+                We have seen that <m>\zeta = \varphi(\xi, \eta)</m> is one-valued and continuous in <m>\tau</m>. It remains to show that it is continuously differentiable. The equations determining the coördinates <m>\xi, \eta, \zeta</m> of <m>p</m> are those giving the transformation from one orthogonal set of axes to another, and may be written
+                <md>
+                    <mrow>\xi \amp = a + l_1 x + m_1 y + n_1 f(x, y),</mrow>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch4-eq-10" number="yes">\eta \amp = b + l_2 x + m_2 y + n_2 f(x, y),</mrow>
+                    <mrow>\zeta \amp = c + l_3 x + m_3 y + n_3 f(x, y).</mrow>
+                </md>
+                The first two, according to the theorem on implicit functions<!-- Original: footnote 1, page 111 --><fn>See Osgood, <pubtitle>Lehrbuch der Funktionentheorie</pubtitle>, Chap. II, § 5.</fn>, determine <m>x</m> and <m>y</m> as continuous functions of <m>\xi</m> and <m>\eta</m>. The third then determines the function <m>\zeta = \varphi(\xi, \eta)</m>. We have seen that the first two equations have a solution corresponding to any interior point <m>(\xi, \eta)</m> of <m>\tau</m>. It remains to verify that the Jacobian does not vanish.
+            </p>
+            <p>
+                But this has the value
+                <md>
+                    J = \begin{vmatrix} l_1 + n_1 f_x, \amp m_1 + n_1 f_y \\ l_2 + n_2 f_x, \amp m_2 + n_2 f_y \end{vmatrix},
+                </md>
+                and if it be recalled that in the determinant of an orthogonal substitution (both systems being right-hand, or both left-hand) each minor is equal to its co-factor, it will be found that
+                <md>
+                    J = -l_3 f_x - m_3 f_y + n_3,
+                </md>
+                But this reduces to
+                <md>
+                    J = \sqrt{1 + f_x^2 + f_y^2}\, \cos(n, \zeta),
+                </md>
+                and so is never less in absolute value than <m>\sin 5^{\circ}</m>.
+            </p>
+            <p>
+                The theorem on implicit functions now assures us that the derivatives exist at interior points of <m>\tau</m>, and are given by the ordinary rules
+                <!-- page 112 (PDF 126) -->
+                for differentiating implicit functions. Thus, from <xref ref="ch4-eq-10"/> we find, by differentiating with respect to <m>\xi</m>,
+                <md>
+                    <mrow>1 \amp = (l_1 + n_1 f_x)\frac{\partial x}{\partial\xi} + (m_1 + n_1 f_y)\frac{\partial y}{\partial\xi}</mrow>
+                    <mrow>0 \amp = (l_2 + n_2 f_x)\frac{\partial x}{\partial\xi} + (m_2 + n_2 f_y)\frac{\partial y}{\partial\xi}</mrow>
+                    <mrow>\frac{\partial\zeta}{\partial\xi} \amp = (l_3 + n_3 f_x)\frac{\partial x}{\partial\xi} + (m_3 + n_3 f_y)\frac{\partial y}{\partial\xi},</mrow>
+                </md>
+                from which we find, on eliminating the derivatives of <m>x</m> and <m>y</m>,
+                <md>
+                    \frac{\partial\zeta}{\partial\xi} = -\frac{-l_1 f_x - m_1 f_y + n_1}{-l_3 f_x - m_3 f_y + n_3},
+                </md>
+                with a corresponding expression for the derivative with respect to <m>\eta</m>. Since the denominator, which is the Jacobian considered above, does not vanish in the closed region <m>\tau</m>, the continuously differentiable character of <m>\zeta = \varphi(\xi, \eta)</m> in <m>\tau</m> follows from that of <m>z = f(x, y)</m> in <m>\sigma</m>. The proof of <xref ref="ch4-theorem-7"/> is thus completed.
+            </p>
+        </paragraphs>
+        <!-- Original: italic run-in head "Regular Surfaces and Regular Regions of Space." -->
+        <paragraphs xml:id="ch4-regular-surfaces">
+            <title>Regular Surfaces and Regular Regions of Space</title>
+            <p>
+                A <em>regular surface</em> is a set of points consisting of a finite number of regular surface elements, related as follows:
+                <ol marker="a)">
+                    <li>
+                        <p>
+                            two of the regular surface elements may have in common either a single point, which is a vertex for both, or a single regular arc, which is an edge for both, but no other points;
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            three or more of the regular surface elements may have, at most, vertices in common;
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            any two of the regular surface elements are the first and last of a chain, such that each has an edge in common with the next, and
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            all the regular surface elements having a vertex in common form a chain such that each has an edge, terminating in that vertex, in common with the next; the last may, or may not, have an edge in common with the first.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            <p>
+                Here <em>edge</em> of a regular surface element means one of the finite number of regular arcs of which its boundary is composed. A <em>vertex</em> is a point at which two edges meet. The boundary of a regular surface element need not experience a break in direction at a vertex, but the number of vertices must be finite. One of the regular surface elements is called a <em>face</em> of the regular surface.
+            </p>
+            <p>
+                If all the edges of the regular surface elements of a regular surface belong, each to two of the elements, the surface is said to be <em>closed</em>. Otherwise it is <em>open</em>.
+            </p>
+        </paragraphs>
+        <exercises xml:id="ch4-exercises-8">
+            <title>Exercise</title>
+            <!-- Original: Exercise 2, § 8, page 112 (the page shows no point after the numeral, and a speck before "Show") -->
+            <exercise xml:id="ch4-ex-8-112-2">
+                <statement>
+                    <p>
+                        Show that the following are regular surfaces: a) any polyhedron, b) a sphere, c) the finite portion of an elliptic paraboloid cut off by a plane, d) a torus, e) the boundary of the solid interior to two right circular cylindrical surfaces of equal radii, whose axes meet at right angles.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 113 (PDF 127) -->
+    <!-- Original: 9. Functions of Three Variables -->
+    <section xml:id="ch4-three-variables">
+        <title>Functions of Three Variables</title>
+        <p>
+            A <em>regular region of space</em> is a bounded closed region whose boundary is a closed regular surface.
+        </p>
+        <p>
+            A regular region <m>R</m> of space is the <em>sum</em> of the regular regions <m>R_1</m>, <m>R_2, \dots R_n</m>, provided each point of <m>R</m> is in one of the <m>R_i</m>, and each point of any <m>R_i</m> is in <m>R</m>, and provided no two of the <m>R_i</m> have points in common other than a single point which is a vertex of each, or a single regular arc which is an edge of each, or a single regular surface, which is a face of each.
+        </p>
+        <p>
+            If <m>R</m> is a regular region of space, and <m>f(x, y, z)</m> is a one-valued function defined at the points of <m>R</m>, then <m>f(x, y, z)</m> is <em>continuous in <m>R</m></em>, is <em>continuously differentiable</em> or <em>has continuous partial derivatives of the first order in <m>R</m></em>, is <em>piecewise continuous in <m>R</m></em>, or has <em>piecewise continuous partial derivatives of the first order</em> or is <em>continuously differentiable in <m>R</m></em>, according to the definitions of <xref ref="ch4-two-variables"/>. We have merely to substitute <m>x</m>, <m>y</m> and <m>z</m> for <m>x</m> and <m>y</m>.
+        </p>
+    </section>
+
+    <!-- Original: 10. Second Extension Principle; The Divergence Theorem for Regular Regions -->
+    <section xml:id="ch4-second-extension">
+        <title>Second Extension Principle; The Divergence Theorem for Regular Regions</title>
+        <p>
+            The object of this section is to establish the divergence theorem for any regular region <m>R</m> and for functions <m>(X, Y, Z)</m> with continuous derivatives in <m>R</m>. The foundation of the argument is the theorem for normal regions, established in <xref ref="ch4-normal-regions"/>. In the light of the intervening study of functions and regions, we may characterize more sharply the notions there employed. All that need be added to the definition of normal regions is that they are regular regions of space, and that the projections referred to are regular regions of the plane. All that need be said of the functions <m>X</m>, <m>Y</m>, <m>Z</m> is that they are continuously differentiable in the region <m>N</m>, and of <m>f(x, y)</m>, that it is continuously differentiable in <m>F</m>,<!-- As printed (zoomed at 500 dpi): a comma ends the paragraph, and the F shows no bar (§ 2 has the bar, F-bar, in condition (b)). -->
+        </p>
+        <p>
+            A first extension principle was established in <xref ref="ch4-first-extension"/>, which may now be stated thus: <em>the divergence theorem holds for any regular region which is the sum of a finite number of normal regions, the functions <m>X</m>, <m>Y</m>, <m>Z</m> being continuously differentiable in each of the normal regions.</em> If it were possible to show that the general regular region was such a sum, the desired end would be attained. But this programme presents serious difficulties, and it is easier to proceed through a second extension principle.
+        </p>
+        <!-- Original: italic run-in head "Second Extension Principle:" followed by a statement in roman type, unnumbered -->
+        <theorem xml:id="ch4-theorem-second-extension">
+            <title>Second Extension Principle</title>
+            <statement>
+                <p>
+                    the divergence theorem holds for the regular region <m>R</m>, provided to any <m>\varepsilon \gt 0</m>, there corresponds a regular region <m>R'</m>, or set <m>R'</m> of a finite number of regular regions without common points other than vertices or edges, related to <m>R</m> as follows:
+                    <!-- page 114 (PDF 128) -->
+                    <ol marker="a)">
+                        <li>
+                            <p>
+                                every point of <m>R'</m> is in <m>R</m>;
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                the points of <m>R</m> not in <m>R'</m> can be enclosed in regions of total volume less than <m>\varepsilon</m>;
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                the points of the boundary <m>S</m> of <m>R</m> which are not points of the boundary <m>S'</m> of <m>R'</m> are parts of surfaces of total area less than <m>\varepsilon</m>, and the points of <m>S'</m> not in <m>S</m> are parts of surfaces of total area less than <m>\varepsilon</m>;
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                the divergence theorem holds for <m>R'</m>.
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Here, the functions <m>X</m>, <m>Y</m>, <m>Z</m>, are assumed to have continuous partial derivatives of the first order in <m>R</m>.
+        </p>
+        <p>
+            To establish the principle, we start from the identity
+            <!-- Original: (11) -->
+            <md xml:id="ch4-eq-11" number="yes">
+                \iiint_{R'} \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) dV = \iint_{S'} (Xl + Ym + Zn)\, dS,
+            </md>
+            which holds, by hypothesis. As <m>X</m>, <m>Y</m>, <m>Z</m> are continuously differentiable in <m>R</m>, there is a number <m>M</m> such that these functions and their partial derivatives of the first order are all less in absolute value than <m>M</m> in <m>R</m>. Then
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch4-eq-12" number="yes">\left|\iiint_R \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) dV - \iiint_{R'} \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) dV\right|</mrow>
+                <mrow>= \left|\iiint_{R - R'} \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) dV\right| \leqq \iiint_{R - R'} 3M\, dV \lt 3M\varepsilon.</mrow>
+            </md>
+            Also
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch4-eq-13" number="yes">\left|\iint_S (Xl + Ym + Zn)\, dS - \iint_{S'} (Xl + Ym + Zn)\, dS\right|</mrow>
+                <mrow>= \left|\iint_\sigma (Xl + Ym + Zn)\, dS - \iint_{\sigma'} (Xl + Ym + Zn)\, dS\right|</mrow>
+                <mrow>\leqq \iint_\sigma 3M\, dS + \iint_{\sigma'} 3M\, dS \lt 6M\varepsilon,</mrow>
+            </md>
+            where <m>\sigma</m> is the part of <m>S</m> not in <m>S'</m> and <m>\sigma'</m> the part of <m>S'</m> not in <m>S</m>. From the equation <xref ref="ch4-eq-11"/> and the inequalities <xref ref="ch4-eq-12"/> and <xref ref="ch4-eq-13"/>, it follows that
+            <md>
+                \left|\iiint_R \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) dV - \iint_S (Xl + Ym + Zn)\, dS\right| \lt 9M\varepsilon.
+            </md>
+            But the left hand member is independent of <m>\varepsilon</m>, and <m>\varepsilon</m> may be taken as small as we please. This member is therefore 0, and the divergence theorem holds for <m>R</m>, as was to be shown.
+        </p>
+        <!-- Original: italic run-in head "Approximate Resolution of the General Regular Region into Normal Regions." -->
+        <paragraphs xml:id="ch4-approximate-resolution">
+            <title>Approximate Resolution of the General Regular Region into Normal Regions</title>
+            <p>
+                We now attack the problem of showing that any regular region can be approximated to, in the sense of the second extension principle. We first divide the regular surface elements of which the surface <m>S</m> of <m>R</m> is
+                <!-- page 115 (PDF 129) -->
+                composed into regular surface elements such that for each no two normals make an angle of more than 15<degree/>, and such that each admits a standard representation with any orientation of the axes such that the <m>z</m>-axis makes with no normal to the surface element an acute angle exceeding 70<degree/>. These requirements can be met, the first because of the uniform continuity of the direction cosines of the normal in the coördinates <m>x</m>, <m>y</m> of the standard representation, and the second by <xref ref="ch4-theorem-7"/>. These smaller elements we call the <em>faces</em> of <m>S</m>, the regular arcs bounding them, the <em>edges</em> of <m>S</m>, and the end-points of these arcs, the <em>vertices</em> of <m>S</m>. Let <m>N</m> denote the sum of the number of faces, edges, and vertices.
+            </p>
+            <p>
+                We next introduce a system <m>\Sigma_\eta</m> of spheres, not for the purpose of sub-dividing <m>R</m>, but as an aid in establishing the inequalities of the second extension principle. On each edge of <m>S</m>, we mark off points, terminating chords of length <m>\eta</m>, beginning with one end, until we arrive at a point at a distance less than or equal to <m>\eta</m> from the second end. About each of these points, and about the second end point of the edge, we describe a sphere of radius <m>\eta</m>. This is done for every edge, and the resulting system of spheres is <m>\Sigma_\eta</m>. The essential property of <m>\Sigma_\eta</m> is that it encloses all the edges of <m>S</m>. This will be assured, if as a first requirement on <m>\eta</m>, we demand that it be chosen so that no edge, between successive centers of spheres, deviates in direction from its chord by more than 15<degree/>, this being possible by <xref ref="ch4-theorem-2"/>. For no arc can deviate in distance from its chord by more than it would if it constantly made with it the maximum angle permitted, and hence all the points of the arc are distant from the chord not more than <m>\eta \tan 15^{\circ}</m>. But any two successive spheres contain in their interiors all points whose distances from the chord of centers are less than <m>\eta \tan 60^{\circ}</m>. Any point of an edge is thus interior to some sphere of <m>\Sigma_\eta</m>.
+            </p>
+            <p>
+                We need an upper bound for the total volume of all the spheres of <m>\Sigma_\eta</m>, and also one for the total area of a system of great circles of the spheres, namely as many for each sphere as there are faces of <m>S</m> with points interior to that sphere.
+            </p>
+            <p>
+                The number of spheres corresponding to a given edge, that is, the number of vertices of the polygon connecting successive centers, is not more than two more than the length of the polygon divided by <m>\eta</m>, for at most one side of the polygon is less than <m>\eta</m> in length. If <m>l</m> is the length of the longest edge, the number of spheres with centers on any edge does not, therefore, exceed <m>\left(\frac{l}{\eta}\right) + 2</m>. Thus the total number of spheres does not exceed <m>N\left[\left(\frac{l}{\eta}\right) + 2\right]</m>. Accordingly, since it is legitimate to assume <m>\eta \lt l</m>, the number does not exceed <m>3N\left(\frac{l}{\eta}\right)</m>, and if we set <m>N_1 = 4\pi N l</m>, <em>the total volume of the spheres of <m>\Sigma_\eta</m> does not exceed <m>N_1 \eta^2</m>.</em>
+            </p>
+            <p>
+                <!-- page 116 (PDF 130) -->
+                The sum of the areas of a system of great circles, one for each sphere, is <m>\frac{3}{\eta}</m> times the volume just considered, and so does not exceed <m>3N_1 \eta</m>. As the number of faces with points interior to any sphere is less than <m>N</m>, if we write <m>N_2 = 3NN_1</m>, <em>the area of a system of great circles of <m>\Sigma_\eta</m>, as many for each sphere as there are faces <m>S</m> with points in that sphere, does not exceed <m>N_2 \eta</m>.</em><!-- So printed: "faces S", where "faces of S" is used elsewhere in the section. -->
+            </p>
+            <p>
+                We now subdivide <m>R</m>. We notice that since the edges are interior to <m>\Sigma_\eta</m>, the distance between the portions outside of <m>\Sigma_\eta</m> of any two different faces of <m>S</m> has a positive minimum <m>k</m>, for otherwise two faces would have a common point other than a point of an edge. Let <m>a</m> be a positive number, such that <m>\sqrt{3} a \lt \frac{k}{3}</m>, and <m>\sqrt{3} a \lt \eta</m>. Starting with one of the faces <m>f_1</m> of <m>S</m>, and with some normal to this face as diagonal, we construct a cubic lattice of side <m>a</m>, by means of three sets of parallel planes a distance <m>a</m> apart, the lattice covering the whole of space. Let <m>c_1</m> denote the cubes of this lattice having points of <m>f_1</m> within them or on their boundaries. All other cubes of the lattice are discarded. Similarly, we construct a lattice for each of the other faces, and retain those cubes and only those having points in common with the corresponding faces. We thus obtain a set <m>c_1, c_2, \dots, c_n</m> of sets of cubes, which together contain all the points of <m>S</m>, no cube being free from points of <m>S</m>. The portion <m>K</m> of <m>R</m>, not interior to any of these cubes, consists of one or more regions bounded by plane faces.
+            </p>
+            <p>
+                The cubes of the sets <m>c_1, c_2, \dots, c_n</m> may now be reclassified:
+            </p>
+            <p>
+                the set <m>c'</m> of cubes none of which has any point on or within any of the spheres of <m>\Sigma_\eta</m>, and
+            </p>
+            <p>
+                the set <m>c''</m> of cubes each of which has a point on or within some sphere of <m>\Sigma_\eta</m>.
+            </p>
+            <p>
+                No two cubes of <m>c'</m> have interior points in common. For if two cubes belong to the same face of <m>S</m>, they belong to the same lattice, and are separated by a plane of the lattice. If two cubes belong to different faces, each contains one of a pair of points a distance <m>k</m> or more apart, and this is more than three times their diagonal. No cube of <m>c'</m> has an interior point in <m>K</m>. The region, or regions <m>K</m>, together with the portions of <m>R</m> in the cubes <m>c'</m> constitute the approximating region, or set of regions <m>R'</m>. It remains to show that <m>R'</m> is made up of normal regions, and that <m>\eta</m> can be so chosen as to make the approximation arbitrarily close.
+            </p>
+            <p>
+                It is simple to show that <m>K</m> is made up of normal regions, for if its bounding planes are indefinitely extended, they divide it into a finite number of convex polyhedra, which are normal regions.
+            </p>
+            <p>
+                Now let <m>r</m> denote the portion of <m>R</m> in one of the cubes <m>c</m> of the set <m>c'</m>. If we take coördinate axes along three properly chosen edges of <m>c</m>,
+                <!-- page 117 (PDF 131) -->
+                the face <m>f</m> of <m>S</m> which meets <m>c</m> has at some point a normal with direction cosines <m>\left(\frac{1}{\sqrt{3}}, \frac{1}{\sqrt{3}}, \frac{1}{\sqrt{3}}\right)</m>. As <m>f</m> turns by at most 15<degree/>, none of its normals make with any coördinate axis an angle exceeding <m>\cos^{-1}\left(\frac{1}{\sqrt{3}}\right) + 15^{\circ} \lt 70^{\circ}</m>. Hence <m>f</m> admits a standard representation with the orientation of the axes chosen, no matter which is taken as <m>z</m>-axis. It follows that each face of <m>c</m> cut by <m>f</m> is severed into two plane regions, separated by a single regular arc. Moreover, as the normal to <m>f</m> makes an angle never greater than 70<degree/> with any coördinate axis, the normal to the arc in the plane never makes an angle greater than 70<degree/> with an edge of <m>c</m> in that plane. Thus the arc in which <m>f</m> cuts a face of <m>c</m> is never parallel to an edge of that face, and cannot cut an edge twice.
+            </p>
+            <p>
+                If <m>f</m> contains no interior points of <m>c</m>, either there are no points of <m>R</m> interior to <m>c</m>, and the cube may be discarded, or the whole cube belongs to <m>R</m>, and is a normal region. Suppose <m>f</m> cuts the face <m>z = a</m> of <m>c</m>, but not the face <m>z = 0</m>. Then the projection on the <m>(x, y)</m>-plane of the portion of <m>f</m> in <m>c</m> is a regular region <m>\tau</m>, and so is the rest <m>\tau'</m> of the face of <m>c</m> in this plane (it is understood, of course, that the boundary between <m>\tau</m> and <m>\tau'</m> is counted as belonging to both). As the portion of <m>f</m> in <m>c</m> is a regular surface element, the conditions (a) and (b) for a normal region are met.
+            </p>
+            <p>
+                If <m>f</m> cuts the lower but not the upper face of <m>c</m>, the situation is the same, as is seen by reversing the senses of the axes. If <m>f</m> cuts neither face, its projection on the <m>(x, y)</m>-plane is a square, and conditions (a) and (b) are again met. If <m>f</m> cuts both the upper and lower faces, the projection of the part of <m>f</m> in <m>c</m> is bounded by two regular arcs and not more than four straight line segments, forming a regular curve, for the only damaging possibility would be that the curved arcs had common points other than end points. But as this would mean a vertical chord for <m>f</m>, it is not a possibility. The rest of the face of <m>c</m> in the <m>(x, y)</m>-plane consists also of regular regions. Hence in this case also <m>r</m> fulfills conditions (a) and (b) for normal regions. And as we have considered the only possibilities with respect to the direction of the <m>z</m>-axis, which may have any of the three perpendicular directions of the edges of <m>c</m>, the condition (c) for normal regions is also met.
+            </p>
+            <p>
+                Hence <m>R'</m> is made up entirely of normal regions, and hence the divergence theorem holds for their sum, <m>R'</m>. The first part of our task is accomplished.
+            </p>
+            <p>
+                We now study the closeness of the approximation to <m>R</m> of <m>R'</m>. Let <m>\Sigma_{2\eta}</m> denote the system of spheres obtained from <m>\Sigma_\eta</m> by doubling their radii, while keeping their centers. Then all points of <m>R</m> not in <m>R'</m> lie within spheres of the system <m>\Sigma_{2\eta}</m>, for they are in cubes of the set <m>c''</m> which contain points of the spheres of <m>\Sigma_\eta</m>, and since the diagonals of these cubes are less than <m>\eta</m>, the cubes all lie within <m>\Sigma_{2\eta}</m>. But the total volume
+                <!-- page 118 (PDF 132) -->
+                of the spheres of <m>\Sigma_{2\eta}</m> is 8 times that of the spheres <m>\Sigma_\eta</m>, and hence is not greater than <m>8N_1 \eta^2</m>. Thus the volume of the part of <m>R</m> not in <m>R'</m> is less than <m>\varepsilon</m> if <m>\eta \lt \sqrt{\frac{\varepsilon}{8N_1}}</m>.
+            </p>
+            <p>
+                As to the portion <m>\sigma</m> of the boundary <m>S</m> of <m>R</m> which is not a part of the boundary <m>S'</m> of <m>R'</m>, that also lies in <m>\Sigma_{2\eta}</m>, since <m>R</m> and <m>R'</m> coincide outside these spheres. A bound for the area of the portion of a single face of <m>S</m> within one of these spheres, may be found by considering the fact that its projection on its tangent plane at the center of the sphere has an area not greater than that of a great circle, and as its normals differ in direction by not more than 15<degree/>, the area of the portion of the face within the sphere is not more than the area of a great circle times <m>\sec 15^{\circ}</m>. Thus, since the area of a system of great circles, each of radius <m>2\eta</m>, as many for each sphere as there are faces of <m>S</m> with points in that sphere, does not exceed <m>4N_2 \eta</m>, the total area of <m>\sigma</m> will not exceed <m>4N_2 \eta \sec 15^{\circ}</m>. Thus if <m>\eta \lt \frac{\varepsilon \cos 15^{\circ}}{4N_2}</m>, the area of <m>\sigma</m> will be less than <m>\varepsilon</m>.
+            </p>
+            <p>
+                Finally, the area of the portion <m>\sigma'</m> of <m>S'</m> not in <m>S</m> may be treated similarly. For <m>\sigma'</m> is a part of the faces of the cubes of the set <m>c''</m>, all of which lie in <m>\Sigma_{2\eta}</m>. Considering first those belonging to a single face of <m>S</m>, it is clear that there is at most one of these cubes on a single diagonal of the corresponding lattice, if cubes having a single point in common with <m>R</m> are discarded, as has been done. These diagonals cut a perpendicular plane in the vertices of a lattice of equilateral triangles. A point of one of these triangles can have over it but one cube for each lattice diagonal through its vertex, and hence not more than three cubes. Thus the projection of the faces of the cubes corresponding to a single face of <m>S</m>, on a plane perpendicular to the diagonal which is somewhere normal to <m>f</m>, can cover any portion of this plane at most six times. The secant of the angle between the faces of the cubes and this plane is <m>\sqrt{3}</m>. Hence if we multiply by <m>6\sqrt{3}</m> the expression for the area of the system of great circles, we shall have a bound for the area of <m>\sigma'</m>. Such a bound, then, is <m>6\sqrt{3} \cdot 4N_2 \eta = 24\sqrt{3} N_2 \eta</m>. If <m>\eta \lt \frac{\varepsilon}{24\sqrt{3} N_2}</m>, the area of <m>\sigma'</m> will be less than <m>\varepsilon</m>.
+            </p>
+            <p>
+                All the conditions required by the second extension principle can thus be met in the case of a regular region, the field being continuously differentiable. But the first extension principle permits us then to assert that the results hold for fields which are continuous and have piecewise continuous partial derivatives of the first order. Thus we may state:
+            </p>
+            <!-- Original: unnumbered italic statement, page 118, a paragraph of its own -->
+            <theorem xml:id="ch4-theorem-regular-regions">
+                <statement>
+                    <p>
+                        The divergence theorem holds for any regular region <m>R</m>, with functions <m>X</m>, <m>Y</m>, <m>Z</m> which are continuous and piecewise continuously differentiable in <m>R</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                <!-- page 119 (PDF 133) -->
+                This is the degree of generality we set out to attain. It is true that conical points, cannot, in general, occur on the boundary of a regular region. But by means of the second extension principle it is clear that a finite number of conical points may be admitted. More generally, if a region becomes regular by cutting out a finite number of portions by means of spheres of arbitrarily small radius, the areas of the portions of <m>S</m> cut out vanishing with the radius, then the theorem holds for that region.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 11. Lightening of the Requirements with Respect to the Field -->
+    <section xml:id="ch4-lightening">
+        <title>Lightening of the Requirements with Respect to the Field</title>
+        <p>
+            It is sometimes desirable to dispense with the hypothesis that the partial derivatives of the first order of <m>X</m>, <m>Y</m>, <m>Z</m> are continuous in the closed region <m>R</m>, and assume only that they are continuous in the interior of <m>R</m>. The divergence theorem subsists under the following hypothesis on the field
+        </p>
+        <!-- The hypothesis is set in italic as a paragraph of its own, with equation (14) inside it. -->
+        <p>
+            <em><m>X</m>, <m>Y</m>, <m>Z</m> are continuous in <m>R</m> and have partial derivatives of the first order which are continuous in the interiors of a finite number of regular regions of which <m>R</m> is the sum, and the integral</em>
+            <!-- Original: (14) -->
+            <md xml:id="ch4-eq-14" number="yes">
+                \iiint_R \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) dV
+            </md>
+            <em>is convergent.</em>
+        </p>
+        <p>
+            This integral, in fact, may well be improper, for there is no reason why the partial derivatives may not become infinite at points of the boundary of <m>R</m>. In order to say what we mean by the convergence of the integral, let us, for the purposes of this section only, understand that when we use the word region, without qualification, we mean a regular region, or a set of a finite number of regular regions without common interior points, or the difference of two such sets, one containing the other. By the difference, we mean the points of the including set which are not in the included set, plus their limit points. Such a region lacks the property, in general, that its interior is connected, as required by the definition of <xref ref="ch4-sets-of-points"/>, but for the present that is unecssential<!-- As printed (zoomed at 500 dpi): "unecssential"; "unessential" is meant. -->.
+        </p>
+        <p>
+            The integral <xref ref="ch4-eq-14"/> is <em>convergent</em>, then, if when <m>R'</m> is any region interior to <m>R</m>, and containing all the points of <m>R</m> whose distance from the boundary <m>S</m> of <m>R</m> exceeds <m>\delta</m>, the integral extended over <m>R'</m> approaches a limit as <m>\delta</m> approaches 0.
+        </p>
+        <p>
+            We now indicate the proof that the divergence theorem subsists for a regular region <m>R</m> under the stated conditions on the field.
+        </p>
+        <p>
+            In the first place, as a consequence of the definition of convergence, it follows that the difference of the integrals over two regions <m>R'</m> and <m>R''</m>,
+            <!-- page 120 (PDF 134) -->
+            both interior to <m>R</m> and both containing all points of <m>R</m> at a distance greater than <m>\delta</m> from <m>S</m>, vanishes with <m>\delta</m>. It follows that the integral over any region interior to <m>R</m> and lying within a distance <m>\delta</m> of <m>S</m>, vanishes with <m>\delta</m>, and this holds also, by a limit process, if the region contains boundary points of <m>R</m>. From this again it follows that the integral is convergent if extended over any region contained in <m>R</m>.
+        </p>
+        <p>
+            The integral is also additive. That is, if <m>R_1</m> and <m>R_2</m> are any two regions in <m>R</m> without common interior points, the sum of the integrals over <m>R_1</m> and <m>R_2</m> is the integral over the region consisting of the points of both. For if we cut off from <m>R_1</m> and <m>R_2</m> regions close to <m>S</m>, the integrand is continuous in the remaining regions, and here the additive property is a consequence of the definition of integral. Hence, in the limit, the additive property holds for <m>R_1</m> and <m>R_2</m>.
+        </p>
+        <p>
+            With these preliminary remarks, it is a simple matter to verify that the divergence theorem holds. We have simply to review the argument of the last section. In the first place, the second extension principle holds. For although the bound <m>M</m> for the derivatives of <m>X</m>, <m>Y</m>, <m>Z</m> may no longer exist, we know that the region <m>R - R'</m> will lie within a distance <m>\eta</m> of <m>S</m>, and hence the integral over this region can be made arbitrarily small by sufficiently restricting <m>\eta</m>. No change need be made in the treatment of the surface integrals.
+        </p>
+        <p>
+            Thus the divergence theorem will hold for <m>R</m> if it holds for <m>R'</m> under the present conditions on the field. And, by the first extension principle, it will hold for <m>R'</m> if it holds for the normal regions from which such a region <m>R'</m> can always be built because of the additive property of the volume integral. We may assume that the derivatives of <m>X</m>, <m>Y</m>, <m>Z</m> are continuous in the interior of <m>R</m>; the extension to the case in which they are continuous in the interiors of a finite number of regular regions of which <m>R</m> is the sum will then follow by the first extension principle.
+        </p>
+        <p>
+            Now let <m>r</m> be one of the normal regions of which <m>R'</m> is composed. To fix ideas, let it be of the first type considered in the last section:
+            <md>
+                r\colon \quad 0 \leqq z \leqq f(x, y), \quad (x, y) \text{ in } \tau, \qquad 0 \leqq z \leqq a, \quad (x, y) \text{ in } \tau'.
+            </md>
+            With a sufficiently small positive <m>\alpha</m>, we replace <m>r</m> by the normal region <m>r'</m>, obtained from <m>r</m> by substituting <m>f(x, y) - \alpha</m> for <m>f(x, y)</m>. The divergence theorem holds for <m>r'</m>, since all its points are interior to <m>R</m>, where the field is continuously differentiable. Also, by hypothesis, the volume integral over <m>r'</m> converges to that over <m>r</m> as <m>\alpha</m> approaches 0; and because of the continuity of the field, it is a simple matter to show that the surface integral over the boundary of <m>r'</m> approaches the surface integral over the boundary of <m>r</m>. This will show that the divergence theorem holds for <m>r</m>. Similar considerations apply to the other types of region <m>r</m>, and thus the reasoning is completed.
+        </p>
+    </section>
+
+    <!-- page 121 (PDF 135) -->
+    <!-- Original: 12. Stokes' Theorem -->
+    <section xml:id="ch4-stokes-regular">
+        <title>Stokes' Theorem</title>
+        <p>
+            In <xref ref="ch4-stokes-normal" text="custom">section 4</xref>, Stokes' theorem was shown to hold for surfaces made up of normal surface elements. Now a normal surface element is a regular surface element bounded by plane arcs. But if we have any regular surface element, by triangulation of its projection on the <m>(x, y)</m>-plane of its standard representation, we may approximate to it arbitrarily closely by a normal surface element. As Stokes' theorem holds for this approximating normal surface element, and as the field is continuously differentiable, it must hold also for the limiting regular surface element. Then by the juxtaposition of regular surface elements, we conclude that
+        </p>
+        <!-- Original: unnumbered italic statement, page 121, a paragraph of its own -->
+        <theorem xml:id="ch4-theorem-stokes-regular">
+            <statement>
+                <p>
+                    Stokes' theorem holds for any two-sided regular surface, the functions <m>X</m>, <m>Y</m>, and <m>Z</m> being continuously differentiable in a region containing the surface in its interior.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Generalizations will suggest themselves, but the above formulation will be sufficient for our purposes.
+        </p>
+    </section>
+    <!-- The chapter ends above the heading of Chapter V on page 121 (PDF 135). -->
 </chapter>
