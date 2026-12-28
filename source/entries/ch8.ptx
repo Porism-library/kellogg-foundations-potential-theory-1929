@@ -2,7 +2,780 @@
 <!-- Original: VIII. Harmonic Functions -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Harmonic Functions</title>
-    <p>
-        Not yet transcribed (printed pages 211-228).
-    </p>
+
+    <!-- page 211 (PDF 225): the chapter begins below the closing paragraphs of Chapter VII. -->
+    <!-- Original: 1. Theorems of Uniqueness -->
+    <section xml:id="ch8-uniqueness">
+        <title>Theorems of Uniqueness</title>
+        <p>
+            We have seen that Newtonian potentials are solutions of Laplace's equation at points free from masses. We shall soon learn that solutions of Laplace's equation are always Newtonian potentials, so that in studying the properties of such solutions, we are also studying the properties of Newtonian fields. We shall find that a surprising number of general properties follow from the mere fact that a function satisfies Laplace's equation, or is harmonic, as we shall say.
+        </p>
+        <p>
+            More definitely, a function <m>U(x, y, z)</m> is said to be <em>harmonic at a point</em> <m>P(x, y, z)</m> if its second derivatives exist and are continuous and satisfy Laplace's equation throughout some neighborhood of that point<!-- Original: footnote 1, page 211 --><fn>The reader will do well to revert, in order to refresh his memory, to <xref ref="ch4" text="custom">Chapter IV</xref>, where the notions of domain, region, neighborhood, etc. are defined.</fn>. <m>U</m> is said to be <em>harmonic in a domain</em>, or open continuum, if it is harmonic at all the points of that domain. It is said to be <em>harmonic in a closed region</em>, that is, the set of points consisting of a domain with its boundary, if it is continuous in the region, and harmonic at all interior points of the region. If the domain or region is an infinite one, a supplementary condition will be imposed which will be given in <xref ref="ch8-infinite-regions" text="custom">§ 3</xref>, <xref ref="ch8-regular-at-infinity" text="custom">p. 217</xref>. For the present, we confine ourselves to bounded regions. Functions will be assumed always to be one-valued unless the contrary is explicitly stated.
+        </p>
+        <p>
+            Since <m>\nabla^2 U = 0</m> is a homogeneous linear differential equation, it follows that if <m>U_1</m> and <m>U_2</m> are both harmonic in any of the above senses,
+            <!-- page 212 (PDF 226) -->
+            <m>c_1 U_1 + c_2 U_2</m> also is harmonic in the same sense, <m>c_1</m> and <m>c_2</m> being constants. It is the same for any finite sum. We shall consider infinite sums in <xref ref="ch10" text="custom">Chapter X</xref>.
+        </p>
+        <p xml:id="ch8-green-field">
+            A potent instrument for the derivation of properties of harmonic functions is a set of identities following from the divergence theorem, and known as Green's theorems<!-- Original: footnote 1, page 212.  Small capitals (GEORGE GREEN) in ordinary case. --><fn>George Green, l. c. footnote page 38<!-- XREF: ch2, § 5, page 38 (PDF 52), footnote 1, which cites Green's Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism -->.<!-- The point after "c" of "l. c" is not visible on the page. --></fn>. Let <m>R</m> denote a closed regular region of space, and let <m>U</m> and <m>V</m> be two functions defined in <m>R</m>, and continuous in <m>R</m> together with their partial derivatives of the first order. Moreover, let <m>U</m> have continuous derivatives of the second order in <m>R</m>. Then the divergence theorem holds for <m>R</m> with the field
+            <md>
+                X = V\frac{\partial U}{\partial x}, \qquad Y = V\frac{\partial U}{\partial y}, \qquad Z = V\frac{\partial U}{\partial z},
+            </md>
+            and it takes the form
+            <md>
+                <!-- Original: (I) -->
+                <mrow xml:id="ch8-eq-I">\iiint_R V\nabla^2 U\, dV + \iiint_R (\nabla U\cdot\nabla V)\, dV = \iint_S V\frac{\partial U}{\partial n}\, dS, \tag{I}</mrow>
+            </md>
+            where <m>n</m> means the outwardly directed normal to the surface <m>S</m> bounding <m>R</m>, and <m>\nabla U\cdot\nabla V</m> means the scalar product of the gradients of <m>U</m> and <m>V</m>, that is,
+            <md>
+                \nabla U\cdot\nabla V = \frac{\partial U}{\partial x}\frac{\partial V}{\partial x} + \frac{\partial U}{\partial y}\frac{\partial V}{\partial y} + \frac{\partial U}{\partial z}\frac{\partial V}{\partial z}.
+            </md>
+            The equation <xref ref="ch8-eq-I" text="custom">(I)</xref> will be referred to as Green's first identity.
+        </p>
+        <p>
+            If <m>U</m> is harmonic and continuously differentiable<!-- Original: footnote 2, page 212 --><fn>It will be noticed that the hypothesis that <m>U</m> is harmonic in <m>R</m> does not involve the supposition that its second derivatives are continuous in <m>R</m>, but only in the interior of <m>R</m>. However, the divergence theorem is applicable without further hypothesis, as is seen by <xref ref="ch4-lightening" text="custom">§ 11</xref> of <xref ref="ch4" text="custom">Chapter IV</xref> (<xref ref="ch4-lightening" text="custom">p. 119</xref>).</fn> in <m>R</m>, <xref ref="ch8-eq-I" text="custom">(I)</xref> is applicable, and the first term vanishes. If we write <m>V = 1</m>, the identity becomes
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch8-eq-1" number="yes">\iint_S \frac{\partial U}{\partial n}\, dS = 0,</mrow>
+            </md>
+            and we have
+        </p>
+        <!-- Original: Theorem I -->
+        <theorem xml:id="ch8-theorem-1">
+            <statement>
+                <p>
+                    The integral of the normal derivative of a function vanishes when extended over the boundary of any closed regular region in which the function is harmonic and continuously differentiable.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Later (<xref ref="ch8-gauss-converse" text="custom">§ 7</xref>, <xref ref="ch8-theorem-13" text="custom">Theorem XIII</xref>, <xref ref="ch8-theorem-13" text="custom">p. 227</xref>) we shall see that a converse of this theorem is true, namely that if the integral when extended over the boundary of any closed regular region in a domain vanishes, the function is harmonic in that domain. We thus have a means of characterizing harmonic functions without supposing anything about its derivatives of second order.
+        </p>
+        <!-- page 213 (PDF 227) -->
+        <p>
+            We next identify <m>V</m> with <m>U</m>, still supposing <m>U</m> harmonic. Green's identity then becomes
+            <md>
+                <!-- Original: (2).  The page prints (∇V)² on the left, with V, not U, although V has just been identified with U; kept as printed. -->
+                <mrow xml:id="ch8-eq-2" number="yes">\iiint_R (\nabla V)^2\, dV = \iint_S U\frac{\partial U}{\partial n}\, dS.</mrow>
+            </md>
+            If <m>U</m> is the velocity potential of a flow of fluid of density 1, the left hand member of this equation represents twice the kinetic energy of that part of the fluid in <m>R</m>, and hence so does the right hand member. If the right hand member vanishes, the kinetic energy in <m>R</m> vanishes, and there should be no motion. The equation thus yields several theorems, which we proceed to formulate.
+        </p>
+        <p>
+            First, suppose <m>U = 0</m> on <m>S</m>. Then, since by hypothesis <m>(\nabla U)^2</m> is continuous in <m>R</m>, and never negative, it must vanish at all points of <m>R</m>. Hence
+            <md>
+                \frac{\partial U}{\partial x} = \frac{\partial U}{\partial y} = \frac{\partial U}{\partial z} = 0,
+            </md>
+            and <m>U</m> is constant in <m>R</m>. But <m>U = 0</m> on <m>S</m>, and as it is continuous in the closed region, <m>U = 0</m> throughout <m>R</m>. Thus follows
+        </p>
+        <!-- Original: Theorem II -->
+        <theorem xml:id="ch8-theorem-2">
+            <statement>
+                <p>
+                    If <m>U</m> is harmonic and continuously differentiable in a closed regular region <m>R</m>, and vanishes at all points of the boundary of <m>R</m>, it vanishes at all points of <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We deduce at once an important consequence. Let us suppose that <m>U_1</m> and <m>U_2</m> are both harmonic in <m>R</m>, and take on the same boundary values. Then their difference is harmonic in <m>R</m> and reduces to 0 on the boundary. Hence it vanishes throughout <m>R</m>. We may state the result as follows.
+        </p>
+        <!-- Original: Theorem III -->
+        <theorem xml:id="ch8-theorem-3">
+            <statement>
+                <p>
+                    A function, harmonic and continuously differentiable in a closed regular region <m>R</m>, is uniquely determined by its values on the boundary of <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The surface integral in <xref ref="ch8-eq-2"/> will also vanish if the normal derivative vanishes everywhere on <m>S</m>. Again we see that as a consequence, <m>U</m> will be constant in <m>R</m>, although we can no longer infer that it will vanish. Indeed the equation <xref ref="ch8-eq-2"/> is satisfied by any constant.
+        </p>
+        <!-- Original: Theorem IV.  The word "Also," is printed in roman type inside the italic statement. -->
+        <theorem xml:id="ch8-theorem-4">
+            <statement>
+                <p>
+                    If <m>U</m> is one-valued, continuously differentiable and harmonic in the closed regular region <m>R</m>, and if its normal derivative vanishes at every point of the boundary of <m>R</m>, then <m>U</m> is constant in <m>R</m>. Also, a function, single valued and harmonic in <m>R</m>, is determined, save for an additive constant, by the values of its normal derivative on the boundary.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Consider a fluid, flowing in a region consisting of a torus, with the potential <m>U = \tan^{-1}\frac{y}{x}</m>, where we take as <m>z</m>-axis the axis of the torus. The flow lines are easily seen to be circles with the <m>z</m>-axis as axis, and thus
+            <!-- page 214 (PDF 228) -->
+            there is no flow across the surface of the torus. That is, the normal derivative of <m>U</m> vanishes over the whole surface of <m>R</m>, and yet <m>U</m> is not constant in <m>R</m>. Why is this not a contradiction of the last theorem? The answer is that the potential is not one-valued, and it is for this reason, in spite of a general statement at the outset that we should consider only one-valued functions, unless the contrary was stated, that the hypothesis that <m>U</m> shall be one-valued has been expressly introduced in the theorem.
+        </p>
+        <p>
+            If <m>U</m> denotes the temperature of an isotropic homogeneous body filling the region <m>R</m>, <xref ref="ch8-theorem-2" text="custom">Theorem II</xref> shows that if the boundary of <m>R</m> is kept at the constant temperature 0, there is no thermal equilibrium possible unless the temperatures are everywhere 0 in the body. <xref ref="ch8-theorem-4" text="custom">Theorem IV</xref> shows that if the surface of <m>R</m> is thermally insulated, the only stationary temperatures possible occur when they are everywhere equal.
+        </p>
+        <p>
+            Suppose now that the body is neither thermally insulated nor has its boundary kept at zero temperature, but that instead, it is immersed in a medium of constant temperature <m>U_0</m>. Then heat will escape through the surface at a rate proportional to the difference in temperature of the body at the surface, and the surrounding medium, according to the law
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch8-eq-3" number="yes">-\frac{\partial U}{\partial n} = h(U - U_0),</mrow>
+            </md>
+            where <m>h</m> is an essentially positive quantity, usually constant, called the <em>surface conductivity</em>. This is a physical law which is applicable when there is no radiation of heat from the body. Under these circumstances <em>a steady state of temperatures in the body is only possible when <m>U = U_0</m> throughout the body</em>. For, under these circumstances the equation <xref ref="ch8-eq-2"/>, applied to the difference <m>U - U_0</m> becomes
+            <md>
+                \iiint_R [\nabla(U - U_0)]^2\, dV + \iint_S h(U - U_0)^2\, dS = 0.
+            </md>
+            The two terms on the left cannot either of them be negative, and hence both must vanish. The integrals can only vanish, since the integrands are continuous and never negative, when the integrands vanish. We are thus led to
+        </p>
+        <!-- Original: Theorem V -->
+        <theorem xml:id="ch8-theorem-5">
+            <statement>
+                <p>
+                    Let <m>U</m> be harmonic and continuously differentiable in the closed regular region <m>R</m>, and satisfy the condition on the boundary
+                    <md>
+                        \frac{\partial U}{\partial n} + hU = g,
+                    </md>
+                    where <m>h</m> and <m>g</m> are continuous functions of position on <m>S</m>, and <m>h</m> is never negative. Then there is no different function satisfying the same conditions.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 215 (PDF 229) -->
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 3 of § 1 in small type.  The section goes on after them (the Remarks), and PreTeXt allows an exercises division only at the end of a section, so they are inline exercises and the head is not printed. -->
+        <!-- Original: Exercise 1, § 1 -->
+        <exercise xml:id="ch8-ex-1-1">
+            <statement>
+                <p>
+                    Prove <xref ref="ch8-theorem-1" text="custom">Theorem I</xref> by means of the fact that if the divergence of a field vanishes at every point of a regular region, the total divergence of the field for that region vanishes.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 1 -->
+        <exercise xml:id="ch8-ex-1-2">
+            <statement>
+                <p>
+                    Show that in a closed vessel bounding a regular simply connected region, a steady irrotational flow of a fluid of density 1, other than rest, is impossible.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 3, § 1 -->
+        <exercise xml:id="ch8-ex-1-3">
+            <statement>
+                <p>
+                    Prove that if <m>\varkappa</m> is continuous in the closed, regular region <m>R</m>, and <m>g</m> is continuous on the boundary <m>S</m> of <m>R</m>, then there is not more than one function <m>U</m>, (a) continuous together with its partial derivatives of first order in <m>R</m>, (b) having continuous derivatives of the second order in the interior of <m>R</m> which satisfy Poisson's equation
+                    <md>
+                        \nabla^2 U = -4\pi\varkappa,
+                    </md>
+                    and (c) taking on the boundary values <m>g</m>. Give at least one more uniqueness theorem on Poisson's equation.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: italic run-in head "Remarks on Uniqueness Theorems." -->
+        <paragraphs xml:id="ch8-remarks-uniqueness">
+            <title>Remarks on Uniqueness Theorems</title>
+            <p>
+                We have suggested, in the preceding theorems, rather than made an exhaustive study of, the possible theorems of uniqueness on harmonic functions. Suppose, for instance, that <m>U</m> vanishes on a part of <m>S</m>, while its normal derivative vanishes on the rest. Then <m>U</m> will be 0, and any harmonic function will be uniquely determined if the conditions imposed on it and any second function have as consequence that their difference is subjected to the boundary conditions on <m>U</m>. Generally speaking, we have a uniqueness theorem corresponding to any boundary conditions which make the surface integral in <xref ref="ch8-eq-2"/> vanish.
+            </p>
+            <p>
+                Every uniqueness theorem suggests an existence theorem. For instance, if continuous boundary values are given on <m>S</m>, there is not more than one harmonic function which takes them on. But is there one? As a matter of fact, corresponding to each of the uniqueness theorems given, there is a true existence theorem, and these existence theorems are among the most fascinating in the history of mathematics, and have been studied for a whole century. We shall revert to them in <xref ref="ch11" text="custom">Chapter XI</xref>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 2. Relations on the Boundary between Pairs of Harmonic Functions -->
+    <section xml:id="ch8-boundary-relations">
+        <title>Relations on the Boundary between Pairs of Harmonic Functions</title>
+        <p>
+            Let us now suppose that both <m>U</m> and <m>V</m> are continuously differentiable in <m>R</m> and have continuous partial derivatives of the second order in <m>R</m>. We then have the identity <xref ref="ch8-eq-I" text="custom">(I)</xref>, and in addition, the identity obtained by interchanging <m>U</m> and <m>V</m>. If the resulting equation is subtracted from <xref ref="ch8-eq-I" text="custom">(I)</xref>, the result is Green's second identity,
+            <md>
+                <!-- Original: (II) -->
+                <mrow xml:id="ch8-eq-II">\iiint_R (U\nabla^2 V - V\nabla^2 U)\, dV = \iint_S \left(U\frac{\partial V}{\partial n} - V\frac{\partial U}{\partial n}\right) dS. \tag{II}</mrow>
+            </md>
+            From this, we deduce at once
+        </p>
+        <!-- page 216 (PDF 230) -->
+        <!-- Original: Theorem VI -->
+        <theorem xml:id="ch8-theorem-6">
+            <statement>
+                <p>
+                    If <m>U</m> and <m>V</m> are harmonic and continuously differentiable in the closed regular region <m>R</m>, then
+                    <md>
+                        \iint_S \left(U\frac{\partial V}{\partial n} - V\frac{\partial U}{\partial n}\right) dS = 0,
+                    </md>
+                    <m>S</m> being the boundary of <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We shall make much use, from time to time, of the identity <xref ref="ch8-eq-II" text="custom">(II)</xref> and the <xref ref="ch8-theorem-6" text="custom">Theorem VI</xref>. In the present section, however, we shall confine ourselves to some simple applications of the theorem which are well adapted to use as exercises.
+        </p>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 4 of § 2 in small type, ending the section -->
+        <exercises xml:id="ch8-exercises-2">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 2 -->
+            <exercise xml:id="ch8-ex-2-1">
+                <statement>
+                    <p>
+                        Show that <xref ref="ch8-theorem-6" text="custom">Theorem VI</xref> remains valid if instead of assuming <m>U</m> and <m>V</m> harmonic, we assume that they are solutions of one and the same equation <m>\nabla^2 U = kU</m>, subject to suitable conditions of continuity.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 2 -->
+            <exercise xml:id="ch8-ex-2-2">
+                <statement>
+                    <p>
+                        Show that any two spherical harmonics of different orders are orthogonal on the surface of any sphere about the origin. Suggestion.<!-- No point is visible after "Suggestion". --> Write <m>U = \varrho^n S_n(\varphi, \vartheta)</m>, <m>V = \varrho^m S_m(\varphi, \vartheta)</m>, and employ <xref ref="ch8-theorem-6" text="custom">Theorem VI</xref>.
+                    </p>
+                    <p>
+                        In particular, prove again the orthogonality of two Legendre polynomials of different degrees.<!-- No point is visible after "degrees". -->
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 2 -->
+            <exercise xml:id="ch8-ex-2-3">
+                <statement>
+                    <p>
+                        Show that the functions
+                        <md>
+                            U = (A\cos nx + B\sin nx)\, e^{ny}, \qquad V = (C\cos mx + D\sin mx)\, e^{my}
+                        </md>
+                        are harmonic in the region <m>0 \leqq x \leqq 2\pi</m>, <m>0 \leqq y \leqq 1</m>, <m>0 \leqq z \leqq 1</m>.<!-- No point is visible after the last 1; the lower bars of the first five signs are faint, but each sign shows one. --> Infer that if <m>m</m> and <m>n</m> are integers <m>m^2 \neq n^2</m>,<!-- The not-equal sign is the old form, an equals sign crossed by a vertical stroke. -->
+                        <md>
+                            \int_0^{2\pi} \cos mx\cos nx\, dx = \int_0^{2\pi} \cos mx\sin nx\, dx = \int_0^{2\pi} \sin mx\sin nx\, dx = 0.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 2 -->
+            <exercise xml:id="ch8-ex-2-4">
+                <statement>
+                    <p>
+                        If <m>U = u_1(\lambda)\, u_2(\mu, \nu)</m> and <m>V = v_1(\lambda)\, v_2(\mu, \nu)</m> are harmonic in the ellipsoid
+                        <md>
+                            \frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} \leqq 1,
+                        </md>
+                        <m>\lambda</m>, <m>\mu</m>, and <m>\nu</m> being ellipsoidal coördinates based on this ellipsoid, then
+                        <md>
+                            \frac{U}{\sqrt[4]{(\lambda - \mu)(\lambda - \nu)}} \quad\text{and}\quad \frac{V}{\sqrt[4]{(\lambda - \mu)(\lambda - \nu)}}
+                        </md>
+                        are orthogonal on any ellipsoid <m>\lambda = \lambda_1 \leqq 0</m>,<!-- The lower bar of this sign is faint; read as the double-barred sign. --> confocal with the above, provided
+                        <md>
+                            u_1(\lambda_1) \neq 0, \quad v_1(\lambda_1) \neq 0, \quad u_1(\lambda_1)\, v_1'(\lambda_1) - u_1'(\lambda_1)\, v_1(\lambda_1) \neq 0.
+                        </md>
+                        <!-- The not-equal signs are the old form, an equals sign crossed by a vertical stroke. -->
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 3. Infinite Regions -->
+    <section xml:id="ch8-infinite-regions">
+        <title>Infinite Regions</title>
+        <p>
+            The divergence theorem, on which the results of the first two sections are based, is not valid for infinite regions without further hypotheses on the functions involved. It is, however, highly desirable to have similar theorems for functions which are harmonic outside a given bounded surface<mdash/>for instance, in connection with problems on conductors.
+        </p>
+        <!-- page 217 (PDF 231) -->
+        <p>
+            Although we defined a regular region in <xref ref="ch4" text="custom">Chapter IV</xref>, <xref ref="ch4-three-variables" text="custom">§ 9</xref> (<xref ref="ch4-three-variables" text="custom">p. 113</xref>) as a bounded region, let us now understand that at least when qualified by the word infinite, it may comprise unbounded regions. An infinite regular region would then be a region bounded by a regular surface (and hence a bounded surface), and containing all sufficiently distant points.
+        </p>
+        <p>
+            Let <m>R</m> be an infinite regular region, and <m>\Sigma</m> a sphere, containing the boundary of <m>R</m> in its interior. Then the divergence theorem holds<!-- Original: footnote 1, page 217 --><fn>This will probably be seen most easily by use of the second extension principle (<xref ref="ch4-second-extension" text="custom">p. 113</xref>). <m>R'</m> may be approximated to by a regular region formed by cutting out from <m>R'</m> a small tube connecting a face of the boundary of <m>R</m> with <m>\Sigma</m>. The resulting region is bounded by a single regular surface.</fn> for the region <m>R'</m>, consisting of the points of <m>R</m> within and on <m>\Sigma</m>:
+            <md>
+                <mrow>\iiint_{R'} \left(\frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}\right) dV \amp = \iint_S (Xl + Ym + Zn)\, dS</mrow>
+                <mrow>\amp \quad + \iint_\Sigma (Xl + Ym + Zn)\, dS,</mrow>
+            </md>
+            provided <m>X</m>, <m>Y</m>, <m>Z</m> satisfy the requirements of <xref ref="ch4" text="custom">Chapter IV</xref> (<xref ref="ch4-lightening" text="custom">p. 119</xref>). In order to extend the theorem to the whole of <m>R</m>, we let the radius <m>\varrho</m> of <m>\Sigma</m>, whose center we think of as fixed, become infinite. If then
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch8-eq-4" number="yes">\varrho^2 X, \quad \varrho^2 Y, \quad \varrho^2 Z \quad \text{approach } 0,</mrow>
+            </md>
+            uniformly as to directions, as <m>\varrho</m> becomes infinite, the integral over <m>\Sigma</m> tends to 0, and we have the divergence theorem for <m>R</m>, the volume integral over <m>R</m> being defined as the limit <em>for spherical regions with fixed center</em>.
+        </p>
+        <p xml:id="ch8-regular-at-infinity">
+            We shall now impose on the functions <m>U</m> and <m>V</m> of the opening sections, the additional conditions for infinite regions, that
+            <md>
+                \varrho U, \quad \varrho^2\frac{\partial U}{\partial x}, \quad \varrho^2\frac{\partial U}{\partial y}, \quad \varrho^2\frac{\partial U}{\partial z}; \qquad \varrho V, \quad \varrho^2\frac{\partial V}{\partial x}, \quad \varrho^2\frac{\partial V}{\partial y}, \quad \varrho^2\frac{\partial V}{\partial z},
+            </md>
+            shall be bounded in absolute value for all sufficiently large <m>\varrho</m>, where <m>\varrho</m> is the distance from any fixed point. Of functions satisfying this condition, we shall say that they are <em>regular at infinity</em>. This, it will be recalled, is the character of Newtonian potentials of bounded distributions. If <m>M</m> is a bound for the absolute value of the quantities listed above, then for the functions <m>X</m>, <m>Y</m>, <m>Z</m> of <xref ref="ch8-uniqueness" text="custom">§ 1</xref> (<xref ref="ch8-green-field" text="custom">p. 212</xref>), we have
+            <md>
+                |\varrho^2 X| = \left|\varrho V\varrho\frac{\partial U}{\partial x}\right| \leqq M\frac{M}{\varrho}, \qquad |\varrho^2 Y| \leqq \frac{M^2}{\varrho}, \qquad |\varrho^2 Z| \leqq \frac{M^2}{\varrho},
+            </md>
+            and the condition <xref ref="ch8-eq-4"/> is fulfilled. Under these circumstances, the identities <xref ref="ch8-eq-I" text="custom">(I)</xref> and <xref ref="ch8-eq-II" text="custom">(II)</xref> hold for infinite regular regions.
+        </p>
+        <p>
+            We shall from now on understand that when a function is said to be <em>harmonic in an infinite domain or region</em>, this includes the demand that it shall be regular at infinity.
+        </p>
+        <!-- page 218 (PDF 232) -->
+        <p>
+            Let us now see whether the theorems derived for finite regions hold for infinite regions. In the first place, <m>V = 1</m> is not regular at infinity, so that <xref ref="ch8-theorem-1" text="custom">Theorem I</xref> cannot be derived as it was for bounded regions. Indeed, it is not always true, as can be seen from the example <m>U = 1/r</m>. But if we apply <xref ref="ch8-theorem-1" text="custom">Theorem I</xref> to the portion <m>R'</m> of <m>R</m> included within and on a regular surface <m>\Sigma</m> enclosing all of the boundary <m>S</m> of <m>R</m>, we obtain
+        </p>
+        <!-- Original: Theorem I' (Theorem I with a prime) -->
+        <theorem xml:id="ch8-theorem-1-prime">
+            <statement>
+                <p>
+                    If <m>R</m> is a regular infinite region, and <m>U</m> is harmonic and continuously differentiable in <m>R</m>, the integral
+                    <md>
+                        \iint_\Sigma \frac{\partial U}{\partial n}\, dS
+                    </md>
+                    has one and the same value when extended over the boundary of any finite regular region containing all the boundary of <m>R</m> in its interior.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In all the later theorems of <xref ref="ch8-uniqueness" text="custom">§ 1</xref> and <xref ref="ch8-boundary-relations" text="custom">§ 2</xref>, <m>U</m> and <m>V</m> are assumed to be harmonic, and so are regular at infinity if <m>R</m> is infinite. Hence these theorems hold also for infinite regions.
+        </p>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 3 of § 3 in small type, ending the section -->
+        <exercises xml:id="ch8-exercises-3">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 3 -->
+            <exercise xml:id="ch8-ex-3-1">
+                <statement>
+                    <p>
+                        Apply <xref ref="ch8-theorem-2" text="custom">Theorem II</xref> to prove the uniqueness of the potentials in the problems on static charges on conductors in the last chapter.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 3.  No point is visible after the number 2. -->
+            <exercise xml:id="ch8-ex-3-2">
+                <statement>
+                    <p>
+                        Show that if <m>U</m> is harmonic throughout all of space, it is identically 0.<!-- No point is visible after "0". --> Suggestion: consider the limiting form of equation <xref ref="ch8-eq-2"/>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 3 -->
+            <exercise xml:id="ch8-ex-3-3">
+                <statement>
+                    <p>
+                        Show that if <m>U</m> and <m>V</m> are harmonic in the infinite region <m>R</m>, the volume integrals in <xref ref="ch8-eq-I" text="custom">(I)</xref> and <xref ref="ch8-eq-II" text="custom">(II)</xref> are convergent in the strict sense.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 4. Any Harmonic Function is a Newtonian Potential -->
+    <section xml:id="ch8-newtonian-potential">
+        <title>Any Harmonic Function is a Newtonian Potential</title>
+        <p>
+            We may now substantiate the statement made at the beginning of the chapter, to the effect that any harmonic continuously differentiable function is a Newtonian potential. This is done by means of Green's third identity. Let <m>R</m> be any regular region, bounded or infinite, and let <m>P(x, y, z)</m> be any interior point. We take for <m>V</m>, in the identity <xref ref="ch8-eq-II" text="custom">(II)</xref> the function
+            <md>
+                V = \frac{1}{r},
+            </md>
+            where <m>r</m> is the distance from <m>P</m> to <m>Q(\xi, \eta, \zeta)</m>, <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, being now taken as the variables of integration in that identity, in place of <m>x</m>, <m>y</m>, <m>z</m>. Since <m>P</m> is interior to <m>R</m>, the identity cannot be applied to the whole region <m>R</m>, so we surround <m>P</m> with a small sphere <m>\sigma</m> with <m>P</m> as center, and remove from <m>R</m> the interior of the sphere. For the resulting region <m>R'</m>, we have, since <m>\frac{1}{r}</m> is harmonic in <m>R'</m>,
+            <md>
+                <!-- Original: (5).  The normal is written with the Greek ν here and in (6) to (9) and (III); in the jump relations of § 5 it is n. -->
+                <mrow xml:id="ch8-eq-5" number="yes">-\iiint_{R'} \frac{1}{r}\nabla^2 U\, dV \amp = \iint_S \left(U\frac{\partial}{\partial\nu}\frac{1}{r} - \frac{1}{r}\frac{\partial U}{\partial\nu}\right) dS</mrow>
+                <mrow number="no">\amp \quad + \iint_\sigma \left(U\frac{\partial}{\partial\nu}\frac{1}{r} - \frac{1}{r}\frac{\partial U}{\partial\nu}\right) dS.</mrow>
+            </md>
+        </p>
+        <!-- page 219 (PDF 233) -->
+        <p>
+            Here <m>\nu</m> denotes the normal to the boundary of <m>R</m>, pointing outward from <m>R</m>, so that on <m>\sigma</m>, it has the direction opposite to the radius <m>r</m>. Hence the last integral may be written
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch8-eq-6" number="yes">\iint_\Omega \left(U\frac{1}{r^2} + \frac{1}{r}\frac{\partial U}{\partial r}\right) r^2\, d\Omega = \bar{U}\cdot 4\pi + \iint_\Omega r\frac{\partial U}{\partial r}\, d\Omega,</mrow>
+            </md>
+            where <m>\bar{U}</m> is a value of <m>U</m> at some point of <m>\sigma</m>, and the integration is with respect to the solid angle subtended at <m>P</m> by the element of <m>\sigma</m>. The limit of the integral over <m>\sigma</m> in <xref ref="ch8-eq-5"/>, as the radius of <m>\sigma</m> approaches 0, is thus <m>4\pi U(P)</m>, and the volume integral on the left converges to the integral over <m>R</m>. We thus arrive at the third identity
+            <md>
+                <!-- Original: (III) -->
+                <mrow xml:id="ch8-eq-III">U(P) = -\frac{1}{4\pi}\iiint_R \frac{\nabla^2 U}{r}\, dV + \frac{1}{4\pi}\iint_S \frac{\partial U}{\partial\nu}\frac{1}{r}\, dS - \frac{1}{4\pi}\iint_S U\frac{\partial}{\partial\nu}\frac{1}{r}\, dS. \tag{III}</mrow>
+            </md>
+            The hypotheses underlying this identity are that <m>U</m> and its partial derivatives of the first order are continuous in <m>R</m>, and that its partial derivatives of the second order are continuous in the interior of <m>R</m>, and that the volume integral is convergent if <m>R</m> is infinite. In this case we assume also that <m>U</m> is regular at infinity.
+        </p>
+        <p>
+            The first term on the right is the potential of a volume distribution of density <m>-\frac{\nabla^2 U}{4\pi}</m>, the second is the potential of a distribution on the boundary <m>S</m> of <m>R</m>, of density <m>\frac{\frac{\partial U}{\partial\nu}}{4\pi}</m><!-- A short dash stands at the left end of this fraction bar, shorter than the minus signs before the other two densities and level with the bar; read as a broken piece of the bar, since (III) gives this term a plus sign. -->, while the third is the potential of a double distribution on <m>S</m> of moment <m>-\frac{U}{4\pi}</m>. Thus <em>not only do harmonic functions appear as Newtonian potentials, but so also do any functions with sufficient differentiability</em>. In particular, the identity <xref ref="ch8-eq-III" text="custom">(III)</xref> gives at once
+        </p>
+        <!-- Original: Theorem VII.  The page prints "closed-regular" with a hyphen, and no space in "R may". -->
+        <theorem xml:id="ch8-theorem-7">
+            <statement>
+                <p>
+                    A function, harmonic and continuously differentiable in a closed-regular region <m>R</m> may be represented as the sum of the potentials of a simple and of a double distribution on the boundary of <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>U</m> is harmonic in any region, it is also harmonic and continuously differentiable in any region included in the first, and hence can be represented as the potential of spreads on the surface of the included region. Thus we have a more general aspect of the facts illustrated on <xref ref="ch7-analytic-continuation" text="custom">page 197</xref>, that different distributions may, in restricted portions of space, have one and the same potential. If, however, two distributions are required to have the same potential throughout space, it can be proved that the two distributions must be essentially the same.
+        </p>
+        <p>
+            Before taking this up, however, we should notice a further consequence of <xref ref="ch8-theorem-7" text="custom">Theorem VII</xref>. Let <m>T</m> be any domain, regular or not, and let <m>U</m> be harmonic in <m>T</m>. Then <m>U</m> is harmonic in any sphere lying entirely in
+            <!-- page 220 (PDF 234) -->
+            <m>T</m>, and is thus, in that sphere, the potential of Newtonian spreads on the surface. But we have seen in <xref ref="ch5" text="custom">Chapter V</xref>, <xref ref="ch5-analytic" text="custom">§ 4</xref> (<xref ref="ch5-analytic" text="custom">p. 139</xref>), that such spreads are analytic at the points of free space, and hence in the interior of the sphere. As such a sphere can be described about any point of <m>T</m>, we have
+        </p>
+        <!-- Original: Theorem VIII -->
+        <theorem xml:id="ch8-theorem-8">
+            <statement>
+                <p>
+                    If <m>U</m> is harmonic in a domain, it is analytic at all the points of that domain.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The extraordinary fact thus emerges that if a function has continuous derivatives of the second order in a domain, the circumstance that the sum of a certain three of these derivatives vanishes throughout the domain, has as consequence, not only the existence and continuity of the derivatives of all orders, but also that the function is analytic throughout the domain. This striking property of Laplace's equation, <em>that it has only analytic solutions</em>, is shared by a class of partial differential equations, namely those of elliptic type<!-- Original: footnote 1, page 220.  Small capitals (LICHTENSTEIN) in ordinary case. --><fn>See <pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, II C 12, Lichtenstein, <articletitle>Neuere Entwickelung der Theorie partieller Differentialgleichungen zweiter Ordnung vom elliptischen Typus</articletitle>, pp. 1320<ndash/>1324.<!-- The dots over the a of "Encyklopädie" have not printed (the page shows "Encyklopadie"); written ä, as the same work is spelled in other entries. --></fn>.
+        </p>
+    </section>
+
+    <!-- Original: 5. Uniqueness of the Distribution Producing a Potential -->
+    <section xml:id="ch8-distribution-uniqueness">
+        <title>Uniqueness of the Distribution Producing a Potential</title>
+        <p>
+            Let <m>U</m> be continuous together with its derivatives of the first and second orders except on a finite number of regular surfaces <m>S</m> (open or closed) without common points. We suppose further that <m>U</m> and its derivatives of first and second orders at <m>P</m>, approach limits as <m>P</m> approaches any point <m>P_0</m> of <m>S</m>, not on an edge, from either side of <m>S</m>. Moreover, we assume that <m>U</m>, together with its limiting values from one side near <m>P_0</m>, constitute a function which is continuous at all points of a neighborhood of <m>P_0</m>, on <m>S</m> and on the given side of <m>S</m>. This shall be true for either side, and also for the derivatives mentioned. We suppose that the second derivatives satisfy a Hölder condition at all points not on <m>S</m>, and finally that <m>U</m> is harmonic at all points outside a sufficiently large sphere <m>\Sigma</m>.
+        </p>
+        <p>
+            Formula <xref ref="ch8-eq-III" text="custom">III</xref> shows that in any regular region <m>R</m> containing none of the points of <m>S</m>, <m>U</m> is the potential of certain distributions. We now show that <em><m>U</m> can be represented, at all points of space not on <m>S</m>, as the potential of one and the same distribution</em>.
+        </p>
+        <p>
+            In the first place, the integral
+            <md>
+                U_1 = -\frac{1}{4\pi}\iiint_\Sigma \frac{\nabla^2 U}{r}\, dV
+            </md>
+            is everywhere continuous, together with its derivatives of the first order, and has the same Laplacian as <m>U</m>. Hence <m>U - U_1</m> is everywhere harmonic,
+            <!-- page 221 (PDF 235) -->
+            except on <m>S</m>, and has, with its derivatives of the first order, the same discontinuities as <m>U</m>.
+        </p>
+        <p>
+            If a positive sense be assigned to the normal to the regular surface elements of <m>S</m>, then
+            <md>
+                U_2 = -\frac{1}{4\pi}\iint_S \left(\frac{\partial U}{\partial\nu_+} - \frac{\partial U}{\partial\nu_-}\right)\frac{1}{r}\, dS
+            </md>
+            and
+            <md>
+                U_3 = \frac{1}{4\pi}\iint_S (U_+ - U_-)\frac{\partial}{\partial\nu}\frac{1}{r}\, dS
+            </md>
+            are harmonic except on <m>S</m>. Because of the hypotheses on <m>U</m>, it is not difficult to verify that the density and moment of these distributions admit derivatives of the first and second orders respectively, so that the results of Chapter V<!-- As printed: "Chapter V"; the theorems cited (IV, VI, VIII, XI, on the behaviour of the potentials of surface and double distributions at the surface) are those of Chapter VI, and Chapter V has only six theorems. Probably a misprint for Chapter VI. --> (Theorems IV, VI, VIII, XI<!-- XREF: ch6, Theorems IV, VI, VIII, XI (probably; the page prints Chapter V) -->) are applicable. Hence
+            <md>
+                <mrow>U_{2+} - U_{2-} \amp = 0, \amp \frac{\partial U_2}{\partial n_+} - \frac{\partial U_2}{\partial n_-} \amp = \frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-},</mrow>
+                <mrow>U_{3+} - U_{3-} \amp = U_+ - U_-, \amp \frac{\partial U_3}{\partial n_+} - \frac{\partial U_3}{\partial n_-} \amp = 0,</mrow>
+            </md>
+            at all interior points of <m>S</m>. Accordingly,
+            <md>
+                U - U_1 - U_2 - U_3
+            </md>
+            is harmonic except on <m>S</m>, and, together with its normal derivatives, has the same limiting values from either side at all interior points of <m>S</m>. If defined in terms of these limiting values, <m>U - U_1 - U_2 - U_3</m> becomes harmonic at all interior points of <m>S</m> (Theorem VI<!-- XREF: ch10, Theorem VI -->, p. 261<!-- XREF: ch10, Theorem VI, page 261 (PDF 275) -->). On the edges of <m>S</m>, this function is bounded, and hence can be so defined there as to be harmonic everywhere (Theorem XIII<!-- XREF: ch10, Theorem XIII -->, p. 271<!-- XREF: ch10, Theorem XIII, page 271 (PDF 285) -->). It then vanishes identically, by <xref ref="ch8-ex-3-2" text="custom">Exercise 2</xref>, <xref ref="ch8-ex-3-2" text="custom">page 218</xref> and <m>U</m> has the value
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch8-eq-7" number="yes">U = -\frac{1}{4\pi}\iiint_\Sigma \frac{\nabla^2 U}{r}\, dV - \frac{1}{4\pi}\iint_S \left(\frac{\partial U}{\partial\nu_+} - \frac{\partial U}{\partial\nu_-}\right)\frac{1}{r}\, dS \amp</mrow>
+                <mrow number="no">+ \frac{1}{4\pi}\iint_S (U_+ - U_-)\frac{\partial}{\partial\nu}\frac{1}{r}\, dS \amp</mrow>
+            </md>
+            at all points of space not on <m>S</m>. It is thus at every point not on <m>S</m> the potential of a single set of Newtonian distributions, as stated.
+        </p>
+        <p>
+            However, we are by no means assured that no other distributions produce the same potential. In fact, if we changed the volume densities at the points of a finite number of regular surface elements, or the surface densities on a finite number of regular curves, the integrals would be unaffected, and a different distribution would produce the same potential. But to exhibit this possibility, we have had to admit discontinuous densities.
+        </p>
+        <!-- page 222 (PDF 236) -->
+        <p>
+            We shall now establish
+        </p>
+        <!-- Original: Theorem IX -->
+        <theorem xml:id="ch8-theorem-9">
+            <statement>
+                <p>
+                    No potential due to spreads in regular regions and on regular surfaces, finite in number, with continuous densities and moments, can be due to any other spreads of the same character.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            At the outset, it is clear that if two representations were possible, the spreads would have to be in the same regions and on the same surfaces. For if <m>P</m> were an interior point of one volume distribution, not on any spread of the second representation, the potential of the second spread would be harmonic at <m>P</m>, while that of the first would not. After subtracting the potential of the volume distribution, a similar argument applies to the surfaces.
+        </p>
+        <p>
+            Let <m>\varkappa</m>, <m>\sigma</m>, and <m>\mu</m> denote the differences of the volume and surface densities respectively, of the two supposed representations, and of the moments of the double distributions. These functions are continuous, and they are densities and moments of a distribution producing a potential which vanishes everywhere, save possibly on the surfaces bearing spreads:
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch8-eq-8" number="yes">0 = \iiint_V \frac{\varkappa}{r}\, dV + \iint_S \frac{\sigma}{r}\, dS + \iint_S \mu\frac{\partial}{\partial\nu}\frac{1}{r}\, dS.</mrow>
+            </md>
+            Transposing the first two terms, we see that the double distribution is the sum of a surface and of a volume distribution with continuous densities. It is hence continuous, according to the results of <xref ref="ch6" text="custom">Chapter VI</xref>, and so its moment is 0.
+        </p>
+        <p>
+            The last term is therefore absent from equation <xref ref="ch8-eq-8"/>, and we see that the surface integral is the potential of volume distribution with continuous density. It therefore has derivatives of the first order which are everywhere continuous, and thus Gauss' theorem is applicable to the potential of the surface distribution. We apply it to the surface of a small sphere about any point of the distribution, and infer that the total mass within the sphere is 0. If the density were anywhere positive, we could find a sphere, cutting out from the surface bearing the distribution, a piece on which the density was positive, since the density is continuous, and the total mass within the sphere would not then vanish. Hence the surface density is 0. Then, applying Gauss' theorem to the potential of the volume distribution, we infer in the same way that its density is also everywhere 0, and the theorem is proved.
+        </p>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 and 2 of § 5 in small type, ending the section -->
+        <exercises xml:id="ch8-exercises-5">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 5 -->
+            <exercise xml:id="ch8-ex-5-1">
+                <statement>
+                    <p>
+                        Show, by <xref ref="ch8-eq-III" text="custom">(III)</xref>, that if <m>U</m> is harmonic throughout all of space, and regular at infinity it is identically 0.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 5 -->
+            <exercise xml:id="ch8-ex-5-2">
+                <statement>
+                    <p>
+                        In the last chapter, <xref ref="ch7-ex-5-2" text="custom">Exercise 2</xref> (<xref ref="ch7-ex-5-2" text="custom">p. 191</xref>), we saw that a static charge on a circular lamina became infinite at the edge of the lamina. <xref ref="ch8-theorem-9" text="custom">Theorem IX</xref> does not therefore show that but one distribution will produce the potential of the lamina. Prove that there is no other distribution, continuous at all interior points of the lamina, and producing the same potential.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 223 (PDF 237) -->
+    <!-- Original: 6. Further Consequences of Green's Third Identity -->
+    <section xml:id="ch8-third-identity-consequences">
+        <title>Further Consequences of Green's Third Identity</title>
+        <p>
+            The identity <xref ref="ch8-eq-III" text="custom">(III)</xref> gives us at once a new and more general proof of Gauss' theorem on the arithmetic mean. Let <m>U</m> be harmonic and continuously differentiable in <m>R</m>. Then
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch8-eq-9" number="yes">U(P) = \frac{1}{4\pi}\iint_S \frac{\partial U}{\partial\nu}\frac{1}{r}\, dS - \frac{1}{4\pi}\iint_S U\frac{\partial}{\partial\nu}\frac{1}{r}\, dS.</mrow>
+            </md>
+            If <m>R</m> is bounded by a sphere <m>S</m>, and <m>P</m> is at the center of the sphere, the first integral vanishes, by <xref ref="ch8-theorem-1" text="custom">Theorem I</xref>, since <m>r</m> is constant on <m>S</m>. We have therefore
+            <md>
+                U(P) = \frac{1}{4\pi r^2}\iint_S U\, dS.<!-- The r of 4πr² is damaged (only its stem prints); read as r, the radius of S. -->
+            </md>
+            This result is based on the assumption that <m>U</m> and its derivatives of the first order are continuous in the closed sphere. However, the derivatives do not appear here, and it is clear that we need make no assumptions as to their behavior on the boundary. In fact, the relation holds for any interior concentric sphere, and therefore, if <m>U</m> is continuous, it holds also in the limit, for the given sphere. Indeed, <m>U</m> may have certain discontinuities if the limit of the integral is the integral of the limit of <m>U</m>, properly understood. We content ourselves, however, with the following enunciation.
+        </p>
+        <!-- Original: unnumbered, bold head "Gauss' Theorem of the Arithmetic Mean." with italic statement -->
+        <theorem xml:id="ch8-theorem-gauss-mean">
+            <title>Gauss' Theorem of the Arithmetic Mean</title>
+            <statement>
+                <p>
+                    If <m>U</m> is harmonic in a sphere, the value of <m>U</m> at the center of the sphere is the arithmetic mean of its values on the surface.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            As a corollary, we deduce
+        </p>
+        <!-- Original: Theorem X.  The words "(regular or not)" are printed in roman type inside the italic statement. -->
+        <theorem xml:id="ch8-theorem-10">
+            <statement>
+                <p>
+                    Let <m>R</m> denote a closed bounded region (regular or not) of space, and let <m>U</m> be harmonic, but not constant, in <m>R</m>. Then <m>U</m> attains its maximum and minimum values only on the boundary of <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            That <m>U</m> actually takes on its extreme values is a consequence of its continuity in the closed region <m>R</m> (see <xref ref="ch4-ex-7-5" text="custom">Exercise 5</xref>, <xref ref="ch4-ex-7-5" text="custom">page 98</xref>). Let <m>E</m> denote the set of points at which <m>U = M</m>, the maximum of <m>U</m>. It cannot contain all interior points of <m>R</m>, for if it did <m>U</m> would be constant. Accordingly, if <m>E</m> contained any interior point of <m>R</m>, it would have a frontier point <m>P_0</m> in the interior of <m>R</m> (see <xref ref="ch4-ex-5-4" text="custom">Exercise 4</xref>, <xref ref="ch4-ex-5-4" text="custom">page 94</xref>). There would then be a sphere about <m>P_0</m>, entirely in <m>R</m>, and passing through points not in <m>E</m>. That is, the values of <m>U</m> on the sphere would never exceed <m>M</m>, and at some points, be less than <m>M</m>. As <m>U(P_0) = M</m>, we should have a contradiction with Gauss' theorem. Hence <m>E</m> can contain no interior points of <m>R</m>, as was to be proved. The same argument applies to the minimum<!-- Original: footnote 1, page 223.  Small capitals (WALSH) in ordinary case. --><fn>This form of the proof of the theorem is due to Professor J. L. Walsh.</fn>.
+        </p>
+        <!-- page 224 (PDF 238) -->
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 3 of § 6 in small type, ending the section -->
+        <exercises xml:id="ch8-exercises-6">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 6 -->
+            <exercise xml:id="ch8-ex-6-1">
+                <statement>
+                    <p>
+                        Show that if <m>U</m> is harmonic and not constant, in an infinite region with finite boundary, it either attains its extremes on the boundary, or attains one of them on the boundary and approaches the other at infinity.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 6.  No point is visible after the number 2. -->
+            <exercise xml:id="ch8-ex-6-2">
+                <statement>
+                    <p>
+                        Extend <xref ref="ch8-theorem-3" text="custom">Theorem III</xref> as follows. Let <m>R</m> be any closed region, regular or not, with finite boundary, and let <m>U</m> be harmonic in <m>R</m>. Show that there is no different function, harmonic in <m>R</m>, with the same boundary values as <m>U</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 6.  No point is visible after the number 3. -->
+            <exercise xml:id="ch8-ex-6-3">
+                <statement>
+                    <p>
+                        Given a single conductor in an infinite homogeneous medium, and a charge in equilibrium on the conductor, there being no other charges present, show that the density is everywhere of the same sign.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 7. The Converse of Gauss' Theorem -->
+    <section xml:id="ch8-gauss-converse">
+        <title>The Converse of Gauss' Theorem</title>
+        <p>
+            The property of harmonic functions given by Gauss' theorem is so simple and striking, that it is of interest to inquire what properties functions have which are, as we shall express it, their own arithmetic means on the surfaces of spheres. Let <m>R</m> be a closed region, and <m>V</m> a function which is continuous in <m>R</m>, and whose value at any interior point of the region is the arithmetic mean of its values on the surface of any sphere with that point as center, which lies entirely in <m>R</m>:
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch8-eq-10" number="yes">V(P) = \frac{1}{4\pi r^2}\int_0^\pi\int_0^{2\pi} V(Q)\, r^2\sin\vartheta\, d\varphi\, d\vartheta, \qquad r \leqq a,</mrow>
+            </md>
+            where <m>Q</m> has the spherical coördinates <m>(r, \varphi, \vartheta)</m> with <m>P</m> as origin, and <m>a</m> is the distance from <m>P</m> to the nearest boundary point of <m>R</m>.
+        </p>
+        <figure xml:id="ch8-figure-26">
+            <!-- Original: Fig. 26, no caption, at the left of the next paragraph and the display (11); the printed label "Fig. 26." is left out of the crop. -->
+            <caption/>
+            <image source="ch8-figure-26" width="30%">
+                <description>
+                    <p>A vertical circular cylinder <m>C</m>, drawn in perspective, with an elliptical top and, at its foot, a shaded elliptical base labelled <m>\sigma</m>. Inside it are two equal circles (sections of spheres) of the same diameter as the cylinder, one a little above the other, overlapping in a lens-shaped region left white. The lower circle's part outside the lens is shaded and labelled <m>A</m>, the upper circle's part outside the lens is shaded and labelled <m>B</m>. In the lens, a short vertical segment labelled <m>h</m> joins the point <m>P</m> (lower, centre of the lower circle) to the point <m>P'</m> (upper, centre of the upper circle). The upper arc of the lens is labelled <m>z_2</m> and the lower arc of the lower circle is labelled <m>z_1</m>.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            We first remark that <m>V</m> is also its own arithmetic mean over the volumes of spheres. For if we multiply both sides of equation <xref ref="ch8-eq-10"/> by <m>r^2</m> and integrate with respect to <m>r</m> from 0 to <m>r</m>, we have, since <m>V(P)</m> is independent of <m>r</m>,
+            <md>
+                V(P)\frac{r^3}{3} = \frac{1}{4\pi}\int_0^r\int_0^\pi\int_0^{2\pi} V(Q)\, r^2\sin\vartheta\, d\varphi\, d\vartheta\, dr, \qquad r \leqq a,
+            </md>
+            or,
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch8-eq-11" number="yes">V(P) = \frac{3}{4\pi r^3}\iiint_\Sigma V(Q)\, dV,</mrow>
+            </md>
+            where <m>\Sigma</m> is the sphere of radius <m>r</m> about <m>P</m>.
+        </p>
+        <p>
+            We now show that <m>V(P)</m> has continuous derivatives at the interior points of <m>R</m>. Let <m>P</m> be any interior point of <m>R</m>, and let <m>a</m> denote a fixed number less than the distance from <m>P</m> to the nearest boundary point of <m>R</m>. Let us take <m>P</m> as origin, and the <m>z</m>-axis in the direction of the derivative to be studied (<xref ref="ch8-figure-26" text="custom">fig. 26</xref>). Let <m>P'</m> be the point <m>(0, 0, h)</m>, <m>h</m> being small enough so that <m>P'</m> also has a minimum distance greater than <m>a</m> from
+            <!-- page 225 (PDF 239) -->
+            the boundary of <m>R</m>. Then
+            <md>
+                \frac{V(P') - V(P)}{h} = \frac{3}{4\pi a^3 h}\left[\iiint_{\Sigma'} V(Q)\, dV - \iiint_\Sigma V(Q)\, dV\right],
+            </md>
+            where <m>\Sigma</m> denotes the sphere of radius <m>a</m> about <m>P</m>, and <m>\Sigma'</m> the equal sphere about <m>P'</m>. For small enough <m>h</m>, these spheres intersect, so that the integrals over the common part destroy each other. Let <m>C</m> denote the cylinder through the intersection of the spheres, with axis parallel to the <m>z</m>-axis. The parts of the spheres outside <m>C</m> have a volume which is an infinitesimal in <m>h</m> of higher order (of the order of <m>h^3</m>), so that since <m>V</m> is bounded in <m>R</m>, because of its continuity, the integrals over these parts of the spheres are also infinitesimals of higher order. We may then write
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch8-eq-12" number="yes">\frac{V(P') - V(P)}{h} = \frac{3}{4\pi a^3 h}\left[\iiint_B V(Q)\, dV - \iiint_A V(Q)\, dV\right] + \psi_1(h),</mrow>
+            </md>
+            where <m>\psi_1(h)</m> vanishes with <m>h</m>, and <m>A</m> is the part of <m>\Sigma</m> in <m>C</m> but not in <m>\Sigma'</m>, and <m>B</m> is the part of <m>\Sigma'</m> in <m>C</m> but not in <m>\Sigma</m>. We now express the volume integrals as iterated integrals with respect to <m>z</m> and the surface of the projection <m>\sigma</m> of <m>A</m> and <m>B</m> on the <m>(x, y)</m>-plane. Let <m>z_1(x, y)</m> and <m>z_2(x, y)</m> denote the values of <m>z</m> on the lower surfaces of <m>A</m>, and <m>B</m>, respectively. Then <m>z_1(x, y) + h</m> and <m>z_2(x, y) + h</m> are the values of <m>z</m> on the upper surfaces of <m>A</m> and <m>B</m>. The bracket in <xref ref="ch8-eq-12"/> can then be written
+            <md>
+                <mrow>\amp \iint_\sigma \left[\int_{z_2}^{z_2 + h} V\, dz - \int_{z_1}^{z_1 + h} V\, dz\right] d\sigma</mrow>
+                <mrow>\amp = h\iint_\sigma [V(x, y, z_2 + \vartheta_2 h) - V(x, y, z_1 + \vartheta_1 h)]\, d\sigma,</mrow>
+                <mrow>\amp \hspace{12em} (0 \lt \vartheta_1 \lt 1,\ 0 \lt \vartheta_2 \lt 1),</mrow>
+                <!-- As printed: "+ V(x, y, z_1(x, y))"; the sign must be minus, as in the next display and in the line before. -->
+                <mrow>\amp = h\iint_\sigma [V(x, y, z_2(x, y)) + V(x, y, z_1(x, y))]\, d\sigma + \psi_2(h)\, h</mrow>
+            </md>
+            where we have first used the law of the mean, and secondly the fact that the values of <m>V</m> at points a distance <m>h</m> or less apart is a uniform infinitesimal in <m>h</m>, so that <m>\psi_2(h)</m> vanishes with <m>h</m>. Thus
+            <md>
+                \frac{V(P') - V(P)}{h} = \frac{3}{4\pi a^3}\iint_\sigma [V(x, y, z_2) - V(x, y, z_1)]\, d\sigma + \psi_3(h).
+            </md>
+            If we now replace the field of integration <m>\sigma</m> by the surface of <m>\Sigma</m>, as in the derivation of the divergence theorem (<xref ref="ch4-normal-regions" text="custom">page 87</xref>), we have
+            <md>
+                \frac{V(P') - V(P)}{h} = \frac{3}{4\pi a^3}\iint_{\Sigma_1} V\cos(n, z)\, dS + \psi_3(h).
+            </md>
+            <m>\Sigma_1</m> being the portion of <m>\Sigma</m> within <m>C</m>. We may now pass to the limit as
+            <!-- page 226 (PDF 240) -->
+            <m>h</m> approaches 0. As the integrand is continuous, we see that the limit exists, and that
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch8-eq-13" number="yes">\frac{\partial V}{\partial z} = \frac{3}{4\pi a^3}\iint_\Sigma V\cos(n, z)\, dS.</mrow>
+            </md>
+        </p>
+        <p>
+            The tedious reckoning is now done, and the rest is simple. Because of the continuity of <m>V</m>, this derivative is continuous, and because <m>a</m> can be any sufficiently small positive number, the result holds for any interior point of <m>R</m>.
+        </p>
+        <p>
+            If we now apply to <xref ref="ch8-eq-13"/> the divergence theorem, we find
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch8-eq-14" number="yes">\frac{\partial V}{\partial z} = \frac{3}{4\pi a^3}\iiint_\Sigma \frac{\partial V}{\partial z}\, dV,</mrow>
+            </md>
+            the integral being over the region bounded by <m>\Sigma</m>. Hence <em>the derivatives of <m>V</m> of first order are also their own arithmetic means over the volumes of spheres in any region in the interior of <m>R</m></em>.
+        </p>
+        <p>
+            The process can now be repeated as often as we like. Since any region interior to <m>R</m> is one of a nest of regions, each interior to the next, and the last interior to <m>R</m> (see <xref ref="ch11-nested-sequence" text="custom">page 317</xref>), we see that the partial derivatives, of any given order, of <m>V</m> exist and are continuous in any region interior to <m>R</m>.
+        </p>
+        <p>
+            In particular,
+            <md>
+                \frac{\partial^2 V}{\partial z^2} = \frac{3}{4\pi a^3}\iint_\Sigma \frac{\partial V}{\partial z}\cos(n, z)\, dS,
+            </md>
+            and
+            <md>
+                \nabla^2 V = \frac{3}{4\pi a^3}\iint_\Sigma \frac{\partial V}{\partial n}\, dS,
+            </md>
+            at all points a distance more than <m>a</m> from the boundary. It is easy to show that the last integral vanishes. In fact, if in <xref ref="ch8-eq-10"/> we cancel the constant factor <m>r^2</m> inside and outside the integral, and differentiate the resulting equation with respect to <m>r</m>, this being possible because of the continuity of the derivatives of <m>V</m>, we have
+            <md>
+                0 = \int_0^\pi\int_0^{2\pi} \frac{\partial V}{\partial r}\sin\vartheta\, d\varphi\, d\vartheta,
+            </md>
+            which may also be written
+            <md>
+                \iint_\Sigma \frac{\partial V}{\partial n}\, dS = 0.
+            </md>
+            Thus, at any interior point of <m>R</m>, <m>V</m> is harmonic, and we have the converse<!-- Original: footnote 1, page 226.  Small capitals (KOEBE) in ordinary case. --><fn xml:id="ch8-fn-koebe">Due to Koebe, <pubtitle>Sitzungsberichte der Berliner Mathematischen Gesellschaft</pubtitle>, Jahrgang V (1906), pp. 39<ndash/>42.</fn> of Gauss' theorem,
+        </p>
+        <!-- page 227 (PDF 241) -->
+        <!-- Original: Theorem XI.  The first word "If" is printed in roman type. -->
+        <theorem xml:id="ch8-theorem-11">
+            <statement>
+                <p>
+                    If <m>V</m> is continuous in the closed region <m>R</m>, and at every interior point of <m>R</m> has as value the arithmetic mean of its values on any sphere with center at that point and lying in <m>R</m>, then <m>V</m> is harmonic in <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This theorem will be of repeated use to us. As already suggested, it may serve as a basis for the definition of harmonic functions.
+        </p>
+        <p>
+            We shall now consider two consequences of the above developments. The first is with regard to the derivatives of a harmonic function. If we apply the equation <xref ref="ch8-eq-13"/> to the function
+            <md>
+                U = V - \frac{M + m}{2},
+            </md>
+            where <m>M</m> and <m>m</m> are the extremes of <m>V</m> in <m>R</m>, then <m>|U| \leqq \frac{(M - m)}{2}</m> and
+            <md>
+                <mrow>\left|\frac{\partial V}{\partial z}\right| = \left|\frac{\partial U}{\partial z}\right| \amp \leqq \frac{3}{4\pi a^3}\iint_\Sigma |U\cos(n, z)|\, dS</mrow>
+                <mrow>\amp \leqq \frac{3}{4\pi a^3}\,\frac{M - m}{2}\int_0^\pi\int_0^{2\pi} |\cos\vartheta|\, a^2\sin\vartheta\, d\varphi\, d\vartheta = \frac{3}{4a}(M - m).</mrow>
+            </md>
+            Accordingly, we have derived
+        </p>
+        <!-- Original: Theorem XII -->
+        <theorem xml:id="ch8-theorem-12">
+            <statement>
+                <p>
+                    If a function is harmonic in a closed region <m>R</m>, the absolute values of its derivatives of first order at any interior point are not greater than three fourths the oscillation of the function on the boundary of <m>R</m> divided by the distance of the point from the boundary.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            A second consequence is a converse of <xref ref="ch8-theorem-1" text="custom">Theorem I</xref>. We state it as
+        </p>
+        <!-- Original: Theorem XIII.  The footnote mark stands after the numeral of the heading; PreTeXt allows no footnote there, so the note hangs on the first word of the statement. -->
+        <theorem xml:id="ch8-theorem-13">
+            <statement>
+                <p>
+                    If<!-- Original: footnote 1, page 227.  Small capitals (KOEBE, BÔCHER) in ordinary case. --><fn>This theorem, in space, and in the plane, respectively, was discovered independently by Koebe (<xref ref="ch8-fn-koebe" text="custom">footnote, p 226</xref>)<!-- No point is visible after "p". --> and by Bôcher, <pubtitle>Proceedings of the American Academy of Arts and Sciences</pubtitle>, Vol. 41 (1906). Koebe's treatment is also valid in the plane.</fn> <m>U</m> is continuous in a region <m>R</m>, and has continuous derivatives of the first order in the interior of <m>R</m>, and if the integral
+                    <md>
+                        \iint_S \frac{\partial U}{\partial n}\, dS
+                    </md>
+                    vanishes when extended over the boundary of all regular regions interior to <m>R</m>, or even if only over all spheres, then <m>U</m> is harmonic in the interior of <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This may be proved as follows. Let <m>P</m> be an interior point of <m>R</m>, and <m>\Sigma</m> a sphere, of radius <m>r</m>, about <m>P</m>, and lying in the interior of <m>R</m>. Then, by hypothesis,
+            <md>
+                0 = \iint_\Sigma \frac{\partial U}{\partial n}\, dS = \int_0^\pi\int_0^{2\pi} \frac{\partial U}{\partial r}\, r^2\sin\vartheta\, d\varphi\, d\vartheta,
+            </md>
+            <!-- page 228 (PDF 242) -->
+            and so, as <m>r</m> is constant on <m>\Sigma</m>,
+            <md>
+                \int_0^\pi\int_0^{2\pi} \frac{\partial U}{\partial r}\sin\vartheta\, d\varphi\, d\vartheta = 0.
+            </md>
+            If we integrate this equation from 0 to <m>r</m> with respect to <m>r</m>, we have
+            <md>
+                \int_0^\pi\int_0^{2\pi} U(Q)\sin\vartheta\, d\varphi\, d\vartheta - 4\pi U(P) = 0,
+            </md>
+            the integral being taken over the sphere of radius <m>r</m> about <m>P</m>. But this equation is equivalent to
+            <md>
+                U(P) = \frac{1}{4\pi r^2}\iint_\Sigma U(Q)\, dS.
+            </md>
+            This holds at first for spheres interior to <m>R</m>, but by continuity it holds for spheres in <m>R</m>. Thus the function <m>U</m> is its own arithmetic mean on the surfaces of spheres in <m>R</m> and so, by <xref ref="ch8-theorem-11" text="custom">Theorem XI</xref>, is harmonic in <m>R</m>. The theorem is thus proved.
+        </p>
+        <!-- Original: bold italic head "Exercises.", Exercises 1 to 4 of § 7 in small type, ending the chapter -->
+        <exercises xml:id="ch8-exercises-7">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 7 -->
+            <exercise xml:id="ch8-ex-7-1">
+                <statement>
+                    <p>
+                        Show that if <m>V</m> is continuous in a region <m>R</m>, and is its own arithmetic mean throughout the volumes of spheres in <m>R</m>, it is also its own arithmetic mean on the surfaces of spheres in <m>R</m>.<!-- No point is visible after this R. --> Hence show that if a function is bounded and integrable in <m>R</m>, and is its own arithmetic mean throughout the volumes of spheres in <m>R</m>, it is harmonic in the interior of <m>R</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 7.  No point is visible after the number 2. -->
+            <exercise xml:id="ch8-ex-7-2">
+                <statement>
+                    <p>
+                        Prove Koebe's converse of Gauss' theorem as follows. Let <m>V</m> be continuous and its own arithmetic mean in <m>R</m>. Let <m>\Sigma</m> be any sphere in <m>R</m>, and <m>U</m> the function, harmonic in <m>\Sigma</m>, with the same boundary values on <m>\Sigma</m> as <m>V</m>. This function exists, by <xref ref="ch9" text="custom">Chapter IX</xref>, § 4<!-- XREF: ch9, § 4 --> (page 242<!-- XREF: ch9, § 4, page 242 (PDF 256), the existence of the harmonic function in a sphere with given boundary values (Poisson's integral) -->). Consider <m>V - U</m> in <m>\Sigma</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 7 -->
+            <exercise xml:id="ch8-ex-7-3">
+                <statement>
+                    <p>
+                        Investigate the analogues of the developments of this section in one dimension.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 7 -->
+            <exercise xml:id="ch8-ex-7-4">
+                <statement>
+                    <p>
+                        Show, by means of <xref ref="ch8-theorem-12" text="custom">Theorem XII</xref>, that a series of spherical harmonics, convergent in a sphere about the origin, may be differentiated termwise at any interior point of the sphere.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+    <!-- The chapter ends here, above the heading "Chapter IX." on page 228 (PDF 242). -->
 </chapter>
