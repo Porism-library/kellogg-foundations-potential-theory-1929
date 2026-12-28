@@ -1,0 +1,156 @@
+entry: ch4
+decisions:
+  - pdf_page: 100
+    where: "§ 2, display (3), subscripts of the double integrals"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints the subscript sigma with no bar, and the file has that. This is not a certain slip: the subscript of the area integral on PDF 101 also has no bar beside d sigma-bar, so the book may simply not bar small subscripts. Left as printed, with its comment."
+  - pdf_page: 101
+    where: "§ 2, display after 'by the familiar formula for areas', second equation"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: "\\Delta\\sigma = \\cos\\gamma' \\Delta\\sigma"
+    corrected: "\\Delta\\bar{\\sigma} = \\cos\\gamma' \\Delta\\sigma"
+    prints: "$\\Delta\\sigma = \\cos\\gamma' \\Delta\\sigma$"
+    means: "$\\Delta\\bar{\\sigma} = \\cos\\gamma' \\Delta\\sigma$"
+    reason: "It follows from $\\Delta\\sigma = \\sec\\gamma' \\Delta\\bar{\\sigma}$ just before it, and the next display uses it in the form $\\Delta\\bar{\\sigma}_k = \\cos\\gamma_k \\Delta\\sigma_k$."
+    note: "zoomed at 300 dpi: no bar on either side. The first equation forces the bar on the left, and the next display uses that form. The old 'As printed' comment was taken out."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 103
+    where: "§ 4, first paragraph, 'with a field X, Y, Z)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: "a field <m>X, Y, Z)</m>"
+    corrected: "a field <m>(X, Y, Z)</m>"
+    prints: "$X, Y, Z)$"
+    means: "$(X, Y, Z)$"
+    reason: "The opening parenthesis is missing. The field is written $(X, Y, Z)$ everywhere else."
+    note: "the page clearly lacks the opening parenthesis. Only one fix works."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 103
+    where: "§ 4, paragraph before (4), 'Stokes theorem holds'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints 'Stokes theorem' and the file has that. A missing possessive apostrophe is punctuation, and 'Stokes theorem' is a possible attributive form, so it is not a slip to correct. Comment kept."
+  - pdf_page: 104
+    where: "§ 4, 'in according to the convention'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "printed so and transcribed so. It is faulty grammar with two possible fixes ('in accordance with', 'according to'), so it is not a correctable slip. Comment kept."
+  - pdf_page: 107
+    where: "§ 5, least upper bound argument, 'Similary'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: "Similary"
+    corrected: "Similarly"
+    prints: '"Similary"'
+    means: '"Similarly"'
+    note: "misspelled word, printed 'Simi-lary' across the line end."
+  - pdf_page: 111
+    where: "§ 7, second paragraph, 'continous in I'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: "<em>continous in <m>I</m></em>"
+    corrected: "<em>continuous in <m>I</m></em>"
+    prints: '"continous"'
+    means: '"continuous"'
+    note: "misspelled word."
+  - pdf_page: 122
+    where: "§ 8, Theorem VII proof, display (9), first term"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: "(f - f_{x_1})^2"
+    corrected: "(f_{x_2} - f_{x_1})^2"
+    prints: "$(f - f_{x_1})^2$"
+    means: "$(f_{x_2} - f_{x_1})^2$"
+    reason: "The subscript of the first $f$ has not printed. It must be $x_2$, as in the second term $(f_{y_2} - f_{y_1})^2$, and (9) is used in that form on the next page."
+    note: "the page leaves a blank after the first f. The transcription had supplied x_2 silently, with only an UNREADABLE comment. That reading is now taken back to the page's form, (f - f_{x_1})^2, and marked for correction."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 124
+    where: "§ 8, Theorem VII proof, 'the correspondence is continous'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: "correspondence is continous"
+    corrected: "correspondence is continuous"
+    prints: '"continous"'
+    means: '"continuous"'
+    note: "misspelled word."
+  - pdf_page: 125
+    where: "§ 8, Theorem VII proof, 'Similarly, interior points of σ correspond to interior points of τ.'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: "Similarly, interior points of <m>\\sigma</m> correspond to interior points of <m>\\tau</m>."
+    corrected: "Similarly, interior points of <m>\\tau</m> correspond to interior points of <m>\\sigma</m>."
+    prints: '"interior points of $\sigma$ correspond to interior points of $\tau$"'
+    means: '"interior points of $\tau$ correspond to interior points of $\sigma$"'
+    reason: "The sentence before has just shown that interior points of $\\sigma$ go to interior points of $\\tau$. The converse is what 'Similarly' introduces, and it is needed for the conclusion that boundary points correspond."
+    note: "seen on the page: sigma then tau. As printed, the sentence repeats what was just proved. Swapping the letters is the only fix, and the next sentence needs it."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 127
+    where: "§ 9, last paragraph, '... or is continuously differentiable in R'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "full-size photograph (zoom p127-continuously-diff-photo2): the last line clearly prints 'or is continuously differentiable in R,' in italic. There is no trace of 'piecewise' before 'continuously', and the 'piecewise' set twice in the line above it is plainly visible for comparison. So what is printed is certain, and the transcription matches it. The doubt is only about what the author meant, and the photograph cannot settle that. The page prints 'or is continuously differentiable in R' (italic) as the partner of 'has piecewise continuous partial derivatives of the first order'. That repeats an earlier item of the same list. § 8 pairs that phrase with 'is piecewise differentiable', so 'piecewise differentiable' is probably meant. But 'piecewise continuously differentiable' (the wording of the theorem on PDF 132) would also do, so the fix is not unique. Preferring 'piecewise differentiable' rests on what the mathematics and § 8 require, not on anything in the print. Someone must decide whether to correct it, and to which wording."
+    reading: 1
+    reader_note: 'The original reads "or is continuously differentiable in $R$" as the alternative name for having piecewise continuous partial derivatives of the first order. This repeats an earlier item of the list. By the definitions of § 8, "piecewise differentiable in $R$" is probably meant.'
+  - pdf_page: 127
+    where: "§ 10, end of first paragraph, 'continuously differentiable in F,'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints F without a bar and ends the paragraph with a comma; the file has both. Neither is a certain slip: punctuation is kept, and f(x, y) said to be differentiable 'in F' is loose but clear. Comment kept."
+  - pdf_page: 130
+    where: "§ 10, 'as many for each sphere as there are faces S with points in that sphere'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: "faces <m>S</m> with points in that sphere"
+    corrected: "faces of <m>S</m> with points in that sphere"
+    prints: '"faces $S$"'
+    means: '"faces of $S$"'
+    reason: "The same statement reads \"faces of $S$ with points in that sphere\" where it appears before and after this place."
+    note: "a word is dropped. The two repeats of this italic statement (PDF 129 and 132) both print 'faces of S'."
+  - pdf_page: 133
+    where: "§ 11, second paragraph, 'unecssential'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: "unecssential"
+    corrected: "unessential"
+    prints: '"unecssential"'
+    means: '"unessential"'
+    note: "misspelled word."
+summary: "The transcription matches the scan except in display (9), where a subscript the page leaves blank had been filled in silently. It is now as printed and marked for correction. Nine slips of the original are marked for correction (two formulas, a bracket, the swapped σ/τ, a dropped 'of', four misspellings). One wording on PDF 127 is left as a reader-facing question, and four findings are rejected as printed text that needs no correction."
