@@ -1,7 +1,865 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index</title>
+    <!-- page 379 (PDF 393) -->
+    <!-- The original sets the index in two columns, with the first letter of each letter group in bold. Personal names are printed in capitals and small capitals; written here in ordinary case, as in the rest of the book. Page numbers are printed in bold; they are the original's printed page numbers, kept as text. Subentries are indented under their heading; turnover lines are indented further. Each letter group is one unmarked list here. -->
     <p>
-        Not yet transcribed (printed pages 379-384).
+        <ul marker="">
+            <li>Abraham, 211, 378</li>
+            <li>Absolute value, 339</li>
+            <li>Acyclic fields, 75</li>
+            <li>Alternierendes Verfahren, 323</li>
+            <li><p>Analytic, at a point, 341
+                <ul marker="">
+                    <li><p>character of Newtonian potentials, 135
+                        <ul marker="">
+                            <li>of harmonic functions, 220</li>
+                        </ul></p>
+                    </li>
+                    <li>in a closed region, 341</li>
+                    <li>in a domain, 341</li>
+                </ul></p>
+            </li>
+            <li><p>Analytic domains, 319
+                <ul marker="">
+                    <li><p>functions of a complex variable, 340
+                        <ul marker="">
+                            <li>infinite series of, 351</li>
+                            <li>power series for, 349</li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+            <li><p>Angle, of a complex number, 339
+                <ul marker="">
+                    <li>solid, 12</li>
+                </ul></p>
+            </li>
+            <li>Appell, 23, 231, 377</li>
+            <li><p>Approximation, to a domain, 317
+                <ul marker="">
+                    <li>to the general regular region, 114</li>
+                </ul></p>
+            </li>
+            <li>Arc, regular, 97, seat of removable singularities, 271</li>
+            <li>Arithmetico-geometric mean, 61</li>
+            <li>Ascoli, 265</li>
+            <li>Ascoli, theorem of, 265</li>
+            <li>Associated integral equations, 287</li>
+            <li><p>Attraction, 1, 3, 9, 22
+                <ul marker="">
+                    <li>at interior points, 17</li>
+                    <li>unit, 3</li>
+                </ul></p>
+            </li>
+            <li><p>Axis, of an axial field, 37
+                <ul marker="">
+                    <li>of a magnetic particle, 66</li>
+                    <li>of a zonal harmonic, 252</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Bacharach, 156</li>
+            <li>Barrier, 326, 328, 362, 367</li>
+            <li>Bernoulli, D., 198, 202</li>
+            <li>Bernoulli's principle, 198</li>
+            <li>Bessel, 202</li>
+            <li>Bessel's equation, functions, 202</li>
+            <li>Betti, 377</li>
+            <li>Bieberbach, 342, 376</li>
+            <li>Biorthogonal sets of functions, 292</li>
+            <li>Blaschke, 235, 373</li>
+            <li>Bôcher, 180, 206, 227, 244, 290, 291, 337</li>
+            <li><p>Bodies, centrobaric, 26
+                <ul marker="">
+                    <li>special, attraction due to, 4</li>
+                </ul></p>
+            </li>
+            <li>Bolzano-Weierstrass theorem, 92</li>
+            <li>Borel, 95</li>
+            <li>Bray, 338</li>
+            <li>Bouligand, 334, 338, 378</li>
+            <li><p>Boundary, 105
+                <ul marker="">
+                    <li>of a set of points, 92</li>
+                    <li><p>problem of potential theory, first, 236, second, 246, third, 314
+                        <ul marker="">
+                            <li><p>solutions, 311
+                                <ul marker="">
+                                    <li>reduced, 336</li>
+                                </ul></p>
+                            </li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+            <li>Bounded set of points, 91</li>
+            <li>Branch, 75, 250</li>
+            <li>Burkhardt, 188, 241, 378</li>
+            <li>Byerly, 134, 206</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Capacity, 330</li>
+            <li>Carslaw, 200, 206</li>
+            <li>Cauchy, 18</li>
+            <li><p>Cauchy's integral theorem, 344
+                <ul marker="">
+                    <li>integral, 348</li>
+                </ul></p>
+            </li>
+            <li>Cauchy-Kowalewski existence theorem 245<!-- No comma before the page number, as printed. --></li>
+            <li>Cauchy-Riemann differential equations 341<!-- No comma before the page number, as printed. --></li>
+            <li><p>Characteristics of a kernel, 294
+                <ul marker="">
+                    <li>of the kernel of potential theory, 309<!-- UNREADABLE: PDF page 393, the last digit is cut off at the edge of the scan; what is left of it is the top of a 9, and Chapter XI, § 11, The Characteristic Numbers of the Special Kernel, begins on page 309. --></li>
+                </ul></p>
+            </li>
+            <li>Charge, 10, 81, 175. See also induced charge</li>
+            <li>Christoffel, 370</li>
+            <li>Circulation, 70</li>
+            <li>Clarke, 378</li>
+            <li>Clebsch, 378</li>
+            <li><p>Closed curve, 100
+                <ul marker="">
+                    <li>region, 93</li>
+                    <li>regular surface, 112</li>
+                    <li>sets of points, 93</li>
+                </ul></p>
+            </li>
+            <li><p>Conductivity, electric, 78
+                <ul marker="">
+                    <li>surface, 214</li>
+                    <li>thermal, 77</li>
+                </ul></p>
+            </li>
+            <li><p>Conductor, 176
+                <ul marker="">
+                    <li>potential, 330. See also electrostatic problem<!-- The final letter of "electrostatic" is cut off at the edge of the scan. --></li>
+                </ul></p>
+            </li>
+            <!-- page 380 (PDF 394) -->
+            <li>Confocal family, 184, 361</li>
+            <li>Conformal mapping, transformations, 232, 235, 343, 359, 363, 365, 369, 370</li>
+            <li>Conjugate, 345</li>
+            <li>Conservative field, 49</li>
+            <li><p>Continuation, of analytic functions, 351
+                <ul marker="">
+                    <li>of harmonic functions, 259</li>
+                    <li>of potentials, 196</li>
+                </ul></p>
+            </li>
+            <li>Continuity, equation of, 45</li>
+            <li>Continuous, 97, 100, 113</li>
+            <li>Continuously differentiable, 97, 100, 113</li>
+            <li><p>Convergence, in the mean, 267
+                <ul marker="">
+                    <li>of Fourier series, 355</li>
+                    <li>of improper integrals, 17, 21, 119, 146, 305</li>
+                    <li>of series of Legendre polynomials, or zonal harmonics, 133, 134, 254</li>
+                    <li>of series of spherical harmonics, 256</li>
+                </ul></p>
+            </li>
+            <li><p>Coordinates, cylindrical, 184<!-- Printed without the diaeresis here. -->
+                <ul marker="">
+                    <li>ellipsoidal, 184</li>
+                    <li>elliptic, 188, 362</li>
+                    <li>general, 178</li>
+                    <li>spherical, 39, 183</li>
+                    <li>ring, 184</li>
+                </ul></p>
+            </li>
+            <li>Coulomb, 65, 175</li>
+            <li>Coulomb's law, 10, 175</li>
+            <li>Couple, 23</li>
+            <li>Courant, 35, 86, 94, 206, 285, 359, 376, 377</li>
+            <li>Curtiss, 376</li>
+            <li>Curl, 71, 123, 181</li>
+            <li>Current flow, 78</li>
+            <li><p>Curve, continuous, 98
+                <ul marker="">
+                    <li>closed, 100</li>
+                    <li>material, 8</li>
+                    <li>open, 100</li>
+                    <li>regular, 99</li>
+                    <li>simple, 100</li>
+                </ul></p>
+            </li>
+            <li>Cyclic fields, 75</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Density, linear, 4, 8
+                <ul marker="">
+                    <li>of magnetization, 67</li>
+                    <li>source, 46</li>
+                    <li>surface, 6, 10</li>
+                    <li>volume, 7, 15</li>
+                </ul></p>
+            </li>
+            <li>Dependent, linearly, 292</li>
+            <li><p>Derivative, directional, 50
+                <ul marker="">
+                    <li>of a complex function, 340, 343, 349</li>
+                    <li>of<!-- The o is broken on the page. --> a harmonic function, 212, 213, 227, 244, 249</li>
+                    <li>of a potential, 51, 121, 150, 152, 160, 162, 164, 168, 172</li>
+                    <li>of a set of points, 92</li>
+                </ul></p>
+            </li>
+            <li><p>Developments, in Legendre polynomials, or zonal harmonics, 133, 134, 254
+                <ul marker="">
+                    <li>in Fourier series, 355</li>
+                    <li>in spherical harmonics, 141, 251, 256</li>
+                    <li>valid at great distances, 143</li>
+                </ul></p>
+            </li>
+            <li>Diaphragm, 74</li>
+            <li><p>Dielectric, 175, 206
+                <ul marker="">
+                    <li>constant, 208</li>
+                </ul></p>
+            </li>
+            <li>Dirichlet, 278, 284, 377</li>
+            <li><p>Dirichlet integral, 279, 310, 311, 363
+                <ul marker="">
+                    <li>principle, 236, 279</li>
+                    <li>problem, 236, 277, 279, 286, 311, 314, 326, 329, 336, 367, 369</li>
+                    <li>problem, sequence defining the solution, 322, 325, 328</li>
+                    <li>problem, for the sphere, 242</li>
+                </ul></p>
+            </li>
+            <li>Directional derivative, 50</li>
+            <li><p>Distribution, continuous, 3
+                <ul marker="">
+                    <li>double, 66, 166, 281, 286, 311, 314</li>
+                    <li>of sinks or sources, 45, 46, 314</li>
+                    <li>surface, 10, 12, 160, 287, 311</li>
+                    <li>volume, 15, 17, 150, 219, 316</li>
+                </ul></p>
+            </li>
+            <li><p>Divergence, 34, 36, 123, 181
+                <ul marker="">
+                    <li><p>theorem, 37, 64, 84, 85, 88, 344
+                        <ul marker="">
+                            <li>for regular regions, 113</li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+            <li>Domain, 93</li>
+            <li>Double distribution, see distribution.</li>
+            <li><p>Doublet, 66
+                <ul marker="">
+                    <li>logarithmic, 66</li>
+                </ul></p>
+            </li>
+            <li>Doubly connected, 75</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Earnshaw, 83</li>
+            <li>Eddington, 81</li>
+            <li>Edge, 112, 115</li>
+            <li>Electric image, 228</li>
+            <li>Electrostatic problem, 176, 188, 312, 313, 375</li>
+            <li><p>Electrostatics, 175
+                <ul marker="">
+                    <li>non-homogeneous media, 206</li>
+                </ul></p>
+            </li>
+            <li>Elementary functions, 346, 347</li>
+            <li>Ellipsoid, potential, 188, 192</li>
+            <li><p>Ellipsoidal conductor, 188
+                <ul marker="">
+                    <li>homoeoid, 22, 193</li>
+                </ul></p>
+            </li>
+            <li>Empty set of points, 92</li>
+            <li><p>Energy, 48, 56, 79, 278
+                <ul marker="">
+                    <li>radiated by sun, 81</li>
+                </ul></p>
+            </li>
+            <li>Eötvös gravity variometer, 20</li>
+            <li>Equicontinuous, or equally continuous, 264</li>
+            <li><p>Equipotential lines, 364
+                <ul marker="">
+                    <li>surfaces, 54, 273</li>
+                </ul></p>
+            </li>
+            <li>Equivalent, linearly, 292</li>
+            <li>Equivalents, between units, 3</li>
+            <!-- page 381 (PDF 395) -->
+            <li>Euler, 127, 198, 202, 347</li>
+            <li>Evans, 244, 271, 338, 354, 377</li>
+            <li>Exceptional boundary point, 328, 330, 334, 336</li>
+            <li><p>Existence theorem, 215, 244, 277
+                <ul marker="">
+                    <li>Cauchy-Kowalewski, 245</li>
+                    <li>first fundamental, 245</li>
+                    <li>second fundamental, 245</li>
+                </ul></p>
+            </li>
+            <li>Expansion, or divergence, 34</li>
+            <li>Expansions, see developments.</li>
+            <li><p>Extension principle, first, 88, 120
+                <ul marker="">
+                    <li>second, 113, 217</li>
+                </ul></p>
+            </li>
+            <li>Exterior point of a set, 92</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Face of a regular surface, 112, 115</li>
+            <li><p>Family of surfaces, condition that they be equipotentials, 195
+                <ul marker="">
+                    <li>quadric, 184</li>
+                </ul></p>
+            </li>
+            <li>Faraday, 29</li>
+            <li>Fejér, 357, 359</li>
+            <li><p>Field, axial, 37
+                <ul marker="">
+                    <li>central, 37</li>
+                    <li>stationary, 33</li>
+                </ul></p>
+            </li>
+            <li><p>Field lines, 29
+                <ul marker="">
+                    <li>tube, 36</li>
+                </ul></p>
+            </li>
+            <li>Fine, 18</li>
+            <li>Finite sets of points, 91</li>
+            <li>Fischer, 268</li>
+            <li>Flamant, 378</li>
+            <li>Flow, lines of, 29, 33</li>
+            <li>Flux of force, 40</li>
+            <li>Föppl<!-- The umlaut over the O is worn to a single stroke, like an acute. -->, 378</li>
+            <li><p>Force, at points of attracting body, 17
+                <ul marker="">
+                    <li>due to a magnet, 65</li>
+                    <li>due to special bodies, 4</li>
+                    <li>fields of, 28</li>
+                    <li>function, 51</li>
+                    <li>flux of, 40</li>
+                    <li>lines of, 28, 41, 210</li>
+                    <li>of gravity, 1</li>
+                    <li>resultant, 23</li>
+                    <li>specific, 20</li>
+                    <!-- The cross-reference is set on a line of its own, indented further than the subentries. -->
+                    <li>See also attraction.</li>
+                </ul></p>
+            </li>
+            <li>Fourier, 378</li>
+            <li><p>Fourier series, 199, 353, 355
+                <ul marker="">
+                    <li>integral, 200</li>
+                </ul></p>
+            </li>
+            <li>Frank, 377</li>
+            <li>Frechet, 337</li>
+            <li>Fredholm, 285, 287, 290, 337</li>
+            <li><p>Free charge, 209
+                <ul marker="">
+                    <li>space, points of, 121</li>
+                </ul></p>
+            </li>
+            <li>Freeman, 378</li>
+            <li>Frontier of a set of points, 92</li>
+            <li>Fundamental region, 362</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><m>\gamma</m>, the constant of gravitation, 2, 3</li>
+            <li>Gauss, 38, 52, 58, 83, 134, 277</li>
+            <li><p>Gauss' integral, or Gauss' theorem, 38, 42, 43, 63
+                <ul marker="">
+                    <li><p>theorem of the arithmetic mean, 83, 223
+                        <ul marker="">
+                            <li>converse of, 224</li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+            <li>Gibbs, 123</li>
+            <li>Goursat, 245, 377</li>
+            <li>Gradient, 52, 53, 54, 77, 123, 181, 273, 276, 365, 376</li>
+            <li>Gravity, 1, 3, 20, 21 See also attraction and force.<!-- No full stop after 21, as printed. --></li>
+            <li>Green, 38, 52, 212, 238, 240, 277, 377</li>
+            <li><p>Green's first identity, 212
+                <ul marker="">
+                    <li><p>function, 236, 363, 365
+                        <ul marker="">
+                            <li>of the second kind, 246, 247</li>
+                            <li>symmetry, 238</li>
+                        </ul></p>
+                    </li>
+                    <li>second identity, 215</li>
+                    <li>theorems, 38, 212, see also divergence theorem</li>
+                    <li>third identity, 219, 223</li>
+                </ul></p>
+            </li>
+            <li>Grounded conductor, 229, 313</li>
+            <li>Grube, 278, 377</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Hadamard, 291</li>
+            <li>Hadamard's determinant theorem, 291</li>
+            <li>Hamilton, 123</li>
+            <li><p>Harmonic, at a point, 211
+                <ul marker="">
+                    <li><p>functions, 140, 211, 218
+                        <ul marker="">
+                            <li>derivatives of, 213, 227, 249</li>
+                        </ul></p>
+                    </li>
+                    <li>in a closed region, 211</li>
+                    <li>in a domain, 211</li>
+                    <!-- The cross-reference is set on a line of its own, indented further than the subentries. -->
+                    <li>See also potential</li>
+                </ul></p>
+            </li>
+            <li>Harnack, 248, 262, 323, 377</li>
+            <li><p>Harnack's first theorem on convergence, 248
+                <ul marker="">
+                    <li>inequality, 262</li>
+                    <li>second theorem on convergence, 262</li>
+                </ul></p>
+            </li>
+            <li><p>Heat, conduction, differential equation, 78
+                <ul marker="">
+                    <li><p>flow of, 76, 214, 314
+                        <ul marker="">
+                            <li>in a circular cylinder, 201</li>
+                            <li>in an infinite strip, 198</li>
+                        </ul></p>
+                    </li>
+                </ul></p>
+            </li>
+            <li>Hedrick, 245</li>
+            <li>Heine, 95, 125, 134, 377</li>
+            <li>Heine-Borel theorem, 95</li>
+            <li>Helmert, 20, 378</li>
+            <li>Helmholtz, 378</li>
+            <li>Heyl, 2</li>
+            <li>Heywood, 337</li>
+            <li>Hilb, 206</li>
+            <li>Hilbert, 206, 280, 284, 285, 287, 377</li>
+            <!-- page 382 (PDF 396) -->
+            <li>Hölder<!-- The umlaut over the O is worn to a single stroke, like an acute. -->, 152</li>
+            <li>Holder condition, 152, 159, 161, 165, 300<!-- As printed: no umlaut over the o here, where the line above prints Hölder. --></li>
+            <li>Homoeoid, ellipsoidal, 22, 193</li>
+            <li>Hurwitz, 359, 376, 377</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Incompressible, 36, 45, 48</li>
+            <li>Independent, linearly, 292</li>
+            <li>Induced charge, 176, 229, 231, 234</li>
+            <li>Inductive capacity, 208</li>
+            <li><p>Infinite region, 216
+                <ul marker="">
+                    <li>series of images, 230</li>
+                    <li>set of points, 91</li>
+                </ul></p>
+            </li>
+            <li>Interior point of a set, 92</li>
+            <li><p>Integral equation, 286, 287
+                <ul marker="">
+                    <li>homogeneous, 294</li>
+                    <li>with discontinuous kernel, 307</li>
+                </ul></p>
+            </li>
+            <li><p>Integrals, improper, 17, 55, 119, 146, 300, 304
+                <ul marker="">
+                    <li>evaluation of definite, 347</li>
+                </ul></p>
+            </li>
+            <li>Integrability, 76</li>
+            <li>Intensity of a field, 31, 41, 55</li>
+            <li>Inverse points, 231</li>
+            <li>Inversion, 231, 248, 326, 344, 360</li>
+            <li>Irrotational flow, 69, 70</li>
+            <li>Isolated singularities, see singularities.</li>
+            <li>Isothermal surface, 77</li>
+            <li>Isotropic, 77</li>
+            <li>Iterated kernel, 288, 301</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Jeans, 211, 378</li>
+            <li>Jordan theorem, 110, 365</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Kellogg, 276, 323, 337, 338</li>
+            <li>Kelvin, Lord, see Thomson.</li>
+            <li>Kelvin transformation, 231, 232, 326</li>
+            <li>Kepler, 2</li>
+            <li><p>Kernel, discontinuous, 307
+                <ul marker="">
+                    <li>of potential theory, 299</li>
+                    <li>of an integral equation, 287</li>
+                </ul></p>
+            </li>
+            <li>Kinetic energy, 49</li>
+            <li>Kirchhoff, 378</li>
+            <li>Kneser, 337</li>
+            <li>Knopp, 135</li>
+            <li>Koebe, 226, 227, 228</li>
+            <li>Korn, 377</li>
+            <li>Kowalewski, 337</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Lalesco, 337</li>
+            <li>Lamb, 378</li>
+            <li>Lamellar<!-- The L is broken on the page. --> field, 49</li>
+            <li>Lamina, 10, 12</li>
+            <li>Lamé functions, 205</li>
+            <li>Laplace, 123</li>
+            <li>Laplacian, 181, 188, 220, 323</li>
+            <li><p>Laplace's differential equation, 1, 123, 124, 175, 198, 211, 220
+                <ul marker="">
+                    <li>integral formula, 133</li>
+                </ul></p>
+            </li>
+            <li>Lagrange, 38, 52, 123</li>
+            <li>Laurent series, 359</li>
+            <li>Least upper bound, 93</li>
+            <li>Lebesgue, 238, 285, 319, 325, 326, 327, 330, 334, 359</li>
+            <li>Lebesgue's theorem on extension of continuous functions, 319</li>
+            <li>Legendre, 125</li>
+            <li><p>Legendre polynomials, 125, 252
+                <ul marker="">
+                    <li>developments in, 133, 134, 254, 259</li>
+                    <li>differential equation, 127, 141</li>
+                </ul></p>
+            </li>
+            <li>Liapounoff, 238</li>
+            <li>Lichtenstein, 197, 220, 337, 342, 378</li>
+            <li>Limit point of a set, 91</li>
+            <li><p>Linearly dependent, equivalent, independent, 292
+                <ul marker="">
+                    <li>functions, 360</li>
+                    <li>sets of points, 91</li>
+                </ul></p>
+            </li>
+            <li>Lines of force, 28, 41, 210</li>
+            <li>Livens, 378</li>
+            <li>Logarithm, 346</li>
+            <li><p>Logarithmic distributions, 63, 173, 175
+                <ul marker="">
+                    <li>doublet, 66</li>
+                    <li>particle, 63</li>
+                    <li>potential, 62, see also potential</li>
+                </ul></p>
+            </li>
+            <li>Love, 378</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Magnetic particle, 65
+                <ul marker="">
+                    <li>shell, 66, see also distribution, double</li>
+                </ul></p>
+            </li>
+            <li>Magnet, 65</li>
+            <li>Magnitude, 339</li>
+            <li>Many-valued functions, 75, 197, 214, 250, 260, 352</li>
+            <li>Map, mapping, see conformal.</li>
+            <li>Mass of earth and sun, 3</li>
+            <li>Maser, 377</li>
+            <li>Mathieu, 377</li>
+            <li>Maxwell, 55, 211, 276, 378</li>
+            <li>Method of the arithmetic mean, 281</li>
+            <li>Méthode de balayage, or method of sweeping out, 283, 318, 322</li>
+            <li>Meyer, 241, 377, 378</li>
+            <li>Miles, 338</li>
+            <li>Mises, 377</li>
+            <li>Möbius<!-- The umlaut over the o is worn to a single mark. --> strip, 67</li>
+            <li>Modulus, 75</li>
+            <li><p>Moment of a double distribution, 67
+                <ul marker="">
+                    <li>of a magnetic particle, 66</li>
+                    <li>of the attraction of a body, 23</li>
+                </ul></p>
+            </li>
+            <li>Morera's theorem, 350</li>
+            <!-- page 383 (PDF 397) -->
+            <li>Multiply connected region, 74</li>
+            <li>Mutual potential, 81</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Neumann, C., 246, 247, 281, 290</li>
+            <li>Neumann, F.<!-- The full stop after F is faint on the page. -->, 377</li>
+            <li><p>Neumann problem, 246, 286, 311, 314
+                <ul marker="">
+                    <li>for the sphere, 247</li>
+                </ul></p>
+            </li>
+            <li>Newton, 1, 22</li>
+            <li>Newton's law, 1, 3, 25, 27</li>
+            <li>Neighborhood, 93</li>
+            <li>Nested domains, regions, 317</li>
+            <li>Normal region, 85</li>
+            <li>Normalized function, 292</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Oertling, 20</li>
+            <li><p>Open continuum, 93
+                <ul marker="">
+                    <li><p>regular curve, 100
+                        <ul marker="">
+                            <li>surface, 112</li>
+                        </ul></p>
+                    </li>
+                    <li>set of points, 93</li>
+                </ul></p>
+            </li>
+            <li>Order of integration in discontinuous kernels, 304</li>
+            <li><p>Orthogonal sets of functions, 129, 130, 252, 292
+                <ul marker="">
+                    <li>coördinate systems, 180</li>
+                </ul></p>
+            </li>
+            <li>Osgood, 18, 35, 86, 90, 92, 94, 99, 110, 111, 165, 182, 196, 249, 276, 339, 342, 352, 376, 377</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li><p>Particle, 3, 23, 25, 26
+                <ul marker="">
+                    <li>differentiation, 46</li>
+                    <li>equivalent, 5, 17</li>
+                    <li>logarithmic, 63</li>
+                    <li>magnetic, 65</li>
+                </ul></p>
+            </li>
+            <li>Path of a particle, 33</li>
+            <li>Peirce, 63, 196, 377</li>
+            <li>Perkins, 244</li>
+            <li>Perron, 338</li>
+            <li>Picard, 281, 377</li>
+            <li><p>Piecewise continuous, 97, 101, 113
+                <ul marker="">
+                    <li>differentiable, 97, 101, 113</li>
+                </ul></p>
+            </li>
+            <li>Plane set of points, 91</li>
+            <li>Poincaré, 175, 283, 284, 326, 329, 377, 378</li>
+            <li>Point of infinity, 232, 344</li>
+            <li>Points, sets of, 91</li>
+            <li>Poisson, 156</li>
+            <li><p>Poisson's equation, 58, 156, 174, 208
+                <ul marker="">
+                    <li>integral, 240, 251, 355</li>
+                </ul></p>
+            </li>
+            <li><p>Potential, 48, 52, 53
+                <ul marker="">
+                    <li>at points of masses, 146</li>
+                    <li>derivatives of, 52, 121, 152, 160, 162, 168</li>
+                    <li>energy, 49</li>
+                </ul></p>
+            </li>
+            <!-- At the head of the next column the heading is repeated, "Potential, logarithmic", and the subentries of Potential go on below it. -->
+            <li><p>Potential, logarithmic, 63, 145, 172, 248, 276, 338
+                <ul marker="">
+                    <li>of a homogeneous circumference, 58</li>
+                    <li>of special distributions, 55</li>
+                    <li>velocity, 70</li>
+                </ul></p>
+            </li>
+            <li>Power series, 137, 349</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Quotient form for resolvent, 290, 308</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Radó, 338</li>
+            <li>Reciprocity, 82</li>
+            <li>Reentrant vertex, 101</li>
+            <li><p>Region, 93
+                <ul marker="">
+                    <li>regular, 100, 113</li>
+                </ul></p>
+            </li>
+            <li><p>Regular at infinity, 217, 248
+                <ul marker="">
+                    <li>boundary point, 328</li>
+                    <!-- The cross-reference is set on lines of its own, indented further than the subentries. -->
+                    <li>See also arc, curve, surface, surface element.</li>
+                </ul></p>
+            </li>
+            <li>Remak, 338</li>
+            <li>Removable singularity, see singularity.</li>
+            <li>Resolvent, 289</li>
+            <li>Riemann, 1, 340</li>
+            <li>Riemann-Weber, 134, 200, 203, 206, 211, 290, 376, 377</li>
+            <li>Riesz, 338</li>
+            <li>Rodrigues, 131</li>
+            <li>Rybar, 20</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>St. Venant, 378</li>
+            <li>Scalar product, 50, 123, 212</li>
+            <li>Schmidt, 175</li>
+            <li>Schwarz, 107, 270, 281, 323</li>
+            <li>Schwarz' inequality, 107</li>
+            <li>Self-potential, 80</li>
+            <li>Sequence method for Dirichlet problem, 322</li>
+            <li>Sequences of harmonic functions, 248</li>
+            <li>Series, see developments, and power series.</li>
+            <li>Sets of points, 91</li>
+            <li>Shell, magnetic, 66</li>
+            <li>Simple curve, 100</li>
+            <li>Simply connected, 49, 74</li>
+            <li><p>Singularities of harmonic functions, 268
+                <ul marker="">
+                    <li>at points, 270</li>
+                    <li>general removable, 335</li>
+                    <li>on curves, 271</li>
+                </ul></p>
+            </li>
+            <li>Sink, 44</li>
+            <li>Solenoidal field, 40</li>
+            <li>Solid angle, 12, 68</li>
+            <li>Source, 44</li>
+            <li>Source density, 45</li>
+            <li>Specific heat, 77</li>
+            <!-- page 384 (PDF 398) -->
+            <li><p>Spherical conductor, 176
+                <ul marker="">
+                    <li>coördinates, 183</li>
+                    <li>harmonics, 139, 204, 256</li>
+                </ul></p>
+            </li>
+            <li>Spread, surface, 10</li>
+            <li>Standard representation, 98, 105, 108, 157</li>
+            <li>Sternberg, 377</li>
+            <li>Stokes, 73</li>
+            <li>Stokes' theorem, 72, 89, 121</li>
+            <li>Stone, 129</li>
+            <li><p>Strength of a magnetic pole, 65
+                <ul marker="">
+                    <li>of a source, or sink, 44</li>
+                </ul></p>
+            </li>
+            <li>Study, 373</li>
+            <li>Subharmonic function, 315</li>
+            <li>Sum of regular regions, 100, 113</li>
+            <li><p>Superharmonic boundary value extension, 324
+                <ul marker="">
+                    <li>function, 315</li>
+                </ul></p>
+            </li>
+            <li><p>Surface distribution, 10, 12, 160, 311
+                <ul marker="">
+                    <li>element, regular, 105</li>
+                    <li>normal, 90</li>
+                    <li>material, 10</li>
+                    <li>regular, 112</li>
+                </ul></p>
+            </li>
+            <li>Surfaces, lemmas on, 157</li>
+            <li>Sweeping out, see méthode de balayage.</li>
+            <li>Szász, 206</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Tait, 26, 81, 377</li>
+            <li>Tarleton, 377</li>
+            <li>Tesseral harmonics, 205</li>
+            <li>Thomson, 26, 81, 232, 278, 284, 377</li>
+            <li>Transformations, 235, see also conformal</li>
+            <li>Triangulation of regular regions, 101</li>
+            <li>True charge, 209</li>
+            <li>Tube of force, 36</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Uniformity, uniformly, 94</li>
+            <li>Uniform continuity, 96</li>
+            <li><p>Uniqueness of distributions, 220
+                <ul marker="">
+                    <li>of mapping function, 369</li>
+                    <li>theorems, 211, 215, 336, 337</li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Vasilesco, 331, 336, 337</li>
+            <li><p>Vector field, 28
+                <ul marker="">
+                    <li>product, 123</li>
+                </ul></p>
+            </li>
+            <li><p>Velocity field, 31
+                <ul marker="">
+                    <li>potential, 70</li>
+                </ul></p>
+            </li>
+            <li>Vertex of a regular surface, 112</li>
+            <li>Volume distribution, 15, 17, 150, 219, 316</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Walsh, 223, 253</li>
+            <li>Wangerin, 206, 377</li>
+            <li>Watson, 134, 202, 206</li>
+            <li>Whittaker, 134, 206</li>
+            <li>Wien, 378</li>
+            <li>Weinstein, A., 373</li>
+            <li>Weinstein, B., 378</li>
+            <li>Wiener, 330, 338</li>
+            <li>Weierstrass, 280, 321, 351</li>
+            <li>Weierstrass' theorem on polynomial approximation, 321</li>
+            <li>Wire, 9</li>
+            <li>Work, 49</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Zaremba, 285, 329, 334</li>
+            <li>Zenneck, 2</li>
+            <li>Zonal harmonics, 252, 254</li>
+        </ul>
+    </p>
+    <!-- The printer's imprint, centred at the foot of page 384 below the index. -->
+    <p>
+        Printed by Oscar Brandstetter. Leipzig.
     </p>
 </appendix>
