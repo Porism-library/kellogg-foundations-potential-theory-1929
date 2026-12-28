@@ -2,7 +2,1605 @@
 <!-- Original: XII. The Logarithmic Potential -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Logarithmic Potential</title>
-    <p>
-        Not yet transcribed (printed pages 338-376).
-    </p>
+
+    <!-- page 338 (PDF 352) -->
+    <!-- The chapter begins below the end of Chapter XI (its Exercises on the Logarithmic Potential) on this page. -->
+    <!-- Exercises and some remarks among them are set in small type in the original; the small type is not marked. -->
+    <!-- Original: 1. The Relation of Logarithmic to Newtonian Potentials (a reader's pencil mark crosses the "1") -->
+    <section xml:id="ch12-relation-newtonian">
+        <title>The Relation of Logarithmic to Newtonian Potentials</title>
+        <p>
+            We have seen in <xref ref="ch6" text="custom">Chapter VI</xref>, § 7<!-- XREF: ch6, § 7 --> (p. 172<!-- XREF: ch6, § 7, page 172 (PDF 186) -->), that logarithmic potentials are limiting forms of Newtonian potentials. We have seen also that harmonic functions in two dimensions, being special cases of harmonic functions in space, in that they are independent of one coördinate, partake of the properties of harmonic functions in space. The only essential differences arise from a change in the definition of regularity at infinity, and the character of these differences has been amply illustrated in the exercises at the close of <xref ref="ch9" text="custom">Chapter IX</xref> (p. 248<!-- XREF: ch9, the exercises at the close of the chapter, page 248 (PDF 262) -->).
+        </p>
+        <p>
+            An acquaintance with the theory of Newtonian potentials, and with the exercises on logarithmic potentials in the preceding chapters,
+            <!-- page 339 (PDF 353) -->
+            will give a good understanding of the foundations of the theory of logarithmic potentials, except that the connection of this theory with that of functions of a complex variable will have been left untouched. Accordingly, this chapter will be devoted to a study<fn xml:id="ch12-corrected-1">The original prints <q>devoted a study</q>, an apparent typo. The verb <q>devote</q> needs <q>to</q> here.</fn> of this connection. The object will not be to develop the theory of functions of a complex variable in any systematic manner, except as it touches potential theory. At the same time, no previous knowledge of the theory of functions on the part of the reader will be assumed. We shall expect him to be acquainted with the preceding chapters of this book, and with complex numbers as treated in Chapter XX of Osgood's <pubtitle>Advanced Calculus</pubtitle>, or in any good book on algebra. The following remarks and exercises may serve as a review and for practice.
+        </p>
+        <p>
+            For the purposes of the rational operations of algebra, we may think of the complex number <m>a + ib</m>, where <m>a</m> and <m>b</m> are real numbers, as a linear polynomial in <m>i</m>, subject to the usual rules of algebra, with the additional provision that expressions may be simplified by means of the equation <m>i^2 + 1 = 0</m>. The number <m>a + ib</m> may be pictured as the point in the plane whose coördinates in an ordinary cartesian system are <m>(a, b)</m>. Or it may be pictured as the vector from <m>(0, 0)</m> to <m>(a, b)</m>. It is understood that <m>a + ib = 0</m> means <m>a = 0</m> and <m>b = 0</m>.
+        </p>
+        <!-- The sign "≠" throughout this chapter is the old form (= with a vertical stroke), written \neq. -->
+        <!-- Original: "Exercises." Exercise 1, § 1 -->
+        <exercise xml:id="ch12-ex-1-1">
+            <statement>
+                <p>
+                    A rational function of a finite number of complex numbers is a complex number, if no denominator is 0. Suggestion. Show that if <m>c</m> and <m>c'</m> are complex numbers, <m>c + c'</m>, <m>c - c'</m>, <m>cc'</m> and <m>\frac{c}{c'}</m>, <m>(c' \neq 0)</m> are complex numbers (<em>i.e.</em> can be expressed in the form <m>a + ib</m>, <m>a</m> and <m>b</m> real), and then generalize.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 1 -->
+        <exercise xml:id="ch12-ex-1-2">
+            <statement>
+                <p>
+                    Show that <m>c = a + ib</m> can be written in the form
+                    <md>
+                        \varrho (\cos \varphi + i \sin \varphi).
+                    </md>
+                    <!-- A speck stands at the left of this display; it is not part of it. -->
+                    Here <m>\varrho</m> is called the magnitude, or the absolute value of <m>c</m> (written <m>|c|</m>), and <m>\varphi</m> is called the angle of <m>c</m> (written <m>\operatorname{arc} c</m>)<!-- No full stop is visible after the parenthesis. --> Arc <m>c</m> is determined, for <m>c \neq 0</m>, except for an additive multiple of <m>2\pi</m><!-- No full stop is visible after "2π". -->
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 3, § 1 -->
+        <exercise xml:id="ch12-ex-1-3">
+            <statement>
+                <p>
+                    Show that <em>a</em>) <m>|c + c'| \leq |c| + |c'|</m>,<!-- The sign is printed with a single bar here (≤), in the small type of the exercise. --> <em>b</em>) <m>|cc'| = |c|\, |c'|</m>, <em>c</em>) <m>\operatorname{arc} (cc') = \operatorname{arc} c + \operatorname{arc} c'</m>, if the proper branch of one of the three many-valued functions is selected.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 4, § 1 -->
+        <exercise xml:id="ch12-ex-1-4">
+            <statement>
+                <p>
+                    If <m>n</m> is a positive integer, show that there are <m>n</m> and only <m>n</m> distinct complex numbers whose <m>n^{\text{th}}</m> power is a given complex number <m>c \neq 0</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- The next paragraph is in the small type of the exercises. -->
+        <p>
+            If <m>w = f(z)</m> is a complex number, determined when <m>z = x + iy</m> is given, we call <m>w</m> a function of <m>z</m>. We say that <m>w</m> approaches <m>w_0</m> as <m>z</m> approaches <m>z_0 = x_0 + iy_0</m> if the real function <m>|w - w_0|</m> of <m>x</m> and <m>y</m> approaches 0 as <m>x</m> approaches <m>x_0</m> and <m>y</m> approaches <m>y_0</m>. This may be expressed
+            <md>
+                \lim_{z = z_0} w = w_0.
+            </md>
+            The function <m>w = f(z)</m> is said to be continuous at <m>z_0</m> if
+            <md>
+                \lim_{z = z_0} f(z) = f(z_0).
+            </md>
+        </p>
+        <!-- page 340 (PDF 354) -->
+        <!-- Original: Exercise 5, § 1, continuing the group headed "Exercises." on page 339 -->
+        <exercise xml:id="ch12-ex-1-5">
+            <statement>
+                <p>
+                    Show that any polynomial <m>P(z)</m> is continuous at all points <m>z_0</m>, and that if the coefficients are real, <m>P(z)</m> approaches, at any point of the axis of reals, <m>y = 0</m>, the real polynomial <m>P(x)</m>. Show the same for the general rational function <m>\frac{P(z)}{Q(z)}</m>, exception being made for the points at which <m>Q(z) = 0</m>.
+                </p>
+            </statement>
+        </exercise>
+    </section>
+
+    <!-- Original: 2. Analytic Functions of a Complex Variable (a reader's pencil mark crosses the "2") -->
+    <section xml:id="ch12-analytic-functions">
+        <title>Analytic Functions of a Complex Variable</title>
+        <p>
+            The last exercise shows how the definition of a real rational function may be extended to the whole plane of <m>z</m> (with possible exception of a finite number of points at which <m>Q(z) = 0</m>), namely by substituting <m>z</m> for <m>x</m>. Other extensions, however, are possible. Thus to <m>x^2</m> corresponds
+            <md>
+                z^2 = (x^2 - y^2) + i\, 2xy,
+            </md>
+            but
+            <md>
+                f(z) = (x^2 + y^2) - i\, 2xy
+            </md>
+            is also defined for all points of the <m>z</m>-plane and reduces to <m>x^2</m> for <m>y = 0</m>. The first is a rational function of <m>z</m>. The second is not. These examples illustrate two types of functions of <m>z</m>. Both belong to a broader class of functions <m>u(x, y) + i v(x, y)</m>, in which <m>u</m> and <m>v</m> are any real functions of <m>x</m> and <m>y</m>. The first belongs to a narrower class, of which the rational functions of <m>z = x + iy</m> are examples. What general property, applicable to other known functions, has the restricted class, to which the rational functions belong, and which distinguishes it from the broader class?
+        </p>
+        <p>
+            Riemann<!-- Original: footnote 1, page 340 --><fn><pubtitle>Grundlagen für eine allgemeine Theorie der Funktionen einer komplexen veränderlichen Größe</pubtitle>, Inauguraldissertation, Werke, I, p. 3.</fn> found the answer to this question in the <em>existence of a derivative</em>. It will be recalled that the derivative of a real function of a real variable is not regarded as existing unless the difference quotient approaches a limit, no matter how the increment of the independent variable approaches 0. The first of the above functions has the difference quotient
+            <md>
+                \frac{\Delta z^2}{\Delta z} = 2 z_0 + \Delta z, \qquad (\Delta z \neq 0),
+            </md>
+            and this approaches the limit <m>2z_0</m> as <m>\Delta z</m> approaches 0 in any way. Thus <m>z^2</m> has a derivative at every point <m>z_0</m>. On the other hand, the second function has the difference quotient
+            <md>
+                \frac{\Delta f(z)}{\Delta z} = \frac{(2 x_0 - i\, 2 y_0 + \Delta x) \Delta x + (2 y_0 - i\, 2 x_0 + \Delta y - i\, 2 \Delta x) \Delta y}{\Delta x + i \Delta y}.
+            </md>
+            If first <m>\Delta y</m>, and then <m>\Delta x</m>, approaches 0, the limit is <m>2(x_0 - iy_0)</m>, whereas if the order is reversed, the limit is <m>2(y_0 - ix_0)</m>. It is therefore impossible that the function <m>f(z)</m> have a derivative in the required sense, save
+            <!-- page 341 (PDF 355) -->
+            possibly at points of the line <m>y = x</m>, that is at points which fill no domain of the plane.
+        </p>
+        <p>
+            It is a function which, in some domain of the plane, has a derivative at every point, which is usually meant by the expression function of a complex variable, or, to exclude ambiguity, <em>analytic function of a complex variable</em>. We formulate the definition as follows.
+        </p>
+        <!-- Original: italic statement with no heading, page 341 -->
+        <definition xml:id="ch12-definition-analytic">
+            <statement>
+                <p>
+                    The function <m>w = u + iv</m> is said to be an analytic function of the complex variable<fn xml:id="ch12-corrected-2">The original prints <q>varible</q>, an apparent typo.</fn> <m>z = x + iy</m> in the domain <m>T</m> of the <m>z</m>-plane, if the real functions <m>u</m> and <m>v</m> of <m>x</m> and <m>y</m> have continuous partial derivatives of the first order in <m>T</m>, and if <m>w</m> has a derivative with respect to <m>z</m> at every point of <m>T</m>.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            To say that a function is <em>analytic at a point</em> means that it is analytic in a neighborhood of the point. We shall understand by the expression <em>analytic in a closed region</em>, analytic at every point of that region.
+        </p>
+        <p>
+            It may seem striking that analytic functions occupy the position they do, as opposed to the broader class of complex functions of which they constitute a sub-class. The reason is two-fold. The theory of the broader class amounts merely to a theory of pairs of real functions, in which a complex variable plays no essential role. On the other hand, the class of analytic functions includes all the elementary functions of analysis, and it is a class with a wealth of general properties, all of which have their source in this quality of differentiability. We shall see presently that among these properties is that of developability in convergent power series, and that this property is characteristic. Thus the term <em>analytic</em> is not being used here in a new sense (see page 135<!-- XREF: ch5, page 135 (PDF 149), the use of the term "analytic" -->).
+        </p>
+    </section>
+
+    <!-- Original: 3. The Cauchy-Riemann Differential Equations -->
+    <section xml:id="ch12-cauchy-riemann">
+        <title>The Cauchy-Riemann Differential Equations</title>
+        <p>
+            If we employ the law of the mean for real functions of two variables, the difference quotient for the function <m>w = f(z) = u + iv</m>, analytic at <m>z_0 = x_0 + iy_0</m>, can be given the form
+            <md>
+                <mrow>\frac{\Delta w}{\Delta z} = \frac{\left(\frac{\partial u}{\partial x_0} \Delta x + \frac{\partial u}{\partial y_0} \Delta y\right) + i \left(\frac{\partial v}{\partial x_0} \Delta x + \frac{\partial v}{\partial y_0} \Delta y\right)}{\Delta x + i \Delta y} + \eta,</mrow>
+                <mrow>|\eta| = \frac{\eta_1 \Delta x + \eta_2 \Delta y}{\sqrt{(\Delta x)^2 + (\Delta y)^2}},</mrow>
+            </md>
+            <!-- The second line: the fraction bar and the bar of the surd are broken on the page; the numerator has no absolute-value bars. -->
+            where <m>\eta_1</m> and <m>\eta_2</m> are the differences between values of partial derivatives of <m>u</m> and <m>v</m> at <m>(x_0, y_0)</m> and at a point between this and <m>(x_0 + \Delta x, y_0 + \Delta y)</m>, so that they vanish as <m>\Delta z</m> approaches 0. If first <m>\Delta y</m> and then <m>\Delta x</m> approaches 0, this quotient approaches
+            <md>
+                \frac{\partial u}{\partial x_0} + i \frac{\partial v}{\partial x_0},
+            </md>
+            <!-- page 342 (PDF 356) -->
+            whereas if the order be reversed, the limit is
+            <md>
+                -i \frac{\partial u}{\partial y_0} + \frac{\partial v}{\partial y_0}.
+            </md>
+            The derivative cannot exist unless these limits are equal. Hence a necessary condition that the derivative exist at <m>z_0 = x_0 + iy_0</m> is that the equations
+            <!-- Original: (1) -->
+            <md xml:id="ch12-eq-1" number="yes">
+                \frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \qquad \frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x}
+            </md>
+            are satisfied at <m>(x_0, y_0)</m>. They are known as the <em>Cauchy-Riemann equations</em><!-- Original: footnote 1, page 342 --><fn>For historical indications, see the <pubtitle>Encyklopädie der mathematischen Wissenschaften</pubtitle>, II, B, 1, <pubtitle>Allgemeine Theorie der analytischen Funktionen einer komplexen Größe</pubtitle>, Osgood, p. 13. We refer also for the rest of this chapter for bibliographical notes to this article, to Osgood's <pubtitle>Funktionentheorie</pubtitle>, and to the articles II, C, 4 by Bieberbach and II, C, 3 by Lichtenstein, in the same <pubtitle>Encyklopädie</pubtitle>.</fn>. We now show that the condition is sufficient. In fact, if these equations are satisfied, the difference quotient assumes the form
+            <md>
+                \frac{\Delta w}{\Delta z} = \left(\frac{\partial u}{\partial x} + i \frac{\partial v}{\partial x}\right)_0 + \eta = -i \left(\frac{\partial u}{\partial y} + i \frac{\partial v}{\partial y}\right)_0 + \eta,
+            </md>
+            and since <m>\eta</m> approaches 0 as <m>\Delta x</m> and <m>\Delta y</m> approach 0 in any way whatever, it appears that the derivative exists and is given by
+            <md>
+                \frac{dw}{dz} = \frac{\partial}{\partial x} (u + iv) = -i \frac{\partial}{\partial y} (u + iv).
+            </md>
+        </p>
+        <!-- Original: Theorem I -->
+        <theorem xml:id="ch12-theorem-1">
+            <statement>
+                <p>
+                    If <m>u</m> and <m>v</m> have continuous derivatives of the first order in <m>T</m>, a necessary and sufficient condition that <m>u + iv</m> be an analytic function of <m>x + iy</m> in <m>T</m> is that the Cauchy-Riemann differential equations are satisfied.
+                </p>
+            </statement>
+        </theorem>
+        <exercises xml:id="ch12-exercises-3">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 3 -->
+            <exercise xml:id="ch12-ex-3-1">
+                <statement>
+                    <p>
+                        Show that if <m>f_1(z)</m> and <m>f_2(z)</m> are analytic in <m>T</m>, then the following are also: <em>a</em>) <m>c f_1(z)</m>, <em>b</em>) <m>f_1(z) + f_2(z)</m>, <em>c</em>) <m>f_1(z) f_2(z)</m>, <em>d</em>) <m>\frac{f_1(z)}{f_2(z)}</m> except at the points where <m>f_2(z) = 0</m>. Show that the rules of the differential calculus hold for the derivatives of these combinations of functions.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 3 (no full stop is visible after the "2") -->
+            <exercise xml:id="ch12-ex-3-2">
+                <statement>
+                    <p>
+                        Show that an analytic function of an analytic function is analytic. More specifically, if <m>\zeta = f(z)</m> is one-valued and analytic in a domain <m>T</m>, if the values of <m>\zeta</m> corresponding to the points of <m>T</m> form a domain <m>S</m>, and if <m>w = \varphi(\zeta)</m> is analytic in <m>S</m>, then <m>w = \varphi(f(z))</m> is an analytic function of <m>z</m> in <m>T</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 3, § 3 -->
+            <exercise xml:id="ch12-ex-3-3">
+                <statement>
+                    <p>
+                        If we write <m>\zeta = \xi + i\eta = a + ib + (\cos \alpha + i \sin \alpha)\, z</m>, this linear function is analytic in the whole plane, and the points <m>\zeta</m> correspond to the points <m>z</m> by a Euclidean motion of the plane. Thus show that the Cauchy-Riemann differential equations are invariant under a Euclidean motion of the plane.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 4, § 3 -->
+            <exercise xml:id="ch12-ex-3-4">
+                <statement>
+                    <p>
+                        If <m>w = f(z)</m> is analytic in <m>T</m>, and if <m>f'(z) = 0</m> at all points of <m>T</m>, show that <m>f(z)</m> is constant in <m>T</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 5, § 3 -->
+            <exercise xml:id="ch12-ex-3-5">
+                <statement>
+                    <p>
+                        Show that the inverse of an analytic function is analytic. More specifically, show that if<fn xml:id="ch12-corrected-3">The original prints <q>show if that</q>, an apparent typo. The sentence continues <q>and if</q>, so <q>show that if</q> is meant.</fn> <m>w = f(z)</m> is analytic in a neighborhood of <m>z_0</m>, and if <m>f'(z_0) \neq 0</m>, there is a neighborhood of the point <m>w_0 = f(z_0)</m> in which the inverse function <m>z = \varphi(w)</m> exists and is analytic.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 343 (PDF 357) -->
+    <!-- Original: 4. Geometric Significance of the Existence of the Derivative -->
+    <section xml:id="ch12-geometric-significance">
+        <title>Geometric Significance of the Existence of the Derivative</title>
+        <p>
+            A geometric representation of a function of a complex variable requires four dimensions, as four real variables are involved. It is customary to meet this situation by using two planes, a <m>z</m>-plane and a <m>w</m>-plane, between the points of which the function <m>w = f(z)</m> sets up a correspondence. It is said to <em>map</em> the <m>z</m>-plane (or a portion thereof) on the <m>w</m>-plane (or a portion thereof). A good way in which to identify the corresponding points is to draw in the <m>z</m>-plane a set of numbered coördinate lines or curves, and to draw and number the corresponding lines or curves in the <m>w</m>-plane. Corresponding points then appear as the intersections of corresponding curves.
+        </p>
+        <p>
+            We now seek the geometric significance of the existence of the derivative. Let <m>w = f(z)</m> be analytic in a neighborhood of <m>z_0</m>, at which the derivative does not vanish. We shall see (<xref ref="ch12-theorem-6" text="custom">page 352</xref>) that the derivative can vanish only at isolated points in a neighborhood of <m>z_0</m>, unless <m>w</m> is constant. Then from the equation
+            <md>
+                dw = f'(z_0)\, dz
+            </md>
+            we infer that
+            <md>
+                \operatorname{arc} dw = \operatorname{arc} dz + \text{const.},
+            </md>
+            so that if two curves <m>C_1</m>, <m>C_2</m> of the <m>z</m>-plane pass through <m>z_0</m> and the differentials of <m>z</m> corresponding to their tangents at <m>z_0</m> are <m>dz_1</m> and <m>dz_2</m>, while the differentials of <m>w</m> corresponding to the tangents to the curves of the <m>w</m>-plane on which <m>C_1</m> and <m>C_2</m> are mapped are <m>dw_1</m> and <m>dw_2</m>, then
+            <md>
+                \operatorname{arc} dw_2 - \operatorname{arc} dw_1 = \operatorname{arc} dz_2 - \operatorname{arc} dz_1,
+            </md>
+            so that <em>the angle between two curves is preserved by the mapping</em>. We note also that the <em>sense</em> of the angle is preserved. In the above considerations, possible additive multiples of <m>2\pi</m> in the angles have been omitted as having no geometric significance.
+        </p>
+        <p>
+            A small triangle in one plane is mapped on a small triangle, in general curvelinear, in the second plane, with the same angles. Thus the shape of figures is the more nearly preserved the smaller the figures. The mapping is for this reason called <em>conformal</em>. It can be shown that the converse is true, namely that if <m>u</m> and <m>v</m> are real functions of <m>x</m> and <m>y</m> with continuous partial derivatives of the first order in <m>T</m>, with Jacobian different from 0, and if the transformation <m>u = u(x, y)</m>, <m>v = v(x, y)</m> maps <m>T</m> on a domain of the plane of <m>u</m> and <m>v</m>, in such a way that angles are preserved in magnitude and sense, then <m>u + iv</m> is an analytic function of <m>x + iy</m>. Thus the conformality of the mapping characterizes analytic functions.
+        </p>
+        <!-- Original: "Exercise." unnumbered, § 4 (the heading is in the middle of the section; the text continues on page 344) -->
+        <exercise xml:id="ch12-ex-4-1">
+            <statement>
+                <p>
+                    Study the mapping of the function <m>w = z^2</m>, by drawing the lines <m>x = \text{const.}</m> and <m>y = \text{const.}</m> and their maps in the <m>w</m>-plane. Explain the existence of a point at which the mapping is not conformal.
+                </p>
+            </statement>
+        </exercise>
+        <!-- page 344 (PDF 358) -->
+        <!-- Original: italic run-in head "The Point ∞." -->
+        <paragraphs xml:id="ch12-point-infinity">
+            <title>The Point <m>\infty</m></title>
+            <p>
+                An analytic function may be regarded as a transformation, carrying points of the plane into points of the same plane. Let us consider the transformation brought about by the function
+                <md>
+                    w = \frac{1}{z}.
+                </md>
+                If we write <m>z = \varrho (\cos \varphi + i \sin \varphi)</m>, <m>w = r (\cos \vartheta + i \sin \vartheta)</m>, the transformation may be written
+                <md>
+                    r = \frac{1}{\varrho}, \qquad \vartheta = -\varphi.
+                </md>
+                It can therefore be brought about by an inversion in the unit circle and a reflection of the plane in the axis of real numbers. It can readily be seen that this is a transformation of great value in the study of functions at great distances from the origin. As the correspondence it establishes is one-to-one, except that the origin is left unpaired, we find it convenient to adjoin to the plane an ideal element which we call the <em>point infinity</em>, or the point <m>\infty</m>. We then say that any set of points has a property with respect to <m>\infty</m>, if the set on which it is mapped by <m>w = \frac{1}{z}</m> has this property with respect to the point 0. For instance, if a set has a point other than the point <m>\infty</m> outside every circle about the origin, then <m>\infty</m> is called a limit point of the set. We say that a function <m>w = f(z)</m> is analytic at infinity, if the function <m>f\left(\frac{1}{z}\right)</m> can be so defined at <m>z = 0</m> as to be analytic there. The value which it must have at <m>z = 0</m> is the value assigned to <m>w</m> at <m>\infty</m>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 5. Cauchy's Integral Theorem -->
+    <section xml:id="ch12-cauchy-integral-theorem">
+        <title>Cauchy's Integral Theorem</title>
+        <p>
+            The divergence theorem in the plane may be written in the form
+            <!-- Original: (2) -->
+            <md xml:id="ch12-eq-2" number="yes">
+                \iint_R \left(\frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y}\right) dS = \int_C (P\, dy - Q\, dx)
+            </md>
+            (see Exercise 2<!-- XREF: ch4, Exercise 2 -->, page 88<!-- XREF: ch4, Exercise 2, page 88 (PDF 102) -->, noting the extension provided by the rest of <xref ref="ch4" text="custom">Chapter IV</xref>), where <m>R</m> is a regular region of the plane, <m>C</m> its boundary, described in the positive sense when <m>R</m> lies to the left, and where <m>P</m> and <m>Q</m> are piecewise continuously differentiable in <m>R</m>. By means of this theorem and the Cauchy-Riemann equations, we infer that <em>if <m>f(z) = u + iv</m> is analytic in a simply connected domain <m>T</m>, the integral</em>
+            <md>
+                \int f(z)\, dz = \int (u\, dx - v\, dy) + i \int (v\, dx + u\, dy)
+            </md>
+            <!-- A speck stands at the left of this display; it is not part of it. -->
+            <em>vanishes when extended over any closed regular curve in <m>T</m>.</em> The justification of the breaking of the integral into real and imaginary parts is an immediate consequence of its definition as the limit of a sum.
+        </p>
+        <!-- page 345 (PDF 359) -->
+        <p>
+            The above theorem is known as <em>Cauchy's integral theorem</em>. We shall make a number of applications of it. The first will be to prove
+        </p>
+        <!-- Original: Theorem II -->
+        <theorem xml:id="ch12-theorem-2">
+            <statement>
+                <p>
+                    If <m>f(z)</m> is analytic in the simply connected domain <m>T</m> which contains the point <m>z_0</m>, then
+                    <md>
+                        F(z) = U + iV = \int_{z_0}^{z} f(z)\, dz
+                    </md>
+                    is analytic in <m>T</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p xml:id="ch12-theorem-2-derivatives">
+            In the first place, Cauchy's integral theorem assures us that the integral is independent of the path. We find for the derivatives of <m>U</m> and <m>V</m>
+            <md>
+                \frac{\partial U}{\partial x} = u, \qquad \frac{\partial U}{\partial y} = -v, \qquad \frac{\partial V}{\partial x} = v, \qquad \frac{\partial V}{\partial y} = u,
+            </md>
+            so that these derivatives are continuous in <m>T</m> and satisfy the Cauchy-Riemann equations. Hence, by <xref ref="ch12-theorem-1" text="custom">Theorem I</xref>, <m>F(z)</m> is analytic in <m>T</m>, as was to be proved.
+        </p>
+        <p>
+            We note, moreover, that <m>U</m> and <m>V</m> have continuous partial derivatives of the second order in <m>T</m>. Hence
+            <md>
+                \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} = \frac{\partial u}{\partial x} - \frac{\partial v}{\partial y} = 0,
+            </md>
+            so that <m>U</m> is harmonic in <m>T</m>. It therefore has continuous derivatives of all orders in <m>T</m>, and as these are also harmonic, we have established the first part of
+        </p>
+        <!-- Original: Theorem III.  The word "Conversely," is printed in roman type inside the italic statement. -->
+        <theorem xml:id="ch12-theorem-3">
+            <statement>
+                <p>
+                    The real and imaginary parts of a function which is analytic in <m>T</m> are harmonic in <m>T</m>. Conversely, if <m>u</m> is harmonic in the simply connected domain <m>T</m>, there exists a function <m>v</m> such that <m>u + iv</m> is an analytic function of <m>x + iy</m> in <m>T</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The function <m>v</m> is exhibited by the formula
+            <md>
+                v = \int_{z_0}^{z} \left(-\frac{\partial u}{\partial y}\, dx + \frac{\partial u}{\partial x}\, dy\right).
+            </md>
+            An application of the divergence theorem <xref ref="ch12-eq-2"/> shows that this integral is independent of the path if <m>u</m> is harmonic, and the derivatives of <m>v</m> are seen to be connected with those of <m>u</m> by the Cauchy-Riemann equations. Thus, by <xref ref="ch12-theorem-1" text="custom">Theorem I</xref>, <m>u + iv</m> is analytic, as was to be proved.
+        </p>
+        <p>
+            The function <m>v</m> is said to be <em>conjugate</em> to <m>u</m>, the conjugate, or the harmonic conjugate<!-- Original: footnote 1, page 345 --><fn>This use of the word, applied only to real functions, is to be distinguished from that applied to two complex numbers: <m>a + ib</m> and <m>a - ib</m> are said to be conjugate numbers.</fn> of <m>u</m>. As <m>if(z) = v - iu</m> is analytic when <m>f(z)</m> is, <m>-u</m> is conjugate to <m>v</m>.
+        </p>
+        <!-- page 346 (PDF 360) -->
+        <p>
+            We are assuming in this chapter, as heretofore, that functions are one-valued unless the contrary is stated. In <xref ref="ch12-theorem-3" text="custom">Theorem III</xref> it is necessary to assume that <m>T</m> is simply connected if we are to be sure that <m>v</m> is one-valued. We shall meet in the logarithm of <m>z</m> an instance in which <m>v</m> is many-valued.
+        </p>
+        <p>
+            <xref ref="ch12-theorem-3" text="custom">Theorem III</xref> shows us that the theory of analytic functions of a complex variable may be regarded as a theory of pairs of real harmonic functions. However, to assume this point of view exclusively would be most unfortunate, for there is great gain in simplicity in uniting these pairs of functions into single objects of thought.
+        </p>
+        <!-- Original: italic run-in head "The Definition of the Elementary Functions for Complex Values of the Variable." -->
+        <paragraphs xml:id="ch12-elementary-functions">
+            <title>The Definition of the Elementary Functions for Complex Values of the Variable</title>
+            <p>
+                We have already indicated how the rational functions may be defined. For the other elementary functions we shall confine ourselves to indications on the extension of the definition of the logarithm, supplemented by some exercises on related functions. Here Cauchy's integral theorem is fundamental, for we choose as definition
+                <md>
+                    \log z = \int_1^z \frac{dz}{z}.
+                </md>
+                If the path of integration, for real positive<fn xml:id="ch12-corrected-4">The original prints <q>postitve</q>, an apparent typo.</fn> <m>z</m>, is restricted to the segment joining the point 1 to <m>z</m>, this function coincides with the Naperian logarithm of <m>z</m>. Now the integrand is analytic everywhere except at 0. We introduce a <em>cut</em> along the negative axis of reals between 0 and <m>\infty</m>, and let <m>T</m> denote the set of all points of the plane except those of the cut. Then <m>T</m> is simply connected, and the integral gives us a one-valued analytic function in <m>T</m>. It thus constitutes an extension of the definition of the logarithm to complex values of <m>z</m>.
+            </p>
+            <p>
+                To gain a better insight into the character of this function, let us specialize the path of integration as follows: first along the axis of reals from 1 to the point <m>\varrho</m>, where <m>z = \varrho (\cos \varphi + i \sin \varphi)</m>; then from <m>\varrho</m> to <m>z</m> along the circle about <m>O</m> through these points. We find then
+                <md>
+                    \log z = \int_1^\varrho \frac{dx}{x} + \int_0^\varphi \frac{(-\sin \vartheta + i \cos \vartheta)}{\cos \vartheta + i \sin \vartheta}\, d\vartheta = \log \varrho + i \varphi.
+                </md>
+                Thus the real part of <m>\log z</m> is the logarithm of the absolute value of <m>z</m>, and the imaginary part is <m>i</m> times the angle of <m>z</m>, <m>-\pi \lt \operatorname{arc} z \lt \pi</m>. This is in <m>T</m>.
+            </p>
+            <p>
+                But the integral defining <m>\log z</m> is an analytic function in the domain obtained from I<fn xml:id="ch12-reading-1">The original prints <q>obtained from I</q>, perhaps a misprint for "obtained from <m>T</m>". The domain is <m>T</m>, the plane minus the cut, defined just above; <q>warping the cut</q> refers to it. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/13" visual="the question on GitHub">See the question on GitHub</url></fn> by warping the cut in any way. The logarithm may therefore be defined also at points of the negative axis of reals. Only, the values on this line will differ, according as the path of integration approaches it from below or above, by <m>2\pi i</m>. Thus a <em>continuous</em> extension
+                <!-- page 347 (PDF 361) -->
+                of the definition is possible only if we admit multiple values for the function. This is customary, and the last equation gives the definition for unrestricted values of <m>\operatorname{arc} z</m>.
+            </p>
+        </paragraphs>
+        <!-- Original: "Exercises." Exercise 1, § 5 -->
+        <exercise xml:id="ch12-ex-5-1">
+            <statement>
+                <p>
+                    Show from the above definition that <m>\log z_1 z_2 = \log z_1 + \log z_2</m> if the angle of one of the arguments is suitably chosen. Study the mapping of the function <m>w = \log z</m>, drawing, in particular, the rays <m>\varphi = \text{const}</m> and the circles <m>\varrho = \text{const.}</m> in the <m>z</m>-plane, and their maps in the <m>w</m>-plane. Show that the whole plane of <m>z</m>, regarded as bounded by the negative axis of reals, is mapped on a certain strip of the <m>w</m>-plane, and consider what part of the boundary should be regarded as part of the strip if every point <m>z</m> other than 0 and <m>\infty</m> are to be represented.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 5 -->
+        <exercise xml:id="ch12-ex-5-2">
+            <statement>
+                <p>
+                    Study the function <m>z = \varphi(w)</m> inverse to <m>w = \log z</m>, showing, in particular, that it is an extension, analytic in the whole plane of <m>w</m> except at <m>\infty</m>, of the real function <m>x = e^u</m>. Show also that <em>a</em>) <m>e^w</m> as thus extended has the imaginary period <m>2\pi i</m>, <em>b</em>) that <m>e^{w_1} \cdot e^{w_2} = e^{w_1 + w_2}</m>, <em>c</em>) that <m>e^{iv} = \cos v + i \sin v</m>, and <em>d</em>) that <m>\frac{de^w}{dw} = e^w</m><!-- No full stop is visible at the end of the line. -->
+                </p>
+                <p>
+                    We note that the equation (<em>c</em>) enables us to express a complex number in polar coordinate form more compactly than heretofore, namely by <m>z = \varrho e^{i\varphi}</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 3, § 5 -->
+        <exercise xml:id="ch12-ex-5-3">
+            <statement>
+                <p>
+                    From equation (c), infer Euler's expressions
+                    <md>
+                        \cos v = \frac{e^{iv} + e^{-iv}}{2}, \qquad \sin v = \frac{e^{iv} - e^{-iv}}{2i},
+                    </md>
+                    and by means of these study the extensions to complex values of the variables of the definitions of the trigonometric functions and their inverses.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 4, § 5 -->
+        <exercise xml:id="ch12-ex-5-4">
+            <statement>
+                <p>
+                    By means of the identity
+                    <md>
+                        \frac{1}{x^2 + a^2} = \frac{1}{2ai} \left(\frac{1}{x - ia} - \frac{1}{x + ia}\right)
+                    </md>
+                    integrate the left hand member in terms of logarithms, and reconcile the result with the usual integral in terms of the inverse tangent.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: italic run-in head "The Evaluation of Definite Integrals." -->
+        <paragraphs xml:id="ch12-definite-integrals">
+            <title>The Evaluation of Definite Integrals</title>
+            <p>
+                Another use to which Cauchy's integral theorem may be put is in the evaluation of definite integrals. If such an integral can be expressed as the real part of the integral of an analytic function, the path of integration can sometimes be so deformed as to reduce the integral to one easily evaluated. We shall here confine ourselves to a single example, referring to books on analytic functions, or on definite integrals, for further illustrations.
+            </p>
+            <p>
+                The example we shall select is that of the integral needed in Exercise 9<!-- XREF: ch3, Exercise 9 -->, page 64<!-- XREF: ch3, Exercise 9, page 64 (PDF 78) -->:
+                <md>
+                    I = \int_0^{2\pi} \log (1 - k \cos \varphi)\, d\varphi, \qquad 0 \lt k \lt 1.
+                </md>
+                Consider the function
+                <md>
+                    f(z) = \log (a - z) \frac{1}{z},
+                </md>
+                where <m>a</m> is a real number greater than 1. If we cut the <m>z</m>-plane along the positive axis of reals from <m>a</m> to <m>\infty</m>, any branch of <m>\log (a - z)</m> is one-valued and analytic in the domain consisting of the points of the plane
+                <!-- page 348 (PDF 362) -->
+                not on the cut. We select the branch which reduces to the real logarithm of <m>a</m> for <m>z = 0</m>. Then <m>f(z)</m> is one-valued and analytic in a domain containing the annular region between the circles <m>C</m>, <m>|z| = 1</m>, and <m>c</m>, <m>|z| = \varepsilon</m>, where <m>0 \lt \varepsilon \lt 1</m>. The integral of <m>f(z)</m> over the boundary of this region vanishes, if the sense of integration is such as to leave the region always to the left. For if we integrate around <m>C</m> in the counter-clockwise sense, then along a radius to <m>c</m>, then around <m>c</m> in the clockwise sense, and then back along the radius to <m>C</m>, we shall have integrated around a closed path bounding a simply connected domain in which <m>f(z)</m> is analytic, and the integrals over the radius will destroy each other. Hence the integrals over <m>c</m> and <m>C</m> in the counter-clockwise sense are equal:
+                <md>
+                    i \int_0^{2\pi} \log (a - \cos \varphi - i \sin \varphi)\, d\varphi = i \int_0^{2\pi} \log (a - \varepsilon \cos \varphi - i \varepsilon \sin \varphi)\, d\varphi.
+                </md>
+                The integrand is continuous, and the right hand member approaches <m>i\, 2\pi \log a</m> as <m>\varepsilon</m> approaches 0. Hence the left hand member, which is independent of <m>\varepsilon</m>, has this limit as its value. Dividing by <m>i</m>, and taking the real parts of both sides of the resulting equation, we have
+                <md>
+                    <mrow>\int_0^{2\pi} \log |a - \cos \varphi - i \sin \varphi|\, d\varphi \amp = \int_0^{2\pi} \log \sqrt{1 + a^2 - 2a \cos \varphi}\, d\varphi</mrow>
+                    <mrow>\amp = 2\pi \log a.</mrow>
+                </md>
+                This leads at once, on writing <m>k = \frac{2a}{1 + a^2}</m> to the desired result,
+                <md>
+                    \int_0^{2\pi} \log (1 - k \cos \varphi)\, d\varphi = 2\pi \log \frac{1 + \sqrt{1 - k^2}}{2}.
+                </md>
+                <!-- The surd over 1 - k^2 is printed without a visible bar; it is read as covering 1 - k^2. -->
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 6. Cauchy's Integral -->
+    <section xml:id="ch12-cauchy-integral">
+        <title>Cauchy's Integral</title>
+        <p>
+            Our next application of Cauchy's integral theorem is to the derivation of a formula analogous to the third identity of Green. Let <m>f(\zeta)</m> be analytic in the bounded domain <m>T</m> of the <m>\zeta</m>-plane, and let <m>R</m> be a closed regular region in <m>T</m>. Let <m>z</m> be an interior point of <m>R</m>. Then the function of <m>\zeta</m>
+            <md>
+                \frac{f(\zeta)}{\zeta - z}
+            </md>
+            is analytic in the region <m>R'</m> consisting of the points of <m>R</m> not interior to a small circle <m>c</m>, of radius <m>\varepsilon</m>, about <m>z</m>. We infer, just as in the preceding section, that the integral of this function over the boundary <m>C</m> of <m>R</m> is equal to the integral over <m>c</m>, both times in the counter-clockwise sense:
+            <md>
+                \int_c \frac{f(\zeta)}{\zeta - z}\, d\zeta = \int_C \frac{f(\zeta)}{\zeta - z}\, d\zeta.
+            </md>
+            <!-- page 349 (PDF 363) -->
+            If on <m>c</m> we write <m>\zeta - z = \varepsilon e^{i\varphi}</m>, the left hand member becomes
+            <md>
+                i \int_0^{2\pi} f(z + \varepsilon e^{i\varphi})\, d\varphi,
+            </md>
+            and because of the continuity of the integrand, the limit of this expression as <m>\varepsilon</m> approaches 0 is <m>i\, 2\pi f(z)</m>. We thus obtain <em>Cauchy's integral</em>:
+            <!-- Original: (3) -->
+            <md xml:id="ch12-eq-3" number="yes">
+                f(z) = \frac{1}{2\pi i} \int_C \frac{f(\zeta)}{\zeta - z}\, d\zeta.
+            </md>
+            It gives <m>f(z)</m> at any interior point of <m>R</m> in terms of its values on the boundary of <m>R</m>. It is thus analogous to Green's integral (page 237<!-- XREF: ch9, Green's integral, page 237 (PDF 251) -->). If, however, the integral be separated into real and imaginary parts, the real part of <m>f(z)</m> will be given, not in terms of its boundary values alone, but in terms of these and the boundary values of its conjugate. In this respect, Cauchy's integral is more nearly analogous to the expression for a harmonic function in terms of its boundary values and those of its normal derivative, as indicated above. In fact, Green's third identity for the plane can be derived from <xref ref="ch12-eq-3"/>. We have only to keep in mind that the Cauchy-Riemann equations are invariant under a rigid motion, so that we have the relations
+            <md>
+                \frac{\partial u}{\partial n} = \frac{\partial v}{\partial s}, \qquad \frac{\partial u}{\partial s} = -\frac{\partial v}{\partial n}.
+            </md>
+        </p>
+        <p>
+            We have, in equation <xref ref="ch12-eq-3"/>, a striking illustration of the advantages of considering analytic functions of a complex variable as wholes, rather than as pairs of harmonic functions. For the equation representing <m>f(z)</m> in terms of its boundary values is possible in a most simple form, without the use of Green's function, depending on the special character of the region.
+        </p>
+        <!-- Original: italic run-in head "Power Series for Analytic Functions." -->
+        <paragraphs xml:id="ch12-power-series">
+            <title>Power Series for Analytic Functions</title>
+            <p>
+                It is not difficult to verify that the theorem stating that the integral of a real function may be differentiated with respect to a parameter by differentiating under the integral sign, provided the derivative of the integrand is continuous in all the variables, holds also for functions of a complex variable. We have then, <m>z</m> still being interior to <m>R</m>,
+                <!-- Original: (4) -->
+                <md xml:id="ch12-eq-4" number="yes">
+                    f'(z) = \frac{1}{2\pi i} \int_C \frac{f(\zeta)}{(\zeta - z)^2}\, d\zeta, \quad \dots, \quad f^{(n)}(z) = \frac{n!}{2\pi i} \int_C \frac{f(\zeta)}{(\zeta - z)^{n+1}}\, d\zeta, \quad \dots.
+                </md>
+            </p>
+            <p>
+                Let <m>a</m> denote a point of <m>T</m>, and <m>c</m> a circle about <m>a</m> lying with its interior in <m>T</m>. Let <m>z</m> be interior to <m>c</m>. Then, from the algebraic identity
+                <md>
+                    \frac{1}{\zeta - z} = \frac{1}{\zeta - a} + \frac{z - a}{(\zeta - a)^2} + \cdots + \frac{(z - a)^n}{(\zeta - a)^{n+1}} + \frac{(z - a)^{n+1}}{(\zeta - z)(\zeta - a)^{n+1}},
+                </md>
+                <!-- page 350 (PDF 364) -->
+                and equation <xref ref="ch12-eq-3"/>, we derive the formula
+                <!-- Original: (5) -->
+                <md xml:id="ch12-eq-5" number="yes">
+                    f(z) = \sum_0^n a_k (z - a)^k + R_n,
+                </md>
+                where
+                <md>
+                    a_k = \frac{1}{2\pi i} \int_c \frac{f(\zeta)}{(\zeta - a)^{k+1}}\, d\zeta, \qquad R_n = \frac{(z - a)^{n+1}}{2\pi i} \int_c \frac{f(\zeta)\, d\zeta}{(\zeta - z)(\zeta - a)^{n+1}}.
+                </md>
+                Comparing the coefficients <m>a_k</m> with the formulas <xref ref="ch12-eq-4"/>, we see that what we have here is a Taylor series for <m>f(z)</m> with remainder. In order to obtain an infinite series, let us seek a bound for the remainder. As <m>|\zeta - a|</m> is constant, equal to the radius <m>\varrho</m> of <m>c</m>, we see that<fn xml:id="ch12-corrected-5">The original prints <m>\varrho^n</m>, an apparent misprint. In the formula for <m>R_n</m> the factor <m>(\zeta - a)^{n+1}</m> has absolute value <m>\varrho^{n+1}</m> on <m>c</m>.</fn>
+                <md>
+                    |R_n| \leqq \frac{|z - a|^{n+1}}{\varrho^{n+1}} \frac{1}{2\pi} \int_c \left|\frac{f(\zeta)}{\zeta - z}\right| d\zeta.
+                </md>
+                <!-- The absolute-value bars around z - a are not visible on the page (only gaps where they stand); they are supplied. -->
+                As <m>n</m> becomes infinite, <m>R_n</m> approaches 0, and we have the first part of
+            </p>
+        </paragraphs>
+        <!-- Original: Theorem IV.  The word "Conversely," is printed in roman type inside the italic statement. -->
+        <theorem xml:id="ch12-theorem-4">
+            <statement>
+                <p>
+                    If <m>f(z)</m> is analytic in <m>T</m>, it is developable in a power series about any point <m>a</m> of <m>T</m>, convergent in the interior of any circle about <m>a</m> which lies in <m>T</m>. Conversely, any convergent power series in <m>z - a</m> represents a function which is analytic in the interior of any circle about <m>a</m>, in which the series is convergent.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            As an instrument for the proof of the second part of the theorem, we derive a theorem analogous to Koebe's converse of Gauss' theorem, in that an analytic function is characterized, by means of it, in terms of integrals. It is a converse of Cauchy's integral theorem, and is
+        </p>
+        <!-- Original: italic run-in head "Morera's Theorem." -->
+        <theorem xml:id="ch12-theorem-morera">
+            <title>Morera's Theorem</title>
+            <statement>
+                <p>
+                    Let <m>f(z)</m> be continuous in the simply connected domain <m>T</m>, and let the integral
+                    <md>
+                        \int f(z)\, dz
+                    </md>
+                    vanish when taken over the boundary of any regular region in <m>T</m>. Then <m>f(z)</m> is analytic in <m>T</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The hypothesis implies that the integral, from the point <m>z_0</m> of <m>T</m> to <m>z</m>, is independent of the path. Its derivatives, given on <xref ref="ch12-theorem-2-derivatives" text="custom">page 345</xref>, are continuous and satisfy the Cauchy-Riemann equations. Thus the indefinite integral of <m>f(z)</m> is analytic in <m>T</m>, and we readily verify that its derivative is <m>f(z)</m>. From the formulas <xref ref="ch12-eq-4"/>, we infer that the derivative of an analytic function is analytic. Hence <m>f(z)</m> is analytic in <m>T</m>.
+        </p>
+        <p>
+            Returning to the proof of the second part of <xref ref="ch12-theorem-4" text="custom">Theorem IV</xref>, we note that if the power series
+            <md>
+                \sum_0^\infty a_k (z - a)^k
+            </md>
+            <!-- A speck stands at the left of this display; it is not part of it. -->
+            is convergent for <m>z = z_0</m>, <m>|z_0 - a| = \varrho</m>, its terms are necessarily bounded in absolute value, so that for some constant <m>B</m>, <m>|a_k| \leqq \frac{B}{\varrho^k}</m>. It follows
+            <!-- page 351 (PDF 365) -->
+            that for <m>|z - a| \leqq \lambda \varrho</m>, <m>0 \lt \lambda \lt 1</m>, the series is dominated by the geometric series
+            <md>
+                \sum_0^\infty B \lambda^k,
+            </md>
+            and so converges uniformly and absolutely. The rest of the proof of <xref ref="ch12-theorem-4" text="custom">Theorem IV</xref> then follows the lines of that of Harnack's theorem (<xref ref="ch10-theorem-1" text="custom">p. 249</xref>).
+        </p>
+        <p>
+            Thus analytic functions, in the sense in which we have defined them, are identical with functions which can be developed in convergent power series. It was on the power series that Weierstrass founded his theory of functions of a complex variable.
+        </p>
+        <!-- Original: italic run-in head "Infinite Series of Analytic Functions." -->
+        <paragraphs xml:id="ch12-infinite-series">
+            <title>Infinite Series of Analytic Functions</title>
+            <p>
+                In § 2<!-- XREF: ch5, § 2 --> of <xref ref="ch5" text="custom">Chapter V</xref> (p. 125<!-- XREF: ch5, § 2, page 125 (PDF 139) -->), we had need of the fact that a certain infinite series of polynomials could be represented as a power series. This fact is established in
+            </p>
+        </paragraphs>
+        <!-- Original: Theorem V -->
+        <theorem xml:id="ch12-theorem-5">
+            <statement>
+                <p>
+                    Let
+                    <!-- Original: (6) -->
+                    <md xml:id="ch12-eq-6" number="yes">
+                        w_1(z) + w_2(z) + w_3(z) + \cdots
+                    </md>
+                    be an infinite series of functions of <m>z</m>, all analytic in a domain <m>T</m> and let the series converge uniformly in <m>T</m>. Then the sum <m>w(z)</m> is analytic in any closed region <m>R</m> in <m>T</m>. Furthermore, if <m>a</m> is in <m>R</m>, if
+                    <md>
+                        w_k(z) = \sum_{n=0}^\infty a_{kn} (z - a)^n, \qquad k = 1, 2, 3, \dots
+                    </md>
+                    is the development in powers of <m>(z - a)</m> of <m>w_k(z)</m>, and if
+                    <md>
+                        w(z) = \sum_{n=0}^\infty a_n (z - a)^n
+                    </md>
+                    is the development of <m>w(z)</m>, then
+                    <md>
+                        a_n = \sum_{k=1}^\infty a_{kn}, \qquad n = 1, 2, 3, \dots.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The fact that <m>w(z)</m> is analytic in <m>R'</m><fn xml:id="ch12-reading-2">The proof of Theorem V says <m>w(z)</m> is analytic in <m>R^\prime</m>, but no region <m>R^\prime</m> is defined for this theorem, whose statement speaks of a closed region <m>R</m> in <m>T</m>. The author probably means <m>R</m>, or a domain containing <m>R</m> in which Morera's theorem applies. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/13" visual="the question on GitHub">See the question on GitHub</url></fn> follows from Morera's theorem, since the series <xref ref="ch12-eq-6"/> may be integrated termwise. For the same reason we have, integrating around a circle <m>c</m> about <m>a</m>, and in <m>T</m>,
+            <md>
+                a_n = \frac{1}{2\pi i} \int_c \frac{w(\zeta)}{(\zeta - a)^{n+1}}\, d\zeta = \sum_{k=1}^\infty \frac{1}{2\pi i} \int_c \frac{w_k(\zeta)}{(\zeta - a)^{n+1}}\, d\zeta = \sum_{k=1}^\infty a_{kn}.
+            </md>
+        </p>
+        <exercises xml:id="ch12-exercises-6">
+            <title>Exercise</title>
+            <!-- Original: unnumbered Exercise at the end of § 6 -->
+            <exercise xml:id="ch12-ex-6-1">
+                <statement>
+                    <p>
+                        Show that the derivative of a power series, convergent in a circle <m>c</m>, may be obtained, in the interior of <m>c</m>, by termwise differentiation.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 7. The Continuation of Analytic Functions -->
+    <section xml:id="ch12-continuation">
+        <title>The Continuation of Analytic Functions</title>
+        <p>
+            The theorems of <xref ref="ch10-continuation" text="custom">§ 5</xref>, <xref ref="ch10" text="custom">Chapter X</xref>, on the continuation of the domain of definition of harmonic functions, yield at once theorems on the continuation of analytic functions. From <xref ref="ch10-theorem-4" text="custom">Theorem IV</xref><!-- Theorems IV, V and VI in this paragraph are those of Chapter X, § 5; "Theorem VI, below" is this chapter's. -->, we infer that an analytic function is completely determined by its values in a domain,
+            <!-- page 352 (PDF 366) -->
+            however small (see also <xref ref="ch12-theorem-6" text="custom">Theorem VI</xref>, below). From <xref ref="ch10-theorem-5" text="custom">Theorem V</xref>, we infer that if two analytic functions agree in an overlapping portion of their domains of definition, each constitutes a continuation of the other. <xref ref="ch10-theorem-6" text="custom">Theorem VI</xref> has an analogue for analytic functions which makes no hypothesis on the normal derivatives:
+        </p>
+        <!-- Original: italic statement with no heading, after a colon in the paragraph, page 352 -->
+        <theorem xml:id="ch12-theorem-arc-continuation">
+            <statement>
+                <p>
+                    Let <m>T_1</m> and <m>T_2</m> be two domains without common points, but whose boundaries contain a common isolated regular arc. If <m>w_1(z)</m> is analytic in <m>T_1</m> and <m>w_2(z)</m> in <m>T_2</m>, if they agree and form a continuous function at the points of the arc, when defined there by their limiting values, then they define a function which is analytic in the domain <m>T_1 + T_2 + \gamma</m>, where <m>\gamma</m> denotes the set of interior points of the arc.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The proof follows that of <xref ref="ch10-theorem-6" text="custom">Theorem VI</xref>, Cauchy's integral and integral theorem playing the roles of Green's identities.
+        </p>
+        <p>
+            We have seen that if a function <m>U</m>, harmonic in a domain <m>T</m> in space, vanishes, together with its normal derivatives, on a regular surface element in <m>T</m>, it is identically 0 in <m>T</m>. Corresponding to this we have a result for analytic functions of which we shall have need:
+        </p>
+        <!-- Original: Theorem VI -->
+        <theorem xml:id="ch12-theorem-6">
+            <statement>
+                <p>
+                    If <m>w(z)</m> is analytic in a closed region <m>R</m>, and vanishes at infinitely many points of <m>R</m>, it vanishes at all points of <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In fact, if <m>w(z)</m> has infinitely many zeros in <m>R</m>, these zeros will have a limit point <m>a</m> in <m>R</m>, by the Bolzano-Weierstrass theorem. As <m>w(z)</m> is analytic at <m>a</m>, it is developable in a power series in <m>z - a</m>, convergent in a circle <m>c</m> about <m>a</m>. Because of its continuity, <m>w(z)</m> vanishes at <m>a</m>, so that the constant term in the power series is absent. Let <m>a_k</m> denote the first coefficient not 0, on the assumption that <m>w(z)</m> is not identically 0 in <m>c</m>. Then the function
+            <md>
+                \frac{w(z)}{(z - a)^k} = a_k + a_{k+1} (z - a) + a_{k+2} (z - a)^2 + \cdots,
+            </md>
+            is analytic within <m>c</m>, and by hypothesis, vanishes at points arbitrarily near <m>a</m>. Hence, because of continuity, it vanishes at <m>a</m>, and we have <m>a_k = 0</m>. Thus we are led to a contradiction, and <m>w(z) = 0</m> throughout the interior of <m>c</m>. By the argument used for the proof of <xref ref="ch10-theorem-4" text="custom">Theorem IV</xref>, <xref ref="ch10-theorem-4" text="custom">page 259</xref>, we infer that <m>w(z) = 0</m> throughout <m>R</m>.
+        </p>
+        <p>
+            An analytic function, defined in a domain, may, or may not, be continuable beyond that domain. The obstacles to continuation lie in the function itself. It may become infinite at a point; it cannot then be analytic in any domain containing the point. If defined in a domain, and if continuable along a path which leaves and returns to this domain and which contains a point at which the function is not analytic, the function may not return to its initial value, and so of necessity be several-valued. When we speak of an analytic function, we usually have reference to the function continued in every possible way<!-- Original: footnote 1, page 352 --><fn>For further details on this point, the reader may consult Osgood's <pubtitle>Funktionentheorie</pubtitle>, particularly § 3, Chapter IX.</fn>.
+        </p>
+        <!-- page 353 (PDF 367) -->
+        <exercises xml:id="ch12-exercises-7">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 7 -->
+            <exercise xml:id="ch12-ex-7-1">
+                <statement>
+                    <p>
+                        Show that the function
+                        <md>
+                            f(z) = \sum_1^\infty z^{n!},
+                        </md>
+                        defined and analytic in the unit circle, cannot be continued beyond this circle. Suggestion. Show that <m>f(z)</m> becomes infinite as <m>z</m> approaches the circumference of the unit circle along any ray <m>\varphi = \left(\frac{p}{q}\right) \pi</m>, where <m>p</m> and <m>q</m> are integers. The unit circle is a <em>natural boundary</em> for <m>f(z)</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 7 -->
+            <exercise xml:id="ch12-ex-7-2">
+                <statement>
+                    <p>
+                        Show that if a function <m>f(x)</m>, defined and one-valued on an interval of the axis of reals, is susceptible of being defined in a neighborhood of a point of this interval so as to be analytic there, this definition is possible in only one way.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 8. Developments in Fourier Series -->
+    <section xml:id="ch12-fourier-developments">
+        <title>Developments in Fourier Series</title>
+        <p>
+            The analogue of a series of surface spherical harmonics is, in two dimensions, a Fourier series.
+        </p>
+        <p>
+            We shall devote this and the following section to them. Let <m>f(z)</m> be analytic in a domain including the unit circle. The infinite series
+            <md>
+                f(z) = \sum_0^\infty a_n z^n
+            </md>
+            will then be uniformly convergent within and on the circle, and so also will be the series obtained by taking the real and imaginary parts of its terms. The coefficients are given by the formulas <xref ref="ch12-eq-5"/>, with <m>a = 0</m>. We write
+            <md>
+                z = \varrho e^{i\varphi}, \qquad \zeta = e^{i\vartheta}, \qquad f(z) = u + iv, \qquad a_n = \alpha_n - i \beta_n,
+            </md>
+            and find
+            <!-- Original: (7), two lines with one number -->
+            <md xml:id="ch12-eq-7" number="yes">
+                \begin{aligned}
+                u(\varrho, \varphi) \amp = \sum_0^\infty (\alpha_n \cos n\varphi + \beta_n \sin n\varphi)\, \varrho^n,\\
+                v(\varrho, \varphi) \amp = \sum_0^\infty (\alpha_n \sin n\varphi - \beta_n \cos n\varphi)\, \varrho^n,
+                \end{aligned}
+            </md>
+            where
+            <!-- Original: (8), two lines with one number -->
+            <md xml:id="ch12-eq-8" number="yes">
+                \begin{aligned}
+                \alpha_n \amp = \frac{1}{2\pi} \int_0^{2\pi} [u(1, \vartheta) \cos n\vartheta + v(1, \vartheta) \sin n\vartheta]\, d\vartheta,\\
+                \beta_n \amp = \frac{1}{2\pi} \int_0^{2\pi} [u(1, \vartheta) \sin n\vartheta - v(1, \vartheta) \cos n\vartheta]\, d\vartheta.
+                \end{aligned}
+            </md>
+            Thus, the real and imaginary parts of <m>f(z)</m> can be expanded in uniformly convergent Fourier series for <m>\varrho \leqq 1</m>.
+        </p>
+        <p>
+            We remark that if <m>f(z)</m> is analytic only in the interior of the circle and bounded on the circumference, the series <xref ref="ch12-eq-7"/> still converge uniformly in any closed region within the circle. Also, that if we know the series for the harmonic function <m>u</m>, that for the conjugate function <m>v</m> may be obtained by interchanging the coefficients of <m>\cos n\varphi</m> and <m>\sin n\varphi</m> and then
+            <!-- page 354 (PDF 368) -->
+            reversing the sign of the coefficient of <m>\cos n\varphi</m>, for every positive <m>n</m>. This leaves undetermined the constant term, but we know that this is not determined by the fact that <m>v</m> is conjugate to <m>u</m>.
+        </p>
+        <p>
+            Suppose now that the real harmonic function <m>u</m> is given, without its conjugate. It is desirable to eliminate from the formulas <xref ref="ch12-eq-8"/>, for the coefficients, the function <m>v</m>. This may be done by applying Cauchy's integral theorem to the function <m>f(z) z^{n-1}</m> <m>(n \geqq 1)</m>, analytic in a domain including the unit circle. We find, on integrating around this circle, the equations<fn xml:id="ch12-corrected-6">The original prints <m>u[1, \vartheta)</m>, an apparent misprint. The bracket must match its closing parenthesis, as in <m>u(1, \vartheta)</m> on the line above.</fn>
+            <md>
+                <mrow>\int_0^{2\pi} [u(1, \vartheta) \cos n\vartheta - v(1, \vartheta) \sin n\vartheta]\, d\vartheta = 0,</mrow>
+                <mrow>\int_0^{2\pi} [u(1, \vartheta) \sin n\vartheta + v(1, \vartheta) \cos n\vartheta]\, d\vartheta = 0,</mrow>
+            </md>
+            by means of which we are enabled to write the expansion in the form
+            <!-- Original: (9) -->
+            <md xml:id="ch12-eq-9" number="yes">
+                u(\varrho, \varphi) = \frac{1}{2} \alpha_0 + \sum_1^\infty \varrho^n (\alpha_n \cos n\varphi + \beta_n \sin n\varphi),
+            </md>
+            where
+            <!-- Original: (10) -->
+            <md xml:id="ch12-eq-10" number="yes">
+                \alpha_n = \frac{1}{\pi} \int_0^{2\pi} u(1, \vartheta) \cos n\vartheta\, d\vartheta, \qquad \beta_n = \frac{1}{\pi} \int_0^{2\pi} u(1, \vartheta) \sin n\vartheta\, d\vartheta.
+            </md>
+        </p>
+        <p>
+            The series is uniformly convergent in the unit circle if <m>u</m> is harmonic in an including domain. Suppose, however, that instead of the boundary values of <m>u</m> being given, we have an arbitrary function <m>f(\vartheta)</m>, with period <m>2\pi</m>, integrable and bounded, and that we form the coefficients
+            <!-- Original: (11) -->
+            <md xml:id="ch12-eq-11" number="yes">
+                \alpha_n = \frac{1}{\pi} \int_0^{2\pi} f(\vartheta) \cos n\vartheta\, d\vartheta, \qquad \beta_n = \frac{1}{\pi} \int_0^{2\pi} f(\vartheta) \sin n\vartheta\, d\vartheta.
+            </md>
+            The series <xref ref="ch12-eq-9"/>, with these coefficients, will still converge uniformly in any closed region within the unit circle, and so, by Harnack's theorem, represent a harmonic function. We have thus a means of assigning to any function of the type <m>f(\vartheta)</m> (and to even more general ones, in fact), a function which is harmonic within the circle. The result is a sort of generalization of the Dirichlet problem for discontinuous boundary values for the circle. The question as to the sense in which the harmonic function approaches the given boundary values, and the question as to the sense in which they uniquely determine the harmonic function, have received much study<!-- Original: footnote 1, page 354 --><fn>The reader will find the matter treated in Evans' <pubtitle>The Logarithmic Potential</pubtitle> (see <xref ref="bibliographical-notes" text="custom">page 377</xref>).</fn>.
+        </p>
+        <!-- page 355 (PDF 369) -->
+        <exercises xml:id="ch12-exercises-8">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 8 -->
+            <exercise xml:id="ch12-ex-8-1">
+                <statement>
+                    <p>
+                        Show that if, in deriving the series <xref ref="ch12-eq-9"/>, we had integrated over the circle <m>|z| = a \lt 1</m>, the coefficients would have been given in the form
+                        <md>
+                            \alpha_n = \frac{1}{\pi a^n} \int_0^{2\pi} u(a, \vartheta) \cos n\vartheta\, d\vartheta, \qquad \beta_n = \frac{1}{\pi a^n} \int_0^{2\pi} u(a, \vartheta) \sin n\vartheta\, d\vartheta.
+                        </md>
+                        Show that these expressions are independent of <m>a</m> for <m>0 \lt a \lt 1</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 8 -->
+            <exercise xml:id="ch12-ex-8-2">
+                <statement>
+                    <p>
+                        Show, on the hypothesis <m>\varrho \lt 1</m>, that the sum of the series <xref ref="ch12-eq-9"/>, with the coefficients <xref ref="ch12-eq-11"/>, is given by Poisson's integral
+                        <md>
+                            u(\varrho, \varphi) = \frac{1 - \varrho^2}{2\pi} \int_0^{2\pi} \frac{f(\vartheta)\, d\vartheta}{1 - 2\varrho \cos (\vartheta - \varphi) + \varrho^2},
+                        </md>
+                        and thus that if <m>f(\vartheta)</m> is merely continuous and periodic, the series represents a function which is harmonic in the closed unit circle, and has the boundary values <m>f(\varphi)</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 9. The Convergence of Fourier Series -->
+    <section xml:id="ch12-fourier-convergence">
+        <title>The Convergence of Fourier Series</title>
+        <p>
+            Because of their usefulness in studying the behavior of harmonic functions and of analytic functions on the boundary of circles in which they are harmonic or analytic, as well as for their importance in physical applications, we shall be justified in a brief consideration of the convergence of Fourier series for <m>\varrho = 1</m>. We take, then the series
+            <!-- Original: (12) -->
+            <md xml:id="ch12-eq-12" number="yes">
+                \frac{1}{2} \alpha_0 + \sum_1^\infty (\alpha_n \cos n\varphi + \beta_n \sin n\varphi)
+            </md>
+            obtained from <xref ref="ch12-eq-9"/> by setting <m>\varrho = 1</m>, the coefficients being given by <xref ref="ch12-eq-11"/>. We shall assume that <m>f(\vartheta)</m> has the period <m>2\pi</m>, and that it is integrable in the sense of Riemann. Products and sums of such functions have the same property. We first show that the sum of the squares of the coefficients <xref ref="ch12-eq-11"/> is convergent. This follows from the identity
+            <md>
+                <mrow>\amp \int_0^{2\pi} [f(\vartheta) - \tfrac{1}{2} \alpha_0 - \sum_1^m (\alpha_n \cos n\vartheta + \beta_n \sin n\vartheta)]^2\, d\vartheta</mrow>
+                <mrow>\amp \qquad = \int_0^{2\pi} f^2(\vartheta)\, d\vartheta - \pi \left[\frac{\alpha_0^2}{2} + \sum_1^m (\alpha_n^2 + \beta_n^2)\right].</mrow>
+            </md>
+            The form of the left hand member shows that the right hand member is never negative and it follows that <em>if <m>f(\varphi)</m> is periodic and integrable, the series</em>
+            <md>
+                \frac{\alpha_0^2}{2} + \sum_1^\infty (\alpha_n^2 + \beta_n^2)
+            </md>
+            <em>is convergent.</em> As a corollary, we note that <em><m>\alpha_n</m> and <m>\beta_n</m> approach 0 as <m>n</m> becomes infinite.</em>
+        </p>
+        <!-- page 356 (PDF 370) -->
+        <p>
+            Returning to the question of convergence of the series <xref ref="ch12-eq-12"/>, let <m>s_m = s_m(\varphi)</m> denote the sum of the first <m>n + 1</m> terms. Introducing the values of the coefficients and the notation <m>\gamma = \vartheta - \varphi</m>, we may write
+            <md>
+                s_m = \frac{1}{\pi} \int_0^{2\pi} f(\vartheta) \left[\frac{1}{2} + \cos \gamma + \cos 2\gamma + \cdots + \cos n\gamma\right] d\vartheta.
+            </md>
+            <!-- The page uses both m and n here (s_m, "the first n + 1 terms", cos nγ), as printed. -->
+            The function in brackets may be written
+            <md>
+                <mrow>\amp \frac{1}{2} [e^{-in\gamma} + e^{-i(n-1)\gamma} + \cdots + e^{-i\gamma} + 1 + e^{i\gamma} + \cdots + e^{in\gamma}]</mrow>
+                <mrow>\amp \qquad = \frac{1}{2} \frac{e^{-i(n+\frac{1}{2})\gamma} - e^{i(n+\frac{1}{2})\gamma}}{e^{-i\frac{\gamma}{2}} - e^{i\frac{\gamma}{2}}} = \frac{1}{2} \frac{\sin \left(n + \frac{1}{2}\right) \gamma}{\sin \frac{1}{2} \gamma}.</mrow>
+            </md>
+            We thus obtain, if we use <m>\gamma</m> as the variable of integration,
+            <md>
+                s_m = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\varphi + \gamma) \frac{\sin (2n + 1) \frac{\gamma}{2}}{\sin \frac{\gamma}{2}}\, d\gamma,
+            </md>
+            the change in the limits of integration being allowable because of the periodicity of the integrand. Finally, writing <m>\gamma = 2t</m>, we have
+            <md>
+                s_m = \frac{1}{\pi} \int_{-\frac{\pi}{2}}^{\frac{\pi}{2}} f(\varphi + 2t) \frac{\sin (2n + 1) t}{\sin t}\, dt,
+            </md>
+            which may be written
+            <!-- Original: (13) -->
+            <md xml:id="ch12-eq-13" number="yes">
+                s_m = \frac{1}{\pi} \int_0^{\frac{\pi}{2}} [f(\varphi + 2t) + f(\varphi - 2t)] \frac{\sin (2n + 1) t}{\sin t}\, dt.
+            </md>
+        </p>
+        <p>
+            Applying this identity to the function <m>f(\varphi) = 1</m>, we have, since the series <xref ref="ch12-eq-12"/> then reduces to its first term,
+            <!-- Original: (14) -->
+            <md xml:id="ch12-eq-14" number="yes">
+                1 = \frac{2}{\pi} \int_0^{\frac{\pi}{2}} \frac{\sin (2n + 1) t}{\sin t}\, dt.
+            </md>
+            We multiply this equation by <m>f(\varphi)</m>, which is independent of <m>t</m>, and subtract the result from <xref ref="ch12-eq-13"/>:
+            <!-- Original: (15), two lines with one number, on the first line -->
+            <md xml:id="ch12-eq-15" number="yes">
+                \begin{aligned}
+                \amp s_m(\varphi) - f(\varphi)\\
+                \amp \quad = \frac{1}{\pi} \int_0^{\frac{\pi}{2}} [f(\varphi + 2t) + f(\varphi - 2t) - 2f(\varphi)] \frac{\sin (2n + 1) t}{\sin t}\, dt.
+                \end{aligned}
+            </md>
+        </p>
+        <!-- page 357 (PDF 371) -->
+        <p>
+            We have here a convenient formula for the discussion of the convergence. To establish convergence at a point <m>\varphi_0</m>, further hypotheses on <m>f(\varphi)</m> at <m>\varphi_0</m> are necessary. Even continuity is not sufficient<!-- Original: footnote 1, page 357 --><fn>Examples exhibiting this fact have been given by L. Fejér, <pubtitle>Journal für reine und angewandte Mathematik</pubtitle>, Vol. 137 (1909); <pubtitle>Sitzungsberichte der Bayerischen Akademie</pubtitle>, 1910.</fn>. A simple condition which suffices is this: there exist two constants, <m>a</m> and <m>A</m>, such that
+            <!-- Original: (16) -->
+            <md xml:id="ch12-eq-16" number="yes">
+                |f(\varphi_0 + 2t) + f(\varphi_0 - 2t) - 2f(\varphi_0)| \leqq At, \qquad \text{for } 0 \leqq t \leqq a.
+            </md>
+            Not every continuous function satisfies this condition. Thus, if near <m>\varphi_0</m>, <m>f(\varphi) = (\varphi - \varphi_0)^{\frac{2}{3}}</m>, <m>f(\varphi)</m> does not.<!-- The denominator of the small exponent is read as 3 (the flat-topped 3 of this type); it could be taken for an 8. --> On the other hand, a discontinuous function may satisfy it. For instance if <m>f(\varphi)</m> has piecewise continuous derivatives, and at any point of discontinuity has as value the arithmetic mean of the limits approached from right and left, then <m>f(\varphi)</m> satisfies the condition.
+        </p>
+        <p>
+            Consider the formula <xref ref="ch12-eq-15"/>, on the hypothesis that <m>f(\varphi)</m> satisfies <xref ref="ch12-eq-16"/>. We note first that
+            <md>
+                <mrow>\amp \left|\int_0^\eta [f(\varphi_0 + 2t) + f(\varphi_0 - 2t) - 2f(\varphi_0)] \frac{\sin (2n + 1) t}{\sin t}\, dt\right|</mrow>
+                <mrow>\amp \qquad \leqq A \int_0^\eta \frac{t}{\sin t}\, dt \lt A \frac{\pi}{2} \eta, \qquad 0 \lt \eta \lt a, \qquad \eta \lt \frac{\pi}{2}.</mrow>
+            </md>
+            Hence, given <m>\varepsilon > 0</m>, if we take <m>\eta \leqq \frac{2\varepsilon}{\pi A}</m>, this portion of the integral in <xref ref="ch12-eq-15"/> will be less in absolute value than <m>\varepsilon</m>. If <m>\eta</m> is thus fixed, the rest of the integral approaches 0 as <m>n</m> becomes infinite. We may see this as follows. If we define
+            <md>
+                <mrow>g(t) \amp = \frac{f(\varphi_0 + 2t) + f(\varphi_0 - 2t) - 2f(\varphi_0)}{\sin t}, \qquad \eta \leqq t \leqq \frac{\pi}{2},</mrow>
+                <mrow>g(t) \amp = 0 \text{ elsewhere in the interval } (0, 2\pi),</mrow>
+            </md>
+            then <m>g(t)</m> is integrable in the interval, and
+            <md>
+                <mrow>\amp \int_0^{\frac{\pi}{2}} [f(\varphi_0 + 2t) + f(\varphi_0 - 2t) - 2f(\varphi_0)] \frac{\sin (2n + 1) t}{\sin t}\, dt</mrow>
+                <mrow>\amp \qquad = \int_0^{2\pi} g(t) \sin (2n + 1) t\, dt = \pi \beta_{2n+1}'</mrow>
+            </md>
+            is <m>\pi</m> times the Fourier constant <m>\beta_{2n+1}'</m> for <m>g(t)</m>. It therefore approaches 0 as <m>n</m> becomes infinite. If <m>n</m> be required to be large enough to make this
+            <!-- page 358 (PDF 372) -->
+            integral less in absolute value than <m>\varepsilon</m>, we shall have
+            <md>
+                |s_m(\varphi_0) - f(\varphi_0)| \lt \frac{2\varepsilon}{\pi} \lt \varepsilon,
+            </md>
+            and the series <xref ref="ch12-eq-12"/> therefore converges at <m>\varphi_0</m> to the value <m>f(\varphi_0)</m>. It may be noted that except for the condition of integrability, the convergence of the Fourier series at a point depends only on the character of the function in a neighborhood of that point.
+        </p>
+        <!-- Exercises in the middle of the section: inline exercises. -->
+        <!-- Original: "Exercise." Exercise 1, § 9 -->
+        <exercise xml:id="ch12-ex-9-1">
+            <statement>
+                <p>
+                    Show that the condition <xref ref="ch12-eq-16"/> may be replaced by the milder one that
+                    <md>
+                        \int_0^a \frac{|f(\varphi_0 + 2t) + f(\varphi_0 - 2t) - 2f(\varphi_0)|}{t}\, dt
+                    </md>
+                    <!-- Only the right-hand absolute-value bar is visible on the page; the left one is supplied. -->
+                    is convergent.
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            Sometimes the fact that a Fourier series may be thought of as giving the boundary values of the real or imaginary part of an analytic function enables us to find in a simple way the sum of the series. Let us take as an example the series
+            <!-- Original: (17) -->
+            <md xml:id="ch12-eq-17" number="yes">
+                \sin \varphi + \frac{1}{2} \sin 2\varphi + \frac{1}{3} \sin 3\varphi + \cdots.
+            </md>
+            This is, formally, at least, the value, for <m>\varrho = 1</m>, of <m>v</m> in the analytic function
+            <md>
+                f(z) = u + iv = z + \frac{1}{2} z^2 + \frac{1}{3} z^3 + \cdots = \log \frac{1}{1 - z}.
+            </md>
+            This function, within the unit circle, has as the coefficient of <m>i</m>,
+            <md>
+                v = \operatorname{arc} \frac{1}{1 - z} = \tan^{-1} \frac{\varrho \sin \varphi}{1 - \varrho \cos \varphi},
+            </md>
+            where the inverse tangent lies in the interval <m>\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)</m>, for <m>\frac{1}{(1 - z)}</m> has a positive real part, and <m>v</m> reduces to 0 for <m>\varrho = 0</m>. From this expression we see that
+            <md>
+                \lim_{\varrho = 1} v = \tan^{-1} \frac{\sin \varphi}{1 - \cos \varphi} = \frac{\pi}{2} - \frac{\varphi}{2}, \qquad 0 \lt \varphi \lt 2\pi.
+            </md>
+            The function <m>f(\varphi)</m>, equal to this limiting value in the open interval <m>(0, 2\pi)</m>, and equal to 0 at the end points, satisfies the condition <xref ref="ch12-eq-16"/>, and so is represented by its Fourier series at every point, by the convergence theorem. If we form its Fourier coefficients, we find that they coincide with those of the series <xref ref="ch12-eq-17"/>, and the function <m>f(\varphi)</m>, just defined, is therefore the sum of the series.
+        </p>
+        <!-- Original: "Exercises." Exercise 2, § 9 -->
+        <exercise xml:id="ch12-ex-9-2">
+            <statement>
+                <p>
+                    Determine the Fourier coefficients of the function <m>f(\varphi)</m> above, and thus complete the proof that it represents the sum of the series <xref ref="ch12-eq-17"/>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- page 359 (PDF 373) -->
+        <!-- Original: Exercise 3, § 9 -->
+        <exercise xml:id="ch12-ex-9-3">
+            <statement>
+                <p>
+                    Determine the sum of the series
+                    <md>
+                        \cos \varphi - \frac{1}{3} \cos 3\varphi + \frac{1}{5} \cos 5\varphi - \cdots.
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 4, § 9 -->
+        <exercise xml:id="ch12-ex-9-4">
+            <statement>
+                <p>
+                    Given a thermally isotropic homogeneous body in the form of a right circular cylinder whose bases are insulated, and whose curved surface is kept, one half at the temperature 1 and the other at the temperature <m>-1</m>, the two halves being bounded by diametrically opposite generators, determine the stationary temperatures in the interior. Draw the traces of the isothermal surfaces on a plane perpendicular to the axis.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 5, § 9 -->
+        <exercise xml:id="ch12-ex-9-5">
+            <statement>
+                <p>
+                    Show that if <m>f(z)</m> is analytic in a domain including the closed region <m>R</m>, bounded by two circles about the origin, then <m>f(z)</m> is developable in a <em>Laurent series</em>
+                    <md>
+                        f(z) = \sum_{-\infty}^{\infty} a_n z^n,
+                    </md>
+                    uniformly convergent in <m>R</m>, where
+                    <md>
+                        a_n = \frac{1}{2\pi i} \int_c \frac{f(\zeta)}{\zeta^{n+1}}\, d\zeta,
+                    </md>
+                    <m>c</m> being any circle about the origin between the two given circles<!-- No full stop is visible after "circles". --> Thus show <em>a</em>) that <m>f(z)</m> is the sum of two functions, one analytic within the outer circle, and the other analytic outside the inner circle; <em>b</em>) that if a function <m>f(z)</m> is analytic and one-valued in a neighborhood of a point, except possibly at that point, and bounded in the neighborhood of the point, it has there at most a removable singularity; <em>c</em>) that the only function which is everywhere analytic (including <m>\infty</m>), is a constant.
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            Although the Fourier series of a continuous function need not converge at every point, Fejér<!-- Original: footnote 1, page 359 --><fn><pubtitle>Sur les fonctions bornées et intégrables</pubtitle>, <pubtitle>Comptes Rendus de l'Académie de Paris</pubtitle>, Vol. 131 (1900), pp. 984<ndash/>987.</fn> has shown that it is always summable. This means that whereas the partial sums <m>s_0, s_1, s_2, \dots</m> may not approach a limit, their arithmetic means<fn xml:id="ch12-corrected-7">The original prints <m>\frac{s_0 + s_1 + s_2}{2}</m>, an apparent misprint. The arithmetic mean of three partial sums is divided by 3.</fn>
+            <md>
+                s_0, \quad \frac{s_0 + s_1}{2}, \quad \frac{s_0 + s_1 + s_2}{3}, \quad \dots
+            </md>
+            always do, and the limit is, in fact, <m>f(\varphi)</m>. We shall not, however, develop the proof. It may be found in the <pubtitle>Funktionentheorie</pubtitle> of Hurwitz and Courant, Berlin, 1925, p. 305. Further material on Fourier series may be found in Lebesgue's <pubtitle>Leçons sur les séries trigonométriques</pubtitle>, Paris, 1928, in most works on the theory of functions of real variables, and in the books referred to on page 206<!-- XREF: ch7, page 206 (PDF 220), the books referred to (on spherical harmonics, probably) -->.
+        </p>
+    </section>
+
+    <!-- Original: 10. Conformal Mapping -->
+    <section xml:id="ch12-conformal-mapping">
+        <title>Conformal Mapping</title>
+        <p>
+            We have seen that analytic functions map domains of one plane conformally on domains of another. We shall see later that if simply connected domains, one in the <m>z</m>-plane and one in the <m>\zeta</m>-plane, are given,
+            <!-- page 360 (PDF 374) -->
+            there is essentially only one function <m>\zeta = f(z)</m> which maps the one on the other conformally. Thus analytic functions are characterized by their mapping properties, and the geometric theory of functions, based on this fact, is becoming a more and more important aspect of the subject. We shall consider, in the present section, some special cases of mapping.
+        </p>
+        <!-- The special cases are run-in paragraphs headed by italic letters A to G, kept as words of their paragraphs; each has an xml:id so that "type C", "type F" can be cross-referenced. -->
+        <p xml:id="ch12-mapping-a">
+            <em>A.</em> <m>\zeta = z + b</m>. The mapping may be regarded as a translation, any figure in the <m>z</m>-plane being mapped on a congruent figure in the <m>\zeta</m>-plane, translated with respect to the axes by a vector displacement <m>b</m>.
+        </p>
+        <p xml:id="ch12-mapping-b">
+            <em>B</em> (<em>a</em>). <m>\zeta = az</m>, <m>|a| = 1</m>, <em>i. e.</em> <m>a = e^{i\alpha}</m>, <m>\alpha</m> real. The mapping may be regarded as a rotation of the plane through the angle <m>\alpha</m>.
+        </p>
+        <p>
+            (<em>b</em>). <m>\zeta = az</m>, <m>a</m> real and positive. The mapping may be regarded as a uniform dilation or contraction of the plane, the direction of the axes remaining fixed. Or, it may be described as a homothetic transformation.
+        </p>
+        <p xml:id="ch12-mapping-c">
+            <em>C.</em> <m>\zeta = az + b</m>. The mapping may be described as a homothetic transformation followed by a Euclidean motion of the plane. This may be seen by writing the function in the form
+            <md>
+                z_1 = |a|\, z, \qquad z_2 = e^{i\alpha} z_1, \qquad \zeta = z_2 + b, \qquad \text{where } \alpha = \operatorname{arc} a.
+            </md>
+            We note that the mapping carries circles and straight lines into circles and straight lines.
+        </p>
+        <p xml:id="ch12-mapping-d">
+            <em>D.</em> <m>\zeta = \frac{1}{z}</m>. We have met this function on <xref ref="ch12-point-infinity" text="custom">page 344</xref>. As an inversion in space carries spheres and planes into spheres or planes, straight lines and circles in a plane through the center of inversion will be carried into straight lines or circles. We see that this is therefore a property of the present transformation, a fact otherwise easy of verification.
+        </p>
+        <p xml:id="ch12-mapping-e">
+            <em>E.</em> <m>\zeta = \frac{az + b}{cz + d}</m>, <m>ad - bc \neq 0</m>. This is called the general <em>linear function</em>, or broken linear function. If <m>ad - bc</m> were 0, <m>\zeta</m> would be constant, and the whole plane of <m>z</m> would be mapped on a single point. We assume that this is not the case. The inverse of this function,
+            <md>
+                z = \frac{-d\zeta + b}{c\zeta - a}, \qquad (-d)(-a) - bc = ad - bc \neq 0,
+            </md>
+            is also a linear function; each is analytic save at one point. The linear function is a combination of functions of the types <xref ref="ch12-mapping-c" text="custom">C</xref> and <xref ref="ch12-mapping-d" text="custom">D</xref>. If <m>c = 0</m>, this is evident at once. Otherwise, we may write
+            <md>
+                z_1 = z + \left(\frac{d}{c}\right), \qquad z_2 = \frac{1}{z_1}, \qquad \zeta = \frac{a}{c} + \frac{bc - ad}{c^2} z_2.
+            </md>
+            We see thus that the general linear function maps circles and straight lines on circles or straight lines.
+        </p>
+        <!-- page 361 (PDF 375) -->
+        <!-- Exercises in the middle of the section: inline exercises. -->
+        <!-- Original: "Exercises." Exercise 1, § 10 -->
+        <exercise xml:id="ch12-ex-10-1">
+            <statement>
+                <p>
+                    Show that
+                    <md>
+                        \zeta = \frac{z - i}{z + i}
+                    </md>
+                    maps the upper half-plane <m>y > 0</m> on the interior of the unit circle <m>|\zeta| \lt 1</m>, and the axis of reals on the circumference of this circle.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 10 -->
+        <exercise xml:id="ch12-ex-10-2">
+            <statement>
+                <p>
+                    Show that there is a linear function which maps the interior of any circle on the interior of the unit circle; the same for the half-plane to one side of any straight line<!-- No full stop is visible after "line". -->
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 3, § 10 (no full stop is visible after the "3") -->
+        <exercise xml:id="ch12-ex-10-3">
+            <statement>
+                <p>
+                    Show that there is a linear function which maps any three given distinct points of the <m>z</m>-plane on any three given distinct points of the <m>\zeta</m>-plane, and that there is only one such linear function.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 4, § 10 -->
+        <exercise xml:id="ch12-ex-10-4">
+            <statement>
+                <p>
+                    Show that the linear function maps the upper half-plane <m>y > 0</m> on the upper half-plane <m>\eta > 0</m> if, and only if, the coefficients <m>a, b, c, d</m> all have real ratios, and after they have been made real by division by a suitable factor, <m>ad - bc > 0</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 5, § 10 (no full stop is visible after the "5") -->
+        <exercise xml:id="ch12-ex-10-5">
+            <statement>
+                <p>
+                    Show that the function of the preceding exercise is uniquely determined by the demands that a given point <m>a</m> of the upper half-plane of <m>z</m> shall correspond to <m>\zeta = i</m>, and a given point of the axis of reals in the <m>z</m>-plane shall correspond to the point <m>\infty</m> in the <m>\zeta</m>-plane<!-- No full stop is visible after "ζ-plane". --> Infer from this and <xref ref="ch12-ex-10-2" text="custom">Exercise 2</xref> that there is one and only one linear function which maps the interior of the unit circle on itself in such a way that a given interior point corresponds to the center, and a given point on the circumference to the point 1.
+                </p>
+            </statement>
+        </exercise>
+        <p xml:id="ch12-mapping-f">
+            <em>F.</em> <m>\zeta = z^n</m>, <m>n</m> real and positive. The mapping is conformal except at 0 and <m>\infty</m>. If <m>n</m> is an integer, each point of the <m>z</m>-plane goes over into a single point of the <m>\zeta</m>-plane, but <m>n</m> points of the <m>\zeta</m>-plane go over into a single point (other than 0 or <m>\infty</m>) of the <m>z</m>-plane. Thus the inverse function is not one-valued for <m>n > 1</m>. The function maps a domain bounded by two rays from 0 on a domain of the same sort. The latter may overlap itself.
+        </p>
+        <p xml:id="ch12-mapping-g">
+            <em>G.</em> <m>\zeta = \cos z</m>. The mapping is conformal except at the points <m>z = n\pi</m>, where <m>n</m> is any integer. Breaking the function into real and imaginary parts, we find
+            <md>
+                <mrow>\xi \amp = \cos x \cosh y,</mrow>
+                <mrow>\eta \amp = -\sin x \sinh y.</mrow>
+            </md>
+            The lines <m>y = \text{const.}</m> go over into the ellipses
+            <md>
+                \frac{\xi^2}{\cosh^2 y} + \frac{\eta^2}{\sinh^2 y} = 1,
+            </md>
+            which, since <m>\cosh^2 y - \sinh^2 y = 1</m>, constitute a confocal family, with foci at <m>\zeta = \pm 1</m>. The lines <m>x = \text{const.}</m> are mapped on the hyperbolas
+            <md>
+                \frac{\xi^2}{\cos^2 x} - \frac{\eta^2}{\sin^2 x} = 1
+            </md>
+            with the same foci.
+        </p>
+        <p>
+            To study the mapping farther, we note that since <m>\cos z</m> has the period <m>2\pi</m>, we shall get all the points of the <m>\zeta</m>-plane which are given
+            <!-- page 362 (PDF 376) -->
+            at all, if we consider only the points of the <m>z</m>-plane in a strip of breadth <m>2\pi</m>, say the strip <m>-\pi \lt x \leqq \pi</m>. Moreover, since <m>\cos (-z) = \cos z</m>, we may confine ourselves to the upper half of this strip, provided we include the part <m>0 \leqq x \leqq \pi</m> of the axis of reals. It will appear that we cannot confine ourselves to any more restricted region and still get all values for <m>\zeta</m> which it may assume, so that the partly open region
+            <md>
+                R\colon \quad -\pi \lt x \leqq \pi, \quad y > 0 \quad \text{and} \quad 0 \leqq x \leqq \pi, \quad y = 0
+            </md>
+            <!-- The word "and" in this display has a broken n on the page (it reads "ard"). -->
+            is a <em>fundamental region</em> for the function <m>\zeta = \cos z</m>; for this is the usual designation of a region in which an analytic function assumes exactly once all the values it assumes at all. It is clear that the region obtained from <m>R</m> by a translation <m>z_1 = z + b</m>, <m>b</m> real, or by the rotation <m>z = -z</m> is also a fundamental region, and still others may be formed.
+        </p>
+        <!-- Original: Fig. 29, page 362, set at the left of the text, with no caption but the label -->
+        <figure xml:id="ch12-figure-29">
+            <caption/>
+            <image source="ch12-figure-29" width="48%">
+                <description>
+                    <p>
+                        Two diagrams, one above the other. The upper one, labelled z-plane, shows the half-strip above the real axis between the vertical lines through <m>-\pi</m> and <m>\pi</m>, shaded with oblique hatching and marked <m>R</m>; the points <m>-\pi</m>, 0 and <m>\pi</m> are marked on the real axis, and the vertical axis is drawn through 0. Arrows run down the left vertical line, along the real axis from <m>-\pi</m> through 0 to <m>\pi</m>, and up the right vertical line; the left vertical line and the left part of the real axis are dashed, the rest solid.
+                    </p>
+                    <p>
+                        The lower one, labelled <m>\zeta</m>-plane, shows the whole plane hatched except for a cut along the real axis from the point 1 to the left. Arrowed curves come in from the left above the axis, pass round the points <m>-1</m> and 1 on an oval, and go back out to the left below the axis, showing how the boundary of <m>R</m> is carried onto the two edges of the cut.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The fundamental region <m>R</m> and its map are represented in <xref ref="ch12-figure-29" text="custom">figure 29</xref>. The boundary of <m>R</m> is mapped on the axis of real <m>\zeta</m> between <m>-\infty</m> and 1. But the points of the boundary, described with the region to the left, which come before 0, are not points of <m>R</m>. Hence the above portion of the axis of real <m>\zeta</m> must be regarded as the map of the boundary of <m>R</m> from 0 on.
+        </p>
+        <p>
+            We make two applications of the function <m>\zeta = \cos z</m>. We note first that inasmuch as the derivative vanishes at no interior point of <m>R</m>, the inverse function exists and is analytic in the whole plane of <m>\zeta</m>, if the points of the cut from 1 to <m>-\infty</m> along the real axis are removed. The imaginary part <m>y = y(\xi, \eta)</m> of this inverse function is therefore harmonic in the same domain. But it is also harmonic at the points of the axis of reals to the left of <m>-1</m>, being an even function of <m>\xi</m>. It is thus harmonic and one-valued in the region bounded by the segment from <m>(-1, 0)</m> to <m>(1, 0)</m>; it approaches continuously the value 0 on this segment, and is elsewhere positive, as is at once seen by the mapping. It will therefore serve as a barrier of the sort contemplated in <xref ref="ch11-ex-log-5" text="custom">Exercise 5</xref>, <xref ref="ch11-ex-log-5" text="custom">page 338</xref>.
+        </p>
+        <p>
+            An allied application is to elliptic coördinates. The variables <m>x</m> and <m>y</m> may be interpreted as generalized coördinates of a point of the <m>(\xi, \eta)</m>-plane. The coördinate curves are confocal ellipses and hyperbolas, as we have just seen. As it is convenient to think of <m>x</m> and <m>y</m> as cartesian coördinates, let us interchange these variables with <m>\xi</m> and <m>\eta</m>. At the same time, we drop a minus sign, and write
+            <md>
+                x = \cos \xi \cosh \eta, \qquad y = \sin \xi \sinh \eta.
+            </md>
+            <!-- page 363 (PDF 377) -->
+            We find
+            <md>
+                <mrow>ds^2 \amp = |d(x - iy)|^2 = |d \cos \zeta|^2 = |\sin \zeta|^2\, |d\zeta|^2</mrow>
+                <mrow>\amp = [(\sin \xi \cosh \eta)^2 + (\cos \xi \sinh \eta)^2]\, (d\xi^2 + d\eta^2)</mrow>
+                <mrow>\amp = (\cosh^2 \eta - \cos^2 \xi)\, (d\xi^2 + d\eta^2).</mrow>
+            </md>
+            Laplace's equation may then be written
+            <md>
+                \nabla^2 U = \frac{1}{\cosh^2 \eta - \cos^2 \xi} \left[\frac{\partial^2 U}{\partial \xi^2} + \frac{\partial^2 U}{\partial \eta^2}\right].
+            </md>
+        </p>
+        <exercises xml:id="ch12-exercises-10">
+            <title>Exercises</title>
+            <!-- Original: Exercise 6, § 10 -->
+            <exercise xml:id="ch12-ex-10-6">
+                <statement>
+                    <p>
+                        Show that by means of a function of type <xref ref="ch12-mapping-f" text="custom">F</xref> and a linear function, the domain bounded by any two rays from a point can be mapped conformally on the interior of the unit circle.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 7, § 10 -->
+            <exercise xml:id="ch12-ex-10-7">
+                <statement>
+                    <p>
+                        Show that the domain common to any two intersecting circles can be mapped conformally on the interior of the unit circle.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 8, § 10 -->
+            <exercise xml:id="ch12-ex-10-8">
+                <statement>
+                    <p>
+                        Determine the potential and the density of a charge in equilibrium on the infinite elliptic cylinder <m>\eta = 1</m>, it being given that the total charge between two planes perpendicular to the generators, and two units apart, is <m>E</m>. Check the result by integrating the density over a suitable region.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 9, § 10 -->
+            <exercise xml:id="ch12-ex-10-9">
+                <statement>
+                    <p>
+                        If <m>z = \zeta^2</m>, show that the lines <m>\xi = \text{const.}</m> and <m>\eta = \text{const.}</m> give two systems of confocal parabolas meeting at right angles. Express the Laplacian of <m>U</m> in terms of the generalized coördinates <m>\xi</m> and <m>\eta</m> of a point in the <m>z</m>-plane.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 10, § 10 -->
+            <exercise xml:id="ch12-ex-10-10">
+                <statement>
+                    <p>
+                        If <m>z = f(\zeta)</m> is analytic and has a non-vanishing derivative in the domain <m>T</m> of the <m>\zeta</m>-plane, show that the element of arc <m>d\sigma</m> in the <m>\zeta</m>-plane is connected with the element of arc <m>ds</m> in the <m>z</m>-plane by the relation
+                        <md>
+                            ds^2 = |f'(\zeta)|^2\, d\sigma^2,
+                        </md>
+                        and that
+                        <md>
+                            \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} = \frac{1}{\mu} \left(\frac{\partial^2 U}{\partial \xi^2} + \frac{\partial^2 U}{\partial \eta^2}\right),
+                        </md>
+                        where
+                        <md>
+                            \mu = |f'(\zeta)|^2 = \left(\frac{\partial x}{\partial \xi}\right)^2 + \left(\frac{\partial y}{\partial \xi}\right)^2 = \left(\frac{\partial x}{\partial \xi}\right)^2 + \left(\frac{\partial x}{\partial \eta}\right)^2.
+                        </md>
+                        Thus the transformation defined by an analytic function carries harmonic functions in the plane into harmonic functions (see the end of § 2<!-- XREF: ch9, § 2 -->, p<!-- No point is visible after "p". --> 236<!-- XREF: ch9, the end of § 2, page 236 (PDF 250) -->).
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 11, § 10 -->
+            <exercise xml:id="ch12-ex-10-11">
+                <statement>
+                    <p>
+                        Show that the Dirichlet integral
+                        <md>
+                            \iint_T \left[\left(\frac{\partial u}{\partial x}\right)^2 + \left(\frac{\partial u}{\partial y}\right)^2\right] dS
+                        </md>
+                        is invariant under the transformation defined by an analytic function of <m>x + iy</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 11. Green's Function for Regions of the Plane -->
+    <section xml:id="ch12-green-function-regions">
+        <title>Green's Function for Regions of the Plane</title>
+        <p>
+            It has been stated that the mapping brought about by an analytic function essentially characterizes it. Our aim is now to substantiate this assertion. By way of preparation, we first establish a property of the equipotential lines of Green's function for simply connected regions, and follow this by a study of the relation between Green's function for such regions and the mapping of them on the unit circle.
+        </p>
+        <!-- page 364 (PDF 378) -->
+        <p>
+            Green's function for the region <m>R</m> and the pole <m>Q</m> (interior to <m>R</m>) is the function
+            <md>
+                g(P, Q) = \log \frac{1}{r} + v(P, Q), \qquad r = \overline{PQ},
+            </md>
+            which approaches 0 at every boundary point of <m>R</m>, <m>v(P, Q)</m> being harmonic in the closed region <m>R</m>. It will be recalled that a function is harmonic in a closed region if it is continuous in the closed region, and harmonic at all interior points. No hypothesis is made on the behavior of the derivatives in the neighborhood of the boundary. If <m>R</m> is infinite, the function must behave so at infinity that it is carried by an inversion into a function which is harmonic in the region inverse to <m>R</m>. We now prove
+        </p>
+        <!-- Original: Theorem VII.  The second sentence, "They have no multiple points.", is printed in roman type. -->
+        <theorem xml:id="ch12-theorem-7">
+            <statement>
+                <p>
+                    If <m>R</m> is a simply connected region, the equipotential lines <m>g = \mu</m>, <m>\mu > 0</m>, are simple closed curves which are analytic at every point. They have no multiple points.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            From <xref ref="ch10-equipotential-surfaces" text="custom">§ 9</xref>, <xref ref="ch10-equipotential-surfaces" text="custom">page 273</xref>, we infer that the equipotential <m>g = \mu</m> is analytic at every point except at those where the gradient <m>\nabla g</m> of <m>g</m> vanishes. Such points can have no limit point in the interior of <m>R</m>. For the analytic function <m>f(z)</m> of which <m>g</m> is the real part becomes infinite at the pole <m>Q</m>, and it is easily verified that its derivative does not vanish in a neighborhood of that point. Now <m>f'(z) = 0</m> means the same thing as <m>\nabla g = 0</m>. If the zeros of the derivative had a limit point in the interior of <m>R</m>, the derivative would then vanish throughout the interior of <m>R</m>, by <xref ref="ch12-theorem-6" text="custom">Theorem VI</xref>. We conclude that at most a finite number of points at which <m>\nabla g = 0</m> lie on the locus <m>g = \mu</m>. In the neighborhood of such a point, <m>g = \mu</m> consists of a finite number of regular arcs passing through the point with equally spaced tangents (see <xref ref="ch10-equipotential-surfaces" text="custom">page 276</xref><!-- XREF: ch10, § 9, page 276 (PDF 290), the equipotential consisting of n surface elements each tangent to one of the planes of C -->). The analytic pieces, of which <m>g = \mu</m> consists, can terminate only in the points at which <m>\nabla g = 0</m>, and are at most finite in number.
+        </p>
+        <!-- Original: Fig. 30, page 364, set at the left of the text, with no caption but the label -->
+        <figure xml:id="ch12-figure-30">
+            <caption/>
+            <image source="ch12-figure-30" width="37%">
+                <description>
+                    <p>
+                        A large closed curve, marked <m>g = \mu</m> on its right, encloses the region where <m>g > \mu</m>, which contains the pole <m>Q</m>. Inside it a smaller loop, also marked <m>g = \mu</m>, crosses itself at a point <m>P_0</m> near the bottom, where two branches of the equipotential meet. Through <m>P_0</m> passes a small circle; the two parts of it lying in the region where <m>g > \mu</m> on either side of <m>P_0</m> are hatched and marked <m>T_1</m> and <m>T_2</m>. A closed polygonal curve <m>\gamma</m> starts at <m>P_0</m>, runs through <m>T_1</m>, up and around inside the large curve, and back through <m>T_2</m> to <m>P_0</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Consider now the set of points <m>T</m> where <m>g > \mu</m>, in which we count also <m>Q</m> (<xref ref="ch12-figure-30" text="custom">fig. 30</xref>). Because of the continuity of <m>g</m> at all points involved, the boundary points of <m>T</m> all belong to the equipotential <m>g = \mu</m>. Conversely, all points of <m>g = \mu</m> are boundary points of <m>T</m>, for <m>g</m> could have only equal or smaller values in the neighborhood of a point <m>g = \mu</m> which was not a boundary point of <m>T</m>. This would be in contradiction<fn xml:id="ch12-corrected-8">The original prints <q>contradition</q>, an apparent typo.</fn> with Gauss' theorem of the arithmetic mean.
+        </p>
+        <p>
+            Suppose that the equipotential <m>g = \mu</m> contained a point <m>P_0</m> at which <m>\nabla g = 0</m>. As we have seen, the equipotential would have at least two branches passing through <m>P_0</m>, and these would divide the plane near
+            <!-- page 365 (PDF 379) -->
+            <m>P_0</m> into domains in which alternately <m>g \lt \mu</m> and <m>g > \mu</m>; for otherwise there would be a point at which <m>g = \mu</m>, but in whose neighborhood it was never greater, or else never less. Call <m>T_1</m> and <m>T_2</m> two of these domains in which <m>g > \mu</m>. They would be parts of <m>T</m>, since <m>T</m> contains all points at which <m>g > \mu</m>. If a point of <m>T_1</m> could not be joined to a point of <m>T_2</m> by a polygonal line lying in <m>T</m>, <m>T</m> would have to consist of at least two domains without common points. In only one of these could <m>Q</m> lie. The other would be one in which <m>g</m> was harmonic, with boundary values everywhere equal to <m>\mu</m>. This is impossible, since it would make <m>g</m> constant. So we can join <m>P_0</m> to a point in <m>T_1</m> by a short straight line segment, and join it similarly to a point in <m>T_2</m>, and then join the points in <m>T_1</m> and <m>T_2</m> by a polygonal line, the whole constituting a regular closed curve <m>\gamma</m> lying in <m>T</m> except at the single point <m>P_0</m>. Now such a curve, by the Jordan theorem<!-- Original: footnote 1, page 365 --><fn>See the footnote, page 110<!-- XREF: ch4, page 110 (PDF 124), the footnote on the Jordan theorem -->.</fn>, divides the plane into two distinct domains <m>D_1</m> and <m>D_2</m>. Near <m>P_0</m> there would be points at which <m>g \lt \mu</m> on both sides of <m>\gamma</m>, that is, in both <m>D_1</m> and <m>D_2</m>. Then in each there would be regions with interiors defined by <m>g \lt \mu</m>. At the boundaries of these regions <m>g</m> could take on only the values 0 or <m>\mu</m>. If, for any such region, 0 were not among these values, <m>g</m> would be constant in that region, and this is impossible. Hence both <m>D_1</m> and <m>D_2</m> would have to contain boundary points of the region <m>R</m>. It follows that the closed curve <m>\gamma</m> could not be shrunk to a point while remaining always in the interior of <m>R</m>, and <m>R</m> could not be simply connected. Thus the assumption that the equipotential <m>g = \mu</m> contains a point at which <m>\nabla g = 0</m> has led to a contradiction, and the equipotential is free from multiple points and is analytic throughout.
+        </p>
+        <p>
+            If <m>R</m> is an infinite region, and if <m>\mu</m> is the value approached by <m>g</m> at infinity, the equipotential <m>g = \mu</m> cannot be bounded. It is, however, a curve of the sort described, in the sense that an inversion about any point not on it carries it into one.
+        </p>
+        <p>
+            Incidentally, it has emerged that at every interior point of a simply connected region, the gradient of Green's function for that region is different from 0.
+        </p>
+    </section>
+
+    <!-- Original: 12. Green's Function and Conformal Mapping -->
+    <section xml:id="ch12-green-conformal">
+        <title>Green's Function and Conformal Mapping</title>
+        <p>
+            We are now in a position to show the relation between Green's function for a simply connected domain and the conformal mapping of that domain on the circle. It is embodied in the next two theorems.
+        </p>
+        <!-- Original: Theorem VIII -->
+        <theorem xml:id="ch12-theorem-8">
+            <statement>
+                <p>
+                    If <m>\zeta = f(z)</m> maps the simply connected domain <m>T</m> of the <m>z</m>-plane on the interior of the unit circle in the <m>\zeta</m>-plane in a one-to-one conformal manner, then <m>-\log |f(z)|</m> is Green's function for <m>T</m>, the pole being the point of the <m>z</m>-plane corresponding to <m>\zeta = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 366 (PDF 380) -->
+        <p>
+            Near the pole <m>z_0</m>, <m>f(z)</m> has the development
+            <md>
+                f(z) = a_1 (z - z_0) + a_2 (z - z_0)^2 + \cdots,
+            </md>
+            where <m>a_1 \neq 0</m> because the mapping is conformal. Hence
+            <md>
+                \log f(z) = \log (z - z_0) + \log [a_1 + a_2 (z - z_0) + \cdots],
+            </md>
+            and
+            <md>
+                -\log |f(z)| = \log \frac{1}{r} + v,
+            </md>
+            where <m>v</m> is harmonic in the neighborhood of <m>z_0</m>. As there is no other point within <m>T</m><fn xml:id="ch12-corrected-9">The original prints "within <m>R</m>", an apparent misprint. Theorem VIII and its proof concern only the domain <m>T</m>, mapped one-to-one on the unit circle, so <m>f(z)</m> vanishes in <m>T</m> only at the pole; the same sentence concludes that <m>v</m> is harmonic in <m>T</m>.</fn> at which <m>f(z)</m> vanishes, <m>v</m> is harmonic in <m>T</m>.
+        </p>
+        <p>
+            As <m>z</m> approaches a boundary point of <m>T</m>, <m>\zeta</m> can have no interior point of the unit circle as limit point. For suppose, as <m>z</m> approached the boundary point <m>z_1</m>, the corresponding values of <m>\zeta</m> had a limit point <m>\zeta_1</m> interior to the unit circle. This means that no matter how small the circle <m>c</m> about <m>z_1</m>, there would be points within <m>c</m> corresponding to points arbitrarily near <m>\zeta_1</m>. But as the inverse of <m>\zeta = f(z)</m> is analytic at <m>\zeta_1</m>, the points of the <m>\zeta</m>-plane in a sufficiently small closed circle about <m>\zeta_1</m> all correspond to points in a closed region entirely in <m>T</m>, and therefore one which excludes the points of <m>c</m> if <m>c</m> is sufficiently small. We thus have a contradiction. Hence as <m>z</m> approaches the boundary of <m>T</m> in any manner, <m>|\zeta| = |f(z)|</m> approaches 1. Thus <m>-\log |f(z)|</m> approaches 0, and therefore is Green's function, as stated.
+        </p>
+        <p>
+            Conversely, if Green's function for <m>T</m> is known, we can determine the mapping function:
+        </p>
+        <!-- Original: Theorem IX -->
+        <theorem xml:id="ch12-theorem-9">
+            <statement>
+                <p>
+                    If <m>g</m> is Green's function for the simply connected domain <m>T</m> with pole at the point <m>z_0 = x_0 + iy_0</m>, then the function
+                    <md>
+                        \zeta = f(z) = e^{-g - ih},
+                    </md>
+                    where <m>h</m> is conjugate to <m>g</m>, maps <m>T</m> in a one-to-one conformal manner on the interior of the unit circle of the <m>\zeta</m>-plane, the pole being mapped on the center of the circle.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In the representation <m>g = -\log r + v</m>, <m>v</m> is harmonic in the simply connected domain <m>T</m><!-- This T is printed upright. --> and so has a one-valued conjugate. The conjugate of <m>-\log r</m> is <m>-\varphi</m>, the many-valued function defined by
+            <md>
+                \cos \varphi = \frac{x - x_0}{r}, \qquad \sin \varphi = \frac{y - y_0}{r}.
+            </md>
+            Thus the conjugate <m>h</m> of <m>g</m> is many-valued in <m>T</m>, decreasing by <m>2\pi</m> each time that <m>z</m> makes a circuit in the counter-clockwise sense about the pole <m>z_0</m>. As <m>e^z</m> has the period<fn xml:id="ch12-corrected-10">The original prints <q>peiod</q>, an apparent typo.</fn> <m>2\pi i</m>, the function <m>f(z)</m> of the theorem is one-valued in <m>T</m>.
+        </p>
+        <p>
+            Near <m>z_0</m>, <m>g + ih</m> has the form
+            <md>
+                -\log (z - z_0) - \psi(z),
+            </md>
+            <!-- page 367 (PDF 381) -->
+            where <m>\psi(z)</m> is analytic at <m>z_0</m>. Hence
+            <md>
+                f(z) = (z - z_0)\, e^{\psi(z)},
+            </md>
+            and since
+            <md>
+                f'(z_0) = e^{\psi(z_0)} \neq 0,
+            </md>
+            the mapping is conformal in the neighborhood of <m>z_0</m>. It is also conformal throughout the rest of <m>T</m>, for
+            <md>
+                f'(z) = \frac{\partial f(z)}{\partial x} = -e^{-g - ih} \left(\frac{\partial g}{\partial x} + i \frac{\partial h}{\partial x}\right),
+            </md>
+            and this quantity can vanish at no points near which <m>g</m> is bounded unless <m>\nabla g = 0</m>. But we have seen that such points do not occur in simply connected domains. The mapping is therefore conformal throughout <m>T</m>.
+        </p>
+        <p>
+            Since <m>g</m> is positive in <m>T</m>, <m>|\zeta| = e^{-g} \lt 1</m>, and the function <m>\zeta = f(z)</m> maps <m>T</m> on the whole or a part of the interior of the unit circle. On the other hand, to any interior point <m>\zeta_1</m> of this circle, there corresponds a single point of <m>T</m>. For if we write <m>\zeta_1 = e^{-\mu - i\alpha}</m>, the circle <m>|\zeta| = e^{-\mu}</m> on which <m>\zeta_1</m> lies, is the map of a single simple closed analytic curve <m>g = \mu</m>. On this curve,
+            <md>
+                \frac{\partial g}{\partial n} = \frac{\partial h}{\partial s} \lt 0,
+            </md>
+            and <m>h</m> decreases monotonely, the total decrease for a circuit being <m>2\pi</m>. Hence there is one and only one point of the curve at which <m>h</m> differs from <m>\alpha</m> by an integral multiple of <m>2\pi</m>. Thus there is one and only one point of <m>T</m> corresponding to <m>\zeta_1</m>. It follows that <m>\zeta = f(z)</m> maps the whole of <m>T</m> on the whole interior of the unit circle in a one-to-one conformal way, as was to be proved. It is clear that <m>z = z_0</m> corresponds to <m>\zeta = 0</m>.
+        </p>
+        <p>
+            We see, then, that the problem of determining Green's function for <m>T</m> and the problem of mapping <m>T</m> by an analytic function in a one-to-one manner on the interior of the unit circle are equivalent. On the basis of this fact, we proceed to establish Riemann's fundamental theorem on mapping:
+        </p>
+        <!-- Original: italic statement with no heading, page 367, introduced as "Riemann's fundamental theorem on mapping" -->
+        <theorem xml:id="ch12-theorem-riemann">
+            <statement>
+                <p>
+                    The interior <m>T</m> of any simply connected region whose boundary contains more than one point, can be mapped in a one-to-one conformal manner on the interior of the unit circle.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The theorem is equivalent to asserting the existence of Green's function for <m>T</m>, and this, in turn, to asserting the existence of the solution <m>v</m> of a certain Dirichlet problem. But this, again, is equivalent to asserting the existence of a barrier for <m>T</m> at every boundary point. We proceed to establish the existence of the barriers.
+        </p>
+        <p>
+            We remark first, as a lemma, that if the function <m>z_1 = f(z)</m> maps the domain <m>T</m> in a one-to-one conformal manner on the domain <m>T_1</m>, the function being continuous at the boundary point <m>a</m>, then a barrier
+            <!-- page 368 (PDF 382) -->
+            <m>V_1(x_1, y_1)</m> for <m>T_1</m> at the corresponding boundary point <m>a_1</m> is carried by the transformation defined by the function into a barrier <m>V(x, y)</m> for <m>T</m> at <m>a</m>. Our procedure will be to transform <m>T</m>, by a succession of such functions, into a domain of such a character that the existence of a barrier at the point corresponding to <m>a</m> will be evident.
+        </p>
+        <p>
+            The boundary of <m>T</m> consists of a single connected set of points, in the sense that no simple closed regular curve can be drawn in <m>T</m> which encloses some but not all the boundary points. For if such a curve could be drawn, it would not be possible to shrink it to a point while remaining in <m>T</m>, and <m>T</m> would not be simply connected.
+        </p>
+        <p>
+            We provide for the case in which there are no points exterior to <m>T</m>. Since there are at least two boundary points, these may be carried by a linear function into 0 and <m>\infty</m>, respectively. In order not to complicate notation, let us retain the designation <m>T</m> for the new domain. Its boundary contains the points 0 and <m>\infty</m>. We then employ the function <m>\zeta = z^{1/2}</m>. Let <m>z_0</m> be any interior point of <m>T</m>, and <m>\zeta_0</m> either of the square roots of <m>z_0</m>, but a fixed one. Then the branch of the two valued function <m>\zeta = z^{1/2}</m> which reduces to <m>\zeta_0</m> for <m>z = z_0</m> is one valued in <m>T</m>, for if we pass from any point of <m>T</m> by a continuous curve back to that point again, the value of the square root must come back to itself unless the curve makes a circuit about the origin. This it cannot do if it remains in <m>T</m>, since the boundary of <m>T</m> extends from 0 to <m>\infty</m>, for it contains these points and is connected. The branch in question is continuous at all points of <m>T</m> and its boundary, its derivative vanishes nowhere in <m>T</m>, and it therefore fulfills the conditions of the lemma at all boundary points. It is obviously the same for linear functions.
+        </p>
+        <p>
+            We may thus assume that <m>T</m> has an exterior point; for instance, the point <m>-\zeta_0</m>. There is therefore a circle containing no points of <m>T</m>, and if the domain exterior to this circle be mapped by a linear function on the interior of the unit circle, <m>T</m> will be mapped on a region interior to the unit circle.
+        </p>
+        <p>
+            Now let <m>a</m> denote a boundary point of the simply connected domain <m>T</m> lying in the unit circle, and having more than one boundary point. By a translation, <m>a</m> may be brought to the point 0. <m>T</m> will then lie in the circle <m>|z| \lt 2</m>. Then any selected branch of the function <m>\zeta = \log z</m> will map <m>T</m> on a domain <m>T'</m> of the <m>\zeta</m>-plane, lying to the left of the line <m>\xi = \log 2</m>, the point <m>a</m> going into the point <m>\infty</m>. As the reciprocal of this branch of <m>\log z</m> vanishes as <m>z</m> approaches 0, the function is to be regarded as continuous at 0 for the purposes of the lemma. If now by a linear function, we map the half of the <m>\zeta</m>-plane to the left of the line <m>\xi = \log 2</m> on the interior of the unit circle, the domain <m>T'</m> will go over into a domain <m>T''</m>, in the unit circle, the point <m>\infty</m> going over into a point of the circumference. The function can be so chosen that this point is the
+            <!-- page 369 (PDF 383) -->
+            point 1. For such a domain and boundary point, <m>U = 1 - x''</m> is a barrier. The theorem is thus established.
+        </p>
+        <p>
+            Incidentally, we may draw a further conclusion as to the Dirichlet problem. Since a barrier for a domain, at a point <m>a</m>, is also a barrier for any domain which is a part of the first, and has <m>a</m> as a boundary point, we infer that <em>the Dirichlet problem is possible for any domain such that any boundary point belongs to a connected set of boundary points containing more than one point.</em>
+        </p>
+        <p>
+            We may also state that <em>given any two simply connected domains, each with more than one boundary point, there exists a function which maps one on the other in a one-to-one conformal manner.</em> For both domains can be so mapped on the unit circle, and through it, on each other.
+        </p>
+        <!-- Original: italic run-in head "Uniqueness of the Mapping Function." -->
+        <paragraphs xml:id="ch12-uniqueness">
+            <title>Uniqueness of the Mapping Function</title>
+            <p>
+                If the mapping function be thought of as determined by Green's function, we see that two arbitrary elements enter it. The first is the position of the pole, and the second is the additive constant which enters the conjugate of <m>g</m>. These may be determined, the first so that a preassigned point of <m>T</m> is mapped on the center of the unit circle, and the second so that a preassigned direction through the pole corresponds to the direction of the axis of reals at the center of the circle, for changing <m>h</m> by a constant multiplies the mapping function by a constant of absolute value 1, and the constant can be chosen so as to produce any desired rotation. Thus, although a simply connected domain does not determine quite uniquely a function which maps it on the unit circle, the following theorem of uniqueness justifies our assertion at an earlier point, to the effect that an analytic function is characterized by its mapping properties:
+            </p>
+        </paragraphs>
+        <!-- Original: Theorem X -->
+        <theorem xml:id="ch12-theorem-10">
+            <statement>
+                <p>
+                    Given a simply connected domain <m>T</m> with more than one boundary point, and an interior point <m>z_0</m>, there exists one and only one function <m>\zeta = f(z)</m> which maps <m>T</m> on the interior of the unit circle of the <m>\zeta</m>-plane in a one-to-one conformal way, and so that <m>z_0</m> and a given direction through <m>z_0</m> correspond to the center of the circle and the direction of the positive axis of reals.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We have seen that there is one such function. Suppose there are two <m>f_1(z)</m> and <m>f_2(z)</m>. By <xref ref="ch12-theorem-8" text="custom">Theorem VIII</xref>, the negatives of the absolute values of their logarithms are both Green's function for <m>T</m> with the same pole, and hence are identical. This means that the real part of <m>\log \left(\frac{f_1(z)}{f_2(z)}\right)</m> is 0 (with a removable singularity at <m>z_0</m>), so that the imaginary part is constant. That is,
+            <md>
+                f_1(z) = e^{i\alpha} f_2(z), \qquad \alpha \text{ real}.
+            </md>
+            Both functions map the same direction at <m>z_0</m> on the direction of the positive real axis at 0. Let the given direction be that of the vector <m>e^{i\beta}</m>.
+            <!-- page 370 (PDF 384) -->
+            Then, writing <m>dz = e^{i\beta} d\varrho</m>, we must have
+            <md>
+                d\zeta_1 = f_1'(z_0)\, e^{i\beta} d\varrho \quad \text{and} \quad d\zeta_2 = f_2'(z_0)\, e^{i\beta} d\varrho
+            </md>
+            real and positive. The same must therefore be true of the quotient of these differentials, and hence of the quotient <m>\frac{f_1'(z_0)}{f_2'(z_0)}</m>. Computing this quotient from the preceding equation, we find it necessary that <m>e^{i\alpha} = +1</m>. Thus the two mapping functions must be identical.
+        </p>
+        <p>
+            Incidentally<fn xml:id="ch12-corrected-11">The original prints <q>Incidentially</q>, an apparent typo.</fn>, we see that the only function mapping the interior of the unit circle on itself is a linear function. This function can be so chosen as to bring an arbitrary interior point to the center, and an arbitrary direction to that of the positive axis of reals. It follows that the function mapping the interior of a simply connected region, with more than one boundary point, on the interior of the unit circle is determined to within a linear substitution.
+        </p>
+    </section>
+
+    <!-- Original: 13. The Mapping of Polygons -->
+    <section xml:id="ch12-polygons">
+        <title>The Mapping of Polygons</title>
+        <p>
+            A natural inquiry to make with respect to the characterization of a function by its mapping, is to ask for the simplest domains, and study the properties of the functions which map them on the interior of the unit circle. After the circle itself, polygons would undoubtedly be reckoned among the simplest. The problem of the mapping of polygons was first investigated by Christoffel and Schwarz<!-- Original: footnote 1, page 370 --><fn>Christoffel, <pubtitle>Annali di Matematica</pubtitle><!-- The "e" of "Matematica" is damaged on the page. -->, 2d<!-- The "d" is a superscript on the page ("2^d Ser."). --> Ser. Vol. I (1867), <pubtitle>Gesammelte Werke</pubtitle>, Vol. I, p. 245 ff.; Schwarz, <pubtitle>Journal für reine und angewandte Mathematik</pubtitle>, Vol. LXX (1869), p. 105 ff., <pubtitle>Gesammelte Abhandlungen</pubtitle>, Vol. II, p. 65 ff.</fn>.
+        </p>
+        <p>
+            Let <m>T</m> denote a finite domain of the plane of <m>z</m>, bounded by a polygonal line, whose vertices, in order, the line being described with <m>T</m> to the left, are <m>a_1, a_2, \dots a_n</m>. Let the exterior angles, that is the angles through which the vector, with the direction and sense of motion along the polygon, turns at the vertices, be denoted by <m>\pi\mu_1, \pi\mu_2, \dots \pi\mu_n</m>. Instead of seeking the function mapping <m>T</m> on the unit circle, it will be more convenient to attack the equivalent problem of mapping the upper half-plane of <m>\zeta</m> on <m>T</m>. Let <m>z = f(\zeta)</m> denote the mapping function, which we know exists, by the last section, and let <m>\alpha_1, \alpha_2, \dots \alpha_n</m> denote the points of the real axis which it maps on the vertices of <m>T</m>. The function then maps straight line segments of the boundary on straight line segments, and we may prove that it is analytic at all interior points of these segments as follows. If <m>\zeta</m> is on the segment <m>(\alpha_{i-1}, \alpha_i)</m>, <m>z</m> is on the segment <m>(a_{i-1}, a_i)</m>, and for suitable choice of <m>a</m> and <m>b</m>, <m>az + b</m> lies on a segment of the axis of reals, and is analytic in the upper half-plane in the neighborhood of points of the segment. If the definition of such a function is extended to points in the lower half-plane by a reflection, that is, by the convention that at the point <m>\xi - i\eta</m> it has as value the
+            <!-- page 371 (PDF 385) -->
+            conjugate of its value at <m>\xi + i\eta</m>, it will be analytic in the lower half-plane near the segment of the axis of reals in question, and, by a theorem of <xref ref="ch12-continuation" text="custom">§ 7</xref>, it will be analytic at the interior points of the segment as well. Furthermore, since for <m>\zeta</m> on <m>(\alpha_{i-1}, \alpha_i)</m>, <m>az + b</m> is real,
+            <md>
+                a \frac{dz}{d\zeta} = a f'(\zeta) \quad \text{and} \quad F(\zeta) = \frac{\frac{d^2 z}{d\zeta^2}}{\frac{dz}{d\zeta}} = \frac{f''(\zeta)}{f'(\zeta)}
+            </md>
+            are also real. But the second expression is independent of <m>a</m> and <m>b</m>, and hence it is real and analytic on the whole axis of real <m>\zeta</m>, except possibly at the points <m>\alpha_i</m>.
+        </p>
+        <p>
+            Let us now consider the situation in the neighborhood of the vertices. As <m>z</m> goes from the side <m>(a_{i-1}, a_i)</m> to the side <m>(a_i, a_{i+1})</m> through points of <m>T</m>, <m>\operatorname{arc} (z - a_i)</m> decreases by <m>(1 - \mu_i) \pi</m>, while <m>\operatorname{arc} (\zeta - \alpha_i)</m> decreases by <m>\pi</m>. If we write
+            <md>
+                z_1 = k (z - a_i)^{\frac{1}{1 - \mu_i}}
+            </md>
+            selecting a definite branch of the many-valued function and then choosing the constant <m>k</m> so that <m>z_1</m> becomes real and negative when <m>z</m> approaches the side <m>(a_{i-1}, a_i)</m> from within <m>T</m>, then <m>\operatorname{arc} z_1</m> also decreases by <m>\pi</m>, and <m>z_1</m>, regarded as a function of <m>\zeta</m>, maps the upper half-plane of <m>\zeta</m> near <m>\alpha_i</m> on the upper half-plane of <m>z_1</m> near 0. If defined in the lower half-plane near <m>\alpha_i</m> by a reflection, it is analytic in a neighborhood of <m>\alpha_i</m>, except possibly at <m>\alpha_i</m>. But the function is bounded in this neighborhood, and so any possible singularity at <m>\alpha_i</m> is removable. Hence <m>z_1</m> is developable in a convergent power series
+            <md>
+                z_1 = b_1 (\zeta - \alpha_i) + b_2 (\zeta - \alpha_i)^2 + \cdots,
+            </md>
+            where <m>b_1 \neq 0</m>, since the mapping is conformal at <m>\alpha_i</m>. Eliminating <m>z_1</m> between the last two equations, we find
+            <md>
+                z = a_i + (\zeta - \alpha_i)^{1 - \mu_i} \left[\frac{b_1}{k} + \frac{b_2}{k} (\zeta - \alpha_i) + \cdots\right]^{1 - \mu_i},
+            </md>
+            valid for a choice of the branches of the many-valued functions which maps the upper half of the <m>\zeta</m>-plane near <m>\alpha_i</m> on <m>T</m> near <m>a_i</m>. The second factor of the second term is an analytic function near <m>\zeta = \alpha_i</m>, which does not vanish at <m>\zeta = \alpha_i</m>. We may therefore write
+            <md>
+                z = a_i + (\zeta - \alpha_i)^{1 - \mu_i} [c_0 + c_1 (\zeta - \alpha_i) + \cdots], \qquad c_0 \neq 0.
+            </md>
+            Computing <m>F(\zeta)</m> from this expression, we find
+            <md>
+                F(\zeta) = \frac{-\mu_i}{\zeta - \alpha_i} + P(\zeta - \alpha_i),
+            </md>
+            where <m>P(\zeta - \alpha_i)</m> is a power series in <m>\zeta - \alpha_i</m>, convergent in a neighborhood of <m>\alpha_i</m>. In verifying this last statement, it is necessary to note that
+            <!-- page 372 (PDF 386) -->
+            <m>\mu_i \neq 1</m>. This is true, because if <m>\mu_i</m> were 1, <m>T</m> could have no points in a neighborhood of <m>a_i</m>, and this point would not be a boundary point.
+        </p>
+        <p>
+            Carrying out the same reasoning for the other points <m>\alpha_i</m>, for which we may assume that none is the point <m>\infty</m> (because a linear transformation would remedy the situation if it existed), we conclude that the function
+            <md>
+                F(\zeta) + \sum_1^n \frac{\mu_i}{\zeta - \alpha_i}
+            </md>
+            is analytic in the neighborhood of all vertices. It is clearly analytic in the upper half-plane of <m>\zeta</m>, and on the real axis. If defined by a reflection at points of the lower half-plane, it is analytic in the whole plane when properly defined at the removable singularities <m>\alpha_i</m>. If we examine its character at <m>\infty</m> by the substitution <m>w = \frac{1}{\zeta}</m>, we find
+            <md>
+                F(\zeta) + \sum_1^n \frac{\mu_i}{\zeta - \alpha_i} = -\frac{\frac{d^2 z}{dw^2}}{\frac{dz}{dw}} w^2 - 2w + \sum_1^n \frac{\mu_i w}{1 - \alpha_i w}.
+            </md>
+            For <m>w</m> near 0, <m>z = f\left(\frac{1}{w}\right)</m> maps a portion of the lower half-plane near <m>w = 0</m> on a portion of <m>T</m> near an interior point of the side <m>(a_n, a_1)</m>, and so, by a now familiar argument, is analytic in a neighborhood of that point, with a non-vanishing derivative. Thus the above expression is analytic in the whole plane, including the point <m>\infty</m>, and so (<xref ref="ch12-ex-9-5" text="custom">Exercise 5</xref>, <xref ref="ch12-ex-9-5" text="custom">page 359</xref>) is constant. As it vanishes at <m>\infty</m>, <m>(w = 0)</m>, it is identically 0. We remark that since the first term on the right is <m>w^2</m> times an analytic function, the sum of the remaining two terms contains the factor <m>w^2</m>, so that we must have <m>\sum \mu_i = 2</m>. That this is true is geometrically evident.
+        </p>
+        <p>
+            We have then in
+            <md>
+                \frac{\frac{d^2 z}{d\zeta^2}}{\frac{dz}{d\zeta}} + \sum_1^n \frac{\mu_i}{\zeta - \alpha_i} = 0
+            </md>
+            a differential equation for the mapping function. It is readily integrated, and yields the result
+            <!-- Original: (18) -->
+            <md xml:id="ch12-eq-18" number="yes">
+                z = A \int_{\zeta_0}^{\zeta} \frac{d\zeta}{\Pi (\zeta - \alpha_i)^{\mu_i}} + B,
+            </md>
+            where <m>A</m> and <m>B</m> are constants depending on the position and size of the domain <m>T</m>, the branches of the many-valued functions in the integrand, and the choice of the lower limit of integration, which may be any point in the upper half-plane of <m>\zeta</m>. The symbol <m>\Pi</m> means the product of the <m>n</m> factors of which a typical one follows.
+        </p>
+        <!-- page 373 (PDF 387) -->
+        <p>
+            The problem is not completely solved until not only these constants <m>A</m> and <m>B</m> have been appropriately determined, but also the real constants <m>\alpha_i</m>. We know, however, that the mapping function exists<!-- Original: footnote 1, page 373 --><fn>When the formula for <m>z = f(\zeta)</m> was first derived, the theorem of Riemann could not be regarded as rigorously established, and the endeavor was made to establish it for polygonal regions, by showing that the constants could be determined so that the given region would be the map of the upper half-plane. The method used was called the method of continuity, and has not only historical interest, but value in allied problems in which an existence theorem would otherwise be lacking. For further information on the method, the reader may consult E. Study, <pubtitle>Vorlesungen über ausgewählte Gegenstände der Geometrie</pubtitle>, Heft 2, herausgegeben unter Mitwirkung von W. Blaschke, <pubtitle>Konforme Abbildung einfach-zusammenhängender Bereiche</pubtitle>, Leipzig, 1913. An elementary proof by means of the method of continuity is given by A. Weinstein, <pubtitle>Der Kontinuitätsbeweis des Abbildungssatzes für Polygone</pubtitle>, <pubtitle>Mathematische Zeitschrift</pubtitle>, Vol. XXI (1924), pp. 72<ndash/>84.</fn><fn xml:id="ch12-corrected-12">The original prints <q>fur</q>, an apparent typo.</fn>, and that it must have the given form. We leave the determination of the constants as a problem to be solved in particular cases.
+        </p>
+        <p>
+            As an illustration, let us suppose that <m>T</m> is a rectangle. Then <m>\mu_1 = \mu_2 = \mu_3 = \mu_4 = \frac{1}{2}</m>. Because of the symmetry of <m>T</m>, it is reasonable to suppose that the four points <m>\alpha_1, \alpha_2, \alpha_3, \alpha_4</m> can be taken symmetric with respect to 0. We take them as <m>\pm 1</m>, <m>\pm \frac{1}{k}</m> <m>(0 \lt k \lt 1)</m>. We have, then as a tentative mapping function,
+            <!-- Original: (19) -->
+            <md xml:id="ch12-eq-19" number="yes">
+                z = \int_0^{\zeta} \frac{d\zeta}{\sqrt{(1 - \zeta^2)(1 - k^2 \zeta^2)}},
+            </md>
+            that is, an elliptic integral of the first kind.
+        </p>
+        <!-- Exercises in the middle of the section: inline exercises. -->
+        <!-- Original: "Exercise." Exercise 1, § 13 -->
+        <exercise xml:id="ch12-ex-13-1">
+            <statement>
+                <p>
+                    Verify, on the understanding that by the radical is meant that branch of the square root which reduces to <m>+1</m> for <m>\zeta = 0</m>, that this function maps the upper half-plane of <m>\zeta</m> on the interior of the rectangle of the <m>z</m>-plane whose vertices are <m>\pm K</m> and <m>\pm K + iK'</m>, where
+                    <md>
+                        K = \int_0^1 \frac{dt}{\sqrt{(1 - t^2)(1 - k^2 t^2)}}, \qquad K' = \int_1^{\frac{1}{k}} \frac{dt}{\sqrt{(t^2 - 1)(1 - k^2 t^2)}}.
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            The function <m>\zeta = \varphi(z)</m>, inverse to the function <xref ref="ch12-eq-19"/>, maps the rectangle on the upper half of the <m>\zeta</m>-plane. It is so far defined only in the rectangle. But it is real when <m>z</m> is real and between the vertices <m>-K</m> and <m>K</m><fn xml:id="ch12-corrected-13">The original prints <m>-k</m> and <m>k</m>, an apparent misprint. Exercise 1 gives the vertices of the rectangle as <m>\pm K</m> and <m>\pm K + iK^\prime</m>; <m>k</m> is the modulus, <m>0 &lt; k &lt; 1</m>.</fn>. It can therefore be continued analytically across the axis of reals into the rectangle symmetric to <m>T</m> by a reflection. By similar reflections, <m>\varphi(z)</m> can be continued across the other sides of <m>T</m>, and then across the sides of the new rectangles, until it is defined in the whole plane of <m>z</m>. However, the original rectangle <m>T</m>, together with an
+            <!-- page 374 (PDF 388) -->
+            adjacent one, suitable portions of the boundary being included, constitutes the map of the whole <m>\zeta</m>-plane, and this is therefore a fundamental region for the function. It is an elliptic function. Its inverse is many-valued, corresponding to paths of integration no longer confined to the upper half-plane of <m>\zeta</m>.
+        </p>
+        <!-- Original: "Exercises." Exercise 2, § 13 -->
+        <exercise xml:id="ch12-ex-13-2">
+            <statement>
+                <p>
+                    Show that <m>\varphi(z)</m> is doubly periodic, with the periods <m>4K</m> and <m>2K'i</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 3, § 13 -->
+        <exercise xml:id="ch12-ex-13-3">
+            <statement>
+                <p>
+                    Show that as <m>k</m> approaches 0, the rectangle <m>T</m> becomes infinitely high, while retaining a bounded breadth, and that as <m>k</m> approaches 1, the rectangle becomes infinitely broad, while keeping a bounded height. Show thus that a rectangle of any shape can be mapped on the upper half-plane by means of the function <xref ref="ch12-eq-19"/>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 4, § 13 -->
+        <exercise xml:id="ch12-ex-13-4">
+            <statement>
+                <p>
+                    Study the mapping on the upper half-plane of the interior of a triangle. Show that if the function <m>\zeta = \varphi(z)</m>, with its definition extended by reflections, is to be single valued, the interior angles of the triangle must be each the quotient of <m>\pi</m> by an integer, and that there are but a finite number of such triangles (as far as shape is concerned). Determine for one such case a fundamental region, the periods of the function <m>\varphi(z)</m>, and a period parallelogram, that is, a partly closed region <m>S</m>, such that the value of <m>z</m> for any point in the plane differs, by a homogeneous linear combination of the periods with integral coefficients, from the value of <m>z</m> for one and only one point in <m>S</m>. Determine the number of times <m>\varphi(z)</m> becomes infinite in the period parallelogram, and show that it assumes in this region any other given value the same number of times.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 5, § 13 -->
+        <exercise xml:id="ch12-ex-13-5">
+            <statement>
+                <p>
+                    Show by means of a linear transformation that if in the mapping of a polygonal domain <m>T</m> on the upper half-plane, one of the vertices of <m>T</m> corresponds to the point <m>\infty</m>, the formula <xref ref="ch12-eq-18"/> accomplishes the mapping when modified by the suppression of the factor in the denominator which corresponds to this vertex.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 6, § 13 -->
+        <exercise xml:id="ch12-ex-13-6">
+            <statement>
+                <p>
+                    Show that the function mapping the interior of the unit circle on the polygon <m>T</m> is also given by the formula <xref ref="ch12-eq-18"/>, if the points <m>\alpha_i</m> are on the circumference of the circle.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 7, § 13 -->
+        <exercise xml:id="ch12-ex-13-7">
+            <statement>
+                <p>
+                    Find the function mapping the square whose vertices are <m>\pm 1</m>, <m>\pm i</m> on the unit circle in such a way that the vertices and center keep their positions.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: italic run-in head "Infinite Regions Bounded by Closed Polygons." -->
+        <paragraphs xml:id="ch12-infinite-regions">
+            <title>Infinite Regions Bounded by Closed Polygons</title>
+            <p>
+                For certain physical applications, the case is important in which <m>T</m> is the region outside a closed polygon<fn xml:id="ch12-corrected-14">The original prints <q>a a</q>, an apparent typo. The article is repeated across the line break.</fn>. In this case, just as before,
+                <md>
+                    F(\zeta) + \sum_1^n \frac{\mu_i}{\zeta - \alpha_i}
+                </md>
+                is analytic on the axis of real <m>\zeta</m>, and also in the upper half-plane, except at one point. For since <m>z = f(\zeta)</m> must become infinite at the point <m>\beta</m> of the <m>\zeta</m>-plane corresponding to the infinitely distant point in <m>T</m>, it is not analytic at this point. But this is the only exception. When defined by a reflection in the axis of reals, the above function also becomes infinite at the point <m>\bar{\beta}</m> conjugate to <m>\beta</m>, and one finds that
+                <md>
+                    F(\zeta) + \sum_1^n \frac{\mu_i}{\zeta - \alpha_i} + \frac{2}{\zeta - \beta} + \frac{2}{\zeta - \bar{\beta}}
+                </md>
+                <!-- page 375 (PDF 389) -->
+                is everywhere analytic. The necessary condition on the angles turns out to be <m>\Sigma \mu_i = -2</m>, and this checks with the geometry of the situation, since the polygon must be described in the counter-clockwise sense if <m>T</m> is to be to the left. The mapping function is given by
+                <!-- Original: (20) -->
+                <md xml:id="ch12-eq-20" number="yes">
+                    z = A \int_{\zeta_0}^{\zeta} \frac{d\zeta}{(\zeta - \beta)^2 (\zeta - \bar{\beta})^2\, \Pi (\zeta - \alpha_i)^{\mu_i}} + B.
+                </md>
+            </p>
+        </paragraphs>
+        <!-- Original: "Exercises." Exercise 8, § 13 -->
+        <exercise xml:id="ch12-ex-13-8">
+            <statement>
+                <p>
+                    Derive from this result the formula
+                    <md>
+                        z = A \int_{\zeta_0}^{\zeta} \frac{d\zeta}{\zeta^2\, \Pi (\zeta - \gamma_i)^{\mu_i}} + B
+                    </md>
+                    for the function mapping the interior of the unit circle on the infinite domain <m>T</m> bounded by a closed polygon, the points <m>\gamma_i</m> being on the circumference of the circle. Show that the same formula gives a function mapping the infinite domain outside the unit circle on the infinite domain <m>T</m>, and that in this case the conditions
+                    <md>
+                        \Sigma \mu_i = -2, \qquad \Sigma \gamma_i \mu_i = 0
+                    </md>
+                    must be fulfilled in order that the mapping be conformal at <m>\infty</m><!-- No full stop is visible after "∞". --> The points <m>\gamma_i</m> will usually be different in the two cases.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 9, § 13, with its answers (no full stop is visible after the "9") -->
+        <exercise xml:id="ch12-ex-13-9">
+            <statement>
+                <p>
+                    Determine <em>a</em>) a function mapping the upper half-plane of <m>\zeta</m> on the infinite domain <m>T</m> of the plane of <m>z</m>, bounded by the straight line segment from <m>-1</m> to <m>+1</m> so that <m>\zeta = i</m> corresponds to the infinite point of the <m>z</m>-plane, <em>b</em>) a function mapping the <m>\zeta</m>-plane outside the unit circle on the same domain of the <m>z</m>-plane so that the infinite points correspond. Answers, if <m>\alpha_1 = -1</m>, <m>\alpha_2 = 1</m>,
+                    <md>
+                        \text{a) } z = \frac{2\zeta}{1 + \zeta^2}, \qquad \text{b) } z = \frac{1}{2} \left(\zeta + \frac{1}{\zeta}\right).
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            By means of this last exercise, we can find the distribution of a static charge of electricity on an infinite conducting strip. The potential <m>U</m> of such a distribution must be constant on the strip, and at a great distance <m>r</m> from the origin of the <m>z</m>-plane, must become negatively infinite like <m>e \log \frac{1}{r}</m>, where <m>e</m> is the charge on a piece of the strip two units long. On the strip in the second part of the exercise, <m>|\zeta| = 1</m>, while at great distances <m>|\zeta|</m> becomes infinite like <m>2|z|</m>, that is, like <m>2r</m>. Hence the function
+            <md>
+                U = -e \log \frac{|\zeta|}{2},
+            </md>
+            which is harmonic in <m>x</m> and <m>y</m>, since it is the real part of an analytic function, satisfies the requirements on the potential.
+        </p>
+        <p>
+            To find the density of electrification, we first find
+            <md>
+                \frac{d}{dz} (U + iV) = -\frac{d}{dz} \left(e \log \frac{\zeta}{2}\right) = -\frac{\frac{e}{\zeta}}{\frac{dz}{d\zeta}} = \frac{2e\zeta}{1 - \zeta^2}.
+            </md>
+            <!-- page 376 (PDF 390) -->
+            The magnitude of this derivative is the magnitude of the gradient of <m>U</m>, and this is the magnitude of the normal derivative of <m>U</m> at points of the strip, since here the tangential derivative is 0. Hence
+            <md>
+                \sigma = -\frac{1}{4\pi} \left(\frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-}\right) = \frac{e}{2\pi} \frac{2}{|\zeta - \zeta^{-1}|}.
+            </md>
+            Corresponding to points of the strip, <m>\zeta = e^{i\vartheta}</m>, so that <m>z = x = \cos \vartheta</m>, and<fn xml:id="ch12-corrected-15">The original prints <m>\frac{2}{2\pi |\sin \vartheta|}</m>, an apparent misprint. From the preceding display, with <m>|\zeta - \zeta^{-1}| = 2|\sin \vartheta|</m>, the factor is <m>e</m>, as the second fraction confirms.</fn>
+            <md>
+                \sigma = \frac{e}{2\pi |\sin \vartheta|} = \frac{e}{2\pi \sqrt{1 - x^2}}.
+            </md>
+        </p>
+        <!-- Original: "Exercises." Exercise 10, § 13 -->
+        <exercise xml:id="ch12-ex-13-10">
+            <statement>
+                <p>
+                    Show, in the notation of <xref ref="ch12-ex-13-8" text="custom">Exercise 8</xref>, that the density of a static charge on the surface of an infinite conducting prism, whose cross-section is the polygon bounding <m>T</m>, is
+                    <md>
+                        \sigma = \frac{e}{4\pi A} |\Pi (\zeta - \gamma_i)^{\mu_i}|.
+                    </md>
+                    Since <m>\mu_i</m> is negative at any outward projecting edge of the prism, and positive at any inward projecting edge, we see that the density becomes infinite at the former and 0 at the latter.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 11, § 13, with its answer -->
+        <exercise xml:id="ch12-ex-13-11">
+            <statement>
+                <p>
+                    Determine the density of electrification on a prism whose right section is a square, inscribed in the unit circle, with vertices at <m>\vartheta = \frac{\pi}{4}, \frac{3\pi}{4}, \frac{5\pi}{4}</m> and <m>\frac{7\pi}{4}</m>. Answer,
+                    <md>
+                        \sigma = \frac{e}{8\pi A} |\sec 2\vartheta|, \qquad \text{where} \quad \zeta = e^{i\vartheta}, \qquad A = \frac{1}{2 \int_0^{\pi/4} \sqrt{\cos 2\vartheta}\, d\vartheta}.
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 12, § 13 -->
+        <exercise xml:id="ch12-ex-13-12">
+            <statement>
+                <p>
+                    Study the mapping of domains bounded by open polygons, that is, of infinite domains whose polygonal boundaries pass through the point <m>\infty</m>.
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            For further information concerning the relation between the logarithmic potential and the theory of functions of a complex variable, the reader is referred to Osgood's <pubtitle>Funktionentheorie</pubtitle>, particularly the chapters from XIII on. An excellent idea of the scope of the geometric theory of functions may be had from the third part of the Hurwitz-Courant <pubtitle>Vorlesungen über allgemeine Funktionentheorie</pubtitle>, Berlin, 1925. Two small volumes which may be recommended are Curtiss, <pubtitle>Analytic Functions of a Complex Variable</pubtitle>, Chicago, 1926, an introduction to the general theory, and Bieberbach, <pubtitle>Einführung in die konforme Abbildung</pubtitle>, Berlin, 1927, on conformal mapping. For physical applications, see Riemann-Weber, <pubtitle>Die Differential- und Integralgleichungen der Mechanik und Physik</pubtitle>, Braunschweig, 1925.
+        </p>
+    </section>
+    <!-- The entry ends here, at the foot of page 376 (PDF 390); the Bibliographical Notes begin on page 377. -->
 </chapter>
