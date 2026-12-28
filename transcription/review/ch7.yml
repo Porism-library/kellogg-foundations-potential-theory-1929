@@ -1,0 +1,306 @@
+entry: ch7
+decisions:
+  - pdf_page: 189
+    where: "§ 1, first sentence, 'discovered by Couloumb'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'discovered by Couloumb'
+    corrected: 'discovered by Coulomb'
+    prints: '"Couloumb"'
+    means: '"Coulomb"'
+    note: "the page prints COULOUMB; the physicist is Coulomb"
+  - pdf_page: 190
+    where: "§ 1, 'Couloumb's law then agrees'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: "Couloumb's"
+    corrected: "Coulomb's"
+    prints: '"Couloumb''s"'
+    means: '"Coulomb''s"'
+    note: "same misspelling as on PDF 189"
+  - pdf_page: 190
+    where: "§ 1, Conductors, 'This is born out experimentally'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'born out'
+    corrected: 'borne out'
+    prints: '"born out"'
+    means: '"borne out"'
+    note: "the page prints 'born out'; the participle meant is 'borne'"
+  - pdf_page: 192
+    where: "§ 3, display (1)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "the full-size photograph (zooms p192-eq1-x-close, p192-eq1-z-close) confirms the print: x = ϱ sin φ cos ϑ, y = ϱ sin φ sin ϑ, z = ϱ cos ϑ, with the looped φ and the script ϑ sharply distinct, so this is no misreading but a slip of the original, which is not a spherical system. The photograph cannot say which correction is meant: two work (z = ϱ cos φ, or x = ϱ sin ϑ cos φ, y = ϱ sin ϑ sin φ). Only the mathematics (Exercise 1, PDF 194; ds² on PDF 197, ϑ the polar angle) favours the second. Left as printed; a person must decide whether and how to correct."
+    reading: 1
+    reader_note: 'Display (1) is printed with $x = \varrho\sin\varphi\cos\vartheta$, $y = \varrho\sin\varphi\sin\vartheta$, $z = \varrho\cos\vartheta$, which is inconsistent. The later formulas (for instance $ds^2 = d\varrho^2 + \varrho^2\sin^2\vartheta\, d\varphi^2 + \varrho^2 d\vartheta^2$) make $\vartheta$ the polar angle, so $x = \varrho\sin\vartheta\cos\varphi$, $y = \varrho\sin\vartheta\sin\varphi$ is presumably meant.'
+  - pdf_page: 197
+    where: "§ 3, paragraph before (12), 'faces in the q2-surfaces and the q3-surfaces'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'faces in the <m>q_2</m>-surfaces and the <m>q_3</m>-surfaces'
+    corrected: 'faces in the <m>q_1</m>-surfaces and the <m>q_2</m>-surfaces'
+    prints: '"faces in the $q_2$-surfaces and the $q_3$-surfaces"'
+    means: '"faces in the $q_1$-surfaces and the $q_2$-surfaces"'
+    reason: 'The faces in the $q_3$-surfaces have just been treated; the other two pairs, whose terms appear in display [[ch7-eq-12]], lie in the $q_1$- and $q_2$-surfaces.'
+    note: "the page prints q₂ and q₃ clearly; the q₃ faces were treated in the preceding paragraph"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 198
+    where: "§ 4, display (15), c² < b² < a²"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "settled on the full-size photograph (zooms p198-eq15-sign1-close, p198-eq15-sign2-close, p198-eq15-c2-close): each sign is a < broken in the middle of both arms. A small wedge at the vertex, a short tick at the upper right continuing the upper arm, a short dash at the lower right continuing the lower arm at the same slope, and nothing under the vertex. On the photograph of PDF 202 (p202-leqq-plain-lt-close) the ≦ of λ ≦ 0 is a < raised over two horizontal bars running the full width beneath it, vertex included; the plain < of 0 < λ is the wedge alone. The signs of (15) have no horizontal bars, so they are <, as transcribed. The entry is unchanged."
+  - pdf_page: 200
+    where: "§ 4, after (20), 'q_3^2 = c_2 + ν'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'q_3^2 = c_2 + \nu'
+    corrected: 'q_3^2 = c^2 + \nu'
+    prints: '$q_3^2 = c_2 + \nu$'
+    means: '$q_3^2 = c^2 + \nu$'
+    reason: 'The companion equations are $q_1^2 = a^2 + \lambda$, $q_2^2 = b^2 + \mu$, and $c^2 + \nu$ is the factor of $\varphi$ belonging to $\nu$.'
+    note: "the page shows a subscript 2 on c; no c₂ is defined in the section"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 202
+    where: "§ 4, display (25), lower limit of ζ"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "the full-size photograph (p202-eq25-zeta-limit-close) shows −c²: a clear minus and an italic c whose top hairline is weak, open at the right with the tailed foot of the c in c² of (15) (p198-eq15-c2-close); it has neither the bowl and stem of a nor the ascender of b (cf. −b² of η beside it, p202-eq25-limits-photo). So the print is −c²; what follows rests on the mathematics, not the photograph. Since −a² ≦ ν ≦ −b² by (18) and φ(s) < 0 between −b² and −c², the integral from −c² to ν is not real; the analogy with η (from −b²) suggests −a² or −b², and either gives a solution of (23). Not a single sure correction; left as printed."
+    reading: 2
+    reader_note: 'In display (25) the lower limit of the integral for $\zeta$ is printed $-c^2$. Since $\nu$ lies between $-a^2$ and $-b^2$ and $\varphi(s) < 0$ between $-b^2$ and $-c^2$, this integral is not real as printed; a lower limit $-a^2$ or $-b^2$ is presumably intended.'
+  - pdf_page: 203
+    where: "§ 5, 'Comparing the coefficients of s in the identity (19)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'Comparing the coefficients of <m>s</m>'
+    corrected: 'Comparing the coefficients of <m>s^2</m>'
+    prints: '"the coefficients of $s$"'
+    means: '"the coefficients of $s^2$"'
+    reason: 'In identity [[ch7-eq-19]] the coefficients of $s^2$ give $\lambda + \mu + \nu = \varrho^2 - (a^2 + b^2 + c^2)$; those of $s$ give $\mu\nu + \nu\lambda + \lambda\mu$, as used on the next page.'
+    note: "the page prints 's'; the stated sum comes only from s²"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 204
+    where: "§ 5, 'in the identy (19)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'identy'
+    corrected: 'identity'
+    prints: '"identy"'
+    means: '"identity"'
+    note: "misspelled word"
+  - pdf_page: 205
+    where: "§ 5, Exercise 2, display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: '= \frac{E}{4\pi a}\cdot\frac{1}{\sqrt{a^2 - \varrho^2}}'
+    corrected: '\sigma = \frac{E}{4\pi a}\cdot\frac{1}{\sqrt{a^2 - \varrho^2}}'
+    prints: '$= \frac{E}{4\pi a}\cdot\frac{1}{\sqrt{a^2 - \varrho^2}}$, with nothing before the equals sign'
+    means: '$\sigma = \frac{E}{4\pi a}\cdot\frac{1}{\sqrt{a^2 - \varrho^2}}$'
+    reason: 'The sentence asks for the density, denoted $\sigma$ throughout the section, and the left member is missing.'
+    note: "nothing is printed before '=' on the page; the density σ is meant"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 206
+    where: "§ 6, 'on the ellipsoid u = u, p = ūp₀' and ΔV = (1/u) p̄ ΔS Δu"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the zoom confirms no bar over the second u, nor over u in 1/u. Not corrected: the unbarred u recurs in (30) (p̄ ΔS Δu / (u r)) and in 'the ellipsoid u = u' twice more (PDF 206, 207), where it denotes a general member of the family; the author's notation, kept as printed with its comments"
+  - pdf_page: 208
+    where: "§ 6, display for U_i, second line, dv/√φ(t)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: '\right]\frac{dv}{\sqrt{\varphi(t)}}'
+    corrected: '\right]\frac{dv}{\sqrt{\varphi(v)}}'
+    prints: '$\frac{dv}{\sqrt{\varphi(t)}}$'
+    means: '$\frac{dv}{\sqrt{\varphi(v)}}$'
+    reason: 'The variable of integration is $v$, and the first line has $\frac{1}{\sqrt{\varphi(v)}}\frac{dv}{du}$, as does the exterior case on the same page.'
+    note: "the zoom shows φ(t) clearly"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 209
+    where: "§ 6, Exercise 3, 'as ϱ become infinite'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: 'total mass as <m>\varrho</m> become'
+    corrected: 'total mass as <m>\varrho</m> becomes'
+    prints: '"become"'
+    means: '"becomes"'
+    note: "a dropped letter; elsewhere the book writes 'as ϱ becomes infinite'"
+  - pdf_page: 210
+    where: "§ 6, footnote 1 of page 196, 'B. O. Pierce'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'Pierce'
+    corrected: 'Peirce'
+    prints: '"Pierce"'
+    means: '"Peirce"'
+    note: "the author of A Short Table of Integrals is B. O. Peirce"
+  - pdf_page: 210
+    where: "§ 6, Exercise 7, D(λ)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '= -\frac{2}{(a^2 - c^2)^{\frac{1}{2}}} F(k, \vartheta)'
+    corrected: '= \frac{2}{(a^2 - c^2)^{\frac{1}{2}}} F(k, \vartheta)'
+    prints: '$D(\lambda) = -\frac{2}{(a^2 - c^2)^{1/2}} F(k, \vartheta)$'
+    means: '$D(\lambda) = \frac{2}{(a^2 - c^2)^{1/2}} F(k, \vartheta)$'
+    reason: 'The given substitution turns $D(\lambda) = \int_\lambda^\infty ds/\sqrt{\varphi(s)}$ into $\frac{2}{\sqrt{a^2 - c^2}}\int_0^\vartheta d\varphi/\sqrt{1 - k^2\sin^2\varphi}$, a positive quantity, just as it gives $A(\lambda)$ with the printed positive sign.'
+    note: "the zoom shows '=' then a separate clear minus sign; I worked the substitution through and the sign comes out positive Left as printed: a second reviewer does not read the page so (In the 400-dpi zoom, the dash after '=' starts right above the '(' of the denominator, and the broken fraction bar continues from it to past ')'. So it is the left end of the fraction bar, not a minus sign. The bars of A, B, C are broken in the same way. The mathematics agrees: D(λ) = ∫_λ^∞ ds/√φ(s) > 0. With √(a²+s) = √(a²-c²)/sin φ we get ds/√φ(s) = -2dφ/(√(a²-c²)√(1-k²sin²φ)), and s from λ to ∞ is φ from ϑ to 0, so D = +2F(k,ϑ)/√(a²-c²). The book is right and the transcription's minus should come out. This is a transcription error, not a misprint)."
+    reading: 4
+    reader_note: The original prints $D(\lambda) = -\frac{2}{(a^2 - c^2)^{1/2}} F(k, \vartheta)$, perhaps a misprint for $D(\lambda) = \frac{2}{(a^2 - c^2)^{1/2}} F(k, \vartheta)$. The given substitution turns $D(\lambda) = \int_\lambda^\infty ds/\sqrt{\varphi(s)}$ into $\frac{2}{\sqrt{a^2 - c^2}}\int_0^\vartheta d\varphi/\sqrt{1 - k^2\sin^2\varphi}$, a positive quantity, just as it gives $A(\lambda)$ with the printed positive sign.
+  - pdf_page: 212
+    where: "§ 7, Exercise, display for λ"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 13
+    source: page
+    printed: '\lambda = \frac{(r_1 + r_2)^2}{2} - a^2'
+    corrected: '\lambda = \frac{(r_1 + r_2)^2}{4} - a^2'
+    prints: '$\lambda = \frac{(r_1 + r_2)^2}{2} - a^2$'
+    means: '$\lambda = \frac{(r_1 + r_2)^2}{4} - a^2$'
+    reason: 'The equatorial semi-axis $\sqrt{a^2 + \lambda}$ of the confocal spheroid through $P$ is half the sum $r_1 + r_2$ of the focal distances, and only then does the stated $U_e = \frac{E}{a}\sin^{-1}\frac{2a}{r_1 + r_2}$ follow from (27).'
+    note: "the denominator 2 is clear; for the lamina U_e = (E/a) sin⁻¹(a/√(a²+λ)), which matches the next formula only with /4"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 212
+    where: "§ 8, 'Daniel Bernouilli'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 14
+    source: page
+    printed: 'Daniel Bernouilli'
+    corrected: 'Daniel Bernoulli'
+    prints: '"Bernouilli"'
+    means: '"Bernoulli"'
+    note: "the page prints BERNOUILLI"
+  - pdf_page: 212
+    where: "§ 8, 'Bernouilli's principle'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 15
+    source: page
+    printed: "Bernouilli's principle"
+    corrected: "Bernoulli's principle"
+    prints: '"Bernouilli''s"'
+    means: '"Bernoulli''s"'
+    note: "same misspelling"
+  - pdf_page: 213
+    where: "§ 8, 'The first does not vanish for x = 0.'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'The first does not vanish'
+    corrected: 'The second does not vanish'
+    prints: '"The first does not vanish"'
+    means: '"The second does not vanish"'
+    reason: 'The first and third solutions have just been rejected; of the remaining two it is the second, $e^{-cy}\cos cx$, that does not vanish for $x = 0$, while the fourth does.'
+    note: "the page prints 'first' clearly Left as printed: the printed text stands 0 times in the entry."
+    reading: 3
+    reader_note: The original prints "The first does not vanish", perhaps a misprint for "The second does not vanish". The first and third solutions have just been rejected; of the remaining two it is the second, $e^{-cy}\cos cx$, that does not vanish for $x = 0$, while the fourth does.
+  - pdf_page: 215
+    where: "§ 8, displays (36) second line and (38)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Possible mathematical error: the full-size photograph (p215-eq36-photo, p215-eq38-photo2) confirms that both displays print the numeral 1 over ϱ in the first term, upright and plainly unlike the ϱ beneath it, so the transcription is right; the doubt is one of mathematics only. The second equation of (36) multiplies the separated equation by ϱ² in its last two terms but keeps the first term (1/ϱ)(d/dϱ)(ϱ dR/dϱ)/R unmultiplied, and (38) repeats this; with the printed (38) the substitution x = √c₁ ϱ, c₂ = −n² does not give Bessel's equation (39), which requires ϱ (d/dϱ)(ϱ dR/dϱ) + (c₂ + c₁ϱ²)R = 0. The slip recurs in two displays and (38) could be mended in two ways, so it is left as printed with its comment."
+  - pdf_page: 216
+    where: "§ 8, Bessel footnote, 'D. Bernouilli'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 17
+    source: page
+    printed: 'D. Bernouilli'
+    corrected: 'D. Bernoulli'
+    prints: '"Bernouilli"'
+    means: '"Bernoulli"'
+    note: "same misspelling, in the footnote"
+  - pdf_page: 218
+    where: "§ 8, Special Spherical Harmonics, last display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 18
+    source: page
+    printed: '[P_n^n(u)]^2'
+    corrected: '[P_n^m(u)]^2'
+    prints: '$\int_{-1}^1 [P_n^n(u)]^2\, du$'
+    means: '$\int_{-1}^1 [P_n^m(u)]^2\, du$'
+    reason: 'The right member $\frac{2}{2n + 1}\frac{(n + m)!}{(n - m)!}$ depends on $m$; it is the norm of $P_n^m$.'
+    note: "the superscript is the narrow n of the subscript"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 219
+    where: "§ 8, first paragraph, 'curvelinear rectangles'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 19
+    source: page
+    printed: 'curvelinear'
+    corrected: 'curvilinear'
+    prints: '"curvelinear"'
+    means: '"curvilinear"'
+    note: "misspelled word"
+  - pdf_page: 219
+    where: "§ 8, Lamé Functions, first display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\sqrt{\varphi(-\mu)}\frac{\partial}{\partial\mu}\sqrt{\varphi(-\mu)}'
+    corrected: '\sqrt{-\varphi(\mu)}\frac{\partial}{\partial\mu}\sqrt{-\varphi(\mu)}'
+    prints: '$\sqrt{\varphi(-\mu)}$'
+    means: '$\sqrt{-\varphi(\mu)}$'
+    reason: 'By [[ch7-eq-23]], $\partial/\partial\eta = 2\sqrt{-\varphi(\mu)}\,\partial/\partial\mu$, so display [[ch7-eq-26]] gives $\sqrt{-\varphi(\mu)}$ in the $\mu$-term; $\varphi(-\mu)$ is a different function.'
+    note: "the minus stands inside the parentheses twice; one correction for the display Left as printed: a second reviewer is not certain of the correction (Mathematically the μ-term should be √(-φ(μ)) ∂/∂μ √(-φ(μ)) ∂U/∂μ. By (23), ∂/∂η = 2√(-φ(μ)) ∂/∂μ, and φ(μ) < 0 for -b² < μ < -c². φ(-μ) is a different, wrong quantity. But the same form φ(-μ) is printed in both places, so it probably comes from the author's manuscript rather than a single printer's slip. The fix also changes two places. Leave it as printed, with a comment)."
+    reading: 5
+    reader_note: The original prints $\sqrt{\varphi(-\mu)}$, perhaps a misprint for $\sqrt{-\varphi(\mu)}$. By [[ch7-eq-23]], $\partial/\partial\eta = 2\sqrt{-\varphi(\mu)}\,\partial/\partial\mu$, so display [[ch7-eq-26]] gives $\sqrt{-\varphi(\mu)}$ in the $\mu$-term; $\varphi(-\mu)$ is a different function.
+  - pdf_page: 222
+    where: "§ 9, display (44), 1/(εr)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: settled
+    note: "the page prints r. Not a sure slip: the next lines (assumption (I), e/(εr)) use r for the distance from the charge, so the author's change of letter at (44) is an inconsistency of notation; kept as printed with its comment"
+summary: "Settled all 23 findings of the single reviewer on the scan. The transcription matched the page throughout. I marked twenty slips of the original for correction (misspelled names and words, c₂ for c², s for s², a missing σ, φ(t) for φ(v), the sign of D(λ), /2 for /4, 'first' for 'second', P_n^n for P_n^m, φ(−μ) for −φ(μ)). Three are questions, and the full-size photographs confirm the print in each: display (1) and the lower limit in (25), each with a reader note, and the possible mathematical error in (36)/(38). The photograph settled < against ≦ in (15) as <, as transcribed (rejected). Two more are rejected as the author's notation (the unbarred u on PDF 206 and r in (44))."
