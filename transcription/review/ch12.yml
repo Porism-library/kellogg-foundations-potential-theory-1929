@@ -1,0 +1,261 @@
+entry: ch12
+decisions:
+  - pdf_page: 353
+    pdf_pages: [353, 357, 361, 372, 375, 387, 388, 390]
+    where: "run-in 'Exercises.' / 'Exercise.' headings of the inline exercise groups (§§ 1, 4, 5, 9, 10, 13)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The book's practice (notes, as ch10 and ch11) sets exercises in the middle of a section as inline exercise blocks and uses an exercises division only for a group at a section's end. An inline group has no element for a group heading, so the printed heading is kept in the 'Original' comment. Nothing changed."
+  - pdf_page: 353
+    where: "§ 1, Exercise 3 a), |c + c'| ≤ |c| + |c'|"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed: the sign really is printed with a single bar here, in the small type of the exercise, unlike the book's usual ≦. \\leq keeps the printed form, and the comment says so. It is the only \\leq in the entry. The notes propose adding the single-bar ≤ to conventions.md."
+  - pdf_page: 353
+    where: "§ 1, second paragraph, 'devoted a study'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'devoted a study'
+    corrected: 'devoted to a study'
+    prints: '"devoted a study"'
+    means: '"devoted to a study"'
+    reason: 'The verb "devote" needs "to" here.'
+    note: "the page clearly prints 'devoted a study': a dropped 'to', and no other correction works"
+  - pdf_page: 355
+    where: "§ 2, definition of an analytic function, 'varible'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'varible'
+    corrected: 'variable'
+    prints: '"varible"'
+    means: '"variable"'
+    note: "misspelled word, clear on the page"
+  - pdf_page: 356
+    where: "§ 3, Exercise 5, 'show if that'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'show if that'
+    corrected: 'show that if'
+    prints: '"show if that"'
+    means: '"show that if"'
+    reason: 'The sentence continues "and if", so "show that if" is meant.'
+    note: "two words transposed; the parallel 'and if' fixes the order"
+  - pdf_page: 360
+    where: "§ 5, The Definition of the Elementary Functions, 'postitve'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'postitve'
+    corrected: 'positive'
+    prints: '"postitve"'
+    means: '"positive"'
+    note: "misspelled word, clear on the page"
+  - pdf_page: 360
+    where: "§ 5, last paragraph of the page, 'the domain obtained from I'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'domain obtained from I'
+    corrected: 'domain obtained from <m>T</m>'
+    prints: '"obtained from I"'
+    means: '"obtained from $T$"'
+    reason: 'The domain is $T$, the plane minus the cut, defined just above; "warping the cut" refers to it.'
+    note: "zoomed at 300 dpi: a clear roman I with serifs, not a damaged T (the italic T two lines above looks quite different). No set I is defined anywhere; T is the only domain. Left as printed: the correction changes markup, not only what is printed."
+    reading: 2
+    reader_note: The original prints "obtained from I", perhaps a misprint for "obtained from $T$". The domain is $T$, the plane minus the cut, defined just above; "warping the cut" refers to it.
+  - pdf_page: 364
+    where: "§ 6, bound for |R_n|, absolute-value bars round z − a"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Zoomed at 300 dpi: the whole display is poorly inked. The fraction bars and the bars round f(ζ)/(ζ − z) are broken too, and there are gaps where the bars round z − a belong. This is lost ink, not a slip: a faint mark kept at the sensible reading, with the comment that says so already there."
+  - pdf_page: 364
+    where: "§ 6, bound for |R_n|, denominator ϱ^n"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\frac{|z - a|^{n+1}}{\varrho^n}'
+    corrected: '\frac{|z - a|^{n+1}}{\varrho^{n+1}}'
+    prints: '$\varrho^n$'
+    means: '$\varrho^{n+1}$'
+    reason: 'In the formula for $R_n$ the factor $(\zeta - a)^{n+1}$ has absolute value $\varrho^{n+1}$ on $c$.'
+    note: "ϱ^n is clear on the page. The bound follows from R_n's integral with |ζ − a| = ϱ only with ϱ^{n+1}. Nothing later relies on the exponent: R_n → 0 holds either way."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 365
+    where: "§ 6, proof of Theorem V, 'analytic in R′'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Full-size photograph (zoom q1-rprime-365c): R′ is printed. The mark after the italic R is a straight, tapered prime, the same shape as the prime of the R′ defined on p. 362 (cmp-rprime-362c). It is unlike the curled apostrophe of 'Morera’s' on the same line (cmp-morera-apos-365b), and the statement's plain 'closed region R in T' has no such mark (cmp-plain-R-365b). So the transcription matches the print. What stays open is whether the author meant R, and that rests on the mathematics alone, not on what is printed. The theorem says 'analytic in any closed region R in T'. The R′ defined earlier in § 6 (R less a small circle) does not fit here, so R is probably meant. But the author may mean an unnamed domain round R, which Morera's theorem would need, so the correction is not certain. Decide whether to correct to R."
+    reading: 1
+    reader_note: 'The proof of Theorem V says $w(z)$ is analytic in $R^\prime$, but no region $R^\prime$ is defined for this theorem, whose statement speaks of a closed region $R$ in $T$. The author probably means $R$, or a domain containing $R$ in which Morera''s theorem applies.'
+  - pdf_page: 365
+    where: "§ 6, Theorem V, last display 'n = 1, 2, 3, …'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed: transcribed as printed. The formula is true for every n listed, and n = 0 is merely left out (it holds too). Nothing printed is false and no single correction is forced, so this is not a slip to set right."
+  - pdf_page: 368
+    where: "§ 8, second of the two displayed vanishing integrals, 'u[1, ϑ)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'u[1, \vartheta) \sin n\vartheta + v'
+    corrected: 'u(1, \vartheta) \sin n\vartheta + v'
+    prints: '$u[1, \vartheta)$'
+    means: '$u(1, \vartheta)$'
+    reason: 'The bracket must match its closing parenthesis, as in $u(1, \vartheta)$ on the line above.'
+    note: "zoomed: a clear square bracket opening, a parenthesis closing"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 370
+    where: "§ 9, s_m and 'the first n + 1 terms'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed: transcribed as printed. s_m is used for the partial sum throughout (s_m(φ0) later) and n in every formula. This is inconsistent notation with two possible mends (s_n, or m throughout), not a slip with a single correction. The comment stays."
+  - pdf_page: 372
+    where: "§ 9, Exercise 1, left absolute-value bar of the integrand"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Zoomed at 300 dpi: the fraction bar of this display does not show either, and there is a gap where the left bar belongs. This is lost ink, kept at the sensible reading with the comment already there."
+  - pdf_page: 373
+    where: "§ 9, Fejér's arithmetic means, third denominator"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: '\frac{s_0 + s_1 + s_2}{2}'
+    corrected: '\frac{s_0 + s_1 + s_2}{3}'
+    prints: '$\frac{s_0 + s_1 + s_2}{2}$'
+    means: '$\frac{s_0 + s_1 + s_2}{3}$'
+    reason: 'The arithmetic mean of three partial sums is divided by 3.'
+    note: "zoomed: a clear 2"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 378
+    where: "§ 11, 'contradition'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: 'contradition'
+    corrected: 'contradiction'
+    prints: '"contradition"'
+    means: '"contradiction"'
+    note: "misspelled word; spelled correctly further down the same page"
+  - pdf_page: 380
+    where: "§ 12, proof of Theorem VIII, 'within R'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: 'no other point within <m>R</m>'
+    corrected: 'no other point within <m>T</m>'
+    prints: '"within $R$"'
+    means: '"within $T$"'
+    reason: 'Theorem VIII and its proof concern only the domain $T$, mapped one-to-one on the unit circle, so $f(z)$ vanishes in $T$ only at the pole; the same sentence concludes that $v$ is harmonic in $T$.'
+    note: "zoomed: a clear italic R. No R occurs in § 12; § 11 used R for the region, hence the slip. Only T makes the inference work."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 380
+    where: "§ 12, proof of Theorem IX, 'peiod'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'peiod'
+    corrected: 'period'
+    prints: '"peiod"'
+    means: '"period"'
+    note: "misspelled word"
+  - pdf_page: 384
+    where: "§ 12, last paragraph, 'Incidentially'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 12
+    source: page
+    printed: 'Incidentially'
+    corrected: 'Incidentally'
+    prints: '"Incidentially"'
+    means: '"Incidentally"'
+    note: "misspelled word; spelled correctly on pp. 365 and 369"
+  - pdf_page: 387
+    where: "§ 13, footnote 1, Weinstein's title, 'fur'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 13
+    source: page
+    printed: 'fur Polygone'
+    corrected: 'für Polygone'
+    prints: '"fur"'
+    means: '"für"'
+    note: "zoomed at 300 dpi: no umlaut, though 'Kontinuitätsbeweis' in the same title has its ä. The comment stands after the footnote."
+  - pdf_page: 387
+    where: "§ 13, paragraph after Exercise 1, 'between the vertices −k and k'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 14
+    source: page
+    printed: '<m>-k</m> and <m>k</m>'
+    corrected: '<m>-K</m> and <m>K</m>'
+    prints: '$-k$ and $k$'
+    means: '$-K$ and $K$'
+    reason: 'Exercise 1 gives the vertices of the rectangle as $\pm K$ and $\pm K + iK^\prime$; $k$ is the modulus, $0 < k < 1$.'
+    note: "zoomed: a lower-case italic k, quite unlike the capital K of Exercise 1"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 388
+    where: "§ 13, Infinite Regions Bounded by Closed Polygons, 'outside a a closed polygon'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 15
+    source: page
+    printed: 'a a closed polygon'
+    corrected: 'a closed polygon'
+    prints: '"a a"'
+    means: '"a"'
+    reason: 'The article is repeated across the line break.'
+    note: "'a' ends one line and begins the next"
+  - pdf_page: 390
+    where: "§ 13, second display for σ, numerator of the first fraction"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 16
+    source: page
+    printed: '\frac{2}{2\pi |\sin \vartheta|}'
+    corrected: '\frac{e}{2\pi |\sin \vartheta|}'
+    prints: '$\frac{2}{2\pi |\sin \vartheta|}$'
+    means: '$\frac{e}{2\pi |\sin \vartheta|}$'
+    reason: 'From the preceding display, with $|\zeta - \zeta^{-1}| = 2|\sin \vartheta|$, the factor is $e$, as the second fraction confirms.'
+    note: "zoomed: an upright 2, plainly unlike the italic e of the second fraction"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "The transcription matches the scan. Nothing had to be fixed in it. Sixteen slips of the original are marked for correction: eight misspellings or dropped and repeated words, and eight letters, signs or numbers (I for T, R for T, k for K, ϱ^n for ϱ^{n+1}, u[ for u(, 2 for 3 and 2 for e in two denominators, fur for für). Rejected: the inline-exercise headings, the single-bar ≤, two absolute-value bars lost in faint print, n = 1, 2, 3 in Theorem V, and the mixed s_m and n. One question: R′ in the proof of Theorem V. The full-size photograph shows R′ is printed, so the question is only whether the author meant R."
