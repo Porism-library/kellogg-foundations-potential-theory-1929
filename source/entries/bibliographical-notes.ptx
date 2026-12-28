@@ -1,7 +1,130 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="bibliographical-notes" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Bibliographical Notes</title>
+    <!-- page 377 (PDF 391) -->
+    <!-- Surnames are printed in small capitals throughout; written here in ordinary case. Each reference is printed as a paragraph of its own in small type. -->
     <p>
-        Not yet transcribed (printed pages 377-378).
+        Among the books on potential theory, the following may be mentioned as either historically important, or of probable use for supplementary reading.
+    </p>
+    <p>
+        Green, G.: <pubtitle>An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism</pubtitle>, Nottingham, 1828.
+    </p>
+    <p>
+        Heine, E.: <pubtitle>Handbuch der Kugelfunktionen</pubtitle>, two volumes, Berlin, 1878.
+    </p>
+    <p>
+        Betti, E.: <pubtitle>Teorica delle forze Newtoniane</pubtitle>, Pisa, 1879, translated into German and enlarged by W. F. Meyer under the title <pubtitle>Lehrbuch der Potentialtheorie und ihrer Anwendungen</pubtitle>, Stuttgart, 1885.
+    </p>
+    <p>
+        Harnack, A.: <pubtitle>Grundlagen der Theorie des logarithmischen Potentials</pubtitle>, Leipzig, 1887.
+    </p>
+    <p>
+        Lejeune-Dirichlet, P. G.: <pubtitle>Vorlesungen über die im umgekehrten Verhältnis des<!-- The page shows "dcs", the e broken. --> Quadrats der Entfernung wirkenden Kräfte</pubtitle>. Edited by P. Grube, Leipzig, 1887.
+    </p>
+    <p>
+        Neumann, F.: <pubtitle>Vorlesungen über Potential und Kugelfunktionen</pubtitle>, Leipzig, 1887.
+    </p>
+    <p>
+        Mathieu, E.: <pubtitle>Théorie du potentiel et ses applications à l'électrostatique et au magnétisme</pubtitle><fn xml:id="bibliographical-notes-corrected-1">The original prints <q>potential</q>, an apparent typo.</fn><fn xml:id="bibliographical-notes-corrected-2">The original prints <q>magnétism</q>, an apparent typo.</fn>, Paris 1885<ndash/>86. Translated into German by H. Maser, Berlin, 1890.
+    </p>
+    <p>
+        Appell, P.: <pubtitle>Leçons sur l'attraction et la fonction potentielle</pubtitle>, Paris, 1892.
+    </p>
+    <p>
+        Poincaré, H.: <pubtitle>Théorie du potentiel Newtonien</pubtitle><fn xml:id="bibliographical-notes-corrected-3">The original prints <q>potential</q>, an apparent typo.</fn>. Paris, 1899.
+    </p>
+    <p>
+        Tarleton, F. A.: <pubtitle>An Introduction to the Mathematical Theory of Attraction</pubtitle>, London, 1899.
+    </p>
+    <p>
+        Korn, A.: <pubtitle>Lehrbuch der Potentialtheorie</pubtitle>, two volumes, Berlin, 1899<ndash/>1901. <pubtitle>Fünf Abhandlungen zur Potentialtheorie</pubtitle><fn xml:id="bibliographical-notes-corrected-4">The original prints <q>Funf</q>, an apparent typo.</fn>. Berlin, 1902.
+    </p>
+    <p>
+        Peirce, B. O.: <pubtitle>The Newtonian Potential Function</pubtitle>, Boston, 1902.
+    </p>
+    <p>
+        Wangerin, A.: <pubtitle>Theorie des Potentials und der Kugelfunktionen</pubtitle>, Leipzig, 1909.
+    </p>
+    <p>
+        Courant, R. und D. Hilbert: <pubtitle>Methoden der mathematischen Physik</pubtitle>, Berlin, Vol. I, 1924, Vol. II to appear shortly.
+    </p>
+    <p>
+        Sternberg, W.: <pubtitle>Potentialtheorie</pubtitle>, two small volumes. Berlin, 1925<ndash/>26.
+    </p>
+    <p>
+        Evans, G. C.: <pubtitle>The Logarithmic Potential, Discontinuous Dirichlet and Neumann Problems</pubtitle>, Vol. VI of the <pubtitle>Colloquium Publications of the American Mathematical Society</pubtitle><!-- The series name is printed in roman type. -->, New York, 1927.
+    </p>
+    <p>
+        One or more chapters on potential theory and its applications will be found in each of the following works.
+    </p>
+    <p>
+        Thomson and Tait: <pubtitle>A Treatise on Natural Philosophy</pubtitle>, Cambridge, 1912.
+    </p>
+    <p xml:id="bibliographical-notes-appell">
+        Appell, P.: <pubtitle>Traité de mécanique rationnelle</pubtitle><fn xml:id="bibliographical-notes-corrected-5">The original prints <q>rationelle</q>, an apparent typo.</fn>, Paris, 1902<ndash/>21.
+    </p>
+    <p>
+        Goursat, E.: <pubtitle>Cours d'analyse</pubtitle>, 1902<ndash/>27.
+    </p>
+    <p>
+        Picard, E.: <pubtitle>Traité d'analyse</pubtitle>, Paris, 1922<ndash/>28.
+    </p>
+    <p>
+        Hurwitz-Courant: <pubtitle>Vorlesungen über allgemeine Funktionentheorie</pubtitle>; <pubtitle>Geometrische Funktionentheorie</pubtitle>, Berlin, 1925.
+    </p>
+    <p xml:id="bibliographical-notes-riemann-weber">
+        Riemann-Weber: <pubtitle>Die Differential- und Integralgleichungen der Mechanik und Physik</pubtitle>, herausgegeben von P. Frank und R. von Mises. Braunschweig, 1925<ndash/>27.
+    </p>
+    <p>
+        Osgood, W. F.: <pubtitle>Lehrbuch der Funktionentheorie</pubtitle>, Leipzig, 1928.
+    </p>
+    <!-- page 378 (PDF 392) -->
+    <p>
+        For the applications to physics, in addition to <xref ref="bibliographical-notes-appell" text="custom">Appell</xref> and <xref ref="bibliographical-notes-riemann-weber" text="custom">Riemann-Weber</xref>, cited above, the following may be consulted.
+    </p>
+    <p>
+        Maxwell, J. C.: <pubtitle>Electricity and Magnetism</pubtitle>, Oxford, 1904.
+    </p>
+    <p>
+        Livens, G. H.: <pubtitle>The Theory of Electricity</pubtitle>, Cambridge, 1918.
+    </p>
+    <p>
+        Jeans, J. H.: <pubtitle>The Mathematical Theory of Electricity and Magnetism</pubtitle>, Cambridge, 1925.
+    </p>
+    <p>
+        Kirchhoff, G.: <pubtitle>Vorlesungen über Mechanik</pubtitle>, Leipzig, 1897.
+    </p>
+    <p>
+        Wien, W.: <pubtitle>Lehrbuch der Hydrodynamik</pubtitle><fn xml:id="bibliographical-notes-corrected-6">The original prints <q>Hydrodynamic</q>, an apparent typo.</fn>, Leipzig, 1900.
+    </p>
+    <p>
+        Abraham, M. and A. Föppl<!-- The umlaut over the O is worn to a single stroke, like an acute. -->: <pubtitle>Theorie der Elektrizität</pubtitle>, Leipzig, 1923.
+    </p>
+    <p>
+        Lamb, H.: <pubtitle>Hydrodynamics</pubtitle>, Cambridge, 1924.
+    </p>
+    <p>
+        Love, A E. H<!-- As printed: "A E. H :", the points after the first and last initials missing. -->: <pubtitle>A Treatise on the Mathematical Theory of Elasticity</pubtitle>, Cambridge, 1927.
+    </p>
+    <p>
+        Clebsch, A.: <pubtitle>Theorie der Elastizität fester Körper<!-- No umlaut visible over the o of "Körper"; this page's print is worn (its i-dots fail throughout). --></pubtitle>, Leipzig, 1862; translated into French by St. Venant and Flamant, Paris, 1883.
+    </p>
+    <p>
+        Fourier, J. B. J<!-- As printed: "J. B. J :", no point after the last initial. -->: <pubtitle>Théorie analytique de la chaleur</pubtitle><fn xml:id="bibliographical-notes-corrected-7">The original prints <q>analytic</q>, an apparent typo.</fn>, Paris, 1822, translated into English by Freeman, Cambridge, 1878, into German by Weinstein, Berlin, 1884.
+    </p>
+    <p>
+        Poincaré, H.: <pubtitle>Théorie analytique de la propagation de la chaleur</pubtitle>, Paris, 1895.
+    </p>
+    <p>
+        Helmholtz<fn xml:id="bibliographical-notes-corrected-8">The original prints <q>Helmholz</q>, an apparent typo.</fn>, H. v.: <pubtitle>Vorlesungen über<!-- The umlaut of "über" is worn, barely visible. --> die Theorie der Wärme</pubtitle>, Leipzig, 1903.
+    </p>
+    <p>
+        Clarke, A. R.: <pubtitle>Geodesy</pubtitle>, Oxford, 1880.
+    </p>
+    <p>
+        Helmert, F. R.: <pubtitle>Die mathematischen und physikalischen Theorien der höheren<!-- No umlaut visible over the o of "höheren"; worn print. --> Geodäsie</pubtitle>, Leipzig, 1880<ndash/>84.
+    </p>
+    <p>
+        For further bibliographical information, see in the first place the <pubtitle>Encyklopädie der mathematischen Wissenschaften</pubtitle>, Leipzig, Vol. II, A, 7, b, <pubtitle>Potentialtheorie</pubtitle>, H. Burkhardt und F. Meyer, pp. 464<ndash/>503; Vol<!-- As printed: no point after "Vol". --> II, C, 3, <pubtitle>Neuere Entwickelungen der Potentialtheorie. Konforme Abbildung</pubtitle>, L<!-- As printed: no point after the initial "L". --> Lichtenstein, pp. 177<ndash/>377; also articles on the theory of functions, hydrodynamics, elasticity, electricity and magnetism, conduction of heat, and geodesy. A brief bibliography of recent publications is to be found in G. Bouligand, <pubtitle>Fonctions harmoniques, principes de Dirichlet et de Picard</pubtitle>, <pubtitle>Mémorial des sciences mathématiques</pubtitle><!-- The series name is printed in roman type. -->, fasc. XI, Paris, 1926.
     </p>
 </appendix>
