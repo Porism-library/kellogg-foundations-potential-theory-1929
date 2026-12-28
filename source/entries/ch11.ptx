@@ -72,12 +72,12 @@
             where the functions <m>y</m> are subjected to the requirement that they are continuous on <m>(0, 1)</m>, and assume the values 0 and 1 at <m>x = 0</m> and <m>x = 1</m>, respectively. Clearly the lower limit of the integral is 0, as may be seen by using the power curves, <m>y = x^n</m>. The integral then approaches 0 with <m>\frac{1}{n}</m>. Now if any continuous function <m>y</m> made the integral 0, it could not be different from 0 at any point of the interval, by a type of reasoning we have employed a number of times. Hence <m>y</m> could not take on the value 1 for <m>x = 1</m>.
         </p>
         <p>
-            This difficulty with the Dirichlet principle was felt by mathematicians at an early date. Weierstrass was among the first to emphasize its unreliability, and in 1870 gave a conclusive example showing the principle in its current form to be false<!-- Original: footnote 1, page 280 --><fn>See the references in the <pubtitle>Encyklopadie der mathematischen Wissenschaften</pubtitle><!-- As printed: "Encyklopadie", with no umlaut visible on the a at 300 dpi (Encyklopädie elsewhere in the chapter, PDF 351). -->, II A 7b, p. 494.</fn>. It therefore remained in disrepute for a number of years, until in 1899, Hilbert<!-- Original: footnote 2, page 280 --><fn><pubtitle>Jahresbericht der Deutschen Mathematiker-Vereinigung</pubtitle>, Bd. 8 (1900), p. 184.</fn> showed how, <em>under proper
+            This difficulty with the Dirichlet principle was felt by mathematicians at an early date. Weierstrass was among the first to emphasize its unreliability, and in 1870 gave a conclusive example showing the principle in its current form to be false<!-- Original: footnote 1, page 280 --><fn>See the references in the <pubtitle>Encyklopädie der mathematischen Wissenschaften</pubtitle>, II A 7b, p. 494.</fn><fn xml:id="ch11-corrected-1">The original prints <q>Encyklopadie</q>, an apparent typo.</fn>. It therefore remained in disrepute for a number of years, until in 1899, Hilbert<!-- Original: footnote 2, page 280 --><fn><pubtitle>Jahresbericht der Deutschen Mathematiker-Vereinigung</pubtitle>, Bd. 8 (1900), p. 184.</fn> showed how, <em>under proper
             <!-- page 281 (PDF 295) -->
             conditions on the region, boundary values, and the functions <m>U</m> admitted</em>, it could be proved to be reliable.
         </p>
         <p>
-            But in the mean time, the problem had not remained dormant. Schwarz<!-- Original: footnote 1, page 281 --><fn>See his collected works.</fn> had made notable progress with the problem in two dimensions, where it is particularly important for its connection with the theory of functions of a complex variable. The next step of importance in three dimensions was due to Neumann<!-- Original: footnote 2, page 281 --><fn><pubtitle>Berichte über die Verhandlungen der Koniglich Sächsischen Gesellschaft der Wissenschaften zu Leipzig</pubtitle><!-- As printed: "Koniglich", with no umlaut on the o (Königlich). -->, 1870, pp. 49<ndash/>56, 264<ndash/>321. Cf. also Picard, <pubtitle>Traité d'Analyse</pubtitle>, 3rd ed. Paris 1922, Vol. I, pp. 226<ndash/>233; Vol. II, pp. 41<ndash/>45.</fn>, who used a method known as the <em>method of the arithmetic mean</em>.
+            But in the mean time, the problem had not remained dormant. Schwarz<!-- Original: footnote 1, page 281 --><fn>See his collected works.</fn> had made notable progress with the problem in two dimensions, where it is particularly important for its connection with the theory of functions of a complex variable. The next step of importance in three dimensions was due to Neumann<!-- Original: footnote 2, page 281 --><fn><pubtitle>Berichte über die Verhandlungen der Königlich Sächsischen Gesellschaft der Wissenschaften zu Leipzig</pubtitle>, 1870, pp. 49<ndash/>56, 264<ndash/>321. Cf. also Picard, <pubtitle>Traité d'Analyse</pubtitle>, 3rd ed. Paris 1922, Vol. I, pp. 226<ndash/>233; Vol. II, pp. 41<ndash/>45.</fn><fn xml:id="ch11-corrected-2">The original prints <q>Koniglich</q>, an apparent typo.</fn>, who used a method known as the <em>method of the arithmetic mean</em>.
         </p>
         <p>
             By way of introduction, let us consider for the instant, a double distribution
@@ -169,7 +169,7 @@
         </p>
         <!-- The sign in "c ≠ 0" is the old form (= with a vertical stroke), written \neq. -->
         <p>
-            Thus the method of Neumann, when the details have been attended to, delivers a real existence theorem. The restriction to convex surfaces, however, was felt to be an artifical<!-- As printed: "artifical", for "artificial". --> one, inherent rather in the method than in the problem itself, and attempts were made, with success, to extend it. Much more far reaching results were attained by Poincaré<!-- Original: footnote 1, page 283 --><fn><pubtitle>Comptes Rendus de l'Académie des Sciences de Paris</pubtitle>, T. 104 (1887), p. 44; <pubtitle>American Journal of Mathematics</pubtitle>, Vol. 12 (1890); p. 211; <pubtitle>Théorie du Potential Newtonien</pubtitle><!-- "Potential" as printed (the French title is "Potentiel"). -->, Paris, 1899, p. 260.</fn> by the <em>méthode de balayage</em>, or method of sweeping out.
+            Thus the method of Neumann, when the details have been attended to, delivers a real existence theorem. The restriction to convex surfaces, however, was felt to be an artificial<fn xml:id="ch11-corrected-3">The original prints <q>artifical</q>, an apparent typo.</fn> one, inherent rather in the method than in the problem itself, and attempts were made, with success, to extend it. Much more far reaching results were attained by Poincaré<!-- Original: footnote 1, page 283 --><fn><pubtitle>Comptes Rendus de l'Académie des Sciences de Paris</pubtitle>, T. 104 (1887), p. 44; <pubtitle>American Journal of Mathematics</pubtitle>, Vol. 12 (1890); p. 211; <pubtitle>Théorie du Potentiel Newtonien</pubtitle>, Paris, 1899, p. 260.</fn><fn xml:id="ch11-corrected-4">The original prints <q>Potential</q>, an apparent typo.</fn> by the <em>méthode de balayage</em>, or method of sweeping out.
         </p>
         <p>
             Instead of building up the solution from functions which are harmonic in <m>R</m> and do not take on the right boundary values, Poincaré
@@ -238,7 +238,7 @@
         </p>
         <!-- page 287 (PDF 301) -->
         <p>
-            In the equation (1)<!-- As printed: "(1)" (read at 600 dpi); the equation meant is (3). -->, the functions <m>f(p)</m> and <m>K(p, q)</m> are known. The function to be determined, <m>\varphi(p)</m>, occurs under the sign of a definite integral. It may seem, therefore, as if the individuality of <m>\varphi(p)</m> were distroyed<!-- As printed: "distroyed", for "destroyed". --> by the integration process, and as if the equation therefore could not be solved for <m>\varphi(p)</m>. However, Fredholm noticed that the equation was the limiting form of a set of <m>n</m> linear algebraic equations in <m>n</m> unknowns, and this observation enabled him to solve it completely.
+            In the equation (3)<fn xml:id="ch11-corrected-5">The original prints <q>(1)</q>, an apparent typo. The sentence describes the integral equation <xref ref="ch11-eq-3"/> just given; equation <xref ref="ch11-eq-1"/> defines the sequence of double distributions and contains no unknown function under an integral.</fn>, the functions <m>f(p)</m> and <m>K(p, q)</m> are known. The function to be determined, <m>\varphi(p)</m>, occurs under the sign of a definite integral. It may seem, therefore, as if the individuality of <m>\varphi(p)</m> were destroyed<fn xml:id="ch11-corrected-6">The original prints <q>distroyed</q>, an apparent typo.</fn> by the integration process, and as if the equation therefore could not be solved for <m>\varphi(p)</m>. However, Fredholm noticed that the equation was the limiting form of a set of <m>n</m> linear algebraic equations in <m>n</m> unknowns, and this observation enabled him to solve it completely.
         </p>
         <p>
             The equation <xref ref="ch11-eq-3"/> is called, following Hilbert, an <em>integral equation</em>. The function <m>K(p, q)</m> is called the <em>kernel</em> of the integral equation.
@@ -348,12 +348,12 @@
                         <md>
                             \text{a) } K(s, t) = 1, \qquad \text{b) } K(s, t) = st, \qquad \text{c) } K(s, t) = s - t.
                         </md>
-                        Answers,
+                        Answers,<fn xml:id="ch11-corrected-7">The original prints <m>\frac{3}{3-\lambda}</m>, an apparent misprint. With <m>K(s,t) = st</m>, putting <m>A = \int_0^1 \varphi(t)\, t\, dt</m> gives <m>A = \frac{3}{3-\lambda}\int_0^1 f(t)\, t\, dt</m> and <m>\varphi(s) = f(s) + \lambda s A</m>, so the factor is <m>\frac{3\lambda}{3-\lambda}</m>, as answer c) has <m>12\lambda</m>.</fn>
                         <md>
-                            <mrow>\text{b) } \amp \varphi(s) = f(s) + \frac{3}{3 - \lambda}\, s \int_0^1 f(t)\, t\, dt,</mrow>
+                            <mrow>\text{b) } \amp \varphi(s) = f(s) + \frac{3\lambda}{3 - \lambda}\, s \int_0^1 f(t)\, t\, dt,</mrow>
                             <mrow>\text{c) } \amp \varphi(s) = f(s) + \frac{12\lambda}{12 + \lambda^2} \int_0^1 f(t) \left\{(s - t) - \lambda \left[st - \frac{1}{2}(s + t) + \frac{1}{3}\right]\right\} dt.</mrow>
                         </md>
-                        <!-- As printed: the answer b) has 3 in the numerator (read at 600 dpi); the solution of the equation with K(s, t) = st is f(s) + 3λ/(3 − λ) s ∫ f(t) t dt. The "c)" is broken on the page. -->
+                        <!-- The "c)" is broken on the page. -->
                     </p>
                 </statement>
             </exercise>
@@ -923,14 +923,13 @@
             where we have differentiated along the curve <m>\gamma</m> in which the <m>(x, z)</m>-plane cuts <m>S</m> near <m>p_0</m>, where <m>M'</m> is a constant which is the same for all positions of <m>p_0</m>, and where <m>\bar r</m> is the distance of <m>q</m> from the nearest point of the curve <m>\gamma</m> between <m>p_0</m> and <m>p</m>.
         </p>
         <p>
-            Let <m>c</m> be less than <m>a</m>, and less than <m>\frac{1}{2\sqrt{2}}</m>, and let <m>\eta</m> be restricted to be not greater than <m>c</m>. We divide <m>S</m> into the part <m>\sigma</m> inside the sphere about <m>p_0</m> of radius <m>\eta^{\frac{1}{3}}</m>, and the rest, <m>S - \sigma</m>. Then when <m>q</m> is on <m>S - \sigma</m>, <m>\bar r > \eta^{\frac{1}{3}} - \eta</m>, and hence, if <m>S</m> be used to denote the whole area of <m>S</m>,
+            Let <m>c</m> be less than <m>a</m>, and less than <m>\frac{1}{2\sqrt{2}}</m>, and let <m>\eta</m> be restricted to be not greater than <m>c</m>. We divide <m>S</m> into the part <m>\sigma</m> inside the sphere about <m>p_0</m> of radius <m>\eta^{\frac{1}{3}}</m>, and the rest, <m>S - \sigma</m>. Then when <m>q</m> is on <m>S - \sigma</m>, <m>\bar r > \eta^{\frac{1}{3}} - \eta</m>, and hence, if <m>S</m> be used to denote the whole area of <m>S</m>,<fn xml:id="ch11-corrected-8">The original prints <m>K(p, q) - K(p, q)</m>, an apparent misprint. The proof estimates <m>\Phi(p) - \Phi(p_0)</m> by splitting the integral of <m>\varphi(q)[K(p,q) - K(p_0,q)]</m> over <m>S - \sigma</m> and <m>\sigma</m>; the bound used is that of the display before, and the integral over <m>\sigma</m> that follows has <m>K(p_0, q)</m>.</fn>
             <!-- The sign in r̄ > η^{1/3} − η is a heavy, blotted > (zoomed at 600 dpi); no bar under it can be seen. -->
             <md>
-                \left| \int_{S - \sigma} \varphi(q) [K(p, q) - K(p, q)]\, dq \right| \leqq F S M' \frac{\eta}{(\eta^{\frac{1}{3}} - \eta)^2} \leqq 4 F S M' \eta^{\frac{1}{3}},
+                \left| \int_{S - \sigma} \varphi(q) [K(p, q) - K(p_0, q)]\, dq \right| \leqq F S M' \frac{\eta}{(\eta^{\frac{1}{3}} - \eta)^2} \leqq 4 F S M' \eta^{\frac{1}{3}},
             </md>
-            <!-- As printed: "K(p, q) − K(p, q)" (zoomed at 450 dpi); the difference meant is K(p, q) − K(p₀, q), as in the next display. -->
             <!-- page 301 (PDF 315) -->
-            since <m>\eta \lt c \lt \frac{1}{2}\sqrt{2}</m>.<!-- As printed: "1/2 √2" here, where the restriction on c above reads 1/(2√2). --> Also
+            since <m>\eta \lt c \lt \frac{1}{2}\sqrt{2}</m><fn xml:id="ch11-reading-1">The original prints <m>c &lt; \frac{1}{2}\sqrt{2}</m>, perhaps a misprint for <m>c &lt; \frac{1}{2\sqrt{2}}</m>. On the page before, <m>c</m> was taken less than <m>\frac{1}{2\sqrt{2}}</m>, and the inequality <m>\frac{\eta}{(\eta^{1/3} - \eta)^2} \leqq 4\eta^{1/3}</m> that this line justifies holds exactly when <m>\eta \leqq \frac{1}{2\sqrt{2}}</m>. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/11" visual="the question on GitHub">See the question on GitHub</url></fn>. Also
             <md>
                 \left| \int_\sigma \varphi(q) [K(p, q) - K(p_0, q)]\, dq \right| \leqq F \iint_\sigma \left(\frac{M}{r} + \frac{M}{r_0}\right) dS, \qquad r_0 = \overline{p_0 q},
             </md>
@@ -1046,7 +1045,7 @@
             This, with the continuity for <m>p</m> and <m>q</m> distinct, is the information we need about <m>K_1(p, q)</m>.
         </p>
         <p>
-            Coming now to <m>K_2(p, q)</m>, the reasoning, used to show <m>K_1(p, q)</m> continuous when <m>p</m> and <m>q</m> are distinct, holds for <m>K_2(p, q)</m>, since the inequality <xref ref="ch11-eq-32"/> is stronger than <xref ref="ch11-eq-30"/>. Hence it remains only to establish the continuity when <m>p</m> and <m>q</m> coincide, say at <m>p_0</m>. Let <m>\sigma</m> denote the portion of <m>S</m> within a sphere of radius <m>\alpha \lt \frac{a}{z}</m><!-- As printed: the denominator is an italic z (zoomed at 600 dpi); a/2 is probably meant. --> about <m>p_0</m>, and let <m>p</m> and <m>q</m> be restricted to the interior of a concentric sphere of half the radius. Then
+            Coming now to <m>K_2(p, q)</m>, the reasoning, used to show <m>K_1(p, q)</m> continuous when <m>p</m> and <m>q</m> are distinct, holds for <m>K_2(p, q)</m>, since the inequality <xref ref="ch11-eq-32"/> is stronger than <xref ref="ch11-eq-30"/>. Hence it remains only to establish the continuity when <m>p</m> and <m>q</m> coincide, say at <m>p_0</m>. Let <m>\sigma</m> denote the portion of <m>S</m> within a sphere of radius <m>\alpha \lt \frac{a}{2}</m><fn xml:id="ch11-corrected-9">The original prints <m>\alpha &lt; \frac{a}{z}</m>, an apparent misprint. No quantity <m>z</m> occurs in the argument; the estimate (32) it relies on was obtained for <m>r \leqq \frac{a}{2}</m>.</fn> about <m>p_0</m>, and let <m>p</m> and <m>q</m> be restricted to the interior of a concentric sphere of half the radius. Then
             <md>
                 I_1 = \int_{S - \sigma} K_1(p, r) K(r, q)\, dr
             </md>
@@ -1215,7 +1214,7 @@
             We are not able to conclude that all the roots of <m>\eta(\lambda)</m> are poles of <m>R(p, q; \lambda)</m>, but this is not important for our purposes. The important thing for us is whether a given value of <m>\lambda</m> is a pole of <m>R(p, q; \lambda)</m>. It is for this reason that we defined the characteristics of a kernel as the poles of its resolvent. This definition is independent of the particular quotient form given to <m>R(p, q; \lambda)</m>.
         </p>
         <p>
-            The above resolvent satisfies the equations <xref ref="ch11-eq-8"/> and <xref ref="ch11-eq-9"/> and when these equations are multipled<!-- As printed: "multipled", for "multiplied". --> by <m>\eta(\lambda)</m>, they become identities known to be valid for small <m>|\lambda|</m>, but since they are identities between always convergent series, they are valid for all <m>\lambda</m>.
+            The above resolvent satisfies the equations <xref ref="ch11-eq-8"/> and <xref ref="ch11-eq-9"/> and when these equations are multiplied<fn xml:id="ch11-corrected-10">The original prints <q>multipled</q>, an apparent typo.</fn> by <m>\eta(\lambda)</m>, they become identities known to be valid for small <m>|\lambda|</m>, but since they are identities between always convergent series, they are valid for all <m>\lambda</m>.
         </p>
         <p>
             If <m>\lambda = \lambda_0</m> is not a characteristic of <m>K(p, q)</m>, whether <m>\eta(\lambda)</m> is 0 or not, the numerator and denominator are developable in always convergent series in <m>\lambda - \lambda_0</m>, and if a power of <m>\lambda - \lambda_0</m> is a factor of the denominator, it is always a factor of the numerator, since <m>\lambda_0</m> is not a pole of the resolvent. If this factor is removed, and the resolvent defined at <m>\lambda_0</m> by the value of the resulting quotient, it will be continuous in all its variables for <m>\lambda</m> near <m>\lambda_0</m>, (except for the two terms in <m>K(p, q)</m> and <m>K_1(p, q)</m>), and since it satisfies the equations <xref ref="ch11-eq-8"/> and <xref ref="ch11-eq-9"/> can be used, just as in the case of continuous kernels, to solve the non-homogeneous equations <xref ref="ch11-eq-I" text="custom">(I)</xref>
@@ -1391,14 +1390,17 @@
             <!-- page 314 (PDF 328) -->
             be represented as the boundary values of a conductor potential. We therefore have the result
         </p>
-        <!-- Original: IV.  Only the first sentence is italic; the rest of the statement ("The solution may be expressible ... conductor potential.") is roman. It is kept in the block. -->
+        <!-- Original: IV.  Only the first sentence is italic; the roman sentences after it ("The solution may be expressible ... conductor potential."), printed in the same paragraph, follow the block as a paragraph (as for Theorem V). -->
         <theorem xml:id="ch11-result-4">
             <statement>
                 <p>
-                    The Dirichlet problem is solvable for the infinite region <m>R'</m> for any continuous boundary values. The solution may be expressible as the potential of a double distribution, or it may not. If not, it is expressible as the sum of the potential of a double distribution and a conductor potential.
+                    The Dirichlet problem is solvable for the infinite region <m>R'</m> for any continuous boundary values.
                 </p>
             </statement>
         </theorem>
+        <p>
+            The solution may be expressible as the potential of a double distribution, or it may not. If not, it is expressible as the sum of the potential of a double distribution and a conductor potential.
+        </p>
         <p>
             Passing to the equation <xref ref="ch11-eq-39"/>, we see at once that a necessary and sufficient condition that it be solvable for given continuous boundary values of the normal derivative of <m>V</m> is that these values be orthogonal to a set of independent functions constant on each surface <m>S_i</m>, that is that
             <md>
@@ -1431,11 +1433,10 @@
             <md>
                 \int \psi(q) K(p, q)\, dq
             </md>
-            satisfies a uniform Hölder condition on <m>S</m>, and so does the term
+            satisfies a uniform Hölder condition on <m>S</m>, and so does the term<fn xml:id="ch11-corrected-11">The original prints <m>\int \psi(p) \frac{1}{r}\, dq</m>, an apparent misprint. The term is the one in the integral equation just above, where the density is integrated over <m>q</m>; <m>\psi(p)</m> would be a constant factor outside the integral.</fn>
             <md>
-                \frac{h(p)}{2} \int \psi(p) \frac{1}{r}\, dq,
+                \frac{h(p)}{2} \int \psi(q) \frac{1}{r}\, dq,
             </md>
-            <!-- As printed: ψ(p) under the integral (zoomed at 500 dpi); ψ(q) is meant, as in the integral equation above. -->
             since first, <m>\frac{1}{r}</m> satisfies all the requirements imposed on <m>K(p, q)</m> in the proof of <xref ref="ch11-lemma-1" text="custom">Lemma I</xref>, <xref ref="ch11-kernel-study" text="custom">§ 9</xref>, and secondly, the product of two functions satisfying a uniform Hölder condition also satisfies one. Finally, by hypothesis, <m>f(p)</m> satisfies one, and therefore <m>\psi(p)</m> must. Hence the potential <m>V</m> has continuous derivatives in <m>R</m>, and satisfies the boundary conditions. Thus is proved the possibility of the problem
         </p>
         <!-- Original: VI. (italic statement with no heading word) -->
@@ -1725,7 +1726,7 @@
         <theorem xml:id="ch11-theorem-1">
             <statement>
                 <p>
-                    The sequence <m>W_0, W_1, W_2, \dots</m> converges at every point of <m>R</m> to a function <m>U</m> which is harmonic in the interior or<!-- As printed: "interior or R" (zoomed), for "interior of R". --> <m>R</m>, the convergence being uniform in any closed region interior to <m>R</m>.
+                    The sequence <m>W_0, W_1, W_2, \dots</m> converges at every point of <m>R</m> to a function <m>U</m> which is harmonic in the interior of<fn xml:id="ch11-corrected-12">The original prints <q>interior or R</q>, an apparent typo.</fn> <m>R</m>, the convergence being uniform in any closed region interior to <m>R</m>.
                 </p>
             </statement>
         </theorem>
@@ -1737,11 +1738,10 @@
         <p>
             We first remove the restriction that the polynomial <m>G(P)</m> be superharmonic. The Laplacian <m>\nabla^2 G(P)</m> is a polynomial, and so is bounded
             <!-- page 324 (PDF 338) -->
-            in absolute value in <m>R</m>, say by <m>M</m>. The Laplacian of the polynomial <m>\varrho^2 = x^2 + y^2 + z^2</m> is 6, so that if we write <m>G(P) = G'(P) - G''(P)</m>, where
+            in absolute value in <m>R</m>, say by <m>M</m>. The Laplacian of the polynomial <m>\varrho^2 = x^2 + y^2 + z^2</m> is 6, so that if we write <m>G(P) = G'(P) - G''(P)</m>, where<fn xml:id="ch11-corrected-13">The original prints <m>G''(P) = \left[-\frac{M^2}{6}\right]</m>, an apparent misprint. Only with <m>G''(P) = -\frac{M\varrho^2}{6}</m> is <m>G = G' - G''</m>, and <m>\nabla^2 G'' = -M \leqq 0</m>, as the next line states.</fn>
             <md>
-                G'(P) = \left[G(P) - \frac{M\varrho^2}{6}\right], \qquad G''(P) = \left[-\frac{M^2}{6}\right],
+                G'(P) = \left[G(P) - \frac{M\varrho^2}{6}\right], \qquad G''(P) = \left[-\frac{M\varrho^2}{6}\right],
             </md>
-            <!-- As printed: "M²/6" in G''(P) (zoomed at 400 dpi); Mϱ²/6 is meant, since G = G' − G''. -->
             <m>\nabla^2 G'(P) \leqq 0</m> and <m>\nabla^2 G''(P) \leqq 0</m>, and <m>G(P)</m> is thus exhibited as the difference of two superharmonic polynomials. The sequences defined by writing first <m>W_0 = G'(P)</m> and then <m>W_0 = G''(P)</m> are subject to <xref ref="ch11-theorem-1" text="custom">Theorem I</xref>, and therefore so also is the sequence defined by taking <m>W_0 = G(P)</m>.
         </p>
         <p>
@@ -1783,7 +1783,7 @@
             <md>
                 |W_m - W_n| \lt \varepsilon.
             </md>
-            As there is such an <m>N</m> for any positive <m>\varepsilon</m>, this shows that the sequence <m>W_0', W_1', W_2', \dots</m><!-- As printed: the primes are on the page (zoomed); the sequence shown to converge is W₀, W₁, W₂, …. --> converges uniformly in <m>R'</m>. As the terms of the sequence are all equal on the boundary of <m>R</m>, we see that <em>Theorem I holds for any region with bounded boundary and any continuous boundary values, extended as indicated above. Even the restriction that the boundary be bounded will be removed.</em> Before taking up this question, however, we establish
+            As there is such an <m>N</m> for any positive <m>\varepsilon</m>, this shows that the sequence <m>W_0, W_1, W_2, \dots</m><fn xml:id="ch11-corrected-14">The original prints <m>W_0', W_1', W_2', \dots</m>, an apparent misprint. The convergence of the primed sequence is the hypothesis taken from Theorem I two lines above; the inequality <m>|W_m - W_n| &lt; \varepsilon</m> just derived is the Cauchy condition for the unprimed sequence.</fn> converges uniformly in <m>R'</m>. As the terms of the sequence are all equal on the boundary of <m>R</m>, we see that <em>Theorem I holds for any region with bounded boundary and any continuous boundary values, extended as indicated above. Even the restriction that the boundary be bounded will be removed.</em> Before taking up this question, however, we establish
         </p>
         <!-- Original: Theorem II -->
         <theorem xml:id="ch11-theorem-2">
@@ -1816,7 +1816,7 @@
             If, finally, we have to deal with an unbounded boundary <m>t</m>, we may transform the domain <m>T</m> by an inversion to one <m>T'</m> in which the boundary <m>t'</m> is bounded, transform the boundary values <m>f(p)</m> to values <m>f'(p)</m> by the corresponding Kelvin transformation, and employ the sequence method to form a function <m>U'</m> for <m>T'</m>. Then transforming back again, we have the sequence, and the limiting function <m>U</m> corresponding to the domain <m>T</m>. In all this, we understand by continuity at infinity a property which is invariant under a Kelvin transformation. In particular, all functions harmonic at infinity vanish there.
         </p>
         <p>
-            Thus Theorems <xref ref="ch11-theorem-1" text="custom">I</xref> und<!-- As printed: "und" (zoomed), for "and". --> <xref ref="ch11-theorem-2" text="custom">II</xref> hold for any domains whatever. It remains to consider whether <m>U</m> takes on the required boundary values. It does, if the Dirichlet problem, as set, is possible. And in any case, the method attaches to any domain and any continuous boundary values, a single harmonic function <m>U</m>.<!-- Original: footnote 1, page 326 --><fn>It can be shown that the method of the calculus of variations, and the method of mediation (see Lebesgue: <pubtitle>Sur le problème de Dirichlet</pubtitle>, <pubtitle>Comptes Rendus de l'Académie de Paris</pubtitle>, Vol. 154 (1912), p. 335) lead in every case to this same function.</fn> We turn now to the question of the boundary values of <m>U</m>.
+            Thus Theorems <xref ref="ch11-theorem-1" text="custom">I</xref> and<fn xml:id="ch11-corrected-15">The original prints <q>und</q>, an apparent typo.</fn> <xref ref="ch11-theorem-2" text="custom">II</xref> hold for any domains whatever. It remains to consider whether <m>U</m> takes on the required boundary values. It does, if the Dirichlet problem, as set, is possible. And in any case, the method attaches to any domain and any continuous boundary values, a single harmonic function <m>U</m>.<!-- Original: footnote 1, page 326 --><fn>It can be shown that the method of the calculus of variations, and the method of mediation (see Lebesgue: <pubtitle>Sur le problème de Dirichlet</pubtitle>, <pubtitle>Comptes Rendus de l'Académie de Paris</pubtitle>, Vol. 154 (1912), p. 335) lead in every case to this same function.</fn> We turn now to the question of the boundary values of <m>U</m>.
         </p>
         <exercises xml:id="ch11-exercises-16">
             <title>Exercise</title>
@@ -1909,11 +1909,10 @@
             the regularity of <m>q</m> depends only on the boundary in its immediate neighborhood.
         </p>
         <p>
-            We now construct some examples of barriers. The first is a barrier for <m>T</m> at any boundary point <m>q</m> which lies on a sphere none of whose points are in <m>T</m>. Let <m>\sigma</m> denote such a sphere for <m>q</m> and let <m>\sigma'</m> be a smaller sphere internally tangent to <m>\sigma</m> at <m>q</m>. Then if <m>r</m> denotes the distance from the center of <m>\sigma'</m> to <m>P</m>, and <m>a</m> the radius of <m>\sigma'</m>,
+            We now construct some examples of barriers. The first is a barrier for <m>T</m> at any boundary point <m>q</m> which lies on a sphere none of whose points are in <m>T</m>. Let <m>\sigma</m> denote such a sphere for <m>q</m> and let <m>\sigma'</m> be a smaller sphere internally tangent to <m>\sigma</m> at <m>q</m>. Then if <m>r</m> denotes the distance from the center of <m>\sigma'</m> to <m>P</m>, and <m>a</m> the radius of <m>\sigma'</m>,<fn xml:id="ch11-corrected-16">The original prints <m>\frac{1}{r} - \frac{1}{a}</m>, an apparent misprint. Every point of <m>T</m> lies outside <m>\sigma'</m>, so <m>r \geqq a</m> with equality only at <m>q</m>; a barrier must have a positive lower bound in <m>T</m> away from <m>q</m> (§ 17), which <m>\frac{1}{a} - \frac{1}{r}</m> has and <m>\frac{1}{r} - \frac{1}{a} \leqq 0</m> does not.</fn>
             <md>
-                V(P, q) = \frac{1}{r} - \frac{1}{a}
+                V(P, q) = \frac{1}{a} - \frac{1}{r}
             </md>
-            <!-- As printed: 1/r − 1/a (zoomed at 500 dpi). For P outside σ' this is negative; the barrier would be 1/a − 1/r. Possibly the author's slip. -->
             is readily seen to be a barrier. We thus have Poincaré's criterion: <em>the Dirichlet problem is possible for the domain <m>T</m> if each of its boundary points lies on a sphere with no points in <m>T</m>.</em>
         </p>
         <p>
@@ -1986,7 +1985,7 @@
         <exercise xml:id="ch11-ex-19-3">
             <statement>
                 <p>
-                    Show that the normal derivatives of the conductor potential of the set of spheres of Exercise 1<!-- As printed: "Exercise 1"; the set of spheres is that of Exercise 2. --> exist and are continuous on the spheres, except possibly at their intersections (see Exercises <xref ref="ch10-ex-5-3" text="custom">3</xref> and <xref ref="ch10-ex-5-4" text="custom">4</xref>, <xref ref="ch10-ex-5-3" text="custom">page 262</xref>), and that they are bounded in absolute value by those of the conductor potential of a single one of the spheres<!-- No full stop is visible after "spheres". --> Thus show that there is an actual distribution of mass on the spheres producing the conductor potential<!-- No full stop is visible after "potential". -->
+                    Show that the normal derivatives of the conductor potential of the set of spheres of Exercise 2<fn xml:id="ch11-corrected-17">The original prints <q>Exercise 1</q>, an apparent typo. The set of equal spheres is introduced in Exercise 2; Exercise 1 is about the capacity of a sum of two sets and has no spheres.</fn> exist and are continuous on the spheres, except possibly at their intersections (see Exercises <xref ref="ch10-ex-5-3" text="custom">3</xref> and <xref ref="ch10-ex-5-4" text="custom">4</xref>, <xref ref="ch10-ex-5-3" text="custom">page 262</xref>), and that they are bounded in absolute value by those of the conductor potential of a single one of the spheres<!-- No full stop is visible after "spheres". --> Thus show that there is an actual distribution of mass on the spheres producing the conductor potential<!-- No full stop is visible after "potential". -->
                 </p>
             </statement>
         </exercise>
@@ -2075,11 +2074,10 @@
             <md>
                 V_{m,m'} \leqq 1 + \frac{1}{\lambda(1 - \lambda^{k-1})} \sum_{i=m}^{m'} \frac{\gamma_{ki}}{\lambda^{ki}} \lt \frac{1 + \sum\limits_{i=m}^{m'} \frac{\gamma_{ki}}{\lambda^{ki}}}{\lambda(1 - \lambda^{k-1})},
             </md>
-            and hence the function
+            and hence the function<fn xml:id="ch11-corrected-18">The original prints <m>V_{m,m'} = \dots</m>, an apparent misprint. As printed the display defines <m>V_{m,m'}</m> in terms of itself; the next sentence calls this new function <m>V'_{m,m'}</m> (<m>V_\alpha \geqq V'_{m,m'}</m>).</fn>
             <md>
-                V_{m,m'} = \frac{\lambda(1 - \lambda^{k-1}) V_{m,m'}}{1 + \sum\limits_{i=m}^{m'} \frac{\gamma_{ki}}{\lambda^{ki}}}
+                V_{m,m'}' = \frac{\lambda(1 - \lambda^{k-1}) V_{m,m'}}{1 + \sum\limits_{i=m}^{m'} \frac{\gamma_{ki}}{\lambda^{ki}}}
             </md>
-            <!-- The function on the left of this display has no prime on the page (600 dpi); the next sentence names it V'_{m,m'}. Kept as printed. -->
             is always less than 1.
         </p>
         <p>
@@ -2242,7 +2240,7 @@
         <paragraphs xml:id="ch11-literature">
             <title>Literature</title>
             <p>
-                The literature of the subject matter of this chapter is so extensive, that we can only give some indications. On integral equations, the original paper of Fredholm, six pages in length, is a gem. <pubtitle>Öfversigt af Kongl. Svenska Vetenscaps Akademiens Förhandingar</pubtitle><!-- "Vetenscaps" and "Förhandingar" as printed (on PDF 299 the same title reads "Vetenskaps-Akademiens Förhandlingar"). -->, Vol. 57 (1900), pp. 39 to 46 (in French). Brief treatments of the more developed theory are to be found in Bôcher, <pubtitle>An Introduction to the Study of Integral Equations</pubtitle>, Cambridge Tract No. 10, 1909 and 1914, and in Kowalewski, <pubtitle>Einführung in die Determinantentheorie</pubtitle>, Leipzig, 1909, Chapter 18. For a more extended treatment one may consult Lalesco, <pubtitle>Introduction à la théorie des équations intégrales</pubtitle>, Paris, 1912; also Heywood and Frechet<!-- No accent can be seen on the small capital E of "Frechet" (Fréchet). -->, <pubtitle>L'équation de Fredholm et ses applications à la physique mathématique</pubtitle>, Paris, 1912, and Kneser, <pubtitle>Die Integralgleichung und ihre Anwendung in der mathematischen Physik</pubtitle>, Braunschweig, 1911 and 1922.
+                The literature of the subject matter of this chapter is so extensive, that we can only give some indications. On integral equations, the original paper of Fredholm, six pages in length, is a gem. <pubtitle>Öfversigt af Kongl. Svenska Vetenskaps Akademiens Förhandlingar</pubtitle><fn xml:id="ch11-corrected-19">The original prints <q>Vetenscaps Akademiens Förhandingar</q>, an apparent typo.</fn>, Vol. 57 (1900), pp. 39 to 46 (in French). Brief treatments of the more developed theory are to be found in Bôcher, <pubtitle>An Introduction to the Study of Integral Equations</pubtitle>, Cambridge Tract No. 10, 1909 and 1914, and in Kowalewski, <pubtitle>Einführung in die Determinantentheorie</pubtitle>, Leipzig, 1909, Chapter 18. For a more extended treatment one may consult Lalesco, <pubtitle>Introduction à la théorie des équations intégrales</pubtitle>, Paris, 1912; also Heywood and Frechet<!-- No accent can be seen on the small capital E of "Frechet" (Fréchet). -->, <pubtitle>L'équation de Fredholm et ses applications à la physique mathématique</pubtitle>, Paris, 1912, and Kneser, <pubtitle>Die Integralgleichung und ihre Anwendung in der mathematischen Physik</pubtitle>, Braunschweig, 1911 and 1922.
             </p>
             <p>
                 As to the fundamental existence theorems, most books on Potential Theory give more or less attention to them (see the general list of books on <xref ref="bibliographical-notes" text="custom">page 377</xref>). For further literature, see the <pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle>, particularly II, C, 3, Lichtenstein, <pubtitle>Neuere Entwickelungen der Potentialtheorie</pubtitle>. References to more recent work
