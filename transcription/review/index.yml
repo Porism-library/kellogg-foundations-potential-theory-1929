@@ -1,0 +1,27 @@
+entry: index
+decisions:
+  - pdf_page: 395
+    where: "F group, entry 'Frechet, 337'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Frechet'
+    corrected: 'Fréchet'
+    prints: '"Frechet"'
+    means: '"Fréchet"'
+    note: "the 300-dpi zoom shows FRECHET in small capitals with no accent, while Fejér on the same page keeps its accent; the name is Fréchet"
+  - pdf_page: 396
+    where: "H group, entry 'Holder condition, 152, 159, 161, 165, 300'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'Holder'
+    corrected: 'Hölder'
+    prints: '"Holder"'
+    means: '"Hölder"'
+    note: "the zoom shows 'Holder condition' with no umlaut, directly under HÖLDER, 152; the chapters print 'Hölder condition'. The old 'As printed' comment was removed"
+summary: "Both findings hold up on the scan: the accents on Fréchet (PDF 395) and Hölder condition (PDF 396) are missing in the print. Each is marked as a misspelled name to correct (CORRECTED 1 and 2); the text still reads as printed."
