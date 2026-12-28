@@ -1,0 +1,128 @@
+entry: bibliographical-notes
+decisions:
+  - pdf_page: 391
+    where: "Mathieu entry, title: \"potential\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Théorie du potential et ses'
+    corrected: 'Théorie du potentiel et ses'
+    prints: '"potential"'
+    means: '"potentiel"'
+    note: "the page clearly prints the English \"potential\" in Mathieu's French title; the word is \"potentiel\""
+  - pdf_page: 391
+    where: "Mathieu entry, title: \"magnétism\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'au magnétism</pubtitle>'
+    corrected: 'au magnétisme</pubtitle>'
+    prints: '"magnétism"'
+    means: '"magnétisme"'
+    note: "the page clearly prints \"magnétism\"; the French word (and Mathieu's title) is \"magnétisme\""
+  - pdf_page: 391
+    where: "Poincaré (1899) entry, title: \"potential\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'Théorie du potential Newtonien'
+    corrected: 'Théorie du potentiel Newtonien'
+    prints: '"potential"'
+    means: '"potentiel"'
+    note: "same slip as in the Mathieu title; Poincaré's book is \"Théorie du potentiel Newtonien\""
+  - pdf_page: 391
+    where: "Korn entry, second title: \"Funf\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'Funf Abhandlungen'
+    corrected: 'Fünf Abhandlungen'
+    prints: '"Funf"'
+    means: '"Fünf"'
+    note: "no umlaut on a page whose print is clean (the other umlauts on PDF 391 print); the word is \"Fünf\""
+  - pdf_page: 391
+    where: "Appell (Traité) entry, title: \"rationelle\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'mécanique rationelle'
+    corrected: 'mécanique rationnelle'
+    prints: '"rationelle"'
+    means: '"rationnelle"'
+    note: "the page prints \"rationelle\"; the French is \"rationnelle\" (ch1 corrects the same title, ch1-corrected-7)"
+  - pdf_page: 392
+    where: "Wien entry, title: \"Hydrodynamic\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'Lehrbuch der Hydrodynamic'
+    corrected: 'Lehrbuch der Hydrodynamik'
+    prints: '"Hydrodynamic"'
+    means: '"Hydrodynamik"'
+    note: "English spelling in a German title; Wien's book is \"Lehrbuch der Hydrodynamik\""
+  - pdf_page: 392
+    where: "Fourier entry, title: \"analytic\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'Théorie analytic de'
+    corrected: 'Théorie analytique de'
+    prints: '"analytic"'
+    means: '"analytique"'
+    note: "the page prints \"analytic\"; Fourier's title is \"Théorie analytique de la chaleur\", spelled right in the Poincaré entry three lines below"
+  - pdf_page: 392
+    where: "Helmholz entry, surname"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'Helmholz'
+    corrected: 'Helmholtz'
+    prints: '"Helmholz"'
+    means: '"Helmholtz"'
+    note: "the page clearly prints \"Helmholz\"; the name is Helmholtz"
+  - pdf_page: 392
+    where: "Love and Fourier entries, initials; final paragraph, \"Vol II\" and \"L Lichtenstein\""
+    pdf_pages: [392]
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the page does lack these points, but missing punctuation is a slip of punctuation, which the conventions keep as printed; the existing comments already record it"
+  - pdf_page: 392
+    where: "Clebsch entry, title: \"Körper\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the zoom shows no umlaut, but the dots of this worn page fail throughout (every i-dot in \"Elastizität\" on the same line is gone), so lost dots are wear, not a printed slip; the sensible reading \"Körper\" is kept with a comment saying what the page shows. Unlike \"Funf\", which stands on the clean PDF 391"
+  - pdf_page: 392
+    where: "Helmert entry, title: \"höheren\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "as with \"Körper\": no umlaut visible, but on a page where small dots (i-dots in \"Theorien\", \"physikalischen\" on the same line) are worn away; the reading \"höheren\" with its comment stands"
+  - pdf_page: 392
+    where: "Helmholz entry, title: \"über\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "at 300 dpi I see no trace of the umlaut either (the comment's \"barely visible\" overstates it), but as with \"Körper\" the dots on this page are worn (\"Theorie\", \"Leipzig\" on the same line lose theirs); \"über\" is the sensible reading and does not change the sense"
+summary: "The transcription matches the scan. Eight misspellings in titles and names (potential ×2, magnétism, Funf, rationelle, Hydrodynamic, analytic, Helmholz) are marked CORRECTED 1–8 for correction with notes. The missing points stay as printed under the conventions. The three umlauts on worn PDF 392 that the transcriber supplied are kept: that page's print has lost its small dots throughout."
