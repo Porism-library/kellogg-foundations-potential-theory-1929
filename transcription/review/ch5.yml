@@ -1,0 +1,195 @@
+entry: ch5
+decisions:
+  - pdf_page: 137
+    where: "§ 1, footnote on Laplace's equation, product of a scalar by a vector"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\mathbf{u} k = (a_1 k, a_2 k, a_3 k)'
+    corrected: '\mathbf{u} k = (a_1 k, b_1 k, c_1 k)'
+    prints: '$(a_1 k, a_2 k, a_3 k)$'
+    means: '$(a_1 k, b_1 k, c_1 k)$'
+    reason: 'The same footnote defines the vector as $\mathbf{u}(a_1, b_1, c_1)$, so its product by $k$ has components $a_1 k$, $b_1 k$, $c_1 k$.'
+    note: "the page clearly prints a₁k, a₂k, a₃k; u was defined a few lines above as u(a₁, b₁, c₁) (a₂, b₂, c₂ belong to v), so only (a₁k, b₁k, c₁k) works Left as printed: a second reviewer is not certain of the correction (The footnote defines u as (a_1, b_1, c_1) and gives a_2 to v, so (a_1 k, a_2 k, a_3 k) does not match u. To fix it, two symbols must change, and nothing later depends on them. It reads like the author slipping into the component notation a_1, a_2, a_3, i.e. inconsistent notation, more than a printer's error. So I am not certain it should be corrected rather than given a comment)."
+    reading: 1
+    reader_note: The original prints $(a_1 k, a_2 k, a_3 k)$, perhaps a misprint for $(a_1 k, b_1 k, c_1 k)$. The same footnote defines the vector as $\mathbf{u}(a_1, b_1, c_1)$, so its product by $k$ has components $a_1 k$, $b_1 k$, $c_1 k$.
+  - pdf_page: 141
+    where: "§ 3, paragraph after (9): 'the polynomials other then'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'other then'
+    corrected: 'other than'
+    prints: '"then"'
+    means: '"than"'
+    note: "the page prints 'then' for 'than'; the old 'As printed' comment is replaced by the marker"
+  - pdf_page: 142
+    where: "§ 3, the last term of (13), case n even"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\alpha_{\frac{n}{2}}, \amp'
+    corrected: '\alpha_{\frac{n}{2}}^2, \amp'
+    prints: '$\alpha_{\frac{n}{2}}$'
+    means: '$\alpha_{\frac{n}{2}}^2$'
+    reason: 'In the product of the two series the unpaired middle term of the coefficient of $\mu^n$ is $\alpha_{n/2}\alpha_{n/2}$, as the term $\alpha_1^2$ in the coefficient of $\mu^2$ shows.'
+    note: "no exponent shows on the page (150 dpi; the transcriber read all mathematics from zooms and found none); the product of the two series forces α_{n/2}², and nothing later uses this term. I could not run ./scan zoom (Bash denied), so the absence of the exponent rests on the 150 dpi page and the transcriber's zoom"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 144
+    where: "§ 3, Orthogonality: 'A similiar situation'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'similiar'
+    corrected: 'similar'
+    prints: '"similiar"'
+    means: '"similar"'
+    note: "misspelling on the page"
+  - pdf_page: 148
+    where: "§ 3, Exercise 15, display for c_r"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'c_r = \frac{2r + 1}{2r(r + 1)}'
+    corrected: 'c_r = -\frac{2r + 1}{2r(r + 1)}'
+    prints: '$c_r = \frac{2r + 1}{2r(r + 1)}\int_{-1}^{1}\dots$'
+    means: '$c_r = -\frac{2r + 1}{2r(r + 1)}\int_{-1}^{1}\dots$'
+    reason: 'Putting $P_r = -\frac{1}{r(r+1)}\frac{d}{dx}[(1 - x^2)P_r'']$ from [[ch5-eq-11]] into [[ch5-eq-17]] and integrating by parts twice (the integrated terms vanish at $\pm 1$) gives the minus sign.'
+    note: "the page shows no minus sign; (11) and (17) with two integrations by parts force it; the rest of the exercise uses only the absolute value of c_r, so nothing else changes. A reviewer of the correction may judge the slip the author's; it is a sign only Left as printed: a second reviewer is not certain of the correction (From (11), P_r = -[(1-x^2)P_r']'/(r(r+1)). Integrating by parts twice (the boundary terms vanish because of the factor 1-x^2) gives int f P_r = -(1/(r(r+1))) int [(1-x^2)f']' P_r, so (17) needs a minus sign. No minus is printed. But writing (x^2-1) inside the bracket would fix it just as well, and the rest of the exercise (uniform convergence) uses only |c_r|. So the correction is not unique)."
+    reading: 2
+    reader_note: The original prints $c_r = \frac{2r + 1}{2r(r + 1)}\int_{-1}^{1}\dots$, perhaps a misprint for $c_r = -\frac{2r + 1}{2r(r + 1)}\int_{-1}^{1}\dots$. Putting $P_r = -\frac{1}{r(r+1)}\frac{d}{dx}[(1 - x^2)P_r']$ from [[ch5-eq-11]] into [[ch5-eq-17]] and integrating by parts twice (the integrated terms vanish at $\pm 1$) gives the minus sign.
+  - pdf_page: 150
+    where: "§ 4, display (21) and the sentence 'Now |u| is not greater than 1, since |u| is the cosine ...'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["u", "\\bar{u}"]
+    note: "settled on the full-size photograph (zooms q21-u1, q21-u2b, q21-u3b, q21-now-u2, q21-since-u, compared with q21-iubar3, q21-pnbar3 and q21-ubardef). The three u's of (21) and the u of 'Now |u|' have clean white space above them, with no bar or trace of one. The u of 'since |u| is the cosine' has a short bar, the same broken dash as over the u of |iū| and P_n(iū) just below, so the second |u| was a transcription error and now reads |ū|. The remaining plain u's are what the page prints: four bars missing in one argument, with ū printed beside them, is the author's inconsistent notation, which the rules on slips leave as it is with no note. The page alone decides this; the mathematics was not used. READING 1 mark, reading and reader_note removed; the two comments now say what the photograph shows"
+  - pdf_page: 150
+    where: "§ 4, last paragraph: 'we can chose N'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'chose'
+    corrected: 'choose'
+    prints: '"chose"'
+    means: '"choose"'
+    note: "the page prints 'chose' for 'choose'"
+  - pdf_page: 152
+    where: "§ 4, The Potentials of the Usual Distributions ..., condition 'If ϱ ≦ λ(1 − √2)a'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '\lambda(1 - \sqrt{2})a'
+    corrected: '\lambda(\sqrt{2} - 1)a'
+    prints: '$\lambda(1 - \sqrt{2})a$'
+    means: '$\lambda(\sqrt{2} - 1)a$'
+    reason: '$1 - \sqrt{2}$ is negative; the dominating series $\sum (1 + \sqrt{2})^n \varrho^n / a^{n+1}$ is bounded by $\sum \lambda^n / a$ exactly when $\varrho \leqq \lambda(\sqrt{2} - 1)a$, as in the condition $\varrho \lt (\sqrt{2} - 1)\varrho''$ of page 136.'
+    note: "page and transcriber's zoom agree on (1 − √2); only (√2 − 1) makes the bound work; the old 'As printed' comment is replaced by the marker"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 157
+    where: "§ 7, Exercise 1, development of the potential of the cube"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: '\frac{7Ma}{60\varrho^9}'
+    corrected: '\frac{7Ma^4}{60\varrho^9}'
+    prints: '$\frac{7Ma}{60\varrho^9}$'
+    means: '$\frac{7Ma^4}{60\varrho^9}$'
+    reason: 'The bracket is of degree 4, so the term is of order $\varrho^{-5}$ and needs $a^4$ to have the dimensions of $M/\varrho$; with $a^4$ the second term at the distance of the diagonal is $7/4320$ of the first, less than 0.2 per cent, as the exercise states.'
+    note: "no exponent at 600 dpi (transcriber); dimensions and the exercise's 0.2 per cent claim both require a⁴; the old 'As printed' comment is removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 158
+    where: "§ 7, Exercise 2: 'the principle axes of inertia'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: 'principle'
+    corrected: 'principal'
+    prints: '"principle"'
+    means: '"principal"'
+    note: "the page prints 'principle' for 'principal'"
+  - pdf_page: 158
+    where: "§ 8, first display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: 'H_1(a, y, z)'
+    corrected: 'H_1(x, y, z)'
+    prints: '$H_1(a, y, z)$'
+    means: '$H_1(x, y, z)$'
+    reason: 'The terms of the development are spherical harmonics in $x$, $y$, $z$, written $H_1(x, y, z)$ in Exercise 3 just above and $H_2(x, y, z)$ in the same display.'
+    note: "the page prints a for x (600 dpi, transcriber); the old 'As printed' comment is removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 158
+    where: "§ 8, after the first display: 'the termwise differentation'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'differentation'
+    corrected: 'differentiation'
+    prints: '"differentation"'
+    means: '"differentiation"'
+    note: "misspelling on the page"
+  - pdf_page: 158
+    where: "§ 8, theorem heading (xml:id ch5-theorem-6)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the page does print 'Theorem V' a second time, but theorems take PreTeXt's chapter numbering (book rule), so the printed numeral appears only in the Original comment and this theorem is numbered after the one of § 7 anyway; the reference 'Theorem V' on page 145 already links to ch5-theorem-6 with the printed words. Nothing in the rendered text needs a note"
+  - pdf_page: 159
+    where: "§ 8, 'as ϱ becomes inifinite'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 12
+    source: page
+    printed: 'inifinite'
+    corrected: 'infinite'
+    prints: '"inifinite"'
+    means: '"infinite"'
+    note: "misspelling on the page"
+  - pdf_page: 159
+    where: "§ 8, Exercises on the Logarithmic Potential, Exercise 1, Laplace's equation in two dimensions"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints the display without '= 0', as transcribed; the display can be read as naming the operator ∇² in two dimensions, the sense is plain, and no single correction is forced, so it is kept as printed with no note"
+  - pdf_page: 159
+    where: "§ 8, Exercise 1: 'divided by ϱ^{2n}'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 13
+    source: page
+    printed: '\varrho^{2n}'
+    corrected: 'r^{2n}'
+    prints: '$\varrho^{2n}$'
+    means: '$r^{2n}$'
+    reason: 'The derivatives of $\log\frac{1}{r}$ for a particle at $(\xi, \eta)$ have denominators powers of $r$, beginning with $-\frac{x - \xi}{r^2}$, and only with $r^{2n}$ are the numerators polynomials in $x$, $y$, $\xi$, $\eta$ of degree $n$, as in § 1 where they are divided by $r^{2n+1}$.'
+    note: "ϱ²ⁿ is clearly printed (150 dpi); with ϱ, the distance from the origin, the statement is false unless the particle is at the origin; r²ⁿ is the only reading consistent with the stated degree and with the parallel statement of § 1"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All 16 findings were about the original, and one led to a transcription fix. 12 are marked for correction with CORRECTED markers (six misspellings, plus (a₁k, b₁k, c₁k), α_{n/2}², the minus sign in Exercise 15, √2 − 1, Ma⁴, H₁(x, y, z) and r^{2n}). The bars over ū on PDF 150 were settled on the archive's full-size photograph: the second |u| of the sentence after (21) has a bar and now reads |ū|, and the others are plainly printed without one. The repeated Theorem V and the missing '= 0' are rejected. The other pages were checked on the 150 dpi images together with the transcriber's recorded 600 dpi zooms."
