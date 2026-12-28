@@ -1,0 +1,70 @@
+entry: ch8
+decisions:
+  - pdf_page: 227
+    where: "§ 1, display (2)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\iiint_R (\nabla V)^2\, dV = \iint_S U'
+    corrected: '\iiint_R (\nabla U)^2\, dV = \iint_S U'
+    prints: '$(\nabla V)^2$'
+    means: '$(\nabla U)^2$'
+    reason: 'The text has just identified $V$ with $U$, the right member contains only $U$, and the next paragraph speaks of $(\nabla U)^2$.'
+    note: "the 300-dpi zoom shows a clear V in (∇V)²; once V is replaced by U throughout, the left member is (∇U)², as the text then uses. The old 'kept as printed' comment was taken out"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 234
+    where: "§ 4, footnote 1 (Lichtenstein), first word of the title"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints 'Encyklopadie' with no dots (300-dpi zoom); the transcription had silently written ä. Restored the printed form and moved the comment out; the spelling is now set right through correction 4"
+  - pdf_page: 234
+    where: "§ 4, footnote 1 (Lichtenstein), first word of the title"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'Encyklopadie'
+    corrected: 'Encyklopädie'
+    prints: '"Encyklopadie"'
+    means: '"Encyklopädie"'
+    note: "the German title of the Encyklopädie der Mathematischen Wissenschaften needs the umlaut; the page shows none"
+  - pdf_page: 235
+    where: "§ 5, 'so that the results of Chapter V (Theorems IV, VI, VIII, XI) are applicable'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'so that the results of Chapter V'
+    corrected: 'so that the results of Chapter VI'
+    prints: '"Chapter V"'
+    means: '"Chapter VI"'
+    reason: 'Chapter V has only six theorems; Theorems IV, VI, VIII and XI on the surface behaviour of potentials of simple and double distributions are those of Chapter VI.'
+    note: "the page clearly prints 'Chapter V'. ch5 has six theorems, and ch6's Theorems IV, VI, VIII, XI are exactly the continuity/jump results used here, so only 'VI' works. The 'As printed' comment was taken out and the XREF comment to ch6 no longer says 'probably'"
+  - pdf_page: 239
+    where: "§ 7, the bracket computation after (12), last line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '[V(x, y, z_2(x, y)) + V(x, y, z_1(x, y))]'
+    corrected: '[V(x, y, z_2(x, y)) - V(x, y, z_1(x, y))]'
+    prints: '$[V(x, y, z_2(x, y)) + V(x, y, z_1(x, y))]$'
+    means: '$[V(x, y, z_2(x, y)) - V(x, y, z_1(x, y))]$'
+    reason: 'The line before is a difference $V(x, y, z_2 + \vartheta_2 h) - V(x, y, z_1 + \vartheta_1 h)$, and the next display uses $[V(x, y, z_2) - V(x, y, z_1)]$.'
+    note: "the 300-dpi zoom shows a clear plus; the line before and the display after both have the minus, which the argument needs. The old 'As printed' comment was taken out"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 230
+    where: "§ 2, Exercise 4, 'ellipsoidal coördinates'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "no diaeresis is visible at 300 dpi, but in this worn small type the i's in that same line ('ellipsoidal', 'coordinates') have lost their dots too, so the missing dots are print wear, not a different spelling. The book spells 'coördinates' everywhere, so the transcription is kept"
+summary: "Three slips of the original, all confirmed on zoomed scans, are marked for correction: (∇V)² for (∇U)² in (2), 'Chapter V' for 'Chapter VI' on p. 221, and '+' for '−' in the § 7 bracket computation. The silently mended 'Encyklopädie' was put back to the printed 'Encyklopadie', with a correction note in its place. The doubtful diaeresis in 'coördinates' is worn type, and the transcription is kept."
