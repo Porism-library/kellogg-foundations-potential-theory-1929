@@ -372,7 +372,7 @@
                 </md>
             </p>
             <p>
-                We now allow the radii of <m>\sigma</m> and <m>\sigma'</m> to approach 0. Near <m>P'</m>, <m>G(Q, P)</m> and its derivatives are continuous, whereas <m>G(Q, P')</m> differs from <m>\frac{1}{r'}</m> by a harmonic function <m>V(Q, P)</m>, <m>r'</m> being the distance <m>P'Q</m>. On <m>\sigma'</m> the normal <m>\nu</m> points along the radius toward the center <m>P'</m>. Accordingly, the integral over <m>\sigma'</m> may be written
+                We now allow the radii of <m>\sigma</m> and <m>\sigma'</m> to approach 0. Near <m>P'</m>, <m>G(Q, P)</m> and its derivatives are continuous, whereas <m>G(Q, P')</m> differs from <m>\frac{1}{r'}</m> by a harmonic function <m>V(Q, P')</m><fn xml:id="ch9-corrected-1">The original prints <m>V(Q, P)</m>, an apparent misprint. The function meant is the regular part of <m>G(Q, P')</m>, which the display that follows writes as <m>V(Q, P')</m> in both of its terms.</fn>, <m>r'</m> being the distance <m>P'Q</m>. On <m>\sigma'</m> the normal <m>\nu</m> points along the radius toward the center <m>P'</m>. Accordingly, the integral over <m>\sigma'</m> may be written
                 <md>
                     <mrow>\iint_{\sigma'} G(Q, P)\, d\Omega + r'^2\iint G(Q, P)\frac{\partial V(Q, P')}{\partial\nu}\, d\Omega \amp</mrow>
                     <mrow>\amp - r'\iint \frac{\partial G(Q, P)}{\partial\nu}\, d\Omega - r'^2\iint V(Q, P')\frac{\partial G(Q, P)}{\partial\nu}\, d\Omega,</mrow>
@@ -385,7 +385,7 @@
                 <md>
                     \mu'\iint_{S'} \frac{\partial G(Q, P')}{\partial\nu}\, dS = -4\pi\mu',
                 </md>
-                for <m>G(Q, P')</m> is the sum of a function harmonic in <m>R'</m> and the potential of a unit particle in <m>R'</m>. As to the second term, <m>G(Q, P')</m> is not constant on <m>S'</m>, but as the other factor of the integrand is never positive, we may employ the law of the mean, and write this second term
+                for <m>G(Q, P')</m> is the sum of a function harmonic in <m>R'</m> and the potential of a unit particle in <m>R'</m>. As to the second term, <m>G(Q, P')</m> is not constant on <m>S'</m>, but as the other factor of the integrand is never positive, we may employ the law of the mean, and write this second term<fn xml:id="ch9-corrected-2">The original prints <m>4\pi G(Q, P')</m>, an apparent misprint. The law of the mean gives the value of <m>G</m> at an intermediate point, and the next words say "where <m>\bar{Q}</m> is some point on <m>S'</m>".</fn>
                 <md>
                     4\pi G(\bar{Q}, P'),
                 </md>
