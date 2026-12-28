@@ -1,7 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
+    <!-- page [v] (PDF 9); the number is not printed -->
     <p>
-        Not yet transcribed (printed pages v).
+        The present volume gives a systematic treatment of potential
+        functions. It takes its origin in two courses, one elementary and one
+        advanced, which the author has given at intervals during the last
+        ten years, and has a two-fold purpose: first, to serve as an introduction
+        for students whose attainments in the Calculus include some knowledge
+        of partial derivatives and multiple and line integrals; and secondly,
+        to provide the reader with the fundamentals of the subject, so that
+        he may proceed immediately to the applications, or to<!-- the page shows a small speck between "to" and "the", not a mark of the text --> the periodical
+        literature of the day.<!-- a stray speck below this line, at mid-page, is not a mark of the text -->
     </p>
+    <p>
+        It is inherent in the nature of the subject that physical intuition
+        and illustration be appealed<!-- "ed" partly covered by an ink blot --> to freely, and this has been done. However,
+        in order that the book<!-- "bo" covered by an ink blot; "book" read from what shows --> may present sound ideals to the student, and
+        also serve the mathematician<!-- "th" and part of "e" covered by an ink blot; "mathematician" read from what shows -->, both for purposes of reference and as
+        a basis for further developments, the proofs have been given by rigorous
+        methods. This has led, at a number of points, to results either not
+        found elsewhere, or not readily accessible. Thus, Chapter <xref ref="ch4" text="custom">IV</xref> contains
+        a proof for the general regular region of the divergence theorem (Gauss',
+        or Green's theorem) on the reduction of volume to surface integrals.
+        The treatment of the fundamental existence theorems in Chapter <xref ref="ch11" text="custom">XI</xref>
+        by means of integral equations meets squarely the difficulties incident
+        to the discontinuity of the kernel, and the same chapter gives an
+        account of the most recent developments with respect to the Dirichlet
+        problem.
+    </p>
+    <p>
+        Exercises are introduced in the conviction that no mastery of a
+        mathematical subject is possible without working with it. They are
+        designed primarily to illustrate or extend the theory, although the
+        desirability of requiring an occasional concrete numerical result has
+        not been lost sight of.
+    </p>
+    <p>
+        Grateful acknowledgements are due to numerous friends on both
+        sides of the Atlantic for their kind interest in the work. It is to my
+        colleague Professor Coolidge that I owe the first suggestion to undertake
+        it. To Professor Osgood I am indebted for constant encouragement
+        and wise counsel at many points. For a careful reading of the manuscript
+        and for helpful comment, I am grateful to Dr. Alexander<!-- the page shows "A" followed by broken, faint letters (the L and E barely print); read as "Alexander" --> Weinstein,
+        of Breslau; and for substantial help with<!-- the stem of the i is not printed, only its dot --> the proof, I wish to thank
+        my pupil Mr. F.<nbsp/>E. Ulrich. It is also a pleasure to acknowledge the
+        generous attitude, the unfailing courtesy, and the ready coöperation
+        of the publisher.
+    </p>
+    <!-- Printed at the foot: "Cambridge, Mass." / "August, 1929." (August in italic) at the left, "O. D. Kellogg." at the right. -->
+    <attribution>
+        <line>O. D. Kellogg.</line>
+        <line>Cambridge, Mass.</line>
+        <line><em>August</em>, 1929.</line>
+    </attribution>
 </preface>
