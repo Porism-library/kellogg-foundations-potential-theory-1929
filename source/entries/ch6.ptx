@@ -2,7 +2,1110 @@
 <!-- Original: VI. Properties of Newtonian Potentials at Points Occupied by Masses -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Properties of Newtonian Potentials at Points Occupied by Masses</title>
-    <p>
-        Not yet transcribed (printed pages 146-175).
-    </p>
+
+    <!-- page 146 (PDF 160): the chapter begins below Exercise 5 that ends Chapter V. -->
+    <!-- Original: 1. Character of the Problem -->
+    <section xml:id="ch6-character">
+        <title>Character of the Problem</title>
+        <p>
+            We continue our study of the properties of Newtonian potentials, now in the neighborhood of points of the distributions of matter. Our object is to find relations between the potential and the density, for the purpose indicated at the beginning of the last chapter. As it is only in the neighborhood of a point of a distribution that the density at that point makes itself felt in a preponderating way, we must of necessity investigate the behavior of the potentials at such points.
+        </p>
+        <p>
+            As the integrands of the integrals become infinite at such points, the study presents some difficulties, and it will probably<!-- A speck after "probably" is not a mark of the text. --> be wise for the reader to use the present chapter in a manner similar to <xref ref="ch4" text="custom">Chapter IV</xref>. He should by all means be acquainted with the results, a number of which have been verified in particular cases in the exercises of Chapters <xref ref="ch1" text="custom">I</xref>, and <xref ref="ch3" text="custom">III</xref>. He will do well to review the exercises in question in order that he may see the results in the light of illustrations of general principles. Some acquaintance with a few typical proofs, say the earlier ones, is also desirable. Otherwise, a detailed study of the chapter should be left until after the later material has shown the need of the present developments. It will then be found more interesting and more readily understandable.
+        </p>
+    </section>
+
+    <!-- Original: 2. Lemmas on Improper Integrals -->
+    <section xml:id="ch6-improper-integrals">
+        <title>Lemmas on Improper Integrals</title>
+        <p>
+            We shall confine ourselves, in this chapter, to regular surfaces and regions, and, in general, to densities which are piecewise continuous.
+            <!-- page 147 (PDF 161) -->
+            We have already met with improper integrals, in <xref ref="ch1-interior-points" text="custom">Chapter I, § 9</xref> (<xref ref="ch1-interior-points" text="custom">p. 17</xref>) and in <xref ref="ch4" text="custom">Chapter IV</xref>, § 11<!-- XREF: ch4, § 11 --> (p. 119<!-- XREF: ch4, § 11, page 119 (PDF 133), improper integrals -->). At present it will serve if we restrict ourselves to integrands <m>f(Q)</m> which become infinite only at a single point <m>P</m> of the region <m>V</m> of integration. In any region in <m>V</m> which does not contain the point <m>P</m>, we shall suppose that <m>f(Q)</m> is piecewise continuous in the coördinates <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> of <m>Q</m>. It is not an essential restriction to assume that <m>P</m> is an interior point of <m>V</m>, for as we have seen, we may extend <m>V</m>, defining <m>f(Q)</m> as 0 in the region added. We recall the definition of convergence:
+        </p>
+        <!-- Original: the definition is set in italic, without a heading -->
+        <definition xml:id="ch6-convergence">
+            <statement>
+                <p>
+                    the integral
+                    <md>
+                        I = \iiint_V f(Q)\, dV
+                    </md>
+                    is said to be convergent, or to exist, provided
+                    <md>
+                        \lim_{\delta \to 0} \iiint_{V - v} f(Q)\, dV
+                    </md>
+                    <!-- The minus sign in the subscript V - v has barely printed. -->
+                    exists, where <m>v</m> is a variable regular region subject to the sole restrictions that it shall have <m>P</m> in its interior, and that its maximum chord shall not exceed <m>\delta</m>. The value of the convergent integral is defined to be this limit.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            If the integral <m>I</m> is convergent, the definition of convergence, applied to the first and last term, shows the following equation to be valid
+            <md>
+                \iiint_V f(Q)\, dV - \iiint_{V - v} f(Q)\, dV = \iiint_v f(Q)\, dV,
+            </md>
+            where <m>v</m> is thought of, for the moment, as fixed. The equation once established, we may allow the maximum chord of <m>v</m> to approach 0. The left hand member of the equation then approaches 0, and we have
+        </p>
+        <!-- Original: Lemma I -->
+        <lemma xml:id="ch6-lemma-1">
+            <statement>
+                <p>
+                    If <m>I</m> is convergent, the integral
+                    <md>
+                        \iiint_v f(Q)\, dV
+                    </md>
+                    approaches 0 with the maximum chord of <m>v</m>.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            We recall also the Cauchy test for convergence (p. 18<!-- XREF: ch1, § 9, page 18 (PDF 32), the Cauchy test for the existence of a limit -->). An inconvenience inherent in the application of that test is the very general character of the regions <m>v</m> that must be considered. We shall therefore find useful the criterion given by
+        </p>
+        <!-- Original: Lemma II -->
+        <lemma xml:id="ch6-lemma-2">
+            <statement>
+                <p>
+                    If there is a function <m>g(Q)</m> such that <m>|f(Q)| \leqq g(Q)</m>, and such that
+                    <md>
+                        \iiint_V g(Q)\, dV
+                    </md>
+                    is convergent, then <m>I</m> is convergent.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            This test obviates the necessity of considering general regions <m>v</m>, for the reason that if
+            <md>
+                \iiint_{V - v} g(Q)\, dV
+            </md>
+            <!-- page 148 (PDF 162) -->
+            approaches a limit when <m>v</m> is a sphere about <m>P</m>, it will approach the same limit for the most general regular region <m>v</m> containing <m>P</m> in its interior, as the maximum chord of <m>v</m> approaches 0. This we shall show in a moment.
+        </p>
+        <p>
+            To prove the lemma, let <m>v</m> and <m>v'</m> denote any two regions having <m>P</m> as an interior point, with maximum chord less than <m>\delta</m>. Let <m>\sigma</m> be a sphere about <m>P</m> of radius <m>2\delta</m>. Then
+            <md>
+                <mrow>\left| \iiint_{V - v'} f(Q)\, dV - \iiint_{V - v} f(Q)\, dV \right| = \left| \iiint_{\sigma - v'} f(Q)\, dV - \iiint_{\sigma - v} f(Q)\, dV \right|</mrow>
+                <mrow>\leqq \iiint_{\sigma - v'} g(Q)\, dV + \iiint_{\sigma - v} g(Q)\, dV \leqq 2\iiint_{\sigma} g(Q)\, dV.</mrow>
+            </md>
+            <!-- In the first subscript only "V" and "v" have printed, and in the first subscript of the second line only "σ" and "v": the minus signs and the primes are not visible. Read as V - v' and σ - v', the pattern of the right hand member (σ - v', σ - v), which the argument requires. -->
+            The last integral is convergent, by hypothesis, and so approaches 0 with <m>\delta</m>, by <xref ref="ch6-lemma-1" text="custom">Lemma I</xref>. The Cauchy test then shows that <m>I</m> is convergent.
+        </p>
+        <p>
+            We now justify the remark made with respect to the convergence of the integral over <m>g(Q)</m> for special regions. Let <m>\sigma_1, \sigma_2, \sigma_3, \dots</m> be a sequence of spheres about <m>P</m>, with radii approaching 0. Let
+            <md>
+                G_i = \iiint_{V - \sigma_i} g(Q)\, dV.
+            </md>
+            Then, by hypothesis, the monotone increasing sequence <m>G_1, G_2, G_3, \dots</m> approaches a limit. But the integral
+            <md>
+                G = \iiint_{V - v} g(Q)\, dV
+            </md>
+            lies, for small enough maximum chord of <m>v</m>, between a term of this sequence, as far advanced as we please, and some following term, and hence <m>G</m> approaches the same limit as the sequence, as the maximum chord of <m>v</m> approaches 0.
+        </p>
+        <!-- Original: italic run-in head "Remarks." -->
+        <paragraphs xml:id="ch6-remarks-improper">
+            <title>Remarks</title>
+            <p>
+                All that has been said for triple integrals holds for double integrals with the mere substitution of two dimensional for three dimensional regions of integration. Furthermore, we may apply the results to integrands <m>f(Q)</m> becoming infinite at two points <m>P</m> and <m>P'</m> by simply dividing the region of integration<mdash/>say by a small sphere about one of these points<mdash/>into two, one containing each point, and understanding that the improper integral over the whole region is the sum of the improper integrals over the two parts. This simply amounts to extending the definition of improper integral to the case of two infinities of the integrand. We shall have need of this remark in considering derivatives of potentials.
+            </p>
+        </paragraphs>
+        <!-- Original: Lemma III -->
+        <lemma xml:id="ch6-lemma-3">
+            <statement>
+                <p>
+                    (a) The integral
+                    <md>
+                        \iiint_V \frac{dV}{r^\beta}, \qquad 0 \lt \beta \lt 3
+                    </md>
+                    <!-- page 149 (PDF 163) -->
+                    is convergent, and for all regular regions <m>V</m> of the same volume, it is greatest when <m>V</m> is a sphere about <m>P</m>.
+                </p>
+                <p>
+                    (b) The integral
+                    <md>
+                        \iint_S \frac{dS}{r^\beta}, \qquad 0 \lt \beta \lt 2,
+                    </md>
+                    <!-- A speck beside the second < sign; it is the plain sign, as in part (a). -->
+                    where <m>S</m> is a regular region of the plane, is convergent, and for all regions <m>S</m> of the same area, it is greatest when <m>S</m> is a circle about <m>P</m>.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            That the integrals are convergent is easily proved by means of spherical and polar coördinates, respectively. In the integrals over regions with the infinities cut out, the integrands are continuous, and the multiple integrals are then equal to the iterated integrals with respect to these coördinates. But it is found that the iterated integrals are not improper, and the convergence is readily established (see <xref ref="ch1" text="custom">Chapter I</xref>, page 18<!-- XREF: ch1, § 9, page 18 (PDF 32), the bound of the integral by an iterated integral in spherical coördinates -->).
+        </p>
+        <p>
+            Suppose now that <m>V</m> is not a sphere about <m>P</m>. Then there will be points of <m>V</m>, outside the sphere <m>\Sigma</m> of equal volume about <m>P</m>, and also points in <m>\Sigma</m> not in <m>V</m><!-- No full stop is visible after "V" on the page. -->
+        </p>
+        <p>
+            The set <m>v</m> of points in <m>V</m> which are not interior to <m>\Sigma</m> may not constitute a region at all. For instance, the regular surface bounding <m>V</m> may touch, from within, arcs of an infinite number of parallel circles on the sphere. However, the integral of a continuous function <m>f</m> over such a set is easily defined. Let <m>C</m> denote a cube containing <m>v</m>. We define a function <m>F</m>, <m>F = f</m> at the points of <m>v</m>, and <m>F = 0</m> elsewhere in <m>C</m>. Then, by definition,
+            <md>
+                \iiint_v f\, dV = \iiint_C F\, dV.
+            </md>
+            It is true that <m>F</m> is discontinuous in <m>C</m>, but not at any interior points of <m>v</m>. The boundary of <m>v</m> lies entirely in the boundaries of <m>\Sigma</m> and <m>V</m>, and it is easy to show that a regular surface element can be enclosed in the interior of a region of arbitrarily small volume. It follows that the above integral exists. If <m>f</m> becomes infinite at a point <m>P</m> of <m>v</m>, the improper integral is defined in the usual way.
+        </p>
+        <p>
+            With these preliminaries, we see that
+            <md>
+                \iiint_\Sigma \frac{dV}{r^\beta} - \iiint_V \frac{dV}{r^\beta} = \iiint_\sigma \frac{dV}{r^\beta} - \iiint_v \frac{dV}{r^\beta},
+            </md>
+            where <m>\sigma</m> is the set of points of <m>\Sigma</m> not interior to <m>V</m>. But
+            <md>
+                \frac{1}{r^\beta} \geqq \frac{1}{a^\beta} \text{ in } \sigma, \quad \frac{1}{r^\beta} \leqq \frac{1}{a^\beta} \text{ in } v,
+            </md>
+            <m>a</m> being the radius of <m>\Sigma</m>, and the inequalities holding at interior points. Hence the integral over <m>\Sigma</m> exceeds the integral over <m>V</m> if either <m>\sigma</m> or <m>v</m>
+            <!-- page 150 (PDF 164) -->
+            contains interior points, since the volumes (that is, the integrals of the function <m>f = 1</m>) of <m>\sigma</m> and <m>v</m> are equal. If neither <m>\sigma</m> or <m>v</m> have interior points, it follows at once that <m>V</m> coincides with <m>\Sigma</m>. Part (a) of the lemma is thus established, and similar reasoning establishes part (b).
+        </p>
+        <p>
+            Some equations and inequalities are of such frequent occurence<!-- As printed: "occurence"; it should be "occurrence". --> in what follows that we add them as
+        </p>
+        <!-- Original: Lemma IV (the heading stands alone on its line, the three formulas below it) -->
+        <lemma xml:id="ch6-lemma-4">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\text{(a)}\quad 2|ab| \leqq a^2 + b^2, \quad a, b \text{ real.}</mrow>
+                        <mrow>\text{(b)}\quad \frac{1}{r} - \frac{1}{r_0} = \frac{r_0^2 - r^2}{r r_0 (r + r_0)},</mrow>
+                        <mrow>\text{(c)}\quad \frac{1}{r^3} - \frac{1}{r_0^3} = \left(\frac{1}{r} - \frac{1}{r_0}\right)\left(\frac{1}{r^2} + \frac{1}{r r_0} + \frac{1}{r_0^2}\right), \quad \frac{1}{r^5} - \frac{1}{r_0^5} = \left(\frac{1}{r} - \frac{1}{r_0}\right) \sum_1^4 \frac{1}{r^{4-i} r_0^i}.</mrow>
+                    </md>
+                    <!-- In (b) the r of the second denominator has lost its left stroke (it prints like ı); read as r. -->
+                    <!-- As printed: the lower limit of the sum in (c) is 1; the identity needs the terms from i = 0 to 4, so the lower limit should be 0. The exponent of r in the denominator is broken in the print (a small 4, a dash, an i); read as 4 - i. -->
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            The inequality is the familiar consequence of <m>(a - b)^2 \geqq 0</m>, and the equations are obvious algebraic identities.
+        </p>
+    </section>
+
+    <!-- Original: 3. The Potentials of Volume Distributions -->
+    <!-- A pencil mark round the "3" of the heading is a reader's. -->
+    <section xml:id="ch6-volume-potentials">
+        <title>The Potentials of Volume Distributions</title>
+        <p>
+            We consider the potential <m>U</m> of a distribution of piecewise continuous density <m>\varkappa</m>, throughout a regular region <m>V</m>; also a typical component of the force:
+            <md>
+                U = \iiint_V \frac{\varkappa}{r}\, dV, \quad Z = \iiint_V \varkappa \frac{\zeta - z}{r^3}\, dV.
+            </md>
+            As <m>|\varkappa|</m> is bounded, and as <m>|\zeta - z| \leqq r</m>, we see by Lemmas <xref ref="ch6-lemma-2" text="custom">II</xref> and <xref ref="ch6-lemma-3" text="custom">III</xref> that these integrals converge for all <m>P</m> in <m>V</m>. Thus the potential and force are defined everywhere.
+        </p>
+        <p>
+            We next show that these functions are everywhere continuous. The reasoning is typical of that to be used repeatedly in this chapter. We confine ourselves to the points of <m>V</m>, for we already know that the integrals are continuous everywhere else. Let <m>P_0</m> be a point of <m>V</m>; as remarked, we may assume that it is interior. Then <m>U = U_1 + U_2</m>, where
+            <md>
+                U_1(P) = \iiint_\sigma \frac{\varkappa}{r}\, dV, \quad U_2(P) = \iiint_{V - \sigma} \frac{\varkappa}{r}\, dV,
+            </md>
+            where <m>\sigma</m> is a sphere about <m>P_0</m>. Now, given any <m>\varepsilon \gt 0</m>, we may take <m>\sigma</m> so small that
+            <md>
+                |U_1(P)| \lt \frac{\varepsilon}{3},
+            </md>
+            independently of the position of <m>P</m>, because of Lemmas <xref ref="ch6-lemma-3" text="custom">III</xref> and <xref ref="ch6-lemma-1" text="custom">I</xref>. For such <m>\sigma</m>,
+            <md>
+                |U_1(P) - U_1(P_0)| \lt \frac{2}{3}\varepsilon.
+            </md>
+            <!-- page 151 (PDF 165) -->
+            Then, with <m>\sigma</m> fixed, there is a neighborhood of <m>P_0</m> such that when <m>P</m> is in it, and <m>Q</m> is in <m>V - \sigma</m>,
+            <md>
+                \left| \frac{1}{r} - \frac{1}{r_0} \right| \lt \frac{\varepsilon}{3BV},
+            </md>
+            where <m>r</m> and <m>r_0</m> are the distances <m>\overline{PQ}</m> and <m>\overline{P_0Q}</m>, <m>B</m> is a bound for <m>|\varkappa|</m>, and <m>V</m> is the volume of the region <m>V</m>. Then, with <m>P</m> in this neighborhood,
+            <md>
+                |U_2(P) - U_2(P_0)| \leqq \iiint_{V - \sigma} |\varkappa| \left| \frac{1}{r} - \frac{1}{r_0} \right| dV \lt \frac{\varepsilon}{3}.
+            </md>
+            Combining the inequalities for <m>U_1(P)</m> and <m>U_2(P)</m>, we have
+            <md>
+                |U(P) - U(P_0)| \lt \varepsilon.
+            </md>
+            Thus <m>U</m> is continuous at <m>P_0</m>, and hence throughout space.
+        </p>
+        <p>
+            Characteristic of the reasoning is the breaking up of the region of integration into two, such that the integral over the first vanishes with the maximum chord of the region, <em>uniformly as to <m>P</m></em>, and that in the second region, the integrand is a bounded density times a continuous function of all the coördinates of <m>P</m> and <m>Q</m>. The same argument holds for the function <m>Z</m> of <m>P</m>. Thus we have
+        </p>
+        <!-- Original: Theorem I -->
+        <theorem xml:id="ch6-theorem-1">
+            <statement>
+                <p>
+                    The potential <m>U</m>, and the components <m>X</m>, <m>Y</m>, <m>Z</m> of the force, due to a volume distribution of piecewise continuous density in the bounded volume <m>V</m>, exist at the points of <m>V</m>, and are continuous throughout space.
+                </p>
+            </statement>
+        </theorem>
+        <figure xml:id="ch6-figure-20">
+            <!-- Original: Fig. 20, beside the next paragraph; the printed label "Fig. 20." is left out of the crop. -->
+            <caption/>
+            <image source="ch6-figure-20" width="28%">
+                <description>
+                    <p>A circle, the small sphere about <m>P_0</m>, with the point <m>P_0</m> inside it and the point <m>P</m> above it, the segment <m>P_0 P</m> labelled <m>h</m>. Segments labelled <m>r</m> from <m>P</m> and <m>r_0</m> from <m>P_0</m> run to a point <m>Q</m> outside the circle, at the upper right.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            But it is not evident without further study that the force components are, at points of the distribution, the corresponding derivatives of the potential, for the usual criterion for the possibility of differentiating under the sign of integration does not apply to improper integrals. Nevertheless, the relationship subsists (we are considering the gravitational field <mdash/> in electrical or magnetic fields the force is the negative of the gradient of the potential).
+        </p>
+        <p>
+            To show this, let us take the origin of coördinates at <m>P_0</m>, and let <m>P</m> have the coördinates <m>(0, 0, h)</m> (<xref ref="ch6-figure-20" text="custom">fig. 20</xref>). We consider the function
+            <md>
+                <mrow>\frac{U(P) - U(P_0)}{h} - Z(P_0) \amp = \iiint_V \varkappa \left[\frac{1}{h}\left(\frac{1}{r} - \frac{1}{r_0}\right) - \frac{\zeta}{r_0^3}\right] dV</mrow>
+                <mrow>\amp = \iiint_V \varkappa \left[\frac{2\zeta - h}{r r_0 (r + r_0)} - \frac{\zeta}{r_0^3}\right] dV, \qquad (h \neq 0).</mrow>
+            </md>
+            <!-- The sign in (h ≠ 0) is the old not-equal sign, an equals sign crossed by a vertical stroke; written \neq. So throughout the chapter. -->
+            Here we have employed <xref ref="ch6-lemma-4" text="custom">Lemma IV</xref> (b) and the values <m>r_0^2 = \xi^2 + \eta^2 + \zeta^2</m>, <m>r^2 = \xi^2 + \eta^2 + (\zeta - h)^2</m>.
+        </p>
+        <!-- page 152 (PDF 166) -->
+        <p>
+            This integral is convergent, by Lemmas <xref ref="ch6-lemma-2" text="custom">II</xref> and <xref ref="ch6-lemma-3" text="custom">III</xref>, since <m>|\zeta| \leqq r_0</m>, and <m>|2\zeta - h| \leqq |\zeta| + |\zeta - h| \leqq r_0 + r</m>. It converges, and vanishes, for <m>h = 0</m>. If it is a continuous function of <m>h</m>, the difference quotient on the left approaches the limit <m>Z(P_0)</m> as <m>h</m> approaches 0, that is, the derivative of the potential exists and equals <m>Z</m>. The problem is reduced, then, to showing the integral continuous.
+        </p>
+        <p>
+            If <m>P</m> is confined to the interior of a small sphere <m>\sigma</m> about <m>P_0</m>, the integrand is a bounded density times a function which is continuous in all the variables, when the integral is extended over the portion of <m>V</m> outside the sphere. The integral over this portion is therefore continuous in <m>P</m>, thus restricted. It remains to show that the integral over the sphere can be made arbitrarily small by restricting the radius of the sphere, uniformly as to <m>P</m>. But the integral is dominated by (<em>i.e.</em> is less in absolute value than)
+            <md>
+                B \iiint_\sigma \left(\frac{1}{r r_0} + \frac{1}{r_0^2}\right) dV \leqq \frac{B}{2} \iiint_\sigma \left[\frac{1}{r^2} + \frac{3}{r_0^2}\right] dV \leqq 2B \iiint_\sigma \frac{dV}{r_0^2},
+            </md>
+            by Lemmas <xref ref="ch6-lemma-4" text="custom">IV</xref> (a) and <xref ref="ch6-lemma-3" text="custom">III</xref>. As the last integral is convergent, it approaches 0 with the radius of <m>\sigma</m>, by <xref ref="ch6-lemma-1" text="custom">Lemma I</xref>. This completes the proof. We have, therefore
+        </p>
+        <!-- Original: Theorem II -->
+        <theorem xml:id="ch6-theorem-2">
+            <statement>
+                <p>
+                    The potential <m>U</m> of the volume distribution of <xref ref="ch6-theorem-1" text="custom">Theorem I</xref> is everywhere differentiable, and the equations
+                    <md>
+                        X = \frac{\partial U}{\partial x}, \quad Y = \frac{\partial U}{\partial y}, \quad Z = \frac{\partial U}{\partial z},
+                    </md>
+                    hold throughout space.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This amounts to saying that the derivatives of the first order of <m>U</m> may be obtained by differentiating under the sign of integration. It is otherwise with the derivatives of the second order. In fact, the mere continuity of the density does not suffice to insure the existence of these derivatives<!-- Original: footnote 1, page 152 --><fn>Here is an illustration of the necessity of the investigations of this chapter, for this situation would not have emerged in a study of the examples of Chapters <xref ref="ch1" text="custom">I</xref> and <xref ref="ch3" text="custom">III</xref>, where the densities are all analytic.</fn>. We therefore impose on the density a condition introduced by Hölder<!-- Original: footnote 2, page 152 --><fn><pubtitle>Beiträge zur Potentialtheorie</pubtitle>, Dissertation, Stuttgart, 1882.<!-- No dots over the a of "Beiträge" are visible, nor the dots of the i's of this footnote; written ä, the title of Hölder's dissertation. --></fn>. A function <m>f(Q)</m> of the coördinates of <m>Q</m> is said to <em>satisfy a Hölder condition at <m>P</m></em> if there are three positive constants, <m>c</m>, <m>A</m> and <m>\alpha</m>, such that
+            <md>
+                |f(Q) - f(P)| \leqq A r^\alpha, \quad r = \overline{PQ},
+            </md>
+            for all points <m>Q</m> for which <m>r \leqq c</m>. If there is a region <m>R</m> in which <m>f(Q)</m> satisfies a Hölder condition at every point, <em>with the same <m>c</m>, <m>A</m> and <m>\alpha</m></em>, <m>f(Q)</m> is said to satisfy a <em>uniform</em> Hölder condition, or to satisfy a Hölder condition uniformly, in <m>R</m>.
+        </p>
+
+        <!-- page 153 (PDF 167) -->
+        <!-- Original: bold italic head "Exercises.", then Exercises 1 and 2 in small type; the text of the section continues after them. -->
+        <!-- In the small type of the exercises the dots of i and ö have mostly not printed ("Holder", "ıs"); written Hölder throughout, as the same exercises print it once ("Thus a Hölder condition"). -->
+        <!-- Original: Exercise 1, § 3 -->
+        <exercise xml:id="ch6-ex-3-1">
+            <statement>
+                <p>
+                    Show that the function defined by
+                    <md>
+                        f(\xi) = \frac{1}{\log(1/|\xi|)}, \qquad \xi \neq 0, \qquad f(0) = 0,
+                    </md>
+                    is continuous at the origin, but does not satisfy a Hölder condition at that point. Devise a function which satisfies a Hölder condition at a point, but is not differentiable at that point. Thus a Hölder condition is stronger than continuity, but weaker than differentiability if <m>\alpha \lt 1</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 2, § 3 -->
+        <exercise xml:id="ch6-ex-3-2">
+            <statement>
+                <p>
+                    We know that a function of <m>x</m>, continuous in a closed interval, is uniformly continuous in that interval. Show that a similar theorem does not hold with respect to a Hölder condition, by an examination of the function defined in the closed interval <m>(0, 1)</m> as follows:
+                    <md>
+                        <mrow>f(x) = \frac{1}{n} + \left[\frac{1}{n(n - 1)}\right]^{\frac{n - 1}{n}} \left(x - \frac{1}{n}\right)^{\frac{1}{n}}, \quad \frac{1}{n} \leqq x \leqq \frac{1}{n - 1}, \quad n = 2, 3, 4, \dots,</mrow>
+                        <mrow>f(0) = 0.</mrow>
+                    </md>
+                    <!-- The minus sign of the exponent (n - 1)/n has barely printed (the numerator shows "n" and "1"); the x in (x - 1/n) and in 1/n ≦ x ≦ 1/(n-1) is broken and prints like v and ı. Read as printed here. -->
+                </p>
+            </statement>
+        </exercise>
+        <p>
+            We may now study the partial derivatives of <m>U</m> of the second order, at interior points of <m>V</m>. Let <m>P_0</m> be such a point, and let <m>\Sigma</m> be a sphere about <m>P_0</m>, lying in <m>V</m>. Then <m>U = U_1 + U_2</m>, where <m>U_1</m> is the potential of the masses within <m>\Sigma</m>, and <m>U_2</m> the potential of the remaining masses. As <m>P_0</m> is an exterior point for <m>U_2</m>, this potential has continuous derivatives of all orders at <m>P_0</m> and is harmonic there. Thus the problem is reduced to one in which <m>V</m> is a sphere.
+        </p>
+        <p>
+            If the density of the sphere is constant, we have the following value of <m>Z</m> from <xref ref="ch1-interior-points" text="custom">Chapter I, § 9</xref> (p. 19<!-- XREF: ch1, § 9, page 19 (PDF 33), the attraction Z = -(4/3)πϰz of a homogeneous sphere at an interior point -->):
+            <md>
+                Z = -\frac{4}{3}\pi\varkappa z,
+            </md>
+            valid at interior points. As <m>Z</m> is the derivative of <m>U</m> with respect to <m>z</m>, by <xref ref="ch6-theorem-2" text="custom">theorem II</xref>, we see that at interior points all six of the partial derivatives of <m>U</m> of second order exist and are continuous, and that in particular,
+            <md>
+                \frac{\partial^2 U}{\partial x^2} = \frac{\partial^2 U}{\partial y^2} = \frac{\partial^2 U}{\partial z^2} = -\frac{4}{3}\pi\varkappa, \quad \text{and} \quad \nabla^2 U = -4\pi\varkappa.
+            </md>
+        </p>
+        <p>
+            If we now write <m>\varkappa(Q) = [\varkappa(Q) - \varkappa(P_0)] + \varkappa(P_0)</m>, we see that the potential of a sphere whose density is continuous at <m>P_0</m> is the sum of the potentials of a sphere whose density vanishes at <m>P_0</m> and of a sphere with constant density, equal to that at <m>P_0</m>, of the given sphere. We are thus reduced to a consideration of the case in which the density vanishes at <m>P_0</m>. We now suppose that <m>\varkappa</m> satisfies a Hölder condition at <m>P_0</m>. Assuming that the radius of the sphere <m>\Sigma</m> is less than <m>c</m>, this means that
+            <md>
+                |\varkappa| \leqq A r_0^\alpha, \quad r_0 = \overline{P_0 Q}.
+            </md>
+            Under these circumstances, differentiation under the sign of integration
+            <!-- page 154 (PDF 168) -->
+            is still possible. In fact,
+            <md>
+                J = \left[\iiint_\Sigma \varkappa \frac{\partial^2}{\partial z^2}\left(\frac{1}{r}\right) dV\right]_{P_0} = \iiint_\Sigma \varkappa \left[\frac{3\zeta^2}{r_0^5} - \frac{1}{r_0^3}\right] dV,
+            </md>
+            where we have taken the origin at <m>P_0</m>, is a convergent integral, by <xref ref="ch6-lemma-3" text="custom">Lemma III</xref>, since <m>|\zeta| \leqq r_0</m>, and <m>|\varkappa| \leqq A r_0^\alpha</m>. If <m>P</m> is the point <m>(0, 0, h)</m>, then
+            <md>
+                \frac{Z(P) - Z(P_0)}{h} - J = I,
+            </md>
+            for <m>h \neq 0</m>, where
+            <md>
+                I = \iiint_\Sigma \varkappa \left[\frac{1}{h}\left(\frac{\zeta - h}{r^3} - \frac{\zeta}{r_0^3}\right) - \frac{3\zeta^2}{r_0^5} + \frac{1}{r_0^3}\right] dV.
+            </md>
+            The integral <m>I</m> is convergent as can be seen by the reasoning applied to <m>J</m>. We wish to show that <m>I</m> tends to 0 with <m>h</m>. But to do this, we must eliminate <m>h</m> from the denominator. Now
+            <md>
+                \frac{1}{h}\left(\frac{\zeta - h}{r^3} - \frac{\zeta}{r_0^3}\right) = -\frac{1}{r^3} + \frac{\zeta}{h}\left(\frac{1}{r^3} - \frac{1}{r_0^3}\right),
+            </md>
+            and so, using Lemma III (c) and (b)<!-- As printed: "Lemma III (c) and (b)"; the identities (c) and (b) are those of Lemma IV, so it should probably read "Lemma IV (c) and (b)". -->, and the values <m>r_0^2 = \xi^2 + \eta^2 + \zeta^2</m>, <m>r^2 = \xi^2 + \eta^2 + (\zeta - h)^2</m>, we see that
+            <md>
+                I = \iiint_\Sigma \varkappa \left[-\frac{1}{r^3} + \frac{\zeta(2\zeta - h)}{r r_0 (r + r_0)}\left(\frac{1}{r^2} + \frac{1}{r r_0} + \frac{1}{r_0^2}\right) - \frac{3\zeta^2}{r_0^5} + \frac{1}{r_0^3}\right] dV.
+            </md>
+            This integral has a meaning for <m>h = 0</m>, in fact it is 0, for the integrand then reduces to 0. If we can show that <m>I</m> is continuous in <m>P</m> at <m>P_0</m>, we shall know that it approaches 0 as <m>h</m> approaches 0, and it will follow that the derivative of <m>Z</m> with respect to <m>z</m> exists at <m>P_0</m> and equals <m>J</m>.
+        </p>
+        <p>
+            To show that <m>I</m> is continuous at <m>P_0</m> we follow the usual reasoning. The integrand is continuous in <m>\Sigma - \sigma</m>, apart from the piecewise continuous density, where <m>\sigma</m> is a small sphere about <m>P_0</m>, provided <m>P</m> is interior to <m>\sigma</m>. Hence <m>I</m> will be continuous if the integral over <m>\sigma</m> can be made arbitrarily small by sufficiently restricting the radius of <m>\sigma</m>, independently of the position of <m>P</m>. This we now show to be possible. Let us call <m>I_\sigma</m> the integral over <m>\sigma</m>.
+        </p>
+        <p>
+            Now there are two infinities of the integrand of <m>I_\sigma</m>, one due to the denominators containing <m>r_0</m> and the other due to the denominators containing <m>r</m> as a factor. The first are rendered innocuous by the fact that <m>|\varkappa| \leqq A r_0^\alpha</m>. It is the term in <m>\frac{1}{r^3}</m> which is troublesome. We must undertake further transformations. We have
+            <!-- page 155 (PDF 169) -->
+            <md>
+                <mrow>\left| -\frac{1}{r^3} + \frac{\zeta(2\zeta - h)}{r r_0 (r + r_0)} \frac{1}{r^2} \right| \amp = \left| \frac{2\zeta^2 - \zeta h - r_0^2 - r r_0}{r^3 r_0 (r + r_0)} \right|</mrow>
+                <mrow>\amp = \left| \frac{\zeta(\zeta - h) - \xi^2 - \eta^2}{r^3 r_0 (r + r_0)} - \frac{1}{r^2 (r + r_0)} \right| \leqq \frac{2}{r^2 r_0},</mrow>
+            </md>
+            since
+            <md>
+                |\zeta| \leqq r_0, \quad |\zeta - h| \leqq r, \quad \xi^2 + \eta^2 \leqq r^2, \quad r + r_0 \geqq r_0.
+            </md>
+            For the remaining terms in the bracket in the integrand, we have
+            <md>
+                \left| \frac{\zeta(2\zeta - h)}{r r_0 (r + r_0)} \left(\frac{1}{r r_0} + \frac{1}{r_0^2}\right) - \frac{3\zeta^2}{r_0^5} + \frac{1}{r_0^3} \right| \leqq \frac{1}{r^2 r_0} + \frac{1}{r r_0^2} + \frac{4}{r_0^3}.
+            </md>
+            Hence the integrand of <m>I_\sigma</m> is dominated by
+            <md>
+                A B r_0^\alpha \left[\frac{4}{r_0^3} + \frac{1}{r r_0^2} + \frac{3}{r^2 r_0}\right] \lt 4AB \left[\frac{1}{r_0^{3 - \alpha}} + \frac{1}{r_0^{2 - \alpha} r} + \frac{1}{r_0^{1 - \alpha} r^2}\right].
+            </md>
+            We have a right to assume <m>\alpha \lt 1</m>, for a Hölder condition with one exponent always implies one with a smaller positive exponent. Then in the part of <m>\sigma</m> in which <m>r_0 \leqq r</m>, the last written function is only increased by replacing <m>r</m> by <m>r_0</m>. That is, it is less than <m>\frac{12AB}{r_0^{3 - \alpha}}</m>. In the rest of <m>\sigma</m> it is less than <m>\frac{12AB}{r^{3 - \alpha}}</m>. Then <m>|I_\sigma|</m> is certainly less than the sum of the integrals of these two functions taken over the whole of <m>\sigma</m>, and since, by <xref ref="ch6-lemma-3" text="custom">Lemma III</xref>, the first of these integrals is the greater, we have
+            <md>
+                |I_\sigma| \lt 24AB \iiint_\sigma \frac{dV}{r_0^{3 - \alpha}}.
+            </md>
+            As this integral is convergent, and independent of <m>P</m>, it follows by <xref ref="ch6-lemma-1" text="custom">Lemma I</xref> that <m>I_\sigma</m> vanishes with the radius of <m>\sigma</m>, uniformly as to <m>P</m>. Thus <m>I</m> is continuous, and the existence of the derivative is proved. Further
+            <md>
+                \frac{\partial Z}{\partial z} = \frac{\partial^2 U}{\partial z^2} = J.
+            </md>
+        </p>
+        <p>
+            In the same way the existence of the other partial derivatives of <m>U</m> of the second order at <m>P_0</m> can be proved. In particular, we have for the <em>Laplacian</em>, <m>\nabla^2 U</m>, of <m>U</m>, the value obtained by interchanging <m>x</m>, <m>y</m>, <m>z</m> in <m>J</m>, and adding the results,
+            <md>
+                \nabla^2 U = \iiint_\Sigma \varkappa \left[\frac{3(\xi^2 + \eta^2 + \zeta^2)}{r_0^5} - \frac{3}{r_0^3}\right] dV = 0.
+            </md>
+        </p>
+        <p>
+            This is for the potential with a density satisfying a Hölder condition and vanishing at <m>P_0</m>. If we add to the distribution one of constant density throughout the sphere, we have the result holding for a distribution with continuous density in a sphere, and satisfying a Hölder condition at <m>P_0</m>: <em>the derivatives exist, and</em>
+            <md>
+                \nabla^2 U = -4\pi\varkappa(P_0).
+            </md>
+            <!-- page 156 (PDF 170) -->
+            Finally, if we add the potentials of distributions outside the sphere, nothing is contributed to the Laplacian, and the same equation holds. This differential equation, which contains Laplace's as a special case, is known as <em>Poisson's equation</em><!-- Original: footnote 1, page 156 --><fn>Poisson, <articletitle>Remarques sur une équation qui se présente dans la théorie de l'attraction des sphéroides</articletitle>. <pubtitle>Nouveau Bulletin de la Société philomathique de Paris</pubtitle>, Vol. III (1813), pp. 388<ndash/>392. See also Bacharach, <pubtitle>Geschichte der Potentialtheorie</pubtitle>, Gottingen, 1883, pp. 6<ndash/>13.<!-- The dots of the i's of this footnote have mostly not printed ("théorie", "sphéroides", "Geschichte", "Potentialtheorie"); "sphéroides" is written without a diaeresis and "Gottingen" without an umlaut, as the page shows them, though a diaeresis or umlaut may have failed to print like the i-dots. --></fn>. We sum up the results on the derivatives of second order in
+        </p>
+        <!-- Original: Theorem III -->
+        <theorem xml:id="ch6-theorem-3">
+            <statement>
+                <p>
+                    Let <m>U</m> be the potential of a distribution with piecewise continuous density <m>\varkappa</m> in a regular region <m>V</m>. Then at any interior point <m>P_0</m> of <m>V</m>, at which <m>\varkappa</m> satisfies a Hölder condition, the derivatives of second order of <m>U</m> exist and satisfy Poissons'<!-- As printed: "Poissons'"; it should be "Poisson's", as in the text before and after the theorem. --> equation
+                    <md>
+                        \nabla^2 U = -4\pi\varkappa.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The theorem leaves unmentioned the situation at boundary points of <m>V</m>. But here, in general, the derivatives of second order will not exist. It is clear that they cannot all be continuous, for as we pass from an exterior to an interior point through the boundary where <m>\varkappa</m> is not 0, <m>\nabla^2 U</m> experiences a break of <m>-4\pi\varkappa</m>.
+        </p>
+        <p>
+            Poisson's equation enables us to find the density when we know the potential.
+        </p>
+        <!-- Original: bold italic head "Exercises.", then Exercises 3 and 4, numbered on from the group above; the section ends with them. -->
+        <!-- Original: Exercise 3, § 3 -->
+        <exercise xml:id="ch6-ex-3-3">
+            <statement>
+                <p>
+                    Show that a continuous function of <m>x</m>, which has derivatives in an interval including the origin except at the origin, cannot have a derivative at the origin unless the limits of the derivatives to either side are the same at the origin. Hence show that there are cases in which the second derivatives of the potential of a volume distribution do not exist at boundary points<!-- No full stop is visible at the end of the exercise. -->
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Exercise 4, § 3 (printed "4" without a point) -->
+        <exercise xml:id="ch6-ex-3-4">
+            <statement>
+                <p>
+                    Show that a condition lighter than a Hölder condition is sufficient for the existence of the second derivative with respect to <m>z</m> of the potential of a volume distribution, namely the following. Denote by <m>\bar{\varkappa}</m> the average of the values of <m>\varkappa</m> on the circle through <m>Q</m> whose axis is the parallel to the <m>z</m>-axis through <m>P_0</m>, <em>i. e.</em> with the axes employed above,
+                    <md>
+                        \bar{\varkappa} = \frac{1}{2\pi} \int_0^{2\pi} \varkappa(r_0 \sin\vartheta' \cos\varphi, r_0 \sin\vartheta' \sin\varphi, r_0 \cos\vartheta')\, d\varphi, \qquad Q = (r_0, \vartheta', \varphi').
+                    </md>
+                    Then it is sufficient that <m>\bar{\varkappa}</m> satisfy a Hölder condition at <m>P_0</m><!-- No full stop is visible after "P_0" before "Verify". --> Verify also that the lighter condition is sufficient: there exists a continuous function <m>\delta(r)</m>, defined on some interval <m>0 \lt r \leqq a</m>, such that <m>|\bar{\varkappa}| \leqq \delta(r_0)</m>, that <m>\frac{\delta(r)}{r}</m> never increases with <m>r</m>, and that
+                    <md>
+                        \int_0^a \frac{\delta(r)}{r}\, dr
+                    </md>
+                    is convergent.
+                </p>
+            </statement>
+        </exercise>
+    </section>
+
+    <!-- page 157 (PDF 171) -->
+    <!-- Original: 4. Lemmas on Surfaces -->
+    <section xml:id="ch6-surface-lemmas">
+        <title>Lemmas on Surfaces</title>
+        <p>
+            We shall limit ourselves to distributions on regular surface elements <m>S</m>, which are subject to the further restriction that the function <m>z = f(x, y)</m>, <m>(x, y)</m> in <m>R</m>, giving the standard representation (see p. 105<!-- XREF: ch4, page 105 (PDF 119), the standard representation of a regular surface element -->), <em>shall have continuous partial derivatives of the second order in <m>R</m></em>. These are bounded in absolute value by some constant <m>M</m>.
+        </p>
+        <p>
+            The results attained will hold for regular closed surfaces which are sufficiently smooth, because the lines breaking such surfaces up into regular elements may be drawn in a variety of ways, so as to avoid any given point of the surface under investigation. Since potentials are analytic in free space, it makes no difference what the character of the surface is except in the neighborhood of the point under investigation. Thus we may conclude that our results subsist for any regular surface, provided we keep away from the edges. Certain results subsist here also, like the continuity of the potentials of surface distributions. But in the enunciation of the results we shall suppose that we are dealing with an interior point of the surface.
+        </p>
+        <p>
+            It will be convenient to have a notation for the point of the surface <m>S</m> in whose neighborhood we are investigating the potential; let it be <m>p</m>. We shall find it convenient to use a system of axes in which the <m>(\xi, \eta)</m>-plane is tangent to <m>S</m> at <m>p</m>, this point being taken as origin. If we wish then to study how the potential changes as <m>p</m> moves on <m>S</m>, it will be necessary to think of the axes as changing with <m>p</m>. Certain inequalities derived will then hold <em>uniformly as to <m>p</m></em>, when they can be expressed in terms of constants which are independent of the position of <m>p</m>, at least in a certain portion of <m>S</m>.
+        </p>
+        <p>
+            One such inequality we derive at once, and it will illustrate the idea. We have seen in <xref ref="ch4" text="custom">Chapter IV</xref>, Theorems IV and VII<!-- XREF: ch4, Theorems IV, VII --> (pages 101, 108<!-- XREF: ch4, Theorems IV, VII, pages 101 and 108 (PDF 115, 122) -->) that <m>S</m> can be broken up into a finite number of regions of triangular form, for each of which a standard representation is possible with any orientation of the axes in which the <m>\zeta</m>-axis makes an angle greater than 70<degree/> with no normal to the portion of <m>S</m> in question. Moreover, these pieces can be so taken that the normals vary in direction on each by less than 15<degree/>. If <m>p</m> is a point of such an element, and the axes are taken in the tangent and normal position at <m>p</m>, the normals over the element in which <m>p</m> lies as well as over the adjacent elements, will deviate in direction from the <m>\zeta</m>-axis by less than 30<degree/>, so that we shall have a standard representation with this position of the axes which certainly holds in a neighborhood of <m>p</m>. In fact, if <m>c</m> denotes the minimum distance between any two non-adjacent triangular elements of <m>S</m>, such a neighborhood of <m>p</m> in which the standard representation holds, will include all of <m>S</m> within a distance <m>c</m> of <m>p</m>. And <m>c</m> will be independent of the position of <m>p</m>. <em>Thus the standard
+            <!-- page 158 (PDF 172) -->
+            representation with the tangent-normal system of axes exists, uniformly as to <m>p</m>.</em>
+        </p>
+        <p>
+            More than this, the function <m>\zeta = \varphi(\xi, \eta)</m> giving the standard representation of the portion <m>S_1</m> of <m>S</m> within a sphere of radius <m>c</m> about <m>p</m> will have partial derivatives of the second order which are bounded in absolute value by a constant <m>M</m>, independent of the position of <m>p</m>. This is most easily seen by using the system of direction cosines relating the <m>(x, y, z)</m>-axes, in terms of which the defining standard representation of <m>S</m> is given, with the <m>(\xi, \eta, \zeta)</m>-axes in the tangent normal position at <m>p</m>. We may assume that both systems are right hand ones, and that they have the same origin, <m>p</m>. Then
+            <md>
+                <mrow>\xi \amp = l_1 x + m_1 y + n_1 f(x, y),</mrow>
+                <mrow>\eta \amp = l_2 x + m_2 y + n_2 f(x, y),</mrow>
+                <mrow>\zeta \amp = l_3 x + m_3 y + n_3 f(x, y).</mrow>
+            </md>
+            We know that when <m>(\xi, \eta)</m> is in the projection of <m>S</m> on the <m>(\xi, \eta)</m>-plane, these equations have a unique single-valued continuously differentiable solution <m>\zeta = \varphi(\xi, \eta)</m>, by <xref ref="ch4" text="custom">Chapter IV</xref>, Theorem VII<!-- XREF: ch4, Theorem VII -->, (p. 108<!-- XREF: ch4, Theorem VII, page 108 (PDF 122) -->). And it is shown in the works on the Calculus<!-- Original: footnote 1, page 158 --><fn>See, for instance, Osgood, <pubtitle>Advanced Calculus</pubtitle>, Chapter V, especially § 9.</fn> that the derivatives of <m>\varphi</m> are computed by the ordinary rules for implicit functions. Keeping in mind that in the determinant of the direction cosines, any element is equal to its cofactor, we find
+            <!-- "cofactor" is divided "co-" / "factor" at the line end; the chapter does not print the word elsewhere. -->
+            <md>
+                \frac{\partial^2 \zeta}{\partial \xi^2} = -\frac{(m_2 + n_2 f_y)^2 f_{xx} - 2(m_2 + n_2 f_y)(l_2 + n_2 f_x) f_{xy} + (l_2 + n_2 f_x)^2 f_{yy}}{(l_3 f_x + m_3 f_y - n_3)^3}.
+            </md>
+            As <m>f_x</m>, <m>f_y</m> are continuous in the closed region <m>R</m>, they are bounded in absolute value, say by <m>N</m>, and the derivatives of <m>f</m> of the second order are bounded by <m>M_1</m>. As to the denominator, it is the cube of the cosine of the angle between the normal to <m>S_1</m> and the <m>\zeta</m>-axis, multiplied by <m>\sqrt{1 + f_x^2 + f_y^2}</m><!-- The radical is printed short, with no bar over the radicand; it covers the whole sum 1 + f_x^2 + f_y^2, the factor that turns the cosine into the denominator above. --> and as this angle never exceeds 30<degree/>, the denominator is never less in absolute value than <m>\left(\frac{\sqrt{3}}{2}\right)^3</m>. Hence
+            <md>
+                \left| \frac{\partial^2 \zeta}{\partial \xi^2} \right| \leqq 4(1 + N) M_1 \left(\frac{2}{\sqrt{3}}\right)^3,
+            </md>
+            a quantity independent of <m>p</m>, which we call <m>M</m>. Exactly the same considerations apply to the other two derivatives of <m>\zeta</m> of second order, the same constant <m>M</m> being available.
+        </p>
+        <p>
+            We may now enunciate
+        </p>
+        <!-- Original: Lemma V -->
+        <lemma xml:id="ch6-lemma-5">
+            <statement>
+                <p>
+                    If <m>S_1</m> be the portion of <m>S</m> in a sphere of radius <m>c</m> about <m>p</m>, and if <m>\zeta = \varphi(\xi, \eta)</m> is the equation of <m>S_1</m> referred to axes tangent and normal to <m>S</m> at <m>p</m>, then
+                    <md>
+                        |\zeta| \leqq M(\xi^2 + \eta^2),
+                    </md>
+                    for all points of <m>S_1</m>, where <m>M</m> is independent of <m>p</m>.
+                </p>
+            </statement>
+        </lemma>
+        <!-- page 159 (PDF 173) -->
+        <p>
+            We have merely to expand the function <m>\zeta = \varphi(\xi, \eta)</m> in a Taylor series about the origin, with remainder, remembering that the linear terms<!-- The words "linear terms" are damaged in the print ("lineaı", "t-rms"). --> vanish because of the position of the axes:
+            <md>
+                \zeta = \frac{1}{2}\left[\overline{\varphi}_{\xi\xi}\, \xi^2 + 2\overline{\varphi}_{\xi\eta}\, \xi\eta + \overline{\varphi}_{\eta\eta}\, \eta^2\right].
+            </md>
+            Hence, using the bound <m>M</m> for the derivatives, and <xref ref="ch6-lemma-4" text="custom">Lemma IV</xref> (a), we have
+            <md>
+                |\zeta| \leqq M(\xi^2 + \eta^2)
+            </md>
+            and the required inequality is established.
+        </p>
+        <p>
+            The density, <m>\sigma = \sigma(q)</m>, of a surface distribution on <m>S</m> at a point <m>q</m> may be regarded as a function of <m>\xi</m> and <m>\eta</m>, namely the coördinates of the projection of <m>q</m> on the <m>(\xi, \eta)</m>-plane. Let <m>\gamma</m> denote the angle between the normal at <m>q</m> and the <m>\zeta</m>-axis, <em>i. e.</em> the normal at <m>p</m>. We then have
+        </p>
+        <!-- Original: Lemma VI -->
+        <lemma xml:id="ch6-lemma-6">
+            <statement>
+                <p>
+                    If <m>\sigma</m> satisfies a Hölder condition at <m>p</m>, the function <m>\sigma\sec\gamma</m> also satisfies a Hölder condition at <m>p</m>. If <m>\sigma</m> satisfies a uniform Hölder condition on a portion of <m>S</m>, then <m>\sigma\sec\gamma</m> satisfies a Hölder condition, uniformly as to <m>p</m>.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            As <m>\sec\gamma</m>, that is, <m>\sqrt{1 + \varphi_\xi^2 + \varphi_\eta^2}</m>, has bounded derivatives at points of <m>S</m> in the sphere of radius <m>c</m> about <m>p</m>, it satisfies a Hölder condition at <m>p</m> with exponent <m>\alpha = 1</m>. Let <m>c</m> be less than one, and less than the smaller of the two values, one of which assures the standard representation of the portion <m>S_1</m> of <m>S</m> within a sphere of radius <m>c</m> about <m>p</m>, and the other of which assures the inequality of the Hölder condition. Then, since <m>\gamma = 0</m> at <m>p</m>,
+            <md>
+                <mrow>|\sigma(q)\sec\gamma - \sigma(p)\sec 0| \amp = |[\sigma(q) - \sigma(p)]\sec\gamma + \sigma(p)[\sec\gamma - \sec 0]|</mrow>
+                <mrow>\amp \leqq \sec 30^\circ A r^\alpha + \max|\sigma| A' r, \quad r = \overline{pq}.</mrow>
+            </md>
+            If <m>\beta</m> is the smaller of the two numbers <m>\alpha</m> and 1, then since <m>r \leqq 1</m>, <m>r^\beta \geqq r^\alpha</m>, <m>r^\beta \geqq r</m>, and
+            <md>
+                |\sigma(q)\sec\gamma - \sigma(p)\sec 0| \leqq A'' r^\beta \quad \text{for } r \leqq c.
+            </md>
+        </p>
+        <p>
+            Thus the Hölder condition obtains. Moreover, in any region in which the Hölder condition on <m>\sigma</m> is uniform, all the constants involved are independent of the position of <m>p</m>. Thus the lemma is established.
+        </p>
+        <!-- Original: italic run-in head "Remark." -->
+        <paragraphs xml:id="ch6-remark-projection">
+            <title>Remark</title>
+            <p>
+                In the inequality for the Hölder condition, we may replace <m>r</m> by its projection <m>r'</m> on the <m>(\xi, \eta)</m>-plane if we wish. As
+                <md>
+                    r^2 = \xi^2 + \eta^2 + \zeta^2 = r'^2 + \zeta^2 \leqq r'^2 (1 + M^2 r'^2) \leqq r'^2 (1 + M^2 c^2),
+                </md>
+                we should only have to replace <m>A''</m> by the constant
+                <md>
+                    A'' (1 + M^2 c^2)^{\beta/2}.
+                </md>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 160 (PDF 174) -->
+    <!-- Original: 5. The Potentials of Surface Distributions -->
+    <section xml:id="ch6-surface-potentials">
+        <title>The Potentials of Surface Distributions</title>
+        <p>
+            Let <m>S</m> denote a surface subject to the restrictions of the last section, and let the density be piecewise continuous on <m>S</m>; that is, let it be a piecewise continuous function of the coördinates <m>x</m> and <m>y</m> of the projection of <m>q</m> on the <m>(x, y)</m>-plane of the standard representation of <m>S</m>, in the region <m>R</m>. We consider the potential
+            <md>
+                U = \iint_S \frac{\sigma}{r^3}\, dS = \iint_{S'} \sigma\sec\gamma \frac{1}{r^3}\, dS',
+            </md>
+            <!-- As printed: both integrands have r^3 in the denominator; the potential of the surface distribution is the integral of σ/r, so it should probably read σ/r and σ sec γ (1/r). Zoomed at 500 dpi: the exponent 3 is clear in both. -->
+            where <m>S'</m> is the projection of <m>S</m> on the <m>(x, y)</m>-plane of the standard representation of <m>S</m> as a whole. As the distance <m>r</m> between <m>P(x, y, z)</m> and the variable point <m>q(\xi, \eta, \zeta)</m> of <m>S</m> is never less than its projection <m>r'</m> on the <m>(x, y)</m>-plane, we see at once that the integral for <m>U</m> is convergent, by the Lemmas <xref ref="ch6-lemma-2" text="custom">II</xref> and <xref ref="ch6-lemma-3" text="custom">III</xref> (b). And by reasoning similar to that applied to the volume distributions, we see that <m>U</m> is continuous. This holds for boundary points of <m>R</m> as well as for interior points, for we may extend the region <m>S'</m>, defining <m>\sigma</m> as 0 at the points annexed. Thus we have
+        </p>
+        <!-- Original: Theorem IV -->
+        <theorem xml:id="ch6-theorem-4">
+            <statement>
+                <p>
+                    The potential <m>U</m> of the given surface distribution exists at the points of <m>S</m>, and is continuous throughout space.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: italic run-in head "Tangential derivatives." -->
+        <paragraphs xml:id="ch6-tangential-derivatives">
+            <title>Tangential derivatives</title>
+            <p>
+                In investigating the derivatives of <m>U</m>, we shall make use of the tangent-normal system of axes. Restricting ourselves to a portion of <m>S</m> contained in a sphere of radius <m>c</m> about one of its points <m>p</m>, we have for any tangent-normal position of the axes, a single representation for the whole of this piece. As the potential of the rest of <m>S</m> is analytic in a neighborhood of <m>p</m>, we may neglect it, and assume once and for all that the whole of <m>S</m> is given by a function <m>\zeta = \varphi(\xi, \eta)</m> having the properties derived in the last section, for axes tangent and normal to <m>S</m> at any of its points.
+            </p>
+            <figure xml:id="ch6-figure-21">
+                <!-- Original: Fig. 21, at the left of the next paragraph. The printed label "Fig. 21." stands inside the drawing beside the x-axis and is part of the crop. -->
+                <caption/>
+                <image source="ch6-figure-21" width="34%">
+                    <description>
+                    <p>Axes <m>x</m>, <m>y</m>, <m>z</m> drawn in perspective from the point <m>p</m> of a curved surface <m>S</m>, whose projection <m>S'</m> on the <m>(x, y)</m>-plane is drawn below it; a short stroke at <m>p</m> is labelled <m>n</m>. The point <m>P</m> lies on the <m>z</m>-axis. A point <m>q</m> of <m>S</m> is joined to <m>P</m> by a segment labelled <m>r</m>; a segment labelled <m>\varrho</m> runs from <m>P</m> to the foot of <m>q</m> in the plane, a segment labelled <m>r'</m> from <m>p</m> to that foot, and the vertical from the foot to <m>q</m> is labelled <m>\zeta</m>. The printed label <q>Fig. 21.</q> stands beside the <m>x</m>-axis inside the picture.</p>
+                </description>
+                </image>
+            </figure>
+            <p>
+                We first investigate the derivatives of <m>U</m> taken in any fixed direction parallel to the tangent plane at <m>p</m>, an interior point of <m>S</m>. We choose the <m>x</m>-axis in this direction, and the <m>y</m>-axis in a perpendicular tangent direction (<xref ref="ch6-figure-21" text="custom">fig. 21</xref>). Let <m>P</m> be a point of the <m>z</m>-axis. Then, for <m>z \neq 0</m>.
+                <md>
+                    <mrow>\frac{\partial U}{\partial x} = \iint_S \sigma \frac{\xi}{r^3}\, dS = \iint_{S'} \sigma\sec\gamma \frac{\xi}{r^3}\, dS',</mrow>
+                    <mrow>r^2 = \xi^2 + \eta^2 + (\zeta - z)^2 = r'^2 + (\zeta - z)^2,</mrow>
+                </md>
+                <m>r'</m> being the projection of <m>r</m> on the <m>(x, y)</m>-plane. We are interested in the existence of a limit for this derivative as <m>z</m> approaches 0.
+            </p>
+            <p>
+                In the first place, the mere continuity of <m>\sigma</m> is insufficient to insure the existence of such a limit (see <xref ref="ch6-ex-5" text="custom">the Exercise, below</xref>). We shall therefore
+                <!-- page 161 (PDF 175) -->
+                impose upon <m>\sigma</m> a Hölder condition. We shall show that the limit then exists, following the method used in <xref ref="ch6-volume-potentials"/> to prove the continuity of certain integrals. Let <m>\sigma'</m> be a small circle in the <m>(x, y)</m>-plane about <m>p</m>. If we write
+                <md>
+                    \frac{\partial U}{\partial x} = I + J, \quad I = \iint_{\sigma'} \sigma\sec\gamma \frac{\xi}{r^3}\, dS', \quad J = \iint_{S' - \sigma'} \sigma\sec\gamma \frac{\xi}{r^3}\, dS',
+                </md>
+                then for any fixed <m>\sigma'</m>, <m>J</m> is continuous, and if <m>\varepsilon \gt 0</m> be given, there will be a <m>\delta</m> such that for <m>0 \lt |z_1| \lt \delta</m>, <m>0 \lt |z_2| \lt \delta</m>. <m>|J(z_2) - J(z_1)| \lt \frac{\varepsilon}{3}</m>.<!-- The page prints a full stop, not a comma, after the second "< δ". --> Consequently, if we can show that <m>\sigma'</m> can be taken so small that <m>|I| \lt \frac{\varepsilon}{3}</m>, independently of <m>z</m>, it will follow that for <m>0 \lt |z_1| \lt \delta</m>, <m>0 \lt |z_2| \lt \delta</m>,
+                <md>
+                    \left| \left(\frac{\partial U}{\partial x}\right)_{z_1} - \left(\frac{\partial U}{\partial x}\right)_{z_2} \right| \lt \varepsilon.
+                </md>
+                This is the Cauchy condition for the existence of a limit.
+            </p>
+            <p>
+                To prove the desired property of <m>I</m>, we write <m>I = I_1 + I_2</m>, where
+                <md>
+                    I_1 = \sigma(p) \iint_{\sigma'} \frac{\xi}{r^3}\, dS', \quad I_2 = \iint_{\sigma'} [\sigma(q)\sec\gamma - \sigma(p)] \frac{\xi}{r^3}\, dS'.
+                </md>
+                The first we compare with
+                <md>
+                    \sigma(p) \iint_{\sigma'} \frac{\xi}{\varrho^3}\, dS', \quad \varrho^2 = \xi^2 + \eta^2 + z^2 = r'^2 + z^2.
+                </md>
+                This is 0, since the integrand has equal and opposite values at <m>(\xi, \eta)</m> and <m>(-\xi, \eta)</m>. Hence
+                <md>
+                    I_1 = \sigma(p) \iint_{\sigma'} \xi \left(\frac{1}{r^3} - \frac{1}{\varrho^3}\right) dS' = \sigma(p) \iint_{\sigma'} \frac{\xi\zeta(2z - \zeta)}{r\varrho(r + \varrho)} \left[\frac{1}{r^2} + \frac{1}{r\varrho} + \frac{1}{\varrho^2}\right] dS'.
+                </md>
+                And so, since <m>|\xi| \leqq r'</m>, <m>|\zeta| \leqq M r'^2</m>, by <xref ref="ch6-lemma-5" text="custom">Lemma V</xref>, <m>|2z - \zeta| \leqq r + \varrho</m>, <m>r \geqq r'</m>, <m>\varrho \geqq r'</m>,
+                <md>
+                    |I_1| \leqq \max|\sigma| \iint_{\sigma'} \frac{dS'}{r'}.
+                </md>
+                This integral is convergent, and so vanishes with <m>\sigma'</m>, by Lemmas <xref ref="ch6-lemma-3" text="custom">III</xref> (b) and <xref ref="ch6-lemma-1" text="custom">I</xref>.
+            </p>
+            <p>
+                As to <m>I_2</m>, <xref ref="ch6-lemma-6" text="custom">Lemma VI</xref> enables us to write at once
+                <md>
+                    |I_2| \leqq A \iint_{\sigma'} \frac{dS'}{r'^{2 - \alpha}},
+                </md>
+                and this also approaches 0 with the radius of <m>\sigma'</m>. The existence of the limit of the tangential derivative of <m>U</m> is thus assured. Moreover, a
+                <!-- page 162 (PDF 176) -->
+                review of the steps will show that if a uniform Hölder condition obtains for the density on a certain portion of <m>S</m>, closed, and containing no boundary points of <m>S</m>, the inequalities obtained can be made independent of the position of <m>p</m>. We thus arrive at
+            </p>
+        </paragraphs>
+        <!-- Original: Theorem V -->
+        <theorem xml:id="ch6-theorem-5">
+            <statement>
+                <p>
+                    If the density <m>\sigma</m> of the surface distribution on <m>S</m> satisfies a Hölder condition at <m>p</m>, the derivative of <m>U</m> at <m>P</m>, in the direction of any tangent to <m>S</m> at <m>p</m>, approaches a limit as <m>P</m>, approaches <m>p</m> along the normal. If the Hölder condition holds uniformly over a closed portion of <m>S</m> which contains no boundary points of <m>S</m>, the limits of such derivatives are approached uniformly as to <m>p</m> on such a portion.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: bold italic head "Exercise.", one unnumbered exercise in small type; the text of the section continues after it. -->
+        <exercise xml:id="ch6-ex-5">
+            <statement>
+                <p>
+                    Let <m>S</m> denote the surface of a plane circular lamina, in the <m>(x, y)</m>-plane, the origin being at the center. At <m>P(0, 0, z)</m>,
+                    <md>
+                        \frac{\partial U}{\partial x} = \iint_S \sigma \frac{\xi}{r^3}\, dS' = \iint_S \sigma \frac{r' \cos\varphi}{r^3}\, r'\, dr'\, d\varphi.
+                    </md>
+                    For <m>\sigma</m>, let us take a product <m>\sigma = f(r')\cos\varphi</m>, where <m>f(r')</m> is never negative. Then, as <m>r^2 = r'^2 + z^2</m> is independent of <m>\varphi</m>, we can carry out the integration with respect to <m>\varphi</m>, and we find
+                    <md>
+                        \frac{\partial U}{\partial x} \geqq \pi \int_{\frac{a}{2^m}}^{a} \frac{f(r') r'^2\, dr'}{(r'^2 + z^2)^{3/2}} = \pi \sum_{n = 1}^{m} \int_{\frac{a}{2^n}}^{\frac{a}{2^{n-1}}} \frac{f(r') r'^2\, dr'}{(r'^2 + z^2)^{3/2}},
+                    </md>
+                    if <m>a</m> is the radius of the lamina. Show that if <m>f(r')</m> is continuous and approaches 0 at the origin, but exceeds <m>\frac{1}{n}</m> in the interval <m>\left(\frac{a}{2^{n+1}}, \frac{a}{2^n}\right)</m>, the above sum can be made arbitrarily great by taking <m>m</m> large enough and <m>|z|</m> small enough. Thus, continuity of the density is not enough to insure the existence of a limit for the tangential derivative.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: italic run-in head "Normal Derivatives." -->
+        <paragraphs xml:id="ch6-normal-derivatives-simple">
+            <title>Normal Derivatives</title>
+            <p>
+                The study of the normal derivatives is simpler. At first, in addition to the piecewise continuity of <m>\sigma</m>, we shall assume simply that <m>\sigma</m> is continuous at <m>p</m>. With the same position of the axes (<xref ref="ch6-figure-21" text="custom">fig. 21</xref>), and <m>P</m> on the normal through <m>p</m>, we have, for <m>z \neq 0</m>,
+                <md>
+                    \frac{\partial U}{\partial z} = \iint_S \sigma \frac{\zeta - z}{r^3}\, dS = \iint_{S'} \sigma\sec\gamma \frac{\zeta - z}{r^3}\, dS'.
+                </md>
+                Consider, as a basis of comparison, the potential <m>U'</m> of the plane lamina, occupying the area <m>S'</m> of the projection of <m>S</m>, with density <m>\sigma\sec\gamma</m>:
+                <md>
+                    \frac{\partial U'}{\partial z} = -\iint_{S'} \sigma\sec\gamma \frac{z}{\varrho^3}\, dS' = I_1 + I_2, \quad \varrho^2 = \xi^2 + \eta^2 + z^2,
+                </md>
+                where
+                <md>
+                    I_1 = -\iint_{\sigma'} \sigma\sec\gamma \frac{z}{\varrho^3}\, dS', \quad I_2 = -\iint_{S' - \sigma'} \sigma\sec\gamma \frac{z}{\varrho^3}\, dS',
+                </md>
+                <!-- page 163 (PDF 177) -->
+                <m>\sigma'</m> being a small circle about the origin. For fixed <m>\sigma'</m>, <m>I_2</m> is continuous in <m>z</m>, uniformly as to <m>p</m>, and vanishes for <m>z = 0</m>. <m>I_1</m> can be written, using a mean value of <m>\sigma\sec\gamma</m>,
+                <md>
+                    I_1 = -\iint_\Omega \sigma\sec\gamma\, d\Omega = -\overline{\sigma\sec\gamma}\, \Omega,
+                </md>
+                <m>\Omega</m> being the solid angle subtended at <m>P(0, 0, z)</m> by the surface of the circle <m>\sigma'</m>, counted as positive if <m>z \gt 0</m>, and negative if <m>z \lt 0</m>. The limit of <m>\Omega</m>, as <m>z</m> approaches 0 from above is <m>2\pi</m>, and as <m>z</m> approaches 0 from below, is <m>-2\pi</m>. If <m>\varepsilon \gt 0</m> is given, we restrict <m>\sigma'</m> so that for <m>q</m> in <m>\sigma'</m>,
+                <md>
+                    |\sigma(q)\sec\gamma - \sigma(p)| \lt \frac{\varepsilon}{6\pi},
+                </md>
+                and then, with <m>\sigma'</m> fixed, we select <m>\delta \gt 0</m> so that for <m>0 \lt z \lt \delta</m>,
+                <md>
+                    |\Omega - 2\pi| \lt \frac{\varepsilon}{3\max|\sigma(q)\sec\gamma|}.
+                </md>
+                Then
+                <md>
+                    <mrow>|I_1 + 2\pi\sigma(p)| = |\overline{\sigma\sec\gamma}\, \Omega - 2\pi\sigma(p)|</mrow>
+                    <mrow>= \overline{\sigma(q)\sec\gamma}\, (\Omega - 2\pi) + 2\pi[\overline{\sigma(q)\sec\gamma} - \sigma(p)] \lt \frac{2}{3}\varepsilon.</mrow>
+                </md>
+                <!-- The mean-value bars in these two lines are broken in the print (they show over parts of "σ sec γ" and "σ(q) sec γ"); each is read as one bar over the whole product. -->
+                If we further restrict <m>|z|</m>, if necessary, so that <m>I_2</m> differs from its limit, 0, by less than <m>\frac{\varepsilon}{3}</m>, we see that
+                <md>
+                    \left| \frac{\partial U'}{\partial z} + 2\pi\sigma(p) \right| \lt \varepsilon.
+                </md>
+                Thus the derivative of <m>U'</m> with respect to <m>z</m> approaches the limit <m>-2\pi\sigma(p)</m> as <m>P</m> approaches <m>p</m> along the positive <m>z</m>-axis. Similarly, it approaches <m>+2\pi\sigma(p)</m> as <m>P</m> approaches <m>p</m> along the negative <m>z</m>-axis. It is readily verified that the approach is uniform with respect to <m>p</m> in any closed portion of <m>S</m>, including none of the boundary points, in which <m>\sigma</m> is continuous.
+            </p>
+            <p>
+                We now return to the potential <m>U</m> of the curved lamina, and consider the difference
+                <md>
+                    <mrow>\frac{\partial U}{\partial z} - \frac{\partial U'}{\partial z} \amp = \iint_{S'} \sigma\sec\gamma \left[\frac{\zeta - z}{r^3} + \frac{z}{\varrho^3}\right] dS'</mrow>
+                    <mrow>\amp = \iint_{S'} \sigma\sec\gamma \left[\frac{\zeta}{r^3} - z\left(\frac{1}{r^3} - \frac{1}{\varrho^3}\right)\right] dS'.</mrow>
+                </md>
+                According to the usual reasoning, this integral is continuous at <m>z = 0</m>, if the integral extended over a small circle <m>\sigma'</m> about <m>p</m> vanishes with <m>\sigma'</m>, uniformly as to <m>P</m>. But this can be shown just as was the similar fact with respect to an integral arising in connection with the tangential derivatives.
+            </p>
+            <!-- page 164 (PDF 178) -->
+            <p>
+                Thus the difference of the derivatives of <m>U</m> and <m>U'</m> coincides with an integral which is continuous in <m>z</m>. The value of this integral for <m>z = 0</m> is
+                <md>
+                    \iint_{S'} \sigma\sec\gamma \frac{\zeta}{r^3}\, dS' = \iint_S \sigma \frac{\zeta}{r^3}\, dS = \iint_S \sigma \left(\frac{\partial}{\partial z}\frac{1}{r}\right)_p dS,
+                </md>
+                which integral is obviously convergent, since <m>\left|\frac{\zeta}{r^3}\right| \leqq \frac{M}{r'}</m>. Hence we have for the limits of <m>\frac{\partial U'}{\partial z}</m><!-- As printed: the text has ∂U'/∂z, but the limits found in the display are those of ∂U/∂z, the derivative of the potential of the curved lamina; it should probably read ∂U/∂z. --> as <m>z</m> approaches 0 from above and below respectively,
+                <md>
+                    \left(\frac{\partial U}{\partial z}\right)_+ + 2\pi\sigma(p) = \left(\frac{\partial U}{\partial z}\right)_- - 2\pi\sigma(p) = \iint_S \sigma \left(\frac{\partial}{\partial z}\frac{1}{r}\right)_p dS.
+                </md>
+                The limits are approached uniformly as to <m>p</m> for any closed interior portion of <m>S</m> on which <m>\sigma</m> is continuous. We now express the results in terms free from any system of axes. Let <m>n</m> denote the direction of the normal to <m>S</m>, in the sense agreed upon as positive. By the derivative of <m>\frac{1}{r}</m> with respect to <m>n</m>, we mean the derivative at a point of <m>S</m>, in the direction of the positive normal, the coördinates <m>x</m>, <m>y</m>, <m>z</m> of <m>P</m> being the variables.
+            </p>
+        </paragraphs>
+        <!-- Original: Theorem VI -->
+        <theorem xml:id="ch6-theorem-6">
+            <statement>
+                <p>
+                    If the density <m>\sigma</m> of the distribution on <m>S</m> is continuous at <m>p</m>, the normal derivative of the potential <m>U</m> approaches limits as <m>P</m> approaches <m>p</m> along the normal to <m>S</m> at <m>p</m> from either side. These limits are
+                    <md>
+                        <mrow>\frac{\partial U}{\partial n_+} \amp = -2\pi\sigma(p) + \iint_S \sigma \frac{\partial}{\partial n}\frac{1}{r}\, dS,</mrow>
+                        <mrow>\frac{\partial U}{\partial n_-} \amp = +2\pi\sigma(p) + \iint_S \sigma \frac{\partial}{\partial n}\frac{1}{r}\, dS.</mrow>
+                    </md>
+                    These limits are approached uniformly as to <m>p</m> on any closed portion of <m>S</m>, containing no boundary points of <m>S</m>, on which the density is continuous.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Subtracting the second limit from the first, we have
+            <md>
+                \frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-} = -4\pi\sigma.
+            </md>
+            The significance of this equation is that it enables us to determine the density when we know the potential, or even if we know only the normal derivatives of the potential, or the normal components of the force.
+        </p>
+        <!-- Original: italic run-in head "Derivatives in any Direction." -->
+        <paragraphs xml:id="ch6-derivatives-any-direction">
+            <title>Derivatives in any Direction</title>
+            <p>
+                Since the derivative of <m>U</m> in any fixed direction is a homogeneous linear function of the derivatives in the direction of two tangents and a normal, it follows that any such derivative approaches a limit along the normal at a point <m>p</m> where the density
+                <!-- page 165 (PDF 179) -->
+                satisfies a Hölder condition. And more, that if <m>S_1</m> is a closed part of <m>S</m> not containing boundary points of <m>S</m>, on which the density satisfies a uniform Hölder condition, the derivative on <m>U</m> in a fixed direction approaches its limits uniformly along normals at all points of <m>S_1</m>. We shall now prove
+            </p>
+        </paragraphs>
+        <!-- Original: Theorem VII -->
+        <theorem xml:id="ch6-theorem-7">
+            <statement>
+                <p>
+                    Let <m>\sigma</m> satisfy a Hölder condition uniformly on <m>S</m>. Let <m>V</m> be a closed region of space partly bounded by <m>S</m>, but containing no boundary points of <m>S</m>, and such that a point <m>P</m> can approach <m>S</m> from only one side while remaining in <m>V</m>. Then the potential <m>U</m> of the distribution of density <m>\sigma</m> on <m>S</m> is continuously differentiable in <m>V</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We recall that this means (see p. 113<!-- XREF: ch4, page 113 (PDF 127), the definition of a function continuously differentiable in a closed region -->) that if any one of the partial derivatives of <m>U</m>, say
+            <md>
+                F(P) = \frac{\partial U}{\partial x},
+            </md>
+            is defined on <m>S</m> in terms of its limiting values, then <m>F(P)</m> is continuous in the closed region <m>V</m>. Now we have seen in the previous chapter that <m>F(P)</m> is continuous at all points of free space, and such are all points of <m>V</m> except those on <m>S</m>. So it only remains to verify<!-- Original: footnote 1, page 165 --><fn>Such verification is needed. The mere fact that a function, continuous in an open region bounded by a surface <m>S</m>, approaches continuous limiting values along normals, does not guarantee that the function is continuous at points of <m>S</m>. A simple example illustrating this situation in two dimensions is given by <m>F(P) = \dfrac{2xy}{(x^2 + y^2)}</m>. The important element in the present case is that the approach along the normals is uniform.<!-- The formula is set on a line of its own at the start of the footnote's last line but one, followed by the text; inline here, as a footnote holds no display. --></fn> that <m>F(P)</m> is continuous at each point <m>p</m> of <m>S</m>.
+        </p>
+        <p>
+            We observe first that there is a sphere <m>\sigma_1</m> about <m>p</m>, such that the points of <m>V</m> within <m>\sigma_1</m> are simply covered by the normals to <m>S</m> at points near <m>p</m>. This fact is a consequence of the theorem on implicit functions<!-- Original: footnote 2, page 165 --><fn>See Osgood, <pubtitle>Lehrbuch der Funktionentheorie</pubtitle>, Chap. II, § 5.</fn>. Let <m>X</m>, <m>Y</m>, <m>Z</m>, be the coördinates of a point <m>P</m> of <m>V</m>, referred to axes tangent and normal to <m>S</m> at <m>p</m>. The equations of the normal at the point <m>(\xi, \eta, \zeta)</m> of <m>S</m> are
+            <md>
+                \frac{x - \xi}{-\varphi_\xi} = \frac{y - \eta}{-\varphi_\eta} = \frac{z - \varphi(\xi, \eta)}{1},
+            </md>
+            where <m>\zeta = \varphi(\xi, \eta)</m> is the equation of <m>S</m> referred to those axes. The normal will pass through <m>(X, Y, Z)</m> provided
+            <!-- Original: (1), set at the left between the two lines -->
+            <md>
+                <mrow xml:id="ch6-eq-1" number="yes">X \amp = \xi - \varphi_\xi (Z - \varphi),</mrow>
+                <mrow>Y \amp = \eta - \varphi_\eta (Z - \varphi).</mrow>
+            </md>
+            We wish to know that these equations have exactly one solution <m>(\xi, \eta)</m> for each set of values of <m>X</m>, <m>Y</m>, <m>Z</m>, at least in some neighborhood of the origin. Now they have the solution <m>(0, 0)</m> when <m>X = Y = Z = 0</m>, and
+            <!-- page 166 (PDF 180) -->
+            because <m>\varphi(\xi, \eta)</m> has continuous partial derivatives of the second order, the functional determinant
+            <md>
+                \begin{vmatrix} \dfrac{\partial X}{\partial \xi}, \amp \dfrac{\partial Y}{\partial \xi} \\[1ex] \dfrac{\partial X}{\partial \eta}, \amp \dfrac{\partial Y}{\partial \eta} \end{vmatrix} = \begin{vmatrix} 1 - \varphi_{\xi\xi}(Z - \varphi) + \varphi_\xi^2, \amp -\varphi_{\xi\eta}(Z - \varphi) + \varphi_\xi\varphi_\eta \\[1ex] -\varphi_{\xi\eta}(Z - \varphi) + \varphi_\xi\varphi_\eta, \amp 1 - \varphi_{\eta\eta}(Z - \varphi) + \varphi_\eta^2 \end{vmatrix}
+            </md>
+            is continuous in the neighborhood of <m>p</m>, and reduces to 1 when all the variables vanish. Thus the hypotheses of the theorem on implicit functions are satisfied, and there is a neighborhood <m>N_1</m> and a neighborhood <m>N_2</m> of the origin such that when <m>(X, Y, Z)</m> is in <m>N_1</m>, there is one and only one solution <m>(\xi, \eta)</m> of the equations <xref ref="ch6-eq-1"/> in the neighborhood <m>N_2</m>. Any sphere <m>\sigma_1</m> about <m>p</m> and lying in <m>N_1</m> will serve our purpose.
+        </p>
+        <p>
+            Now let <m>\sigma_1</m> be diminished, if necessary, so that the difference between the value of <m>F(P)</m> at any point <m>P</m> of <m>V</m> in <m>\sigma_1</m> differs from its limit at the foot of the normal through <m>P</m> by less than <m>\frac{\varepsilon}{3}</m>. This is possible because of the uniformity of the approach of <m>F(P)</m> to its limiting values along normals to <m>S</m>. About a point of the normal at <m>p</m> we construct a sphere <m>\sigma_2</m>, interior to <m>V</m> and to <m>\sigma_1</m>, such that within it, <m>F(P)</m> varies by less than <m>\frac{\varepsilon}{3}</m>. It follows that within the region covered by the normals to <m>S</m>, corresponding to the neighborhood <m>N_2</m>, and meeting <m>\sigma_2</m>, <m>F(P)</m> differs from <m>F(p)</m> by less than <m>\varepsilon</m>. As the reasoning holds for any <m>\varepsilon \gt 0</m>, <m>F(P)</m> is continuous at <m>p</m>, as was to be proved.
+        </p>
+    </section>
+
+    <!-- Original: 6. The Potentials of Double Distributions -->
+    <section xml:id="ch6-double-potentials">
+        <title>The Potentials of Double Distributions</title>
+        <p>
+            We consider surfaces <m>S</m> subject to the conditions imposed in <xref ref="ch6-surface-lemmas"/>, and moments <m>\mu</m> which are piecewise continuous. We study the potential of the double distribution
+            <md>
+                U = \iint_S \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS = \iint_{S'} \mu\sec\gamma \frac{\partial}{\partial\nu}\frac{1}{r}\, dS',
+            </md>
+            <m>S'</m> being the projection of <m>S</m> on the <m>(\xi, \eta)</m>-plane. Here, if <m>\cos\alpha</m>, <m>\cos\beta</m>, <m>\cos\gamma</m> are the direction cosines of the normal to <m>S</m> at <m>q(\xi, \eta, \zeta)</m>, the normal derivative means
+            <md>
+                \frac{\partial}{\partial\nu}\frac{1}{r} = \left(\frac{\partial}{\partial\xi}\frac{1}{r}\right)\cos\alpha + \left(\frac{\partial}{\partial\eta}\frac{1}{r}\right)\cos\beta + \left(\frac{\partial}{\partial\zeta}\frac{1}{r}\right)\cos\gamma,
+            </md>
+            and as
+            <md>
+                \frac{\cos\alpha}{\varphi_\xi} = \frac{\cos\beta}{\varphi_\eta} = \frac{\cos\gamma}{-1},
+            </md>
+            this may be written
+            <!-- Original: (2) -->
+            <md xml:id="ch6-eq-2" number="yes">
+                \frac{\partial}{\partial\nu}\frac{1}{r} = \frac{(z - \zeta) - (x - \xi)\varphi_\xi - (y - \eta)\varphi_\eta}{r^3} \cos\gamma.
+            </md>
+        </p>
+        <!-- page 167 (PDF 181) -->
+        <p>
+            We notice first that <m>U</m> has a meaning when <m>P</m> is a point of <m>S</m>. For, taking <m>x = y = z = 0</m>,
+            <md>
+                U = -\iint_{S'} \mu \frac{\zeta - \varphi_\xi \xi - \varphi_\eta \eta}{r^3}\, dS'.
+            </md>
+            If we apply the law of the mean for functions of two variables to the numerator of the integrand, remembering that <m>\varphi_\xi</m> and <m>\varphi_\eta</m> vanish at the origin, and that <m>\varphi_{\xi\xi}</m>, <m>\varphi_{\xi\eta}</m>, <m>\varphi_{\eta\eta}</m> are bounded in absolute value by <m>M</m>, we find that the numerator is bounded in absolute value by <m>M(\xi^2 + \eta^2) = M r'^2</m>. The integral is therefore convergent, by Lemmas <xref ref="ch6-lemma-2" text="custom">II</xref> and <xref ref="ch6-lemma-3" text="custom">III</xref> (b). The potential <m>U</m> is defined on <m>S</m> by the integral which represents it elsewhere, this integral, although improper, being convergent.
+        </p>
+        <p>
+            However, <m>U</m>, thus defined, is discontinuous at the points of <m>S</m>, experiencing a finite break there <mdash/> unless the density happens to vanish at the point of <m>S</m> considered. The problem can at once be reduced to the problem of simple distributions. For, the derivatives of <m>\frac{1}{r}</m> with respect to <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> being the negatives of those with respect to <m>x</m>, <m>y</m>, <m>z</m>, <m>U</m> may be written
+            <!-- Original: (3), set at the left of the first line -->
+            <md>
+                <mrow xml:id="ch6-eq-3" number="yes">U = -\iint_S \mu\cos\alpha \frac{\partial}{\partial x}\frac{1}{r}\, dS - \iint_S \mu\cos\beta \frac{\partial}{\partial y}\frac{1}{r}\, dS</mrow>
+                <mrow>- \iint_S \mu\cos\gamma \frac{\partial}{\partial z}\frac{1}{r}\, dS,</mrow>
+            </md>
+            so that <m>U</m> is the negative of the sum of two tangential derivatives of surface distributions and one normal derivative of a surface distribution, with densities
+            <md>
+                \mu\cos\alpha, \quad \mu\cos\beta, \quad \mu\cos\gamma.
+            </md>
+            Since <m>\varphi(\xi, \eta)</m> has continuous derivatives of the second order, the cosines satisfy Hölder conditions with exponent 1. The first two reduce to 0 at <m>p</m>, and so, <m>\mu</m> being bounded, their products by <m>\mu</m> also satisfy Hölder conditions at <m>p</m>. If <m>\mu</m> is continuous at <m>p</m>, <m>\mu\cos\gamma</m> is continuous at <m>p</m>, and this is sufficient in the case of the normal derivative for a limiting value. Hence we see that <m>U</m> approaches a limit as <m>P</m> approaches <m>p</m> along the normal to <m>S</m> at <m>p</m> if the moment is continuous there, from either side. The first two integrals are continuous. The limiting values of the third, on the other hand, are its value at <m>p</m> less <m>2\pi\mu(p)\cos\gamma</m>, and plus <m>2\pi\mu(p)\cos\gamma</m>, according as the approach is from the positive or negative side of <m>S</m>, by <xref ref="ch6-theorem-6" text="custom">Theorem VI</xref>. But as <m>\cos\gamma = 1</m> at <m>p</m>, this gives us the following result:
+        </p>
+        <!-- Original: Theorem VIII -->
+        <theorem xml:id="ch6-theorem-8">
+            <statement>
+                <p>
+                    As <m>P</m> approaches a point <m>p</m> of <m>S</m> along the normal to <m>S</m> at <m>p</m>, from either side, the moment <m>\mu</m> being continuous at <m>p</m>, the potential <m>U</m> of the double distribution on <m>S</m> approaches limits, given by
+                    <md>
+                        U_+ = 2\pi\mu(p) + U_0, \qquad U_- = -2\pi\mu(p) + U_0.
+                    </md>
+                    <!-- page 168 (PDF 182) -->
+                    On any closed portion of <m>S</m> containing no boundary points of <m>S</m>, on which <m>\mu</m> is continuous, these limits are approached uniformly.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The last follows from the fact that the inequalities controlling the approach can be chosen independently of the position of <m>p</m> on the portion of <m>S</m> in question. It is a matter of mere detail to pick these up, and verify the fact.
+        </p>
+        <p>
+            If we subtract the limiting values of <m>U</m>, we have
+            <md>
+                U_+ - U_- = 4\pi\mu.
+            </md>
+            Thus, knowing the limiting values of the potential, we are enabled to determine the moment.
+        </p>
+        <p>
+            We may apply the same reasoning as that used in the proof of <xref ref="ch6-theorem-7" text="custom">Theorem VII</xref> to establish
+        </p>
+        <!-- Original: Theorem IX -->
+        <theorem xml:id="ch6-theorem-9">
+            <statement>
+                <p>
+                    Let <m>\mu</m> be continuous on <m>S</m>. Let <m>V</m> be a closed region of space partly bounded by <m>S</m>, but containing no boundary points of <m>S</m>, and such that a point <m>P</m> can approach <m>S</m> from only one side, while remaining in <m>V</m>. Then the potential <m>U</m> of the double distribution of moment <m>\mu</m> on <m>S</m> is continuous in the closed region <m>V</m>, when defined on <m>S</m> by means of its limiting values.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: italic run-in head "Normal Derivatives." -->
+        <paragraphs xml:id="ch6-normal-derivatives-double">
+            <title>Normal Derivatives</title>
+            <p>
+                For the existence of limits for the derivatives of the potential of a double distribution, more than continuity of the moment is required. We shall here confine ourselves to a study of the normal derivatives, which are the most important in potential theory, and derive two results concerning them.
+            </p>
+            <figure xml:id="ch6-figure-22">
+                <!-- Original: Fig. 22, at the left of the next paragraph. The printed label "Fig. 22." stands inside the drawing beside the points T and x and is part of the crop. -->
+                <caption/>
+                <image source="ch6-figure-22" width="35%">
+                    <description>
+                    <p>As in Fig. 21, axes <m>x</m>, <m>y</m>, <m>z</m> from the point <m>p</m> of a curved surface <m>S</m>, with its projection <m>S'</m> below. The point <m>P</m> lies on the <m>z</m>-axis above the surface and the point <m>T</m> on the same axis below it. A point <m>q</m> of <m>S</m> is joined to <m>P</m> by a segment labelled <m>r</m> and to <m>T</m> by a segment labelled <m>t</m>; a segment labelled <m>\varrho</m> runs from <m>P</m> to the foot of <m>q</m> in the plane, a segment labelled <m>r'</m> from <m>p</m> to that foot, and the vertical from the foot to <m>q</m> is labelled <m>\zeta</m>. The printed label <q>Fig. 22.</q> stands inside the picture near the <m>x</m>-axis.</p>
+                </description>
+                </image>
+            </figure>
+            <p>
+                The first requires only the continuity of the moment, and although it does not assert the existence of a limit for a normal derivative, it asserts the existence of a limit for the difference of the normal derivatives on opposite sides of <m>S</m>. Taking the axes in the usual tangent-normal position at <m>p</m>, we form the difference of the derivative of <m>U</m> with respect to <m>z</m> at the point <m>P(0, 0, z)</m> and at the point <m>T(0, 0, -z)</m> (<xref ref="ch6-figure-22" text="custom">fig. 22</xref>). The distance <m>qP</m> we denote as usual by <m>r</m>, and the distance <m>qT</m> we shall denote by <m>t</m>, so that
+                <md>
+                    r^2 = \xi^2 + \eta^2 + (\zeta - z)^2 = r'^2 + (\zeta - z)^2, \qquad t^2 = r'^2 + (\zeta + z)^2.
+                </md>
+                The difference of the derivatives is then
+                <md>
+                    D = \iint_{S'} \mu \left[\frac{\partial}{\partial z}\left(\frac{\partial}{\partial\nu}\frac{1}{r}\right)\right]_{-z}^{z} \sec\gamma\, dS',
+                </md>
+                or, using the value <xref ref="ch6-eq-2"/> for the normal derivative, and carrying out the steps indicated,
+                <!-- page 169 (PDF 183) -->
+                <md>
+                    <mrow>D = \iint_{S'} \mu \biggl[\frac{1}{t^3} - \frac{1}{r^3} - 3\left(\frac{1}{t^5} - \frac{1}{r^5}\right)\left(z^2 + \zeta(\zeta - \xi\varphi_\xi - \eta\varphi_\eta)\right)</mrow>
+                    <mrow>\qquad - 3\left(\frac{1}{t^5} + \frac{1}{r^5}\right)(2\zeta - \xi\varphi_\xi - \eta\varphi_\eta)\, z\biggr] dS'.</mrow>
+                </md>
+                <!-- In the second line the subscript of the last φ is broken and prints like n; read as η, as in the first line. -->
+            </p>
+            <p>
+                Let us now reduce the moment at <m>p</m> to 0 by the subtraction of the potential of the double distribution on <m>S</m> with constant moment, namely the value of <m>\mu</m> at <m>p</m>. This potential is a constant times the solid angle subtended at <m>P</m> by <m>S</m>, and as we saw in <xref ref="ch3-ex-7-4" text="custom">Exercise 4, § 7, Chapter III</xref> (<xref ref="ch3-ex-7-4" text="custom">p. 69</xref>), may be regarded as analytic at interior points of <m>S</m> if we permit it to be many valued. In this case, the branches will differ by constants, and so the derivatives will be continuous. Hence the subtraction of such a potential will not affect the limit, as <m>z</m> approaches 0, of the difference <m>D</m>.
+            </p>
+            <p>
+                We notice also that if the integral giving <m>D</m> were extended over <m>S' - \sigma'</m>, where <m>\sigma'</m> is a small circle about <m>p</m>, it would vanish in the limit as <m>z</m> approached 0. Thus without affecting the limit of <m>D</m> we may assume that <m>\mu</m> vanishes at <m>p</m>, and that the field of integration is an arbitrarily small circle about <m>p</m>. It follows that if the integral <m>D'</m>, with the same integrand as <m>D</m>, but extended over a circle <m>\sigma'</m> of radius <m>a</m>, tends to 0 with <m>a</m>, uniformly as to <m>z</m>, the limit of <m>D</m>, as <m>z</m> approaches 0, will be 0. We now prove that this is the case. We write
+                <md>
+                    <mrow>D' = I_1 - 3I_2 - 3I_3 - 3I_4,</mrow>
+                    <mrow>I_1 = \iint_{\sigma'} \mu A_1\, dS', \quad I_2 = \iint_{\sigma'} \mu A_2\, dS', \quad I_3 = \iint_{\sigma'} \mu A_3\, dS',</mrow>
+                    <mrow>I_4 = \iint_{\sigma'} \mu A_4\, dS',</mrow>
+                    <mrow>A_1 = \frac{1}{t^3} - \frac{1}{r^3}, \quad A_2 = \left(\frac{1}{t^5} - \frac{1}{r^5}\right) z^2, \quad A_3 = \left(\frac{1}{t^5} - \frac{1}{r^5}\right) \zeta(\zeta - \xi\varphi_\xi - \eta\varphi_\eta),</mrow>
+                    <mrow>A_4 = \left(\frac{1}{t^5} + \frac{1}{r^5}\right)(2\zeta - \xi\varphi_\xi - \eta\varphi_\eta)\, z.</mrow>
+                </md>
+                <!-- The second minus sign in the first line is faint. The subscript σ' of the integral of I_4 is barely visible. -->
+                The end will be attained if we show that the integrals <m>I_i</m> approach 0 with <m>a</m>, uniformly as to <m>z</m>.
+            </p>
+            <p>
+                This may be done by the introduction of the distance <m>\varrho</m> from <m>P</m> to the projection <m>(\xi, \eta)</m> of <m>q</m>,
+                <md>
+                    \varrho^2 = r'^2 + z^2.
+                </md>
+                Then
+                <md>
+                    \left| \frac{r}{\varrho} - 1 \right| \leqq \frac{r'^2}{r'^2 + z^2} M |2z - \zeta|,
+                </md>
+                and if <m>-\delta \leqq z \leqq \delta</m>, <m>\delta</m> and <m>a</m> can be chosen so small that uniformly as to <m>z</m> in this interval, the quantity on the right is less, say, than <m>\frac{1}{2}</m>. Then <m>r \gt \frac{\varrho}{2}</m> and similarly <m>t \gt \frac{\varrho}{2}</m>.
+            </p>
+            <!-- page 170 (PDF 184) -->
+            <p>
+                We now attack <m>I_1</m>, using <xref ref="ch6-lemma-4" text="custom">Lemma IV</xref> (c) and (b), and the law of the mean.
+                <md>
+                    I_1 = \bar{\mu} \iint_{\sigma'} A_1\, dS' = \bar{\mu} \iint_{\sigma'} \frac{-4\zeta z}{r t (r + t)} \left(\frac{1}{r^2} + \frac{1}{r t} + \frac{1}{t^2}\right) dS'.
+                </md>
+                Hence, since <m>|\zeta| \leqq M r'^2</m>, <m>r \gt \frac{\varrho}{2}</m>, <m>t \gt \frac{\varrho}{2}</m>,
+                <md>
+                    |I_1| \leqq \left| \bar{\mu}\, 192 M \iint_{\sigma'} \frac{r'^2 z}{\varrho^5}\, dS' \right| = \left| \bar{\mu}\, 384 M \pi \int_0^a \frac{r'^3 z}{(r'^2 + z^2)^{\frac{5}{2}}}\, dr' \right|.
+                </md>
+                <!-- The bar over the first μ of the bound is faint; read as μ̄, as in the line above and in the right hand member. -->
+                The integral is not greater in absolute value than <m>\frac{2}{3}</m>, for any <m>z</m>, as may be seen by using the substitution <m>r' = z\tan\lambda</m>. Hence, since <m>\bar{\mu}</m> approaches 0 with <m>a</m>, it follows that <m>I_1</m> does also, uniformly as to <m>z</m>.
+            </p>
+            <p>
+                The remaining three integrals can be treated similarly. All are bounded quantities times <m>\bar{\mu}</m>. Thus, <m>\lim D = 0</m>. We formulate the result in
+            </p>
+        </paragraphs>
+        <!-- Original: Theorem X -->
+        <theorem xml:id="ch6-theorem-10">
+            <statement>
+                <p>
+                    If <m>U</m> is the potential of a double distribution on <m>S</m> with piecewise continuous moment <m>\mu</m>, and if the moment is continuous at the point <m>p</m> of <m>S</m>, then the difference between the derivatives of <m>U</m> in the direction of the positive normal to <m>S</m> at <m>p</m>, at two points of this normal equally distant from <m>p</m>, approaches 0, as the points approach <m>p</m>. In particular, if the derivative approaches 0 from one side, it does also from the other.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Our second result on normal derivatives assures us that their limits exist on <m>S</m>, but under the more stringent hypothesis that the moment has continuous second derivatives with respect to <m>\xi</m> and <m>\eta</m> in a neighborhood of <m>p</m>, where <m>\xi</m> and <m>\eta</m> are the coördinates of a variable point <m>q</m> of <m>S</m> with respect to a tangent-normal system of axes at <m>p</m>. We shall establish this by a method illustrating a different means of attack on the properties of potentials in the neighborhood of masses.
+        </p>
+        <p>
+            We construct a right circular cylinder with the normal to <m>S</m> at <m>p</m> as axis, and with radius small enough so that the portion of <m>S</m> near <m>p</m> within the cylinder is included in the region on which <m>\mu</m> has continuous derivatives of second order. Let <m>V</m> be the portion of space within this cylinder, on the positive side of <m>S</m>, and otherwise bounded by a plane normal to the elements of the cylinder. If the radius of the cylinder is small enough, and the bounding plane is suitably chosen, <m>V</m> will be a regular region, and we may apply the divergence theorem to it. We change the variables in the divergence theorem to <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, and apply it to the functions
+            <md>
+                X = \mu \frac{\partial}{\partial\xi}\frac{1}{r}, \quad Y = \mu \frac{\partial}{\partial\eta}\frac{1}{r}, \quad Z = \mu \frac{\partial}{\partial\zeta}\frac{1}{r},
+            </md>
+            the letters <m>x</m>, <m>y</m>, <m>z</m> entering <m>r</m> being regarded as fixed. The function <m>\mu</m> is regarded as defined in <m>V</m> by means of its values on <m>S</m>, and the con<!-- page 171 (PDF 185) -->vention that it shall be independent of <m>\zeta</m>. It then has continuous partial derivatives of the second order in the closed region <m>V</m>. If <m>P(x, y, z)</m> is in <m>V</m>, <m>\frac{1}{r}</m> becomes infinite in <m>V</m>, and it is necessary to cut it out from the field of integration. We surround <m>P</m> by a small sphere <m>\sigma</m>, with center at <m>P</m>. The divergence theorem then gives, since <m>\frac{1}{r}</m> satisfies Laplace's equation in <m>V - v</m>,
+            <md>
+                <mrow>\iint_{V - v} \left[\frac{\partial\mu}{\partial\xi}\frac{\partial}{\partial\xi}\frac{1}{r} + \frac{\partial\mu}{\partial\eta}\frac{\partial}{\partial\eta}\frac{1}{r} + \frac{\partial\mu}{\partial\zeta}\frac{\partial}{\partial\zeta}\frac{1}{r}\right] dV</mrow>
+                <mrow>\qquad = \iint_S \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS + \iint_\sigma \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS,</mrow>
+            </md>
+            <!-- As printed: the volume integral over V - v is set with two integral signs (zoomed at 600 dpi); it is a triple integral, written with three signs in the corresponding display below. The subscript of the first surface integral prints as S, without the bar of the S̄ named in the next sentence. -->
+            where <m>v</m> denotes the region within <m>\sigma</m>, and <m>\bar{S}</m> is the surface bounding <m>V</m>. Let us investigate the integral over <m>\sigma</m>. As the normal is understood to be directed outward from the region of integration, it is here into the sphere <m>\sigma</m>, <em>i. e.</em> toward the point <m>P</m> from which <m>r</m> is measured. Hence the normal derivative is the negative of the derivative with respect to <m>r</m>, and so is <m>\frac{1}{r^2}</m>. Accordingly
+            <md>
+                \iint_\sigma \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS = \mu \iint_\Omega d\Omega = 4\pi\bar{\mu}.
+            </md>
+            Suppose we now let <m>\sigma</m> shrink to the point <m>P</m>. The volume integral is convergent, for since the derivatives of <m>\frac{1}{r}</m> with respect to <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, are the negatives of the derivatives with respect to <m>x</m>, <m>y</m>, <m>z</m>, the volume integral is the sum of three components of force due to volume distributions with continuous densities. Hence, as <m>\mu</m> approaches <m>\mu(P)</m>, we have
+            <!-- The middle member of the display above and the first μ of "as μ approaches μ(P)" are printed without the bar of the mean value μ̄; kept as printed. -->
+            <md>
+                \iiint_V \left[\frac{\partial\mu}{\partial\xi}\frac{\partial}{\partial\xi}\frac{1}{r} + \frac{\partial\mu}{\partial\eta}\frac{\partial}{\partial\eta}\frac{1}{r} + \frac{\partial\mu}{\partial\zeta}\frac{\partial}{\partial\zeta}\frac{1}{r}\right] dV = \iint_S \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS + 4\pi\mu(P).
+            </md>
+            If we follow the same procedure with
+            <md>
+                X = \frac{\partial\mu}{\partial\xi}\cdot\frac{1}{r}, \quad Y = \frac{\partial\mu}{\partial\eta}\cdot\frac{1}{r}, \quad Z = \frac{\partial\mu}{\partial\zeta}\cdot\frac{1}{r},
+            </md>
+            the integral over <m>\sigma</m> vanishes in the limit, and we have
+            <md>
+                <mrow>\iiint_V (\nabla^2\mu)\frac{1}{r}\, dV + \iiint_V \left[\frac{\partial\mu}{\partial\xi}\frac{\partial}{\partial\xi}\frac{1}{r} + \frac{\partial\mu}{\partial\eta}\frac{\partial}{\partial\eta}\frac{1}{r} + \frac{\partial\mu}{\partial\zeta}\frac{\partial}{\partial\zeta}\frac{1}{r}\right] dV</mrow>
+                <mrow>\qquad = \iint_S \frac{\partial\mu}{\partial\nu}\frac{1}{r}\, dS.</mrow>
+            </md>
+        </p>
+        <!-- page 172 (PDF 186) -->
+        <p>
+            Subtracting this identity from the preceding, we have
+            <!-- Original: (4) -->
+            <md xml:id="ch6-eq-4" number="yes">
+                -\iiint_V (\nabla^2\mu)\frac{1}{r}\, dV = \iint_S \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS - \iint_S \frac{\partial\mu}{\partial\nu}\frac{1}{r}\, dS + 4\pi\mu(P).
+            </md>
+            The volume integral is the potential of a volume distribution with continuous density. It therefore has continuous derivatives throughout space. The second integral on the right is the potential of a surface distribution with differentiable density, and so, by <xref ref="ch6-theorem-7" text="custom">Theorem VII</xref>, has continuous derivatives in <m>V</m>, except possibly where <m>S</m> cuts the cylinder, and certainly at all points of <m>V</m> near <m>p</m>. The last term on the right is continuously differentiable throughout <m>V</m>. The first term on the right is the potential <m>U</m> of the double distribution we are studying, plus the potential of a double distribution on the rest of the surface bounding <m>V</m>, which is analytic near <m>p</m>, minus that due to the rest of <m>S</m>, also analytic near <m>p</m>.
+        </p>
+        <p>
+            Hence <m>U</m> coincides with a sum of functions all of which are continuously differentiable in a portion of <m>V</m> near <m>p</m>. As <m>p</m> may be any interior point of <m>S</m>, we may enunciate the following theorem, which includes the result we desired to establish.
+        </p>
+        <!-- Original: Theorem XI -->
+        <theorem xml:id="ch6-theorem-11">
+            <statement>
+                <p>
+                    If the moment <m>\mu</m> of the double distribution on <m>S</m> has continuous partial derivatives of second order on <m>S</m>, then in any region <m>V</m>, partially bounded by <m>S</m>, but containing no boundary points of <m>S</m>, and such that a point <m>P</m> of <m>V</m> can approach <m>S</m> only from one side while remaining in <m>V</m>, the partial derivatives of the potential <m>U</m> of the distribution, when defined on the boundary of <m>V</m> by their limiting values, are continuous in the closed region <m>V</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: bold italic head "Exercise.", one unnumbered exercise in small type, ending the section -->
+        <exercises xml:id="ch6-exercises-6">
+            <title>Exercise</title>
+            <exercise xml:id="ch6-ex-6">
+                <statement>
+                    <p>
+                        Show that if <m>P</m> is exterior to <m>V</m>, the term <m>-4\pi\mu(P)</m> in formula <xref ref="ch6-eq-4"/> must be replaced by 0, and if <m>P</m> is an interior point of the portion of <m>S</m> bounding <m>V</m>, it must be replaced by <m>-2\pi\mu(P)</m>. Hence find again, on the hypothesis that <m>\mu</m> has continuous derivatives of second order, the results stated in <xref ref="ch6-theorem-8" text="custom">Theorem VIII</xref>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: 7. The Discontinuities of Logarithmic Potentials -->
+    <section xml:id="ch6-logarithmic">
+        <title>The Discontinuities of Logarithmic Potentials</title>
+        <p>
+            The treatment of logarithmic potentials can be carried out along lines parallel to the treatment employed for Newtonian potentials, and is in many respects simpler. However, their behavior can also be inferred directly from the behavior of Newtonian potentials. We proceed to substantiate this remark.
+        </p>
+        <p>
+            We first show for the usual continuous logarithmic distributions what we have already seen to be the case for the logarithmic particle, namely that they are limiting cases of Newtonian potentials of distributions, on or within finite sections of cylindrical surfaces, as these sections become infinitely long in both directions.
+        </p>
+        <!-- page 173 (PDF 187) -->
+        <p>
+            Let us examine the case of a volume distribution of density <m>\varkappa = \varkappa(\xi, \eta)</m>, in a cylinder with elements parallel to the <m>z</m>-axis, whose trace on the <m>(x, y)</m>-plane is a regular plane region <m>A</m>. Let the cylinder be cut off by the planes <m>z = -\beta_1</m>, <m>z = \beta_2</m>. We are interested in the existence and character of the limiting potential
+            <md>
+                U = \lim \left\{ \iiint \frac{\varkappa}{r}\, dV + C \right\} = \lim_{\substack{\beta_1 \to \infty \\ \beta_2 \to \infty}} \left\{ \iint_A \left[ \int_{-\beta_1}^{\beta_2} \frac{\varkappa}{r}\, d\zeta \right] dS + C \right\},
+            </md>
+            where <m>C</m> is independent of the coördinates of the attracted particle at <m>P(x, y, 0)</m>, though it will have to depend on <m>\beta_1</m> and <m>\beta_2</m> if the limit is to exist. We carry out first the integration with respect to <m>\zeta</m>. There is no difficulty in showing that the triple integral may be thus evaluated as an iterated integral, even when <m>P</m> is interior to <m>A</m>. If <m>r'</m> represents the projection of <m>r</m> on the <m>(x, y)</m>-plane, that is, the distance from <m>(\xi, \eta)</m> to <m>(x, y)</m>,
+            <md>
+                \int_{-\beta_1}^{\beta_2} \frac{\varkappa}{r}\, d\zeta = \varkappa \int_{-\beta_1}^{\beta_2} \frac{d\zeta}{\sqrt{r'^2 + \zeta^2}} = \varkappa \log \frac{\beta_2 + \sqrt{\beta_2^2 + r'^2}}{-\beta_1 + \sqrt{\beta_1^2 + r'^2}}.
+            </md>
+            We must determine <m>C</m> so that the limit in the expression for <m>U</m> exists. Let <m>c</m> denote the value of the last integral when <m>r' = 1</m>. This is in harmony with the convention made for logarithmic potentials (<xref ref="ch3-log-zero" text="custom">p. 63</xref>). Then
+            <md>
+                <mrow>c = \varkappa \log \frac{\beta_2 + \sqrt{\beta_2^2 + 1}}{-\beta_1 + \sqrt{\beta_1^2 + 1}},</mrow>
+                <mrow>\int_{-\beta_1}^{\beta_2} \frac{\varkappa}{r}\, d\zeta = \varkappa \log \left[ \frac{\beta_2 + \sqrt{\beta_2^2 + r'^2}}{\beta_2 + \sqrt{\beta_2^2 + 1}} \cdot \frac{-\beta_1 + \sqrt{\beta_1^2 + 1}}{-\beta_1 + \sqrt{\beta_1^2 + r'^2}} \right] + c,</mrow>
+            </md>
+            and if <m>C</m> is taken as <m>-c</m> times the area of <m>A</m>,
+            <md>
+                <mrow>U \amp = \lim_{\substack{\beta_1 \to \infty \\ \beta_2 \to \infty}} \iint_A \varkappa \log \left[ \frac{\beta_2 + \sqrt{\beta_2^2 + r'^2}}{\beta_2 + \sqrt{\beta_2^2 + 1}} \cdot \frac{-\beta_1 + \sqrt{\beta_1^2 + 1}}{-\beta_1 + \sqrt{\beta_1^2 + r'^2}} \right] dS</mrow>
+                <mrow>\amp = \lim_{\substack{\beta_1 \to \infty \\ \beta_2 \to \infty}} \iint_A \varkappa \log \left[ \frac{1 + \sqrt{1 + \left(\frac{r'}{\beta_2}\right)^2}}{1 + \sqrt{1 + \left(\frac{1}{\beta_2}\right)^2}} \cdot \frac{1 + \sqrt{1 + \left(\frac{r'}{\beta_1}\right)^2}}{1 + \sqrt{1 + \left(\frac{1}{\beta_1}\right)^2}} \cdot \frac{1}{r'^2} \right] dS,</mrow>
+            </md>
+            where we have multiplied and divided the second factor in the logarithm by its conjugate. Now if <m>P</m> is confined to a bounded region, all the radicals in this expression approach 1 uniformly, and it follows that the logarithm approaches <m>\log\frac{1}{r'^2}</m> uniformly, and that the limit of the integral is the integral of the limit:
+            <md>
+                U = \iint_A 2\varkappa \log\frac{1}{r'}\, dS.
+            </md>
+        </p>
+        <!-- page 174 (PDF 188) -->
+        <p>
+            <em>Thus the logarithmic potential of a distribution over an area is indeed a limiting case of a Newtonian potential</em>, and a similar discussion will establish the corresponding facts for simple and double logarithmic distributions on curves.
+        </p>
+        <p>
+            We remark that if the above potential is thought of as that of a logarithmic spread of surface density <m>\sigma</m>, then <m>\sigma = 2\varkappa</m>, and a similar situation exists with respect to distributions on curves. <em>The amount of matter attracting according to the law of the inverse first power, in any area of the <m>(x, y)</m>-plane, is always to be understood as the amount of matter in a cylinder of height 2 whose trace is the given area, when the logarithmic potential is interpreted as a Newtonian potential, or as a limiting case of a Newtonian potential.</em>
+        </p>
+        <p>
+            The second question we have to consider, is whether<mdash/>to keep to the case of the volume potential<mdash/>the potential of the portion of the infinite distribution outside the planes <m>z = -a</m> and <m>z = a</m>, is continuous, together with its derivatives, in the <m>(x, y)</m>-plane. It is readily computed to be
+            <md>
+                U' = \iint_A 2\varkappa \log\frac{1}{a + \sqrt{a^2 + r'^2}}\, dS.
+            </md>
+            <!-- The radical here, and the first in the text below ("products of powers of √(a² + r'²)"), are printed short, with no bar over the radicand; they cover a² + r'², as the other two radicals of the paragraph, which carry their bars, show. -->
+            The integrand is clearly continuous in <m>\xi</m>, <m>\eta</m>, <m>x</m>, <m>y</m>, in any region which keeps these variables bounded and in which <m>\varkappa</m> is continuous. Therefore <m>U'</m> is continuous in <m>x</m> and <m>y</m> in any bounded region. As for the derivatives with respect to <m>x</m> and <m>y</m> of the integrand, they will be found to be expressible as rational functions of <m>x</m>, <m>y</m>, <m>\xi</m>, and <m>\eta</m>, and <m>\sqrt{a^2 + r'^2}</m>, whose denominators are products of powers of <m>\sqrt{a^2 + r'^2}</m> and of <m>(a + \sqrt{a^2 + r'^2})</m>. Hence the derivatives of the integrand also are uniformly continuous when the variables are bounded, and it is the same with the derivatives of <m>U'</m>.
+        </p>
+        <p>
+            <em>Thus the logarithmic potentials are equal to the Newtonian potentials due to bounded sections of the corresponding infinite cylindrical distributions, increased by continuous functions with continuous derivatives of all orders.</em>
+        </p>
+        <p>
+            As an example, the potential of the volume distribution we have considered, bounded by two parallel planes, satisfies at interior points, Poisson's equation
+            <md>
+                \nabla^2 U = -4\pi\varkappa.
+            </md>
+            If <m>U</m> be regarded as the logarithmic potential
+            <md>
+                U = \iint_A \sigma \log\frac{1}{r'}\, dS
+            </md>
+            of a surface distribution on the plane region <m>A</m>, then
+            <md>
+                \nabla^2 U = -2\pi\sigma.
+            </md>
+        </p>
+        <!-- page 175 (PDF 189) -->
+        <!-- Original: bold italic head "Exercises.", Exercises 1 and 2 in small type -->
+        <exercises xml:id="ch6-exercises-7">
+            <title>Exercises</title>
+            <!-- Original: Exercise 1, § 7 -->
+            <exercise xml:id="ch6-ex-7-1">
+                <statement>
+                    <p>
+                        Make a table of the properties, near the masses, of the logarithmic potentials
+                        <md>
+                            U = \iint_A \sigma \log\frac{1}{r'}\, dS, \qquad U = \int_C \lambda \log\frac{1}{r'}\, ds, \qquad U = \int_C \mu \frac{\partial}{\partial\nu} \log\frac{1}{r'}\, ds,
+                        </md>
+                        <!-- The subscript of the second integral is broken (it prints like ι) and that of the third is a small c; both read as C, the curve. -->
+                        corresponding to those derived for Newtonian potentials in the present chapter.
+                    </p>
+                </statement>
+            </exercise>
+            <!-- Original: Exercise 2, § 7 -->
+            <exercise xml:id="ch6-ex-7-2">
+                <statement>
+                    <p>
+                        Derive a few of these properties by the methods used in the chapter.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- The closing paragraph follows the Exercises of § 7, in the large type of the text, above the heading of Chapter VII. -->
+    <conclusion xml:id="ch6-further-information">
+        <p>
+            For further information on the discontinuities of Newtonian potentials at points of the masses, the reader should consult above all the article of E. Schmidt, in <pubtitle>Mathematische Abhandlungen H. A. Schwarz gewidmet</pubtitle>, Berlin, 1914. The treatment given in Poincaré's <pubtitle>Potentiel Newtonien</pubtitle>, Paris, 1899, may also be studied with profit. Further works on the subject may be found through the <xref ref="bibliographical-notes" text="custom">bibliographical indications at the end of the present volume</xref>.
+        </p>
+    </conclusion>
 </chapter>
