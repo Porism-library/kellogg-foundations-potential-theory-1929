@@ -1,0 +1,120 @@
+entry: ch10
+decisions:
+  - pdf_page: 263
+    where: "§ 1, proof of Theorem I, the bound on the derivative of U_n - U"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\frac{4}{3a}\, 2 \max'
+    corrected: '\frac{3}{4a}\, 2 \max'
+    prints: '$\frac{4}{3a}$'
+    means: '$\frac{3}{4a}$'
+    reason: 'Theorem XII of Chapter VIII bounds the derivative by three fourths of the oscillation divided by the distance, and the oscillation of $U_n - U$ is at most $2 \max |U_n - U|$; the same bound is printed $\frac{3}{4a}\,2B$ in the proof of Theorem IX.'
+    note: "the 300 dpi zoom clearly shows 4 over 3a; Theorem XII (PDF 241) as printed and the same bound on PDF 281 (3/(4a) 2B) give 3/(4a). Nothing later uses the constant. The old 'As printed' comment is removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 270
+    where: "§ 4, first sentence: 'in place of the function U(a, ϑ', φ')'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the page does print U(a, ϑ', φ'); the arguments are in the reverse of the usual order, but the function meant is plain. An inconsistent notation is not a slip to correct"
+  - pdf_page: 283
+    where: "§ 8, the integral on the right after 'within S_2:'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the page prints the limits 2π (outer) and π (inner), as transcribed. Either swapping the limits or swapping the differentials would set it right, so the correction is not unique. Both are the same integral over the sphere, so the sense is unchanged. The existing comment is kept"
+  - pdf_page: 284
+    where: "§ 8, 'We conclude from this that for n > 1, S_n(φ, ϑ) ≡ 0. For since S_n(φ, ϑ), for n > 1, ...'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Possible mathematical error: the full-size photograph (zooms p284-n-gt-1-c, p284-n-gt-1-d) shows 'n > 1' printed twice, a plain > with no bar beneath, unlike the two-barred ≧ that closes the display just above (p284-geq-compare-c), followed by a serifed 1 like the 1 in the exponent n + 1, not the oval 0 of '≡ 0' on the same line (p284-equiv-0). So the transcription is right, and the photograph cannot settle the remaining doubt, which comes from the mathematics alone. The argument (S_n is orthogonal to constants on the sphere, and S_n/ϱ^{n+1} outweighs c/ϱ for small ϱ) works just as well for n = 1. Theorem XII, which follows, leaves only c/ϱ, so S_1 ≡ 0 is needed, and 'n > 1' leaves that case uncovered. The fix is not unique ('n ≧ 1' or 'n > 0'), and the slip may be the author's. A mathematician should decide whether readers get a note. The text is left as printed"
+  - pdf_page: 275
+    where: "§ 5, proof of Theorem VI: 'distroy each other'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'distroy'
+    corrected: 'destroy'
+    prints: '"distroy"'
+    means: '"destroy"'
+    note: "misspelled word, clear on the page; the old 'As printed' comment is removed"
+  - pdf_page: 285
+    where: "§ 8, Isolated Singular Curves: 'needed in Chapter VIII, § 5 (p. 190)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'needed in Chapter VIII'
+    corrected: 'needed in Chapter VII'
+    prints: '"Chapter VIII"'
+    means: '"Chapter VII"'
+    reason: 'Page 190 lies in Chapter VII, § 5 (the conductor problem for the ellipsoid), which calls on Theorem XIII of this chapter there, and the same place is cited as "Chapter VII, § 5 (p. 189)" in § 4.'
+    note: "the page prints VIII. PDF 204 (p. 190, running head of Chapter VII) refers to 'Theorem XIII, Chapter X' for the doubtful curves, and PDF 273 cites 'Chapter VII, § 5 (p. 189)'. The XREF comments already point to ch7. The old 'As printed' comment is removed"
+  - pdf_page: 286
+    where: "§ 8, proof of Theorem XIII: 'whose nearest point to P is as the same distance'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'point to <m>P</m> is as'
+    corrected: 'point to <m>P</m> is at'
+    prints: '"is as the same distance"'
+    means: '"is at the same distance"'
+    note: "misprinted word; the old 'As printed' comment is removed"
+  - pdf_page: 286
+    where: "§ 8, proof of Theorem XIII: 'Then U - U* is O on S'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'is <m>O</m>'
+    corrected: 'is <m>0</m>'
+    prints: '$O$'
+    means: '$0$'
+    reason: '$U^*$ takes the same boundary values as $U$ on $S$, so $U - U^*$ vanishes there.'
+    note: "the 300 dpi zoom shows a slanted italic capital O, unlike the upright digits on the page; the sense requires the digit 0. The old 'As printed' comment is removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 286
+    where: "§ 8, proof of Theorem XIII, display '(U - U*) < αV < α log(1 + l/ϱ)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Possible mathematical error: the full-size photograph (zoom p286-alphaV-lt-c) shows a plain '<' in both places, the same shape as the two signs of '0 < α < 1' on this page (p286-lt-compare-f), and with no bar like the one in ≧ on PDF 284 (p284-geq-compare-c). So the transcription is right, and the photograph cannot settle the remaining doubt, which comes from the mathematics alone. Just above, the text shows that V is greater than or equal to log(1 + l/ϱ), so the second inequality αV < α log(1 + l/ϱ) points the wrong way. The proof needs only U - U* < αV(P) with V(P) finite at P and α arbitrary in (0, 1). Turning the sign to ≧ would make the chain prove nothing, so no unique correction exists. A mathematician should decide whether readers get a note. The text is left as printed"
+  - pdf_page: 290
+    where: "§ 9, 'so that S_n = A sin(φ - φ_0)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'S_n = A \sin(\varphi - \varphi_0)'
+    corrected: 'S_n = A \sin n(\varphi - \varphi_0)'
+    prints: '$A \sin(\varphi - \varphi_0)$'
+    means: '$A \sin n(\varphi - \varphi_0)$'
+    reason: 'The general solution of $\frac{d^2 S_n}{d\varphi^2} + n^2 S_n = 0$, printed just above, is $A \sin n(\varphi - \varphi_0)$, and only this gives the $n$ equally spaced planes described next.'
+    note: "the page clearly prints sin (φ - φ₀) with no n; the differential equation directly above forces the factor n, and nothing later relies on the printed form Left as printed: a second reviewer is not certain of the correction (The page prints A sin (phi - phi_0) with no n. The general solution of S'' + n^2 S = 0 is A sin n(phi - phi_0), and the next sentences need the factor n: C becomes n equally spaced planes, and the equipotential has n sheets. So the printed form is wrong. But the n could go in more than one place: A sin n(phi - phi_0) and A sin(n phi - phi_0) are both correct and each adds one letter. The mathematics does not settle which the author wrote, so I am not certain of the exact correction)."
+    reading: 1
+    reader_note: The original prints $A \sin(\varphi - \varphi_0)$, perhaps a misprint for $A \sin n(\varphi - \varphi_0)$. The general solution of $\frac{d^2 S_n}{d\varphi^2} + n^2 S_n = 0$, printed just above, is $A \sin n(\varphi - \varphi_0)$, and only this gives the $n$ equally spaced planes described next.
+  - pdf_page: 290
+    where: "§ 9, footnote 1: 'Treatise on Electricity and Magnestism'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'Magnestism'
+    corrected: 'Magnetism'
+    prints: '"Magnestism"'
+    means: '"Magnetism"'
+    note: "misspelled word in the footnote; the marker stands after the footnote, and the old 'As printed' comment is removed"
+summary: "The single reviewer found no transcription errors, only slips of the original. Seven go forward as corrections (4/(3a) for 3/(4a), sin(φ - φ₀) without n, italic O for 0, 'Chapter VIII' for VII, 'is as', 'distroy', 'Magnestism'). Two are possible mathematical errors left for a mathematician: 'n > 1' on PDF 284 and the reversed '<' on PDF 286; the full-size photographs confirm that both are printed as transcribed. Two are rejected as harmless notational inconsistencies: argument order on PDF 270 and integral limits on PDF 283."
