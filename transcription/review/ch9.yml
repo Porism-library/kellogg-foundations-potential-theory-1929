@@ -1,0 +1,45 @@
+entry: ch9
+decisions:
+  - pdf_page: 243
+    where: "§ 1, display for U, second line ('x ≤ 0')"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At the largest zoom (300 dpi) the sign for x ≤ 0 shows a single bar, unlike the ≧ just above it. The transcription keeps \\leq as printed, with a comment, as conventions.md asks ('keep the printed form'). This is the only \\leq in the entry. A worn second bar would not change the mathematics."
+  - pdf_page: 253
+    where: "§ 3, The Symmetry of Green's Function, 'differs from 1/r′ by a harmonic function V(Q, P)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'a harmonic function <m>V(Q, P)</m>'
+    corrected: 'a harmonic function <m>V(Q, P'')</m>'
+    prints: '$V(Q, P)$'
+    means: '$V(Q, P'')$'
+    reason: 'The function meant is the regular part of $G(Q, P'')$, which the display that follows writes as $V(Q, P'')$ in both of its terms.'
+    note: "The zoom shows V(Q, P) clearly, with no prime. G(Q, P′) − 1/r′ is the regular part of Green's function with pole P′, and the next display uses V(Q, P′) twice. Nothing later depends on the unprimed form."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 254
+    where: "§ 3, display after 'write this second term'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 4πG(Q, P′) with no bar (300-dpi zoom). The transcription had quietly supplied the bar, so the printed form is restored and the slip goes through the correction step (next decision)."
+  - pdf_page: 254
+    where: "§ 3, display after 'write this second term'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '4\pi G(Q, P''),'
+    corrected: '4\pi G(\bar{Q}, P''),'
+    prints: '$4\pi G(Q, P'')$'
+    means: '$4\pi G(\bar{Q}, P'')$'
+    reason: 'The law of the mean gives the value of $G$ at an intermediate point, and the next words say "where $\bar{Q}$ is some point on $S''$".'
+    note: "The display has no bar over Q. Q is the variable of integration, and the law of the mean replaces it by a mean-value point. The very next line names that point Q̄, and the argument goes on to let Q̄ approach the boundary."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All three findings were checked on the page. The ≤ on PDF 243 is printed with a single bar, as transcribed. The bar over Q that the transcription had supplied on PDF 254 is taken out, and that slip goes to the correction step (CORRECTED 2). So does V(Q, P) for V(Q, P′) on PDF 253 (CORRECTED 1)."
