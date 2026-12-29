@@ -108,7 +108,7 @@
             possibly at points of the line <m>y = x</m>, that is at points which fill no domain of the plane.
         </p>
         <p>
-            It is a function which, in some domain of the plane, has a derivative at every point, which is usually meant by the expression function of a complex variable, or, to exclude ambiguity, <term>analytic function of a complex variable</term>. We formulate the definition as follows.
+            It is a function which, in some domain of the plane, has a derivative at every point, which is usually meant by the expression <term>function of a complex variable</term>, or, to exclude ambiguity, <term>analytic function of a complex variable</term>. We formulate the definition as follows.
         </p>
         <!-- Original: italic statement with no heading, page 341 -->
         <definition xml:id="ch12-definition-analytic">
