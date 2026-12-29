@@ -41,11 +41,11 @@
             Now it is a principle of physics that equilibrium is characterized by the least potential energy consistent with the constraints, or conditions imposed on the system. Suppose that the condition imposed on <m>U</m> is that it shall have given values <m>f</m> on the boundary <m>S</m> of <m>R</m>. The charges can move under this condition, for we have seen that different spreads can have the same potential in restricted portions of space, say on <m>S</m>. But we know that equilibrium will not be attained as long as the region in which they can move contains charges. Thus equilibrium is characterized by the fact that <m>U</m> is harmonic in the interior of <m>R</m>, as well as outside <m>S</m>.
         </p>
         <p xml:id="ch11-dirichlet-integral">
-            We are thus led to the following mathematical formulation of the problem. Consider the class of all functions <m>U</m> which have continuous derivatives of the second order in the interior and exterior domains <m>T</m> and <m>T'</m> bounded by <m>S</m>, which are continuous everywhere, and which assume on <m>S</m> the continuous values <m>f</m>. We seek that one of these functions which renders the <em>Dirichlet integral</em>
+            We are thus led to the following mathematical formulation of the problem. Consider the class of all functions <m>U</m> which have continuous derivatives of the second order in the interior and exterior domains <m>T</m> and <m>T'</m> bounded by <m>S</m>, which are continuous everywhere, and which assume on <m>S</m> the continuous values <m>f</m>. We seek that one of these functions which renders the <term>Dirichlet integral</term>
             <md>
                 I = \iiint_R \left[\left(\frac{\partial U}{\partial x}\right)^2 + \left(\frac{\partial U}{\partial y}\right)^2 + \left(\frac{\partial U}{\partial z}\right)^2\right] dV
             </md>
-            a minimum. We have here extended the integral only over <m>R</m>, but it is clear that the integral over the whole of space cannot be a minimum unless that extended over <m>R</m> is a minimum. Since for real <m>U</m>, <m>I</m> cannot be negative, there must be a function <m>U</m>, subject to the given restrictions, for which the integral is least <mdash/> so ran the argument, and this argument received the name of the <em>Dirichlet principle</em>. We shall criticize it presently.
+            a minimum. We have here extended the integral only over <m>R</m>, but it is clear that the integral over the whole of space cannot be a minimum unless that extended over <m>R</m> is a minimum. Since for real <m>U</m>, <m>I</m> cannot be negative, there must be a function <m>U</m>, subject to the given restrictions, for which the integral is least <mdash/> so ran the argument, and this argument received the name of the <term>Dirichlet principle</term>. We shall criticize it presently.
         </p>
         <p>
             But for the moment, let us suppose that a minimum does exist <mdash/> and it does in many cases. What are the properties of the function <m>u</m> for which the integral is least? Let <m>u'</m> be any other function with the required properties. Then <m>h = u' - u</m> has the required properties, except that it vanishes on <m>S</m>, and so <m>u + \eta h</m>, for any <m>\eta</m>, has all the required properties. Now
@@ -77,7 +77,7 @@
             conditions on the region, boundary values, and the functions <m>U</m> admitted</em>, it could be proved to be reliable.
         </p>
         <p>
-            But in the mean time, the problem had not remained dormant. Schwarz<!-- Original: footnote 1, page 281 --><fn>See his collected works.</fn> had made notable progress with the problem in two dimensions, where it is particularly important for its connection with the theory of functions of a complex variable. The next step of importance in three dimensions was due to Neumann<!-- Original: footnote 2, page 281 --><fn><pubtitle>Berichte über die Verhandlungen der Königlich Sächsischen Gesellschaft der Wissenschaften zu Leipzig</pubtitle>, 1870, pp. 49<ndash/>56, 264<ndash/>321. Cf. also Picard, <pubtitle>Traité d'Analyse</pubtitle>, 3rd ed. Paris 1922, Vol. I, pp. 226<ndash/>233; Vol. II, pp. 41<ndash/>45.</fn><fn xml:id="ch11-corrected-2">The original prints <q>Koniglich</q>, an apparent typo.</fn>, who used a method known as the <em>method of the arithmetic mean</em>.
+            But in the mean time, the problem had not remained dormant. Schwarz<!-- Original: footnote 1, page 281 --><fn>See his collected works.</fn> had made notable progress with the problem in two dimensions, where it is particularly important for its connection with the theory of functions of a complex variable. The next step of importance in three dimensions was due to Neumann<!-- Original: footnote 2, page 281 --><fn><pubtitle>Berichte über die Verhandlungen der Königlich Sächsischen Gesellschaft der Wissenschaften zu Leipzig</pubtitle>, 1870, pp. 49<ndash/>56, 264<ndash/>321. Cf. also Picard, <pubtitle>Traité d'Analyse</pubtitle>, 3rd ed. Paris 1922, Vol. I, pp. 226<ndash/>233; Vol. II, pp. 41<ndash/>45.</fn><fn xml:id="ch11-corrected-2">The original prints <q>Koniglich</q>, an apparent typo.</fn>, who used a method known as the <term>method of the arithmetic mean</term>.
         </p>
         <p>
             By way of introduction, let us consider for the instant, a double distribution
@@ -169,7 +169,7 @@
         </p>
         <!-- The sign in "c ≠ 0" is the old form (= with a vertical stroke), written \neq. -->
         <p>
-            Thus the method of Neumann, when the details have been attended to, delivers a real existence theorem. The restriction to convex surfaces, however, was felt to be an artificial<fn xml:id="ch11-corrected-3">The original prints <q>artifical</q>, an apparent typo.</fn> one, inherent rather in the method than in the problem itself, and attempts were made, with success, to extend it. Much more far reaching results were attained by Poincaré<!-- Original: footnote 1, page 283 --><fn><pubtitle>Comptes Rendus de l'Académie des Sciences de Paris</pubtitle>, T. 104 (1887), p. 44; <pubtitle>American Journal of Mathematics</pubtitle>, Vol. 12 (1890); p. 211; <pubtitle>Théorie du Potentiel Newtonien</pubtitle>, Paris, 1899, p. 260.</fn><fn xml:id="ch11-corrected-4">The original prints <q>Potential</q>, an apparent typo.</fn> by the <em>méthode de balayage</em>, or method of sweeping out.
+            Thus the method of Neumann, when the details have been attended to, delivers a real existence theorem. The restriction to convex surfaces, however, was felt to be an artificial<fn xml:id="ch11-corrected-3">The original prints <q>artifical</q>, an apparent typo.</fn> one, inherent rather in the method than in the problem itself, and attempts were made, with success, to extend it. Much more far reaching results were attained by Poincaré<!-- Original: footnote 1, page 283 --><fn><pubtitle>Comptes Rendus de l'Académie des Sciences de Paris</pubtitle>, T. 104 (1887), p. 44; <pubtitle>American Journal of Mathematics</pubtitle>, Vol. 12 (1890); p. 211; <pubtitle>Théorie du Potentiel Newtonien</pubtitle>, Paris, 1899, p. 260.</fn><fn xml:id="ch11-corrected-4">The original prints <q>Potential</q>, an apparent typo.</fn> by the <term>méthode de balayage</term>, or <term>method of sweeping out</term>.
         </p>
         <p>
             Instead of building up the solution from functions which are harmonic in <m>R</m> and do not take on the right boundary values, Poincaré
@@ -181,7 +181,7 @@
             <md>
                 \varkappa = -\frac{\nabla^2 f}{4\pi}
             </md>
-            in <m>R</m>, plus certain surface potentials. An infinite succession of spheres is then formed, so that every interior point of <m>R</m> is interior to some sphere of the set. In the first sphere, <m>f</m> is replaced by the harmonic function with the same boundary values on the sphere, a thing which is possible because the solution of the Dirichlet problem for spheres is known. Call the function, thus defined in the first sphere, but equal to <m>f</m> elsewhere in <m>R</m>, <m>W_1</m>. <m>W_1</m> is then replaced in the second sphere by the harmonic function with the same boundary values as <m>W_1</m> on the sphere, and the new function, elsewhere equal to <m>W_1</m>, is called <m>W_2</m>. The process is called sweeping out, because in each sphere after such a process, the Laplacian becomes 0, so that there are no masses in the sphere. But the sweeping out may sweep masses into an intersecting sphere already clean. Accordingly, after the second sphere is swept out, the first is swept again, and so on, in the order 1, 2, 1, 2, 3, 1, 2, 3, 4, 1, 2, 3, 4, 5, <m>\dots</m>, so that each sphere is swept infinitely often. It is shown that the process gradually sweeps the masses toward the boundary, and that the sequence
+            in <m>R</m>, plus certain surface potentials. An infinite succession of spheres is then formed, so that every interior point of <m>R</m> is interior to some sphere of the set. In the first sphere, <m>f</m> is replaced by the harmonic function with the same boundary values on the sphere, a thing which is possible because the solution of the Dirichlet problem for spheres is known. Call the function, thus defined in the first sphere, but equal to <m>f</m> elsewhere in <m>R</m>, <m>W_1</m>. <m>W_1</m> is then replaced in the second sphere by the harmonic function with the same boundary values as <m>W_1</m> on the sphere, and the new function, elsewhere equal to <m>W_1</m>, is called <m>W_2</m>. The process is called <term>sweeping out</term>, because in each sphere after such a process, the Laplacian becomes 0, so that there are no masses in the sphere. But the sweeping out may sweep masses into an intersecting sphere already clean. Accordingly, after the second sphere is swept out, the first is swept again, and so on, in the order 1, 2, 1, 2, 3, 1, 2, 3, 4, 1, 2, 3, 4, 5, <m>\dots</m>, so that each sphere is swept infinitely often. It is shown that the process gradually sweeps the masses toward the boundary, and that the sequence
             <md>
                 W_1, \quad W_2, \quad W_3, \quad \dots,
             </md>
@@ -241,7 +241,7 @@
             In the equation (3)<fn xml:id="ch11-corrected-5">The original prints <q>(1)</q>, an apparent typo. The sentence describes the integral equation <xref ref="ch11-eq-3"/> just given; equation <xref ref="ch11-eq-1"/> defines the sequence of double distributions and contains no unknown function under an integral.</fn>, the functions <m>f(p)</m> and <m>K(p, q)</m> are known. The function to be determined, <m>\varphi(p)</m>, occurs under the sign of a definite integral. It may seem, therefore, as if the individuality of <m>\varphi(p)</m> were destroyed<fn xml:id="ch11-corrected-6">The original prints <q>distroyed</q>, an apparent typo.</fn> by the integration process, and as if the equation therefore could not be solved for <m>\varphi(p)</m>. However, Fredholm noticed that the equation was the limiting form of a set of <m>n</m> linear algebraic equations in <m>n</m> unknowns, and this observation enabled him to solve it completely.
         </p>
         <p>
-            The equation <xref ref="ch11-eq-3"/> is called, following Hilbert, an <em>integral equation</em>. The function <m>K(p, q)</m> is called the <em>kernel</em> of the integral equation.
+            The equation <xref ref="ch11-eq-3"/> is called, following Hilbert, an <term>integral equation</term>. The function <m>K(p, q)</m> is called the <term>kernel</term> of the integral equation.
         </p>
         <p>
             To solve the Neumann problem for <m>R</m> and <m>R'</m>, we use a simple distribution
@@ -260,7 +260,7 @@
             a solution of this equation would give, for <m>\lambda = -1</m>, and <m>f(p)</m> equal to the assigned values of the normal derivative, the solution of the Neumann problem for <m>R</m>. For <m>\lambda = 1</m>, and <m>f(p)</m> equal to the negative of the assigned values for the normal derivative, it would give the solution of the Neumann problem for <m>R'</m>.
         </p>
         <p>
-            Thus two fundamental existence theorems are reduced to the solution of the two <em>associated integral equations</em> <xref ref="ch11-eq-3"/> and <xref ref="ch11-eq-4"/>, this being the term applied to pairs of integral equations when the kernel of one is obtained from that of the other by the interchange of the arguments.
+            Thus two fundamental existence theorems are reduced to the solution of the two <term>associated integral equations</term> <xref ref="ch11-eq-3"/> and <xref ref="ch11-eq-4"/>, this being the term applied to pairs of integral equations when the kernel of one is obtained from that of the other by the interchange of the arguments.
         </p>
     </section>
 
@@ -295,7 +295,7 @@
                 <mrow>\varphi_2(p) = f(p) \amp + \lambda \int f(q) K(p, q)\, dq</mrow>
                 <mrow>\amp + \lambda^2 \iint \varphi_0(r) K(q, r) K(p, q)\, dr\, dq.</mrow>
             </md>
-            Before going further, we remark that this sort of change in the notation for variables of integration will be met with repeatedly, and is inevitable. The reader should accustom himself to it promptly. We shall also find it convenient to introduce at once the <em>iterated kernels</em>:
+            Before going further, we remark that this sort of change in the notation for variables of integration will be met with repeatedly, and is inevitable. The reader should accustom himself to it promptly. We shall also find it convenient to introduce at once the <term>iterated kernels</term>:
             <!-- Original: (5) -->
             <md xml:id="ch11-eq-5" number="yes">
                 K_n(p, q) = \int K_{n-1}(p, r) K(r, q)\, dr, \qquad K_0(p, q) = K(p, q).
@@ -373,7 +373,7 @@
             <md xml:id="ch11-eq-7" number="yes">
                 R(p, q; \lambda) = K(p, q) + \lambda K_1(p, q) + \lambda^2 K_2(p, q) + \cdots
             </md>
-            is the <em>resolvent</em> for the kernel <m>K(p, q)</m>. If the equation <xref ref="ch11-eq-7"/> is solved for <m>K(p, q)</m>, we have at once two fundamental equations for the resolvent:
+            is the <term>resolvent</term> for the kernel <m>K(p, q)</m>. If the equation <xref ref="ch11-eq-7"/> is solved for <m>K(p, q)</m>, we have at once two fundamental equations for the resolvent:
             <md>
                 <!-- Original: (8) -->
                 <mrow xml:id="ch11-eq-8" number="yes">K(p, q) = R(p, q; \lambda) - \lambda \int R(p, r; \lambda) K(r, q)\, dr,</mrow>
@@ -485,11 +485,11 @@
             The case in which <m>\lambda</m> is a root of <m>\delta(\lambda) = 0</m> is of prime importance for our applications. We devote this section to a preparation for the study of this case.
         </p>
         <p>
-            Given a set of <m>n</m> functions, <m>\varphi_1(p), \varphi_2(p), \dots, \varphi_n(p)</m>, with a common region <m>S</m> of definition, we say that these functions are <em>linearly dependent</em> in <m>S</m> if there exist <m>n</m> constants, <m>c_1, c_2, \dots, c_n</m>, not all 0, such that
+            Given a set of <m>n</m> functions, <m>\varphi_1(p), \varphi_2(p), \dots, \varphi_n(p)</m>, with a common region <m>S</m> of definition, we say that these functions are <term>linearly dependent</term> in <m>S</m> if there exist <m>n</m> constants, <m>c_1, c_2, \dots, c_n</m>, not all 0, such that
             <md>
                 c_1 \varphi_1(p) + c_2 \varphi_2(p) + \cdots + c_n \varphi_n(p) = 0
             </md>
-            at all points of <m>S</m>. They are <em>linearly independent</em> if this is not the case. They are orthogonal on <m>S</m> if
+            at all points of <m>S</m>. They are <term>linearly independent</term> if this is not the case. They are orthogonal on <m>S</m> if
             <md>
                 \int \varphi_i(p) \varphi_j(p)\, dp = 0, \qquad i \neq j, \quad i, j = 1, 2, \dots, n.
             </md>
@@ -525,7 +525,7 @@
             </statement>
         </exercise>
         <p>
-            The function <m>\varphi(p)</m> is said to be <em>normalized</em> on <m>S</m> if
+            The function <m>\varphi(p)</m> is said to be <term>normalized</term> on <m>S</m> if
             <md>
                 \int \varphi^2(p)\, dp = 1.
             </md>
@@ -540,7 +540,7 @@
             </statement>
         </exercise>
         <p>
-            Two sets of functions are said to be <em>linearly equivalent</em> if any function of either set is a linear homogeneous combination of the functions of the other set, with constant coefficients. In using the terms defined above, we may omit the word <em>linearly</em> if danger of misunderstanding is precluded, as it will be in the following.
+            Two sets of functions are said to be <term>linearly equivalent</term> if any function of either set is a linear homogeneous combination of the functions of the other set, with constant coefficients. In using the terms defined above, we may omit the word <em>linearly</em> if danger of misunderstanding is precluded, as it will be in the following.
         </p>
         <p>
             A set consisting of two rows of <m>n</m> functions each,
@@ -548,12 +548,12 @@
                 <mrow>\varphi_1(p), \quad \varphi_2(p), \quad \dots, \quad \varphi_n(p),</mrow>
                 <mrow>\psi_1(p), \quad \psi_2(p), \quad \dots, \quad \psi_n(p),</mrow>
             </md>
-            is called a <em>biorthogonal</em> set, if
+            is called a <term>biorthogonal</term> set, if
             <md>
                 \int \varphi_i(p) \psi_j(p)\, dp = 0, \qquad i \neq j, \quad i, j = 1, 2, \dots, n.
             </md>
             <!-- page 293 (PDF 307) -->
-            If, in addition, this integral is 1 when <m>i = j</m>, for all <m>j</m>, the set is called a <em>normalized</em> biorthogonal set.
+            If, in addition, this integral is 1 when <m>i = j</m>, for all <m>j</m>, the set is called a <term>normalized</term> biorthogonal set.
         </p>
         <!-- Original: "Exercise." Exercise 4, § 6 -->
         <exercise xml:id="ch11-ex-6-4">
@@ -633,7 +633,7 @@
     <section xml:id="ch11-homogeneous">
         <title>The Homogeneous Integral Equations</title>
         <p>
-            If <m>\lambda_0</m> is a root of <m>\delta(\lambda) = 0</m>, the associated homogeneous integral equations, obtained from <xref ref="ch11-eq-3"/> and <xref ref="ch11-eq-4"/> by setting <m>f(p) = 0</m>,
+            If <m>\lambda_0</m> is a root of <m>\delta(\lambda) = 0</m>, the <term>associated homogeneous integral equations</term>, obtained from <xref ref="ch11-eq-3"/> and <xref ref="ch11-eq-4"/> by setting <m>f(p) = 0</m>,
             <md>
                 <!-- Original: (18) -->
                 <mrow xml:id="ch11-eq-18" number="yes">\varphi(p) = \lambda_0 \int \varphi(q) K(p, q)\, dq,</mrow>
@@ -643,11 +643,11 @@
             have solutions. In fact, the equation <xref ref="ch11-eq-17"/> shows that for any fixed <m>q</m>, <m>N(p, q; \lambda_0)</m> is a solution of <xref ref="ch11-eq-18"/>, and <xref ref="ch11-eq-16"/> shows that for any fixed <m>q</m>, <m>N(q, p; \lambda_0)</m> is a solution of <xref ref="ch11-eq-19"/>.
         </p>
         <p>
-            However, 0 is a solution of any homogeneous equation, and for most purposes, a valueless solution. By a solution of a homogeneous equation is usually meant one which does not vanish identically. We do not know that the above solutions are different from 0. But it is still true that these equations have non-trivial solutions. To see this, we note that from the equations <xref ref="ch11-eq-13"/> and <xref ref="ch11-eq-14"/>, it follows that
+            However, 0 is a solution of any homogeneous equation, and for most purposes, a valueless solution. By a <term>solution</term> of a homogeneous equation is usually meant one which does not vanish identically. We do not know that the above solutions are different from 0. But it is still true that these equations have non-trivial solutions. To see this, we note that from the equations <xref ref="ch11-eq-13"/> and <xref ref="ch11-eq-14"/>, it follows that
             <md>
                 \int N(r, r; \lambda)\, dr = -\frac{d}{d\lambda} \delta(\lambda).
             </md>
-            Hence, if <m>\lambda_0</m> is a root of order <m>n</m> of <m>\delta(\lambda)</m>, so that the <m>n^{\text{th}}</m> derivative of <m>\delta(\lambda)</m> is not 0 for <m>\lambda = \lambda_0</m>, <m>N(p, q; \lambda)</m> cannot contain <m>(\lambda - \lambda_0)^n</m> as a factor for all <m>p</m> and <m>q</m>. Accordingly, <em>every zero of <m>\delta(\lambda)</m> is a pole of the resolvent <m>R(p, q; \lambda)</m></em>. The poles of <m>R(p, q; \lambda)</m> are called the <em>characteristics</em>, or <em>characteristic numbers</em> of the kernel.
+            Hence, if <m>\lambda_0</m> is a root of order <m>n</m> of <m>\delta(\lambda)</m>, so that the <m>n^{\text{th}}</m> derivative of <m>\delta(\lambda)</m> is not 0 for <m>\lambda = \lambda_0</m>, <m>N(p, q; \lambda)</m> cannot contain <m>(\lambda - \lambda_0)^n</m> as a factor for all <m>p</m> and <m>q</m>. Accordingly, <em>every zero of <m>\delta(\lambda)</m> is a pole of the resolvent <m>R(p, q; \lambda)</m></em>. The poles of <m>R(p, q; \lambda)</m> are called the <term>characteristics</term>, or <term>characteristic numbers</term> of the kernel.
         </p>
         <p>
             In a neighborhood of such a pole <m>\lambda_0</m>, <m>R(p, q; \lambda)</m> has a development
@@ -1417,7 +1417,7 @@
             </statement>
         </theorem>
         <p>
-            Finally, let us consider the problem of heat conduction, or the <em>third boundary value problem of potential theory</em>. It is required to find a function <m>V</m>, harmonic in <m>R</m>, such that on <m>S</m>
+            Finally, let us consider the problem of heat conduction, or the <term>third boundary value problem of potential theory</term>. It is required to find a function <m>V</m>, harmonic in <m>R</m>, such that on <m>S</m>
             <md>
                 \frac{\partial V}{\partial n_-} + h(p) V_- = f(p),
             </md>
@@ -1459,11 +1459,11 @@
             The possibility of the Dirichlet problem has now been established for any region, finite or infinite, with a finite boundary <m>S</m> with the required smoothness. This is sufficient for many purposes, but the theory of functions of a complex variable demands a broader existence theorem in two dimensions, and recent developments are sufficiently interesting to warrant some attention to them. We shall see that there are limitations on the problem in the nature of some domains, and we shall find methods for constructing the solution whenever it exists.
         </p>
         <p>
-            The notion of superharmonic and subharmonic functions will be useful. We shall confine ourselves to continuous functions of these types, although they may be more broadly defined. The function <m>W</m>, continuous in a region <m>R</m> is said to be <em>superharmonic</em> in <m>R</m>, if, for any closed region <m>R'</m> in <m>R</m>, and any function <m>U</m> harmonic in <m>R'</m>,
+            The notion of superharmonic and subharmonic functions will be useful. We shall confine ourselves to continuous functions of these types, although they may be more broadly defined. The function <m>W</m>, continuous in a region <m>R</m> is said to be <term>superharmonic</term> in <m>R</m>, if, for any closed region <m>R'</m> in <m>R</m>, and any function <m>U</m> harmonic in <m>R'</m>,
             <md>
                 W \geqq U
             </md>
-            throughout <m>R'</m> whenever this inequality obtains at all boundary points of <m>R'</m>. A <em>subharmonic</em> function is similarly defined, with the inequality reversed. Harmonic functions belong to both classes; they are the only functions which do. We now develop those properties of superharmonic functions which we shall need.
+            throughout <m>R'</m> whenever this inequality obtains at all boundary points of <m>R'</m>. A <term>subharmonic</term> function is similarly defined, with the inequality reversed. Harmonic functions belong to both classes; they are the only functions which do. We now develop those properties of superharmonic functions which we shall need.
         </p>
         <!-- page 316 (PDF 330) -->
         <!-- The numbered properties 1-4 are italic statements with no heading word; they are propositions.  Property 5 is stated inside Exercise 2. -->
@@ -1555,7 +1555,7 @@
     <section xml:id="ch11-nested-sequence">
         <title>Approximation to a Given Domain by the Domains of a Nested Sequence</title>
         <p>
-            A sequence <m>T_1, T_2, T_3, \dots</m> will be said to be <em>nested</em>, if for each <m>n</m>, <m>T_n</m> and its boundary is in <m>T_{n+1}</m>. The domains will be said to <em>approximate</em> to <m>T</m> if they are in <m>T</m>, and if any given point of <m>T</m> lies in <m>T_n</m> for large enough <m>n</m>.
+            A sequence <m>T_1, T_2, T_3, \dots</m> will be said to be <term>nested</term>, if for each <m>n</m>, <m>T_n</m> and its boundary is in <m>T_{n+1}</m>. The domains will be said to <term>approximate</term> to <m>T</m> if they are in <m>T</m>, and if any given point of <m>T</m> lies in <m>T_n</m> for large enough <m>n</m>.
         </p>
         <p>
             We proceed to show how such a sequence can be constructed for any given bounded domain <m>T</m>. We begin by forming approximating closed regions, <m>R_1, R_2, R_3, \dots</m>. When these are stripped of their boundaries, they will yield the required domains.
@@ -1599,7 +1599,7 @@
             Now <m>A</m> is bounded by the analytic surface <m>F(P) = K</m>, and the reasoning used to prove <xref ref="ch10-theorem-14" text="custom">Theorem XIV</xref>, <xref ref="ch10-theorem-14" text="custom">p. 276</xref> is applicable here. It shows us that in any neighborhood of <m>K</m>, there is a number <m>K'</m> such that the surface <m>F(P) = K'</m> is free from singularities. If we choose <m>K' > K</m>, the domain <m>A</m> becomes the required member <m>A_n</m> of the sequence. It lies strictly between <m>R_{n-1}</m> and <m>R_n</m>, and has a non-singular analytic boundary.
         </p>
         <p>
-            As the Fredholm method establishes the possibility of the Dirichlet problem for what we shall call the <em>analytic domains</em> <m>A_1, A_2, A_3, \dots</m>, we see that <em>any bounded domain whatever can be approximated to by a sequence of nested domains for which the Dirichlet problem is possible</em>.
+            As the Fredholm method establishes the possibility of the Dirichlet problem for what we shall call the <term>analytic domains</term> <m>A_1, A_2, A_3, \dots</m>, we see that <em>any bounded domain whatever can be approximated to by a sequence of nested domains for which the Dirichlet problem is possible</em>.
         </p>
         <p>
             A fourth application is to the theorem of Lebesgue <em>on the extension of the definition of a continuous function: If <m>t</m> is a closed bounded set, and if <m>f(p)</m> is defined and continuous on <m>t</m>, there exists a function <m>F(P)</m>, defined and continuous throughout space, and coinciding on <m>t</m> with <m>f(p)</m>.</em> We begin by showing that if <m>t</m> is the boundary of a bounded domain <m>T</m>, the extension of the definition of <m>f(p)</m> to the domain <m>T</m> is possible.
@@ -1813,7 +1813,7 @@
             will be less in absolute value than <m>\varepsilon</m>, and as this function is harmonic in <m>R_n</m>, it is less in absolute value than <m>\varepsilon</m> throughout <m>R_n</m>. This is therefore true of <m>U' - U</m>, and as <m>\varepsilon</m> is arbitrary, <m>U' = U</m> in <m>T</m>. As <m>U' = U = W_0</m> on the boundary, the equality holds in <m>R</m>. The theorem is thus proved. Moreover, the proof brings to light the fact that in the case of an infinite domain it is not necessary that the continuous extension of <m>f(p)</m> have the character of the function <m>H(P)</m>, vanishing outside some sphere.
         </p>
         <p>
-            If, finally, we have to deal with an unbounded boundary <m>t</m>, we may transform the domain <m>T</m> by an inversion to one <m>T'</m> in which the boundary <m>t'</m> is bounded, transform the boundary values <m>f(p)</m> to values <m>f'(p)</m> by the corresponding Kelvin transformation, and employ the sequence method to form a function <m>U'</m> for <m>T'</m>. Then transforming back again, we have the sequence, and the limiting function <m>U</m> corresponding to the domain <m>T</m>. In all this, we understand by continuity at infinity a property which is invariant under a Kelvin transformation. In particular, all functions harmonic at infinity vanish there.
+            If, finally, we have to deal with an unbounded boundary <m>t</m>, we may transform the domain <m>T</m> by an inversion to one <m>T'</m> in which the boundary <m>t'</m> is bounded, transform the boundary values <m>f(p)</m> to values <m>f'(p)</m> by the corresponding Kelvin transformation, and employ the sequence method to form a function <m>U'</m> for <m>T'</m>. Then transforming back again, we have the sequence, and the limiting function <m>U</m> corresponding to the domain <m>T</m>. In all this, we understand by <term>continuity at infinity</term> a property which is invariant under a Kelvin transformation. In particular, all functions harmonic at infinity vanish there.
         </p>
         <p>
             Thus Theorems <xref ref="ch11-theorem-1" text="custom">I</xref> and<fn xml:id="ch11-corrected-15">The original prints <q>und</q>, an apparent typo.</fn> <xref ref="ch11-theorem-2" text="custom">II</xref> hold for any domains whatever. It remains to consider whether <m>U</m> takes on the required boundary values. It does, if the Dirichlet problem, as set, is possible. And in any case, the method attaches to any domain and any continuous boundary values, a single harmonic function <m>U</m>.<!-- Original: footnote 1, page 326 --><fn>It can be shown that the method of the calculus of variations, and the method of mediation (see Lebesgue: <pubtitle>Sur le problème de Dirichlet</pubtitle>, <pubtitle>Comptes Rendus de l'Académie de Paris</pubtitle>, Vol. 154 (1912), p. 335) lead in every case to this same function.</fn> We turn now to the question of the boundary values of <m>U</m>.
@@ -1837,7 +1837,7 @@
         <p>
             An effective instrument for studying the behavior of <m>U</m> on the boundary is the barrier. Barriers were used by Poincaré, and their
             <!-- page 327 (PDF 341) -->
-            importance was recognized by Lebesgue<!-- Original: footnote 1, page 327 --><fn><pubtitle>Sur le problème de Dirichlet</pubtitle>, <pubtitle>Comptes Rendus de l'Académie des sciences de Paris</pubtitle>, Vol. 154 (1912, I), p. 335; <pubtitle>Conditions de régularité, conditions d'irrégularité, conditions d'impossibilité dans le problème de Dirichlet</pubtitle>, ibid. Vol. 178 (1924, I), pp. 352<ndash/>354.</fn>, who gave the name to the concept, and extended it. We adopt the following definition. Given a domain <m>T</m>, and a boundary point <m>q</m>, the function <m>V(P, q)</m> is said to be a <em>barrier for <m>T</m> at the boundary point <m>q</m></em> if it is continuous and superharmonic in <m>T</m>, if it approaches 0 at <m>q</m>, and if outside of any sphere about <m>q</m>, it has in <m>T</m> a positive lower bound. We now prove
+            importance was recognized by Lebesgue<!-- Original: footnote 1, page 327 --><fn><pubtitle>Sur le problème de Dirichlet</pubtitle>, <pubtitle>Comptes Rendus de l'Académie des sciences de Paris</pubtitle>, Vol. 154 (1912, I), p. 335; <pubtitle>Conditions de régularité, conditions d'irrégularité, conditions d'impossibilité dans le problème de Dirichlet</pubtitle>, ibid. Vol. 178 (1924, I), pp. 352<ndash/>354.</fn>, who gave the name to the concept, and extended it. We adopt the following definition. Given a domain <m>T</m>, and a boundary point <m>q</m>, the function <m>V(P, q)</m> is said to be a <term>barrier for <m>T</m> at the boundary point <m>q</m></term> if it is continuous and superharmonic in <m>T</m>, if it approaches 0 at <m>q</m>, and if outside of any sphere about <m>q</m>, it has in <m>T</m> a positive lower bound. We now prove
         </p>
         <!-- Original: Theorem III -->
         <theorem xml:id="ch11-theorem-3">
@@ -1888,7 +1888,7 @@
             These two inequalities, holding in the smaller of the two spheres, show that <m>U</m> has the limit <m>F(q)</m> at <m>q</m>, and the proof of the theorem is complete.
         </p>
         <p>
-            But the proof shows more than this. The points of <m>t</m> at which a barrier exists, are called <em>regular points</em> of the boundary, and all other boundary points, <em>exceptional</em>. The above proof establishes
+            But the proof shows more than this. The points of <m>t</m> at which a barrier exists, are called <term>regular points</term> of the boundary, and all other boundary points, <term>exceptional</term>. The above proof establishes
         </p>
         <!-- Original: Theorem IV -->
         <theorem xml:id="ch11-theorem-4">
@@ -1934,14 +1934,14 @@
             Still more general types of barriers are possible<!-- Original: footnote 1, page 330 --><fn>See, for instance, Lebesgue, <pubtitle>Comptes Rendus</pubtitle>, Vol. 178 (1924), p. 352; Bouligand, <pubtitle>Bulletin des sciences mathématiques</pubtitle>, Ser. 2, Vol. 48 (1924), p<!-- No point is visible after "p". --> 205.</fn>. Before continuing in this direction, however, let us consider briefly another notion which has been most fruitful.
         </p>
         <p>
-            In electrostatics, the <em>capacity</em> of an isolated conductor is defined as the ratio of the charge in equilibrium on it to the value of the potential at its surface. This definition may be restated as follows. Assuming the domain outside the conductor to have only regular boundary points, we form the conductor potential <m>V</m>, namely the solution of the Dirichlet problem for that domain, with boundary values 1. The charge producing this potential is given by Gauss' integral
+            In electrostatics, the <term>capacity</term> of an isolated conductor is defined as the ratio of the charge in equilibrium on it to the value of the potential at its surface. This definition may be restated as follows. Assuming the domain outside the conductor to have only regular boundary points, we form the conductor potential <m>V</m>, namely the solution of the Dirichlet problem for that domain, with boundary values 1. The charge producing this potential is given by Gauss' integral
             <md>
                 c = -\frac{1}{4\pi} \iint \frac{\partial V}{\partial n}\, dS,
             </md>
             extended over any smooth surface enclosing the conductor. Then <m>c</m> is the capacity of the conductor.
         </p>
         <p>
-            The notion of capacity may be extended to any bounded set of points<!-- Original: footnote 2, page 330 --><fn>Wiener, N., <pubtitle>Journal of Mathematics and Physics of the Massachusetts Institute of Technology</pubtitle>, Vol. III (1924), p. 49, p. 127<!-- No full stop is visible after "127". --> The concept is there defined for <m>n</m> dimensions <m>n \geqq 2</m>. It is somewhat more complicated in the plane than in space.</fn> <m>B</m>. We adjoin to <m>B</m> all its limit points to form the set <m>B'</m>. Then the set of points not in <m>B'</m> contains an infinite domain <m>T</m>, all of whose boundary points are in <m>B'</m>. We form, by the method of sequences, the function <m>V</m>, harmonic in <m>T</m>, for the boundary values 1, and call this the <em>conductor potential</em> of <m>T</m>, or of <m>B</m>, irrespective of whether it approaches the boundary values 1 or not. The <em>capacity</em> of <m>B</m> is then defined by Gauss' integral, above.
+            The notion of capacity may be extended to any bounded set of points<!-- Original: footnote 2, page 330 --><fn>Wiener, N., <pubtitle>Journal of Mathematics and Physics of the Massachusetts Institute of Technology</pubtitle>, Vol. III (1924), p. 49, p. 127<!-- No full stop is visible after "127". --> The concept is there defined for <m>n</m> dimensions <m>n \geqq 2</m>. It is somewhat more complicated in the plane than in space.</fn> <m>B</m>. We adjoin to <m>B</m> all its limit points to form the set <m>B'</m>. Then the set of points not in <m>B'</m> contains an infinite domain <m>T</m>, all of whose boundary points are in <m>B'</m>. We form, by the method of sequences, the function <m>V</m>, harmonic in <m>T</m>, for the boundary values 1, and call this the <term>conductor potential</term> of <m>T</m>, or of <m>B</m>, irrespective of whether it approaches the boundary values 1 or not. The <term>capacity</term> of <m>B</m> is then defined by Gauss' integral, above.
         </p>
         <p>
             Wiener<!-- Original: footnote 3, page 330 --><fn>L. c., p. 130.</fn> has given the following general criterion as to the regularity of a boundary point <m>q</m> of <m>T</m>. Let <m>\lambda</m> be a fixed number, <m>0 \lt \lambda \lt 1</m>. Let <m>\gamma_n</m> denote the capacity of the set of points not in <m>T</m> and in the closed region between the spheres <m>\sigma_n</m> and <m>\sigma_{n+1}</m> about <m>q</m>, of radii <m>\lambda^n</m> and <m>\lambda^{n+1}</m>. <em>Then <m>q</m> is a regular or an exceptional boundary point of <m>T</m> according as the series</em>
@@ -2226,7 +2226,7 @@
             To prove the converse, let <m>R</m> be any closed region in <m>T'</m>, and let <m>e</m> denote the set of points of <m>B</m> in <m>R</m>. Let <m>V</m> be the conductor potential of <m>e</m>. It is harmonic except at points of <m>e</m>, and is bounded. Hence its singularities are removable, by hypothesis. When redefined, it becomes harmonic throughout all of space, and so (see Exercise 1<!-- XREF: ch8, Exercise 1 -->, page 222<!-- XREF: ch8, Exercise 1, page 222 (PDF 236) -->) is 0. It follows that <m>c(e) = 0</m>, as was to be proved.
         </p>
         <p>
-            Boundary values at points of the set <m>B</m> have no influence on the Dirichlet problem. They are one type of exceptional point, namely those <em>at which the boundary <m>E</m> of <m>T</m> is of capacity 0</em>,<!-- Original: footnote 2, page 336 --><fn>Vasilesco, l. c. <xref ref="ch11-fn-vasilesco" text="custom">page 331</xref>.</fn> by which we mean that each is the center of some sphere the part of <m>E</m> within which has capacity 0. If such points are removed from <m>E</m>, the resulting set is said to be <em>reduced</em>, and it is essentially the same as <m>E</m> for purposes of the Dirichlet problem. A reduced set may have exceptional points, as in the case of the spine of Lebesgue, but these cannot, in general, be removed without altering the situation essentially.
+            Boundary values at points of the set <m>B</m> have no influence on the Dirichlet problem. They are one type of exceptional point, namely those <em>at which the boundary <m>E</m> of <m>T</m> is of capacity 0</em>,<!-- Original: footnote 2, page 336 --><fn>Vasilesco, l. c. <xref ref="ch11-fn-vasilesco" text="custom">page 331</xref>.</fn> by which we mean that each is the center of some sphere the part of <m>E</m> within which has capacity 0. If such points are removed from <m>E</m>, the resulting set is said to be <term>reduced</term>, and it is essentially the same as <m>E</m> for purposes of the Dirichlet problem. A reduced set may have exceptional points, as in the case of the spine of Lebesgue, but these cannot, in general, be removed without altering the situation essentially.
         </p>
         <p>
             It is natural to ask whether exceptional points can occur in sufficient frequency on the boundary to affect the solution of the Dirichlet problem. More precisely, can two different functions, harmonic and bounded in <m>T</m>, approach the same boundary values at all regular boundary

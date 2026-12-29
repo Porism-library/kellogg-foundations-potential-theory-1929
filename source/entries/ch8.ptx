@@ -8,10 +8,10 @@
     <section xml:id="ch8-uniqueness">
         <title>Theorems of Uniqueness</title>
         <p>
-            We have seen that Newtonian potentials are solutions of Laplace's equation at points free from masses. We shall soon learn that solutions of Laplace's equation are always Newtonian potentials, so that in studying the properties of such solutions, we are also studying the properties of Newtonian fields. We shall find that a surprising number of general properties follow from the mere fact that a function satisfies Laplace's equation, or is harmonic, as we shall say.
+            We have seen that Newtonian potentials are solutions of Laplace's equation at points free from masses. We shall soon learn that solutions of Laplace's equation are always Newtonian potentials, so that in studying the properties of such solutions, we are also studying the properties of Newtonian fields. We shall find that a surprising number of general properties follow from the mere fact that a function satisfies Laplace's equation, or is <term>harmonic</term>, as we shall say.
         </p>
         <p>
-            More definitely, a function <m>U(x, y, z)</m> is said to be <em>harmonic at a point</em> <m>P(x, y, z)</m> if its second derivatives exist and are continuous and satisfy Laplace's equation throughout some neighborhood of that point<!-- Original: footnote 1, page 211 --><fn>The reader will do well to revert, in order to refresh his memory, to <xref ref="ch4" text="custom">Chapter IV</xref>, where the notions of domain, region, neighborhood, etc. are defined.</fn>. <m>U</m> is said to be <em>harmonic in a domain</em>, or open continuum, if it is harmonic at all the points of that domain. It is said to be <em>harmonic in a closed region</em>, that is, the set of points consisting of a domain with its boundary, if it is continuous in the region, and harmonic at all interior points of the region. If the domain or region is an infinite one, a supplementary condition will be imposed which will be given in <xref ref="ch8-infinite-regions" text="custom">§ 3</xref>, <xref ref="ch8-regular-at-infinity" text="custom">p. 217</xref>. For the present, we confine ourselves to bounded regions. Functions will be assumed always to be one-valued unless the contrary is explicitly stated.
+            More definitely, a function <m>U(x, y, z)</m> is said to be <term>harmonic at a point</term> <m>P(x, y, z)</m> if its second derivatives exist and are continuous and satisfy Laplace's equation throughout some neighborhood of that point<!-- Original: footnote 1, page 211 --><fn>The reader will do well to revert, in order to refresh his memory, to <xref ref="ch4" text="custom">Chapter IV</xref>, where the notions of domain, region, neighborhood, etc. are defined.</fn>. <m>U</m> is said to be <term>harmonic in a domain</term>, or open continuum, if it is harmonic at all the points of that domain. It is said to be <term>harmonic in a closed region</term>, that is, the set of points consisting of a domain with its boundary, if it is continuous in the region, and harmonic at all interior points of the region. If the domain or region is an infinite one, a supplementary condition will be imposed which will be given in <xref ref="ch8-infinite-regions" text="custom">§ 3</xref>, <xref ref="ch8-regular-at-infinity" text="custom">p. 217</xref>. For the present, we confine ourselves to bounded regions. Functions will be assumed always to be one-valued unless the contrary is explicitly stated.
         </p>
         <p>
             Since <m>\nabla^2 U = 0</m> is a homogeneous linear differential equation, it follows that if <m>U_1</m> and <m>U_2</m> are both harmonic in any of the above senses,
@@ -19,7 +19,7 @@
             <m>c_1 U_1 + c_2 U_2</m> also is harmonic in the same sense, <m>c_1</m> and <m>c_2</m> being constants. It is the same for any finite sum. We shall consider infinite sums in <xref ref="ch10" text="custom">Chapter X</xref>.
         </p>
         <p xml:id="ch8-green-field">
-            A potent instrument for the derivation of properties of harmonic functions is a set of identities following from the divergence theorem, and known as Green's theorems<!-- Original: footnote 1, page 212.  Small capitals (GEORGE GREEN) in ordinary case. --><fn>George Green, l. c. footnote <xref ref="ch2-divergence-theorem" text="custom">page 38</xref>.<!-- The point after "c" of "l. c" is not visible on the page. --></fn>. Let <m>R</m> denote a closed regular region of space, and let <m>U</m> and <m>V</m> be two functions defined in <m>R</m>, and continuous in <m>R</m> together with their partial derivatives of the first order. Moreover, let <m>U</m> have continuous derivatives of the second order in <m>R</m>. Then the divergence theorem holds for <m>R</m> with the field
+            A potent instrument for the derivation of properties of harmonic functions is a set of identities following from the divergence theorem, and known as <term>Green's theorems</term><!-- Original: footnote 1, page 212.  Small capitals (GEORGE GREEN) in ordinary case. --><fn>George Green, l. c. footnote <xref ref="ch2-divergence-theorem" text="custom">page 38</xref>.<!-- The point after "c" of "l. c" is not visible on the page. --></fn>. Let <m>R</m> denote a closed regular region of space, and let <m>U</m> and <m>V</m> be two functions defined in <m>R</m>, and continuous in <m>R</m> together with their partial derivatives of the first order. Moreover, let <m>U</m> have continuous derivatives of the second order in <m>R</m>. Then the divergence theorem holds for <m>R</m> with the field
             <md>
                 X = V\frac{\partial U}{\partial x}, \qquad Y = V\frac{\partial U}{\partial y}, \qquad Z = V\frac{\partial U}{\partial z},
             </md>
@@ -32,7 +32,7 @@
             <md>
                 \nabla U\cdot\nabla V = \frac{\partial U}{\partial x}\frac{\partial V}{\partial x} + \frac{\partial U}{\partial y}\frac{\partial V}{\partial y} + \frac{\partial U}{\partial z}\frac{\partial V}{\partial z}.
             </md>
-            The equation <xref ref="ch8-eq-I" text="custom">(I)</xref> will be referred to as Green's first identity.
+            The equation <xref ref="ch8-eq-I" text="custom">(I)</xref> will be referred to as <term>Green's first identity</term>.
         </p>
         <p>
             If <m>U</m> is harmonic and continuously differentiable<!-- Original: footnote 2, page 212 --><fn>It will be noticed that the hypothesis that <m>U</m> is harmonic in <m>R</m> does not involve the supposition that its second derivatives are continuous in <m>R</m>, but only in the interior of <m>R</m>. However, the divergence theorem is applicable without further hypothesis, as is seen by <xref ref="ch4-lightening" text="custom">§ 11</xref> of <xref ref="ch4" text="custom">Chapter IV</xref> (<xref ref="ch4-lightening" text="custom">p. 119</xref>).</fn> in <m>R</m>, <xref ref="ch8-eq-I" text="custom">(I)</xref> is applicable, and the first term vanishes. If we write <m>V = 1</m>, the identity becomes
@@ -113,7 +113,7 @@
                 <!-- Original: (3) -->
                 <mrow xml:id="ch8-eq-3" number="yes">-\frac{\partial U}{\partial n} = h(U - U_0),</mrow>
             </md>
-            where <m>h</m> is an essentially positive quantity, usually constant, called the <em>surface conductivity</em>. This is a physical law which is applicable when there is no radiation of heat from the body. Under these circumstances <em>a steady state of temperatures in the body is only possible when <m>U = U_0</m> throughout the body</em>. For, under these circumstances the equation <xref ref="ch8-eq-2"/>, applied to the difference <m>U - U_0</m> becomes
+            where <m>h</m> is an essentially positive quantity, usually constant, called the <term>surface conductivity</term>. This is a physical law which is applicable when there is no radiation of heat from the body. Under these circumstances <em>a steady state of temperatures in the body is only possible when <m>U = U_0</m> throughout the body</em>. For, under these circumstances the equation <xref ref="ch8-eq-2"/>, applied to the difference <m>U - U_0</m> becomes
             <md>
                 \iiint_R [\nabla(U - U_0)]^2\, dV + \iint_S h(U - U_0)^2\, dS = 0.
             </md>
@@ -288,14 +288,14 @@
             <md>
                 \varrho U, \quad \varrho^2\frac{\partial U}{\partial x}, \quad \varrho^2\frac{\partial U}{\partial y}, \quad \varrho^2\frac{\partial U}{\partial z}; \qquad \varrho V, \quad \varrho^2\frac{\partial V}{\partial x}, \quad \varrho^2\frac{\partial V}{\partial y}, \quad \varrho^2\frac{\partial V}{\partial z},
             </md>
-            shall be bounded in absolute value for all sufficiently large <m>\varrho</m>, where <m>\varrho</m> is the distance from any fixed point. Of functions satisfying this condition, we shall say that they are <em>regular at infinity</em>. This, it will be recalled, is the character of Newtonian potentials of bounded distributions. If <m>M</m> is a bound for the absolute value of the quantities listed above, then for the functions <m>X</m>, <m>Y</m>, <m>Z</m> of <xref ref="ch8-uniqueness" text="custom">§ 1</xref> (<xref ref="ch8-green-field" text="custom">p. 212</xref>), we have
+            shall be bounded in absolute value for all sufficiently large <m>\varrho</m>, where <m>\varrho</m> is the distance from any fixed point. Of functions satisfying this condition, we shall say that they are <term>regular at infinity</term>. This, it will be recalled, is the character of Newtonian potentials of bounded distributions. If <m>M</m> is a bound for the absolute value of the quantities listed above, then for the functions <m>X</m>, <m>Y</m>, <m>Z</m> of <xref ref="ch8-uniqueness" text="custom">§ 1</xref> (<xref ref="ch8-green-field" text="custom">p. 212</xref>), we have
             <md>
                 |\varrho^2 X| = \left|\varrho V\varrho\frac{\partial U}{\partial x}\right| \leqq M\frac{M}{\varrho}, \qquad |\varrho^2 Y| \leqq \frac{M^2}{\varrho}, \qquad |\varrho^2 Z| \leqq \frac{M^2}{\varrho},
             </md>
             and the condition <xref ref="ch8-eq-4"/> is fulfilled. Under these circumstances, the identities <xref ref="ch8-eq-I" text="custom">(I)</xref> and <xref ref="ch8-eq-II" text="custom">(II)</xref> hold for infinite regular regions.
         </p>
         <p>
-            We shall from now on understand that when a function is said to be <em>harmonic in an infinite domain or region</em>, this includes the demand that it shall be regular at infinity.
+            We shall from now on understand that when a function is said to be <term>harmonic in an infinite domain or region</term>, this includes the demand that it shall be regular at infinity.
         </p>
         <!-- page 218 (PDF 232) -->
         <p>
