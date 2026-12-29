@@ -20,7 +20,7 @@
             the charges are situated in air, with all different dielectric media at a considerable distance from the charges compared with their distances from each other.
         </p>
         <p>
-            Coulomb's<fn xml:id="ch7-corrected-2">The original prints <q>Couloumb's</q>, an apparent typo.</fn> law then agrees with Newton's law, except for a reversal of the sense of the force. We shall have electrostatic potentials of the same form as the gravitational potentials. The reversal of sense in the force will be accounted for by agreeing that the force shall be the <em>negative</em> of the gradient of the potential (see <xref ref="ch3" text="custom">Chapter III</xref>, p. 53<!-- XREF: ch3, § 1, page 53 (PDF 67), the conventions on the sign of the potential in Newtonian fields -->).
+            Coulomb's<fn xml:id="ch7-corrected-2">The original prints <q>Couloumb's</q>, an apparent typo.</fn> law then agrees with Newton's law, except for a reversal of the sense of the force. We shall have electrostatic potentials of the same form as the gravitational potentials. The reversal of sense in the force will be accounted for by agreeing that the force shall be the <em>negative</em> of the gradient of the potential (see <xref ref="ch3" text="custom">Chapter III</xref>, <xref ref="ch3-work" text="custom">p. 53</xref>).
         </p>
         <!-- Original: italic run-in head "Conductors." -->
         <paragraphs xml:id="ch7-conductors">
@@ -913,7 +913,7 @@
             <p>
                 The computation of the potential and of the forces due to the distributions considered above, involves, in general, the solution of cubics and the evaluation of certain elliptic integrals. The approximate solution of the cubics in numerical cases will give no difficulty, but the usual approximation methods for the integrals do not work well on account of the slow convergence of the integrals. They are
                 <!-- page 196 (PDF 210) -->
-                probably best handled by reducing them to normal forms and having recourse to tables<!-- Original: footnote 1, page 196 --><fn>The definitions of the Legendre normal forms, and brief tables of their values may be found in B. O. Peirce, <pubtitle>A Short Table of Integrals</pubtitle>, Boston. A discussion of elliptic integrals may be found in the ninth chapter of Osgood's <pubtitle>Advanced Calculus</pubtitle>.</fn><fn xml:id="ch7-corrected-11">The original prints <q>Pierce</q>, an apparent typo.</fn>.
+                probably best handled by reducing them to normal forms and having recourse to tables<!-- Original: footnote 1, page 196 --><fn>The definitions of the Legendre normal forms, and brief tables of their values may be found in B. O. Peirce, <url href="https://porism-library.org/peirce-table-of-integrals-1910/" visual=""><pubtitle>A Short Table of Integrals</pubtitle></url>, Boston. A discussion of elliptic integrals may be found in the ninth chapter of Osgood's <pubtitle>Advanced Calculus</pubtitle>.</fn><fn xml:id="ch7-corrected-11">The original prints <q>Pierce</q>, an apparent typo.</fn>.
             </p>
         </paragraphs>
         <!-- Original: bold italic head "Exercises.", Exercises 7 to 9 in small type, ending the section; the numbering continues from Exercises 1 to 6 above. -->
@@ -1458,7 +1458,7 @@
             This problem also gives a basis for illustrating the effect of a second medium at some distance away. We see that if either the dielectric constants are nearly equal, or the bounding surface is at a great distance, <m>a</m> large, the effect of the second medium is slight. This makes plausible the assumption made in the earlier sections of this chapter.
         </p>
         <p>
-            For further study of electrostatics, the reader may consult the appropriate chapters in Abraham, <pubtitle>Theorie der Elektrizität</pubtitle>, Leipzig, 1918; Jeans, <pubtitle>Electricity and Magnetism</pubtitle>, Cambridge, 1925; Maxwell, <pubtitle>A Treatise on Electricity and Magnetism</pubtitle>, Oxford, 1904; Riemann-Weber, <pubtitle>Die Differential- und Integralgleichungen der Mechanik und Physik</pubtitle>, Braunschweig, 1925.
+            For further study of electrostatics, the reader may consult the appropriate chapters in Abraham, <pubtitle>Theorie der Elektrizität</pubtitle>, Leipzig, 1918; Jeans, <pubtitle>Electricity and Magnetism</pubtitle>, Cambridge, 1925; Maxwell, <url href="https://porism-library.org/maxwell-treatise-electricity-magnetism-1873/" visual=""><pubtitle>A Treatise on Electricity and Magnetism</pubtitle></url>, Oxford, 1904; Riemann-Weber, <pubtitle>Die Differential- und Integralgleichungen der Mechanik und Physik</pubtitle>, Braunschweig, 1925.
         </p>
     </section>
     <!-- The chapter ends here, above the heading "Chapter VIII." on page 211 (PDF 225). -->

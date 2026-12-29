@@ -54,7 +54,7 @@
                 <md>
                     \frac{\partial}{\partial \nu} G(Q, P)
                 </md>
-                is harmonic in the coördinates of <m>P</m> in a region <m>R'</m>, interior to the region <m>R</m> for which <m>G(Q, P)</m> is Green's function. Can we infer that the function given by Green's integral (equation (5), page 237<!-- XREF: ch9, equation (5), page 237 (PDF 251) -->) is harmonic in <m>R'</m>? Recalling the definition of integral, we note that any of the sums of which the integral is the limit, being a finite sum of functions which are harmonic in <m>R'</m>, is also harmonic in <m>R'</m>. If these sums approach the integral uniformly in <m>R'</m>, the reasoning used in the theorem shows that the limit is harmonic in <m>R'</m>. This can easily be shown to be the case in the present instance.
+                is harmonic in the coördinates of <m>P</m> in a region <m>R'</m>, interior to the region <m>R</m> for which <m>G(Q, P)</m> is Green's function. Can we infer that the function given by Green's integral (<xref ref="ch9-eq-5" text="custom">equation (5)</xref>, page 237) is harmonic in <m>R'</m>? Recalling the definition of integral, we note that any of the sums of which the integral is the limit, being a finite sum of functions which are harmonic in <m>R'</m>, is also harmonic in <m>R'</m>. If these sums approach the integral uniformly in <m>R'</m>, the reasoning used in the theorem shows that the limit is harmonic in <m>R'</m>. This can easily be shown to be the case in the present instance.
             </p>
             <p>
                 In order to express the extension of the theorem in a suitable way, let us remark that if <m>\delta</m> is supposed given, the sum
@@ -104,12 +104,12 @@
             <md xml:id="ch10-eq-1" number="yes">
                 U(\varrho, \varphi, \vartheta) = \frac{a^2 - \varrho^2}{4\pi a} \iint_S \frac{U(a, \varphi', \vartheta')}{r^3}\, dS, \quad r^2 = \varrho^2 + a^2 - 2a\varrho\cos\gamma
             </md>
-            where <m>S</m> is the surface of the sphere of radius <m>a</m> about the origin, and where <m>U</m> is harmonic in the closed region bounded by <m>S</m>. We have seen equation (9), (p. 241<!-- XREF: ch9, equation (9), page 241 (PDF 255) -->) that
+            where <m>S</m> is the surface of the sphere of radius <m>a</m> about the origin, and where <m>U</m> is harmonic in the closed region bounded by <m>S</m>. We have seen <xref ref="ch9-eq-9" text="custom">equation (9)</xref>, (p. 241) that
             <!-- Original: (2) -->
             <md xml:id="ch10-eq-2" number="yes">
                 \frac{a^2 - \varrho^2}{r^3} = -\frac{1}{r} - 2a \frac{\partial}{\partial \nu} \frac{1}{r},
             </md>
-            and that (equation (18), page 135<!-- XREF: ch5, equation (18), page 135 (PDF 149) -->)
+            and that (<xref ref="ch5-eq-18" text="custom">equation (18)</xref>, page 135)
             <!-- Original: (3) -->
             <md xml:id="ch10-eq-3" number="yes">
                 \frac{1}{r} = P_0(u) \frac{1}{\varrho'} + P_1(u) \frac{\varrho}{\varrho'^2} + P_2(u) \frac{\varrho^2}{\varrho'^3} + \cdots, \qquad u = \cos\gamma,
@@ -158,7 +158,7 @@
             <!-- The sign k ≠ n is the old form (= with a vertical stroke), written \neq. The rule of the fraction (2n+1)/(4πa²) is not visible on the page. -->
         </p>
         <p>
-            The spherical harmonics <m>\varrho^k P_k(u)</m> are often called <term>zonal harmonics</term>, as the surfaces on which they vanish divide the surface of the sphere into zones. If the factor <m>\varrho^k</m> be suppressed, we have what is known as a <term>surface zonal harmonic</term>. This is therefore another name for Legendre polynomials, although the term is often used in the wider sense of any solution of the differential equation (11) (page 127<!-- XREF: ch5, equation (11), page 127 (PDF 141) -->), for Legendre polynomials, whether <m>n</m> is integral or not. The ray <m>(\varphi, \vartheta)</m> from which the angle <m>\gamma</m> is measured is called the <term>axis</term> of the zonal harmonic. The first equation <xref ref="ch10-eq-6"/> states for an apparently particular case, that <em>two spherical harmonics of different orders are orthogonal on the surface of the unit sphere</em>, a result found in Exercise 2<!-- XREF: ch8, Exercise 2, § 2 -->, § 2<!-- XREF: ch8, § 2 -->, <xref ref="ch8" text="custom">Chapter VIII</xref>, (p. 216<!-- XREF: ch8, § 2, page 216 (PDF 230), Exercise 2 -->). The last equation <xref ref="ch10-eq-6"/>
+            The spherical harmonics <m>\varrho^k P_k(u)</m> are often called <term>zonal harmonics</term>, as the surfaces on which they vanish divide the surface of the sphere into zones. If the factor <m>\varrho^k</m> be suppressed, we have what is known as a <term>surface zonal harmonic</term>. This is therefore another name for Legendre polynomials, although the term is often used in the wider sense of any solution of the differential <xref ref="ch5-eq-11" text="custom">equation (11)</xref> (page 127), for Legendre polynomials, whether <m>n</m> is integral or not. The ray <m>(\varphi, \vartheta)</m> from which the angle <m>\gamma</m> is measured is called the <term>axis</term> of the zonal harmonic. The first equation <xref ref="ch10-eq-6"/> states for an apparently particular case, that <em>two spherical harmonics of different orders are orthogonal on the surface of the unit sphere</em>, a result found in Exercise 2<!-- XREF: ch8, Exercise 2, § 2 -->, <xref ref="ch8-boundary-relations" text="custom">§ 2</xref>, <xref ref="ch8" text="custom">Chapter VIII</xref>, (<xref ref="ch8-boundary-relations" text="custom">p. 216</xref>). The last equation <xref ref="ch10-eq-6"/>
             <!-- page 253 (PDF 267) -->
             states that <em>the integral over the unit sphere of the product of any spherical harmonic of order <m>n</m> by the surface zonal harmonic of the same order is the value of the spherical harmonic on the axis of the zonal harmonic, multiplied by <m>4\pi</m> and divided by <m>2n + 1</m></em>.
         </p>
@@ -286,7 +286,7 @@
                 <mrow xml:id="ch10-eq-7" number="yes">U(\varrho, \vartheta) \amp = \sum_0^\infty c_k P_k(\cos\vartheta) \varrho^k,</mrow>
                 <mrow>c_k \amp = \frac{2k + 1}{2a^k} \int_{-1}^1 U(a, \cos^{-1} u) P_k(u)\, du,</mrow>
             </md>
-            uniformly convergent in any region interior to the sphere<!-- Original: footnote 1, page 254 --><fn>Attention should be called to the distinction between this type of development and that considered in <xref ref="ch5" text="custom">Chapter V</xref>, § 3<!-- XREF: ch5, § 3 -->, (page 129<!-- XREF: ch5, § 3, page 129 (PDF 143) -->), and in <xref ref="ch10-theorem-3"/>, <xref ref="ch10-corollary-legendre" text="custom">Corollary</xref>, of the next section. Here it is a question of developing a harmonic function in a region of space; there it is a question of developing an arbitrary function of one variable <mdash/> yet the developments leading to <xref ref="ch10-theorem-3"/> really connect the two.</fn>.
+            uniformly convergent in any region interior to the sphere<!-- Original: footnote 1, page 254 --><fn>Attention should be called to the distinction between this type of development and that considered in <xref ref="ch5" text="custom">Chapter V</xref>, <xref ref="ch5-legendre" text="custom">§ 3</xref>, (<xref ref="ch5-legendre" text="custom">page 129</xref>), and in <xref ref="ch10-theorem-3"/>, <xref ref="ch10-corollary-legendre" text="custom">Corollary</xref>, of the next section. Here it is a question of developing a harmonic function in a region of space; there it is a question of developing an arbitrary function of one variable <mdash/> yet the developments leading to <xref ref="ch10-theorem-3"/> really connect the two.</fn>.
         </p>
         <!-- page 255 (PDF 269) -->
         <p>
@@ -388,7 +388,7 @@
             <md xml:id="ch10-eq-8" number="yes">
                 V(\varrho, \varphi, \vartheta) = \sum_0^\infty (2k + 1) \left[\frac{1}{4\pi a^2} \iint_S f(\varphi', \vartheta') P_k(u)\, dS\right] \frac{\varrho^k}{a^k}.
             </md>
-            If <m>f(\varphi, \vartheta)</m> is continuous, as we shall assume, the integrals are bounded in absolute value, so the series is uniformly convergent for <m>\varrho \leqq \lambda a</m>, <m>0 \lt \lambda \lt 1</m>. As the terms are spherical harmonics, the series converges here to a harmonic function. Moreover, for <m>\varrho \lt a</m>, the series converges to the function given by (8), § 4<!-- XREF: ch9, § 4 -->, <xref ref="ch9" text="custom">Chapter IX</xref><!-- XREF: ch9, equation (8) -->, that is, by Poisson's integral. So we know that the series converges at all interior points of the sphere to the harmonic function whose boundary values are <m>f(\varphi, \vartheta)</m>. However, it is often of importance to know that the series converges on the bounding surface <m>S</m>. We shall show that this is the case if <m>f(\varphi, \vartheta)</m>
+            If <m>f(\varphi, \vartheta)</m> is continuous, as we shall assume, the integrals are bounded in absolute value, so the series is uniformly convergent for <m>\varrho \leqq \lambda a</m>, <m>0 \lt \lambda \lt 1</m>. As the terms are spherical harmonics, the series converges here to a harmonic function. Moreover, for <m>\varrho \lt a</m>, the series converges to the function given by (8), <xref ref="ch9-poisson-integral" text="custom">§ 4</xref>, <xref ref="ch9" text="custom">Chapter IX</xref><!-- XREF: ch9, equation (8) -->, that is, by Poisson's integral. So we know that the series converges at all interior points of the sphere to the harmonic function whose boundary values are <m>f(\varphi, \vartheta)</m>. However, it is often of importance to know that the series converges on the bounding surface <m>S</m>. We shall show that this is the case if <m>f(\varphi, \vartheta)</m>
             <!-- page 257 (PDF 271) -->
             is continuously differentiable on the unit sphere, or, what amounts to the same thing, that it has continuous partial derivatives of the first order with respect to <m>\varphi</m> and <m>\vartheta</m> for two distinct positions of the axis from which <m>\vartheta</m> is measured. The series converges under lighter conditions on <m>f(\varphi, \vartheta)</m>, but the hypothesis chosen yields a simpler proof.
         </p>
@@ -400,7 +400,7 @@
             From this we draw two inferences. Since such a representation holds for two distinct positions of the axis, we may, for any point of the sphere, choose that coördinate system for which <m>\vartheta</m> and <m>\pi - \vartheta</m> are not less than half the angular distance between the two positions of the axes, so that <m>\left|\frac{df}{ds}\right|</m> <em>is uniformly bounded</em>, say by <m>B</m>. For <m>\left|\frac{\partial f}{\partial \varphi}\right|</m> and <m>\left|\frac{\partial f}{\partial \vartheta}\right|</m>, being uniformly continuous on the sphere, are bounded. Secondly, the variable <m>s</m> may be identified with the length of arc along any meridian curve or parallel of latitude, so that <m>f(\varphi, \vartheta)</m> has continuous derivatives of the first order with respect to the angles, with <em>any</em> orientation of the axes of coördinates.
         </p>
         <p>
-            Turning now to the proof of the convergence of the series <xref ref="ch10-eq-8"/>, we denote by <m>s_n(\varphi, \vartheta)</m> the sum of the terms of the series as far as the term in <m>\varrho^n</m>. Then by equation (12), page 127<!-- XREF: ch5, equation (12), page 127 (PDF 141) -->, we have, for <m>\varrho = a</m>,
+            Turning now to the proof of the convergence of the series <xref ref="ch10-eq-8"/>, we denote by <m>s_n(\varphi, \vartheta)</m> the sum of the terms of the series as far as the term in <m>\varrho^n</m>. Then by <xref ref="ch5-eq-12" text="custom">equation (12)</xref>, page 127, we have, for <m>\varrho = a</m>,
             <md>
                 <mrow>s_n(\varphi, \vartheta) \amp = \frac{1}{4\pi} \int_0^\pi \int_0^{2\pi} \sum_0^n (2k + 1) f(\varphi', \vartheta') P_k(u) \sin\vartheta'\, d\varphi'\, d\vartheta'</mrow>
                 <mrow>\amp = \frac{1}{4\pi} \int_{-1}^1 \int_0^{2\pi} f(\varphi', \vartheta') [P'_{n+1}(u) + P'_n(u)]\, d\varphi'\, du.</mrow>
@@ -435,7 +435,7 @@
             <md>
                 \int_{-1}^1 F'(u) P_n(u)\, du \leqq \frac{B}{\sqrt{1 - \alpha^2}} \int_{-\alpha}^{\alpha} |P_n(u)|\, du + B \int_{-1}^{-\alpha} \frac{du}{\sqrt{1 - u^2}} + B \int_{\alpha}^1 \frac{du}{\sqrt{1 - u^2}}.
             </md>
-            We apply Schwarz' inequality to the first term (see page 134, Exercise 15<!-- XREF: ch5, page 134 (PDF 148), Exercise 15 -->) and evaluate the last two integrals, with the result
+            We apply Schwarz' inequality to the first term (see page 134, <xref ref="ch5-ex-3-15" text="custom">Exercise 15</xref>) and evaluate the last two integrals, with the result
             <md>
                 \left|\int_{-1}^1 F'(u) P_n(u)\, du\right| \leqq \frac{2B}{\sqrt{1 - \alpha^2}\sqrt{2n + 1}} + 2B \cos^{-1}\alpha.
             </md>
@@ -472,9 +472,9 @@
             <exercise xml:id="ch10-ex-4-1">
                 <statement>
                     <p>
-                        By means of Exercises 11 and 12 of § 3<!-- XREF: ch5, Exercises 11, 12, § 3 -->, <xref ref="ch5" text="custom">Chapter V</xref> (p. 133<!-- XREF: ch5, § 3, page 133 (PDF 147), Exercises 11 and 12 -->) extended to the function <m>f(x) = 0</m>, <m>-1 \leqq x \leqq a</m>, <m>f(x) = x - a</m>, <m>a \leqq x \leqq 1</m>, generalize the above corollary to the case in which <m>f(u)</m> is merely piecewise differentiable in <m>(-1, 1)</m>.
+                        By means of <xref ref="ch5-ex-3-11" text="custom">Exercises 11</xref> and <xref ref="ch5-ex-3-12" text="custom">12</xref> of <xref ref="ch5-legendre" text="custom">§ 3</xref>, <xref ref="ch5" text="custom">Chapter V</xref> (p. 133<!-- XREF: ch5, § 3, page 133 (PDF 147), Exercises 11 and 12 -->) extended to the function <m>f(x) = 0</m>, <m>-1 \leqq x \leqq a</m>, <m>f(x) = x - a</m>, <m>a \leqq x \leqq 1</m>, generalize the above corollary to the case in which <m>f(u)</m> is merely piecewise differentiable in <m>(-1, 1)</m>.
                         <!-- The four signs in -1 ≦ x ≦ a and a ≦ x ≦ 1 are broken in the print; each shows an angle with a short double bar below, read as ≦. -->
-                        Suggestion. Using integration by parts, and the formula following (11), page 127<!-- XREF: ch5, equation (11), page 127 (PDF 141) -->, we find
+                        Suggestion. Using integration by parts, and the formula following <xref ref="ch5-eq-11" text="custom">(11)</xref>, page 127, we find
                         <md>
                             c_r = \frac{1}{2}\left[\frac{P_{r+2}(a)}{2r + 3} - \left(\frac{1}{2r + 3} + \frac{1}{2r - 1}\right) P_r(a) + \frac{P_{r-2}(a)}{2r - 1}\right].
                         </md>
@@ -495,7 +495,7 @@
     <section xml:id="ch10-continuation">
         <title>The Continuation of Harmonic Functions</title>
         <p>
-            In <xref ref="ch7" text="custom">Chapter VII</xref>, § 5<!-- XREF: ch7, § 5 --> (p. 189<!-- XREF: ch7, § 5, page 189 (PDF 203) -->), we had need of a theorem enabling us to identify as a single harmonic function, functions defined in different parts of space. We shall now consider this problem, and the general question of extending the region of definition of a harmonic function.
+            In <xref ref="ch7" text="custom">Chapter VII</xref>, <xref ref="ch7-ellipsoid-conductor" text="custom">§ 5</xref> (<xref ref="ch7-ellipsoid-conductor" text="custom">p. 189</xref>), we had need of a theorem enabling us to identify as a single harmonic function, functions defined in different parts of space. We shall now consider this problem, and the general question of extending the region of definition of a harmonic function.
         </p>
         <!-- Original: Theorem IV -->
         <theorem xml:id="ch10-theorem-4">
@@ -508,7 +508,7 @@
         <p>
             Let <m>T''</m> denote the set of all points of <m>T</m> in a neighborhood of each of which <m>U = 0</m>. Then <m>T''</m> is an open set, containing <m>T'</m>. The theorem amounts to the statement that <m>T''</m> coincides with <m>T</m>. Suppose this were not the case. Then <m>T''</m> would have a frontier point <m>P_0</m> in <m>T</m> (cf. <xref ref="ch4" text="custom">Chapter IV</xref>,
             <!-- page 260 (PDF 274) -->
-            § 5<!-- XREF: ch4, § 5 -->, Exercise 4<!-- XREF: ch4, Exercise 4, § 5 -->, p. 94<!-- XREF: ch4, § 5, page 94 (PDF 108), Exercise 4 -->). In any neighborhood of <m>P_0</m> there would be points of <m>T''</m>, and thus about one of them, <m>P_1</m>, there would be a sphere <m>\sigma</m> containing <m>P_0</m> and lying in <m>T</m>. Taking <m>P_1</m> as origin, <m>U</m> would be developable in a series of spherical harmonics, convergent in this sphere. The spherical harmonics of this development could be determined by integration over a sphere of radius so small that <m>U</m> vanished identically on its surface, since <m>P_1</m> was to be interior to <m>T''</m>. Thus the development <xref ref="ch10-eq-5"/> would show that <m>U</m> vanished throughout <m>\sigma</m>, and therefore throughout a neighborhood of <m>P_0</m>. Thus <m>P_0</m> would be an interior point of <m>T''</m>, and not a frontier point, as assumed. It follows that <m>T''</m> contains all the points of <m>T</m>, and the theorem is proved.
+            <xref ref="ch4-sets-of-points" text="custom">§ 5</xref>, Exercise 4<!-- XREF: ch4, Exercise 4, § 5 -->, <xref ref="ch4-sets-of-points" text="custom">p. 94</xref>). In any neighborhood of <m>P_0</m> there would be points of <m>T''</m>, and thus about one of them, <m>P_1</m>, there would be a sphere <m>\sigma</m> containing <m>P_0</m> and lying in <m>T</m>. Taking <m>P_1</m> as origin, <m>U</m> would be developable in a series of spherical harmonics, convergent in this sphere. The spherical harmonics of this development could be determined by integration over a sphere of radius so small that <m>U</m> vanished identically on its surface, since <m>P_1</m> was to be interior to <m>T''</m>. Thus the development <xref ref="ch10-eq-5"/> would show that <m>U</m> vanished throughout <m>\sigma</m>, and therefore throughout a neighborhood of <m>P_0</m>. Thus <m>P_0</m> would be an interior point of <m>T''</m>, and not a frontier point, as assumed. It follows that <m>T''</m> contains all the points of <m>T</m>, and the theorem is proved.
         </p>
         <p>
             It follows that if a function is harmonic in a domain <m>T</m>, it is determined throughout <m>T</m> by its values in any domain <m>T'</m> whatever, in <m>T</m>. For if <m>U_1</m> and <m>U_2</m> are two functions, harmonic in <m>T</m>, and coinciding in <m>T'</m>, their difference is 0 throughout <m>T</m>, by the theorem.
@@ -544,7 +544,7 @@
             By saying that the boundaries contain a common <term>isolated</term> regular surface element <m>E</m>, we mean that about each interior point of <m>E</m>, there is a sphere within which the only boundary points of either <m>T_1</m> or <m>T_2</m> are points of <m>E</m>.
         </p>
         <p>
-            To prove the theorem, let <m>P_0</m> be any interior point of <m>E</m>, and let <m>\sigma</m> denote a sphere about <m>P_0</m>, all of whose points are in <m>T_1</m>, <m>T_2</m>, or <m>E</m>. Let <m>r_1</m> and <m>r_2</m> be the regions consisting of the points in <m>\sigma</m> and <m>T_1</m>, and in <m>\sigma</m> and <m>T_2</m>, respectively, together with their boundary points. If now <m>U</m> is defined as equal to <m>U_1</m> in <m>r_1</m>, and to <m>U_2</m> in <m>r_2</m>, and if <m>P</m> is any interior point of <m>r_1</m>, the identity III of <xref ref="ch8" text="custom">Chapter VIII</xref>, § 4<!-- XREF: ch8, § 4 -->, p. 219<!-- XREF: ch8, § 4, page 219 (PDF 233), identity (III) -->, becomes
+            To prove the theorem, let <m>P_0</m> be any interior point of <m>E</m>, and let <m>\sigma</m> denote a sphere about <m>P_0</m>, all of whose points are in <m>T_1</m>, <m>T_2</m>, or <m>E</m>. Let <m>r_1</m> and <m>r_2</m> be the regions consisting of the points in <m>\sigma</m> and <m>T_1</m>, and in <m>\sigma</m> and <m>T_2</m>, respectively, together with their boundary points. If now <m>U</m> is defined as equal to <m>U_1</m> in <m>r_1</m>, and to <m>U_2</m> in <m>r_2</m>, and if <m>P</m> is any interior point of <m>r_1</m>, the identity III of <xref ref="ch8" text="custom">Chapter VIII</xref>, <xref ref="ch8-newtonian-potential" text="custom">§ 4</xref>, <xref ref="ch8-newtonian-potential" text="custom">p. 219</xref>, becomes
             <md>
                 U(P) = \frac{1}{4\pi} \iint_{s_1} \frac{\partial U}{\partial \nu} \frac{1}{r}\, dS - \frac{1}{4\pi} \iint_{s_1} U \frac{\partial}{\partial \nu} \frac{1}{r}\, dS,
             </md>
@@ -618,7 +618,7 @@
     <section xml:id="ch10-harnack-inequality">
         <title>Harnack's Inequality and Second Convergence Theorem</title>
         <p>
-            Harnack has derived an inequality<!-- Original: footnote 1, page 262 --><fn><pubtitle>Grundlagen der Theorie des logarithmischen Potentials</pubtitle>, Leipzig, 1887, p. 62.</fn>, of frequent usefulness, for harmonic functions which do not change signs. If <m>U</m> is harmonic in the sphere <m>S</m>, and is either never negative or never positive in <m>S</m>, we may take a mean value of <m>\frac{1}{r^3}</m> from under the integral sign in Poisson's integral [<xref ref="ch9" text="custom">Chapter IX</xref>, (7)<!-- XREF: ch9, (7) -->, p. 241<!-- XREF: ch9, page 241 (PDF 255), equation (7) -->], and write
+            Harnack has derived an inequality<!-- Original: footnote 1, page 262 --><fn><pubtitle>Grundlagen der Theorie des logarithmischen Potentials</pubtitle>, Leipzig, 1887, p. 62.</fn>, of frequent usefulness, for harmonic functions which do not change signs. If <m>U</m> is harmonic in the sphere <m>S</m>, and is either never negative or never positive in <m>S</m>, we may take a mean value of <m>\frac{1}{r^3}</m> from under the integral sign in Poisson's integral [<xref ref="ch9" text="custom">Chapter IX</xref>, (7)<!-- XREF: ch9, (7) -->, <xref ref="ch9-eq-7" text="custom">p. 241</xref>], and write
             <md>
                 U(P) = \frac{a^2 - \varrho^2}{4\pi a\, r^3} \iint_S U(Q)\, dS = \frac{a(a^2 - \varrho^2)}{r^3} U(O),
             </md>

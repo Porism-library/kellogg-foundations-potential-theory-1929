@@ -264,7 +264,7 @@
             <exercise xml:id="ch3-ex-2-2">
                 <statement>
                     <p>
-                        In the above exercise, any closed equipotential surface containing the two particles, may be regarded as the surface of a charged conductor, and the field outside the surface will be the field of the charge. Inside the conductor there is no force (see <xref ref="ch7" text="custom">Chapter VII</xref>, § 1, page 176<!-- XREF: ch7, § 1, page 176 (PDF 190), conductors -->), so that the lines of the diagram would have to be erased. Describe, at least qualitatively, the shapes of certain conductors the electrostatic field of charges on which are thus pictured.
+                        In the above exercise, any closed equipotential surface containing the two particles, may be regarded as the surface of a charged conductor, and the field outside the surface will be the field of the charge. Inside the conductor there is no force (see <xref ref="ch7" text="custom">Chapter VII</xref>, <xref ref="ch7-homogeneous-media" text="custom">§ 1</xref>, page 176), so that the lines of the diagram would have to be erased. Describe, at least qualitatively, the shapes of certain conductors the electrostatic field of charges on which are thus pictured.
                     </p>
                 </statement>
             </exercise>
@@ -1487,7 +1487,7 @@
             <title>A Second Average Value Theorem</title>
             <statement>
                 <p>
-                    the average over the surface of a sphere of the potential of masses lying entirely inside of the sphere is independent of their distribution within the sphere, and is equal to their total mass divided by the radius of the sphere<!-- Original: footnote 1, page 83 --><fn>The first of these theorems is given in Gauss' <articletitle>Allgemeine Lehrsätze</articletitle>, <pubtitle>Collected Works</pubtitle>, Vol. V, p. 222; reprinted in Ostwalds <pubtitle>Klassiker der Exacten Wissenschaften</pubtitle>, No. 2. We shall meet with it again (<xref ref="ch8" text="custom">Chap. VIII</xref>, § 6<!-- XREF: ch8, § 6 -->). The second theorem is less current, although also in Gauss' work (l. c.).</fn>.
+                    the average over the surface of a sphere of the potential of masses lying entirely inside of the sphere is independent of their distribution within the sphere, and is equal to their total mass divided by the radius of the sphere<!-- Original: footnote 1, page 83 --><fn>The first of these theorems is given in Gauss' <articletitle>Allgemeine Lehrsätze</articletitle>, <pubtitle>Collected Works</pubtitle>, Vol. V, p. 222; reprinted in Ostwalds <pubtitle>Klassiker der Exacten Wissenschaften</pubtitle>, No. 2. We shall meet with it again (<xref ref="ch8" text="custom">Chap. VIII</xref>, <xref ref="ch8-third-identity-consequences" text="custom">§ 6</xref>). The second theorem is less current, although also in Gauss' work (l. c.).</fn>.
                 </p>
             </statement>
         </theorem>
@@ -1528,7 +1528,7 @@
             <exercise xml:id="ch3-ex-12-4">
                 <statement>
                     <p>
-                        Charges in equilibrium on conductors are always so distributed that the potential throughout each conductor is a constant (p. 176<!-- XREF: ch7, § 1, page 176 (PDF 190), conductors -->). Suppose that we have a set of conductors, <m>B_1, B_2, \dots B_n</m>, and that charges <m>e_1, e_2, \dots e_n</m> are imparted to them. Let the potential of these charges when in equilibrium have the values <m>V_1, V_2, \dots V_n</m> on the conductors. Show that if a different system of charges,
+                        Charges in equilibrium on conductors are always so distributed that the potential throughout each conductor is a constant (<xref ref="ch7-homogeneous-media" text="custom">p. 176</xref>). Suppose that we have a set of conductors, <m>B_1, B_2, \dots B_n</m>, and that charges <m>e_1, e_2, \dots e_n</m> are imparted to them. Let the potential of these charges when in equilibrium have the values <m>V_1, V_2, \dots V_n</m> on the conductors. Show that if a different system of charges,
                         <!-- page 84 (PDF 98) -->
                         <m>e_1', e_2', \dots e_n'</m> produce a potential with values <m>V_1', V_2', \dots V_n'</m> on the conductors, then
                         <md>

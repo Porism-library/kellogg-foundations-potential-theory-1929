@@ -19,7 +19,7 @@
             <m>c_1 U_1 + c_2 U_2</m> also is harmonic in the same sense, <m>c_1</m> and <m>c_2</m> being constants. It is the same for any finite sum. We shall consider infinite sums in <xref ref="ch10" text="custom">Chapter X</xref>.
         </p>
         <p xml:id="ch8-green-field">
-            A potent instrument for the derivation of properties of harmonic functions is a set of identities following from the divergence theorem, and known as <term>Green's theorems</term><!-- Original: footnote 1, page 212.  Small capitals (GEORGE GREEN) in ordinary case. --><fn>George Green, l. c. footnote page 38<!-- XREF: ch2, § 5, page 38 (PDF 52), footnote 1, which cites Green's Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism -->.<!-- The point after "c" of "l. c" is not visible on the page. --></fn>. Let <m>R</m> denote a closed regular region of space, and let <m>U</m> and <m>V</m> be two functions defined in <m>R</m>, and continuous in <m>R</m> together with their partial derivatives of the first order. Moreover, let <m>U</m> have continuous derivatives of the second order in <m>R</m>. Then the divergence theorem holds for <m>R</m> with the field
+            A potent instrument for the derivation of properties of harmonic functions is a set of identities following from the divergence theorem, and known as <term>Green's theorems</term><!-- Original: footnote 1, page 212.  Small capitals (GEORGE GREEN) in ordinary case. --><fn>George Green, l. c. footnote <xref ref="ch2-divergence-theorem" text="custom">page 38</xref>.<!-- The point after "c" of "l. c" is not visible on the page. --></fn>. Let <m>R</m> denote a closed regular region of space, and let <m>U</m> and <m>V</m> be two functions defined in <m>R</m>, and continuous in <m>R</m> together with their partial derivatives of the first order. Moreover, let <m>U</m> have continuous derivatives of the second order in <m>R</m>. Then the divergence theorem holds for <m>R</m> with the field
             <md>
                 X = V\frac{\partial U}{\partial x}, \qquad Y = V\frac{\partial U}{\partial y}, \qquad Z = V\frac{\partial U}{\partial z},
             </md>
@@ -754,7 +754,7 @@
             <exercise xml:id="ch8-ex-7-2">
                 <statement>
                     <p>
-                        Prove Koebe's converse of Gauss' theorem as follows. Let <m>V</m> be continuous and its own arithmetic mean in <m>R</m>. Let <m>\Sigma</m> be any sphere in <m>R</m>, and <m>U</m> the function, harmonic in <m>\Sigma</m>, with the same boundary values on <m>\Sigma</m> as <m>V</m>. This function exists, by <xref ref="ch9" text="custom">Chapter IX</xref>, § 4<!-- XREF: ch9, § 4 --> (page 242<!-- XREF: ch9, § 4, page 242 (PDF 256), the existence of the harmonic function in a sphere with given boundary values (Poisson's integral) -->). Consider <m>V - U</m> in <m>\Sigma</m>.
+                        Prove Koebe's converse of Gauss' theorem as follows. Let <m>V</m> be continuous and its own arithmetic mean in <m>R</m>. Let <m>\Sigma</m> be any sphere in <m>R</m>, and <m>U</m> the function, harmonic in <m>\Sigma</m>, with the same boundary values on <m>\Sigma</m> as <m>V</m>. This function exists, by <xref ref="ch9" text="custom">Chapter IX</xref>, <xref ref="ch9-poisson-integral" text="custom">§ 4</xref> (<xref ref="ch9-poisson-integral" text="custom">page 242</xref>). Consider <m>V - U</m> in <m>\Sigma</m>.
                     </p>
                 </statement>
             </exercise>
