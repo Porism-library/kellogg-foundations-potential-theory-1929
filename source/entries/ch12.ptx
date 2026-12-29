@@ -325,7 +325,7 @@
             An application of the divergence theorem <xref ref="ch12-eq-2"/> shows that this integral is independent of the path if <m>u</m> is harmonic, and the derivatives of <m>v</m> are seen to be connected with those of <m>u</m> by the Cauchy-Riemann equations. Thus, by <xref ref="ch12-theorem-1" text="custom">Theorem I</xref>, <m>u + iv</m> is analytic, as was to be proved.
         </p>
         <p>
-            The function <m>v</m> is said to be <term>conjugate</term> to <m>u</m>, the <term>conjugate</term>, or the <term>harmonic conjugate</term><!-- Original: footnote 1, page 345 --><fn>This use of the word, applied only to real functions, is to be distinguished from that applied to two complex numbers: <m>a + ib</m> and <m>a - ib</m> are said to be conjugate numbers.</fn> of <m>u</m>. As <m>if(z) = v - iu</m> is analytic when <m>f(z)</m> is, <m>-u</m> is conjugate to <m>v</m>.
+            The function <m>v</m> is said to be <term>conjugate</term> to <m>u</m>, the <term>conjugate</term>, or the <term>harmonic conjugate</term><!-- Original: footnote 1, page 345 --><fn>This use of the word, applied only to real functions, is to be distinguished from that applied to two complex numbers: <m>a + ib</m> and <m>a - ib</m> are said to be <term>conjugate numbers</term>.</fn> of <m>u</m>. As <m>if(z) = v - iu</m> is analytic when <m>f(z)</m> is, <m>-u</m> is conjugate to <m>v</m>.
         </p>
         <!-- page 346 (PDF 360) -->
         <p>
