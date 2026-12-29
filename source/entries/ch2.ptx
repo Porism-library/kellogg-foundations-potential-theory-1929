@@ -8,7 +8,7 @@
     <section xml:id="ch2-vector-fields">
         <title>Fields of Force and Other Vector Fields</title>
         <p>
-            The next step in gaining an insight into the character of Newtonian attraction will be to think of the forces at all points of space as a whole, rather than to fix attention on the forces at isolated points. When a force is defined at every point of space, or at every point of a portion of space, we have what is known as a <em>field of force</em>. Thus, an attracting body determines a field of force. Analytically, a force field amounts to three functions (the components of the force) of three variables (the coördinates of the point).
+            The next step in gaining an insight into the character of Newtonian attraction will be to think of the forces at all points of space as a whole, rather than to fix attention on the forces at isolated points. When a force is defined at every point of space, or at every point of a portion of space, we have what is known as a <term>field of force</term>. Thus, an attracting body determines a field of force. Analytically, a force field amounts to three functions (the components of the force) of three variables (the coördinates of the point).
         </p>
         <p>
             But in the analytical formulation, the particular idea of force has ceased to be essential. We have rather something which can stand for any <em>vector field</em>. The result is that any knowledge gained about fields of force is knowledge about any vector field, such as the velocity fields of moving matter, of heat flow, or the flow of electric currents in conductors. All these are simply interpretations of vector fields, or vector functions of a point in space.
@@ -21,14 +21,14 @@
         <p>
             We may picture a field of force by imagining needles placed at various points of space, each needle pointing in the direction of the force at the eye of the needle, and having a length proportional to the magnitude of the force. Thus, for a single particle, the needles would all point toward the particle, and their lengths would increase as they
             <!-- page 29 (PDF 43) -->
-            got nearer the particle. Indeed, the nearer needles would have to run way through the particle. The picture can be improved in many respects by the introduction of the idea of <em>lines of force</em>, a concept so fertile in suggestion that it led Faraday to many of his important discoveries in electricity and magnetism.
+            got nearer the particle. Indeed, the nearer needles would have to run way through the particle. The picture can be improved in many respects by the introduction of the idea of <term>lines of force</term>, a concept so fertile in suggestion that it led Faraday to many of his important discoveries in electricity and magnetism.
         </p>
         <p>
             <!-- Pencil underlining in this sentence on the page is a reader's mark, not the print; the sentence is set in roman type. -->
             A line of force is a curve which has at each of its points the direction of the field at that point. Thus the lines of force of a single particle are the straight lines through the particle. Another example is provided in Exercise <xref ref="ch1-ex-5-2" text="custom">2</xref>, <xref ref="ch1-ex-5-2" text="custom">page 9</xref>, where it was found that the force at <m>P</m> due to a homogeneous straight wire bisects the angle subtended by the wire at <m>P</m>. Now we know that the tangent to a hyperbola bisects the angle between the focal radii. Hence in this case, the lines of force are hyperbolas with the ends of the wire as foci.
         </p>
         <p>
-            We are all familiar with the lines of force exhibited by the curves into which iron filings group themselves under the influence of a magnet. If the field, instead of being a field of force, is a velocity field, the lines are called <em>lines of flow</em>. A general term applicable in any vector field is <em>field lines</em>.
+            We are all familiar with the lines of force exhibited by the curves into which iron filings group themselves under the influence of a magnet. If the field, instead of being a field of force, is a velocity field, the lines are called <term>lines of flow</term>. A general term applicable in any vector field is <term>field lines</term>.
         </p>
         <p>
             The determination of the lines of force, although in a few simple cases a matter of easy geometric reasoning, amounts essentially to the integration of a pair of ordinary differential equations. A tangent vector to a curve is <m>(dx, dy, dz)</m>. If the curve is to be a line of force, this vector must have the direction of the force. Hence the differential equations of the lines of force are
@@ -146,7 +146,7 @@
     <section xml:id="ch2-velocity-fields">
         <title>Velocity Fields</title>
         <p>
-            It has doubtless not escaped the reader that the lines of force do not give back a complete picture of the field, for they give only the direction, not the magnitude, of the force. However, in the case of certain fields, including the fields of Newtonian forces, this defect is only apparent, for it turns out that the spacing of the lines of force enables us to gauge the magnitude of the forces, or the <em>intensity</em> of the field. We shall be led to understand this best by interpreting the vector field as a velocity field. An incidental advantage will be an insight into the nature of the motion of a continuous medium, and into the relation of potential theory to such motions.
+            It has doubtless not escaped the reader that the lines of force do not give back a complete picture of the field, for they give only the direction, not the magnitude, of the force. However, in the case of certain fields, including the fields of Newtonian forces, this defect is only apparent, for it turns out that the spacing of the lines of force enables us to gauge the magnitude of the forces, or the <term>intensity</term> of the field. We shall be led to understand this best by interpreting the vector field as a velocity field. An incidental advantage will be an insight into the nature of the motion of a continuous medium, and into the relation of potential theory to such motions.
         </p>
         <p>
             The motion of a single particle may be described by giving its coördinates as functions of the time:
@@ -184,7 +184,7 @@
                 \frac{dx}{X(x, y, z, t)} = \frac{dy}{Y(x, y, z, t)} = \frac{dz}{Z(x, y, z, t)}
             </md>
             <!-- page 33 (PDF 47) -->
-            <em>on the assumption that <m>t</m> is constant.</em> On the other hand, the paths of the particles are the integrals of <xref ref="ch2-eq-5"/>, in which <m>t</m> is a variable wherever it occurs. Thus, in general, <em>the lines of flow (field lines) are distinct from the paths of the particles.</em> Evidently they do coincide, however, if the ratios of <m>X</m>, <m>Y</m> and <m>Z</m> are independent of the time, that is, if the direction of the field does not change. This includes the important case of a <em>stationary field</em>, or one in which the field is independent of the time. Thus, <em>in a stationary velocity field, the lines of flow and the paths of the particles coincide.</em>
+            <em>on the assumption that <m>t</m> is constant.</em> On the other hand, the paths of the particles are the integrals of <xref ref="ch2-eq-5"/>, in which <m>t</m> is a variable wherever it occurs. Thus, in general, <em>the lines of flow (field lines) are distinct from the paths of the particles.</em> Evidently they do coincide, however, if the ratios of <m>X</m>, <m>Y</m> and <m>Z</m> are independent of the time, that is, if the direction of the field does not change. This includes the important case of a <term>stationary field</term>, or one in which the field is independent of the time. Thus, <em>in a stationary velocity field, the lines of flow and the paths of the particles coincide.</em>
         </p>
         <p>
             To illustrate the above considerations, let us examine the flow given by
@@ -329,18 +329,18 @@
             <md>
                 \frac{\frac{dV}{dt}}{V} = \frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}.
             </md>
-            If, now, the region <m>T</m> is made to shrink down on the point <m>P(x, y, z)</m>, the limit of the above expression gives us the <em>relative time rate of expansion of the fluid at <m>P</m></em>:
+            If, now, the region <m>T</m> is made to shrink down on the point <m>P(x, y, z)</m>, the limit of the above expression gives us the <term>relative time rate of expansion of the fluid at <m>P</m></term>:
             <!-- Original: (7) -->
             <md xml:id="ch2-eq-7" number="yes">
                 \operatorname{div} \mathbf{V} = \frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z},
             </md>
-            or the <em>divergence</em> of the vector field <m>\mathbf{V}(X, Y, Z)</m>, as it is called. The expression <xref ref="ch2-eq-6"/> is called the <em>total divergence</em> of the field for the region <m>T</m>.
+            or the <term>divergence</term> of the vector field <m>\mathbf{V}(X, Y, Z)</m>, as it is called. The expression <xref ref="ch2-eq-6"/> is called the <term>total divergence</term> of the field for the region <m>T</m>.
         </p>
         <p xml:id="ch2-incompressible">
-            We see at once that if the rate of change of volume <xref ref="ch2-eq-6"/> is everywhere 0, the divergence <xref ref="ch2-eq-7"/> is everywhere 0, and conversely. Thus a fluid whose divergence vanishes everywhere is <em>incompressible</em><!-- Original: footnote 1, page 36 --><fn>See, however, <xref ref="ch2-continuity"/> (<xref ref="ch2-continuity" text="custom">p. 45</xref>).<!-- The point after "p" prints like a comma on the page ("p, 45"). --></fn>.
+            We see at once that if the rate of change of volume <xref ref="ch2-eq-6"/> is everywhere 0, the divergence <xref ref="ch2-eq-7"/> is everywhere 0, and conversely. Thus a fluid whose divergence vanishes everywhere is <term>incompressible</term><!-- Original: footnote 1, page 36 --><fn>See, however, <xref ref="ch2-continuity"/> (<xref ref="ch2-continuity" text="custom">p. 45</xref>).<!-- The point after "p" prints like a comma on the page ("p, 45"). --></fn>.
         </p>
         <p>
-            We are now in a position to see how the field lines can give us a picture of the intensity of the field. Consider all the field lines passing through a small closed curve. They generate a tubular surface called a <em>field tube</em>, or, in a field of force, a <em>tube of force</em>. If the flow is stationary,
+            We are now in a position to see how the field lines can give us a picture of the intensity of the field. Consider all the field lines passing through a small closed curve. They generate a tubular surface called a <term>field tube</term>, or, in a field of force, a <term>tube of force</term>. If the flow is stationary,
             <!-- page 37 (PDF 51) -->
             the fluid flows in this tube, never crossing its walls. If, in addition, the fluid is incompressible, it must speed up wherever the tube is pinched down, and slow down when the tube broadens out. Interpreting the field as a field of force, we see that <em>in a stationary field of force whose divergence vanishes everywhere, the force at the points of a line of force is greater or less according as the neighboring lines of force approach or recede from it.</em> This qualitative interpretation of the spacing of the lines of force will be made more exact in <xref ref="ch2-flux"/>.
         </p>
@@ -366,7 +366,7 @@
             <exercise xml:id="ch2-ex-4-3">
                 <statement>
                     <p>
-                        A <em>central field of force</em> is one in which the direction of the force is always through a fixed point, and in which the magnitude and sense of the force depends only on the distance from the point. The fixed point is called the <em>center</em> of the field. Show that the only field of force with <m>Q</m> as center, continuous except at <m>Q</m>, whose divergence vanishes everywhere except at <m>Q</m>, is the Newtonian field of a particle at <m>Q</m>. Thus Newton's law acquires a certain geometrical significance.
+                        A <term>central field of force</term> is one in which the direction of the force is always through a fixed point, and in which the magnitude and sense of the force depends only on the distance from the point. The fixed point is called the <term>center</term> of the field. Show that the only field of force with <m>Q</m> as center, continuous except at <m>Q</m>, whose divergence vanishes everywhere except at <m>Q</m>, is the Newtonian field of a particle at <m>Q</m>. Thus Newton's law acquires a certain geometrical significance.
                     </p>
                 </statement>
             </exercise>
@@ -374,7 +374,7 @@
             <exercise xml:id="ch2-ex-4-4">
                 <statement>
                     <p>
-                        An <em>axial field of force</em> is one in which the direction of the force is always through a fixed line, and in which the magnitude and sense of the force depends only on the distance from this line. The line is called the <em>axis</em> of the field. If such a field is continuous, and has a vanishing divergence everywhere except on the axis, find the law of force. Find also the law of force in a field with vanishing divergence in which the force is always perpendicular to a fixed plane and has a magnitude and sense depending only on the distance from this plane.
+                        An <term>axial field of force</term> is one in which the direction of the force is always through a fixed line, and in which the magnitude and sense of the force depends only on the distance from this line. The line is called the <term>axis</term> of the field. If such a field is continuous, and has a vanishing divergence everywhere except on the axis, find the law of force. Find also the law of force in a field with vanishing divergence in which the force is always perpendicular to a fixed plane and has a magnitude and sense depending only on the distance from this plane.
                     </p>
                 </statement>
             </exercise>
@@ -505,7 +505,7 @@
     <section xml:id="ch2-flux">
         <title>Flux of Force; Solenoidal Fields</title>
         <p>
-            When a vector field is interpreted as a field of force, the integral <m>\iint V_n\, dS</m>, taken over any surface, open or closed, is called the <em>flux of force</em> across the surface. If the flux of force across every<!-- Original: footnote 1, page 40 --><fn>The word <em>every</em> here means without restriction as to size, position, or general shape. Naturally the surface must have a definite normal nearly everywhere, or the integral would fail to have a meaning. The kind of surfaces to be admitted are the regular surfaces of <xref ref="ch4" text="custom">Chapter IV</xref>.</fn> closed surface vanishes, the field is called <em>solenoidal</em>. A necessary and sufficient condition for this is that the divergence vanishes everywhere, provided the derivatives of the components of the field are continuous. For, by the divergence theorem, if the divergence vanishes everywhere, the flux of force across any closed surface vanishes. On the other hand, if the flux across every closed surface vanishes (or even if only the flux across every sphere vanishes), the divergence vanishes. For suppose the divergence were different from 0 at <m>P</m>, say positive. Then there would be a sphere about <m>P</m> within which the divergence was positive at every point, since it is continuous. By the divergence theorem, the flux across the surface of this sphere would be positive, contrary to the assumption.
+            When a vector field is interpreted as a field of force, the integral <m>\iint V_n\, dS</m>, taken over any surface, open or closed, is called the <term>flux of force</term> across the surface. If the flux of force across every<!-- Original: footnote 1, page 40 --><fn>The word <em>every</em> here means without restriction as to size, position, or general shape. Naturally the surface must have a definite normal nearly everywhere, or the integral would fail to have a meaning. The kind of surfaces to be admitted are the regular surfaces of <xref ref="ch4" text="custom">Chapter IV</xref>.</fn> closed surface vanishes, the field is called <term>solenoidal</term>. A necessary and sufficient condition for this is that the divergence vanishes everywhere, provided the derivatives of the components of the field are continuous. For, by the divergence theorem, if the divergence vanishes everywhere, the flux of force across any closed surface vanishes. On the other hand, if the flux across every closed surface vanishes (or even if only the flux across every sphere vanishes), the divergence vanishes. For suppose the divergence were different from 0 at <m>P</m>, say positive. Then there would be a sphere about <m>P</m> within which the divergence was positive at every point, since it is continuous. By the divergence theorem, the flux across the surface of this sphere would be positive, contrary to the assumption.
         </p>
         <p xml:id="ch2-newtonian-solenoidal">
             Newtonian fields are solenoidal at the points of free space. This has been indicated in Exercise <xref ref="ch2-ex-4-5" text="custom">5</xref>, <xref ref="ch2-ex-4-5" text="custom">page 37</xref>. Let us examine the situation for volume distributions. Others may be treated in the same way. If <m>P</m> is a point where no masses are situated, the integrands in the integrals giving the components of the force have continuous derivatives, and we may therefore differentiate under the signs of integration. We find
@@ -541,7 +541,7 @@
             in which the relative error approaches 0 with the cross section of the tube. That is, <em>the intensity of the force in a solenoidal field at the points of a tube of force of infinitesimal cross section, varies inversely as the area of the cross section.</em> The equation <xref ref="ch2-eq-10"/>, of course, embodies the exact situation.
         </p>
         <p>
-            It is quite customary, in considering electrostatic fields, to speak of the <em>number of lines of force</em> cutting a piece of surface. This number means simply the flux across the surface, and need not be an integer. If a definite sense is attached to the normal to the surface, we speak of lines <em>leaving</em> the surface when the flux is positive, and of lines entering the surface when the flux is negative. The equation <xref ref="ch2-eq-10"/> tells us that in a solenoidal field, the number of lines in a tube of force is constant throughout the tube.
+            It is quite customary, in considering electrostatic fields, to speak of the <term>number of lines of force</term> cutting a piece of surface. This number means simply the flux across the surface, and need not be an integer. If a definite sense is attached to the normal to the surface, we speak of lines <em>leaving</em> the surface when the flux is positive, and of lines entering the surface when the flux is negative. The equation <xref ref="ch2-eq-10"/> tells us that in a solenoidal field, the number of lines in a tube of force is constant throughout the tube.
         </p>
         <p>
             Since Newtonian fields are solenoidal in free space, ceasing to be so only at points where masses are situated, it is customary to say that <em>lines of force originate and terminate only at points of the acting masses.</em> But this should be understood in terms of tubes of force. For an individual line may fail to keep its continuity of direction, and even its identity throughout free space. As <m>X</m>, <m>Y</m> and <m>Z</m> are continuous, this may happen only when they vanish simultaneously, that is, at a point of equilibrium. But such points occur, as we have seen in Exercise <xref ref="ch2-ex-2-3" text="custom">3</xref>, <xref ref="ch2-ex-2-3" text="custom">page 31</xref>. The straight line of force starting from one of the two equal particles toward the other (or, more properly, if we think of the lines of force having the sense as well as the direction of the field, arriving at one particle from the direction of the other), encounters the plane which bisects perpendicularly the segment joining the particles, any ray in which from the point of equilibrium may just as well be considered a continuation<fn xml:id="ch2-corrected-4">The original prints <q>continuating</q>, an apparent typo.</fn> of the line of force as any other. Clearly any assertion that
@@ -632,7 +632,7 @@
     <section xml:id="ch2-sources-sinks">
         <title>Sources and Sinks</title>
         <p>
-            It is advantageous to keep before ourselves the various interpretations of vector fields, and the question arises, what is the significance of Gauss' theorem for velocity fields? Let us consider first the field of a single particle at <m>Q</m>, the components of the force now being thought of as components of velocity. The point <m>Q</m> is a point of discontinuity of the field. What is happening there? Everywhere else, the field is solenoidal, that is, incompressible in the sense that any portion keeps its volume unaltered. Yet into any region containing <m>Q</m>, by Gauss' theorem, <m>4\pi m</m> cubic centimetres of fluid are pouring every second. As they are compressed nowhere, what becomes of them? It is customary to regard the fluid as absorbed at <m>Q</m>, and to call <m>Q</m> a <em>sink</em>, of <em>strength</em> <m>4\pi m</m>. If <m>m</m> is negative, so that the senses of the velocities are reversed, <m>Q</m> is called a <em>source</em>, of strength <m>4\pi|m|</m>.
+            It is advantageous to keep before ourselves the various interpretations of vector fields, and the question arises, what is the significance of Gauss' theorem for velocity fields? Let us consider first the field of a single particle at <m>Q</m>, the components of the force now being thought of as components of velocity. The point <m>Q</m> is a point of discontinuity of the field. What is happening there? Everywhere else, the field is solenoidal, that is, incompressible in the sense that any portion keeps its volume unaltered. Yet into any region containing <m>Q</m>, by Gauss' theorem, <m>4\pi m</m> cubic centimetres of fluid are pouring every second. As they are compressed nowhere, what becomes of them? It is customary to regard the fluid as absorbed at <m>Q</m>, and to call <m>Q</m> a <term>sink</term>, of <term>strength</term> <m>4\pi m</m>. If <m>m</m> is negative, so that the senses of the velocities are reversed, <m>Q</m> is called a <term>source</term>, of strength <m>4\pi|m|</m>.
         </p>
         <p>
             The exact physical realization of sinks and sources is quite as impossible as the realization of a particle. For a fluid, we may imagine a small tube introduced into the field, with mouth at <m>Q</m>, through which fluid is pumped out from or into the field. In the case of electric currents, a source corresponds to a positive electrode at a point of a conducting body, and a sink to a negative electrode.
@@ -640,7 +640,7 @@
         <p>
             Suppose now that we have the Newtonian field due to a volume distribution with continuous density. We have already seen in examples, for instance, the homogeneous sphere, that the field due to such a distribution may be continuous everywhere. If the density is always positive,
             <!-- page 45 (PDF 59) -->
-            Gauss' theorem tells us that the fluid with the corresponding velocity field pours into the region occupied by the distribution at the rate <m>4\pi M</m> cubic centimetres per second, and, further, that it passes into any portion of this region at the rate <m>4\pi m</m> cubic centimetres per second, where <m>m</m> is the mass in this portion in the corresponding field of force. If the portion is small, <m>m</m> will be small, so that the fluid may be thought of as absorbed continuously throughout the whole region. We then speak of a <em>continuous distribution of sinks</em>. Similarly, we may have a continuous distribution of sources, and we may also have sources and sinks distributed on surfaces. These concepts are useful. Thus, for instance, the heat generated by an electric current in a conductor because of the resistance, may be thought of as due to a continuous distribution of sources in the conductor. In problems in the conduction of heat and in hydrodynamics, flows satisfying preassigned conditions may often be produced by suitable distributions of sources and sinks, usually on bounding surfaces.
+            Gauss' theorem tells us that the fluid with the corresponding velocity field pours into the region occupied by the distribution at the rate <m>4\pi M</m> cubic centimetres per second, and, further, that it passes into any portion of this region at the rate <m>4\pi m</m> cubic centimetres per second, where <m>m</m> is the mass in this portion in the corresponding field of force. If the portion is small, <m>m</m> will be small, so that the fluid may be thought of as absorbed continuously throughout the whole region. We then speak of a <term>continuous distribution of sinks</term>. Similarly, we may have a continuous distribution of sources, and we may also have sources and sinks distributed on surfaces. These concepts are useful. Thus, for instance, the heat generated by an electric current in a conductor because of the resistance, may be thought of as due to a continuous distribution of sources in the conductor. In problems in the conduction of heat and in hydrodynamics, flows satisfying preassigned conditions may often be produced by suitable distributions of sources and sinks, usually on bounding surfaces.
         </p>
         <exercises xml:id="ch2-exercises-8">
             <title>Exercises</title>
@@ -648,7 +648,7 @@
             <exercise xml:id="ch2-ex-8-1">
                 <statement>
                     <p>
-                        Show that the field <m>(x, y, z)</m> has continuously distributed sources by forming and evaluating Gauss' integral for cuboids. Show that the <em>source density</em> is 3, that is, that the flux out from any region is 3 times the volume of that region.
+                        Show that the field <m>(x, y, z)</m> has continuously distributed sources by forming and evaluating Gauss' integral for cuboids. Show that the <term>source density</term> is 3, that is, that the flux out from any region is 3 times the volume of that region.
                     </p>
                 </statement>
             </exercise>
@@ -656,7 +656,7 @@
             <exercise xml:id="ch2-ex-8-2">
                 <statement>
                     <p>
-                        Show that for a field with continuously distributed sources, the <em>source density</em>, or rate of yield of fluid per unit volume at any point is equal to the divergence of the field at that point<!-- No final point is visible on the page. -->
+                        Show that for a field with continuously distributed sources, the <term>source density</term>, or rate of yield of fluid per unit volume at any point is equal to the divergence of the field at that point<!-- No final point is visible on the page. -->
                     </p>
                 </statement>
             </exercise>
@@ -688,7 +688,7 @@
             <md xml:id="ch2-eq-12" number="yes">
                 \frac{d\varrho}{dt} = X\frac{\partial\varrho}{\partial x} + Y\frac{\partial\varrho}{\partial y} + Z\frac{\partial\varrho}{\partial z} + \frac{\partial\varrho}{\partial t}.
             </md>
-            The rate of change of density is thus in part due to the change at the point <m>(x, y, z)</m>, and in part to the rate at which the fluid at this point is flowing to other parts of the field where the density is different. The process of forming this kind of derivative with respect to the time is known as <em>particle differentiation</em>. The symbol for the total derivative is employed to distinguish this time derivative from the time rate of change at a point fixed in space. The notation <m>\frac{D\varrho}{Dt}</m> is also used.
+            The rate of change of density is thus in part due to the change at the point <m>(x, y, z)</m>, and in part to the rate at which the fluid at this point is flowing to other parts of the field where the density is different. The process of forming this kind of derivative with respect to the time is known as <term>particle differentiation</term>. The symbol for the total derivative is employed to distinguish this time derivative from the time rate of change at a point fixed in space. The notation <m>\frac{D\varrho}{Dt}</m> is also used.
         </p>
         <p>
             The definition of incompressibility is now
@@ -746,7 +746,7 @@
             <md>
                 \frac{1}{\varrho}\frac{d\varrho}{dt} + \operatorname{div} \mathbf{V} - \sigma = 0.
             </md>
-            This is the desired <em>equation of continuity</em> of hydrodynamics.
+            This is the desired <term>equation of continuity</term> of hydrodynamics.
         </p>
         <p>
             We see from the equation of continuity that <em>in the absence of sources (<m>\sigma = 0</m>), the vanishing of the divergence is a necessary and sufficient condition that the fluid be incompressible.</em> Furthermore, we see that <em>in the case of an incompressible fluid, the divergence is equal to the source density.</em>

@@ -31,7 +31,7 @@
             The divergence theorem involves two things, a certain region, or portion of space, and a vector field, or set of three functions <m>X</m>, <m>Y</m>, <m>Z</m> of <m>x</m>, <m>y</m>, <m>z</m>, defined in this region.
         </p>
         <p xml:id="ch4-normal-conditions">
-            The regions which we shall consider are those which we shall call <em>normal regions</em>. A region <m>N</m> is normal if it is a convex polyhedron, or if it is bounded by a surface <m>S</m> consisting of a finite number of parts of planes and one curved surface <m>F</m>, and is such that for some orientation of the coördinate axes, the following conditions are fulfilled (<xref ref="ch4-figure-14" text="custom">fig. 14</xref>):
+            The regions which we shall consider are those which we shall call <term>normal regions</term>. A region <m>N</m> is normal if it is a convex polyhedron, or if it is bounded by a surface <m>S</m> consisting of a finite number of parts of planes and one curved surface <m>F</m>, and is such that for some orientation of the coördinate axes, the following conditions are fulfilled (<xref ref="ch4-figure-14" text="custom">fig. 14</xref>):
             <ol marker="a)">
                 <li>
                     <p>
@@ -227,7 +227,7 @@
             so that the identity <xref ref="ch4-eq-5"/> is established. Since the conditions on <m>S</m> hold also when the axes are interchanged, we have two similar identities, found from <xref ref="ch4-eq-5"/> by cyclic permutation of the letters, the sum of which yields Stokes' theorem <xref ref="ch4-eq-4"/>, for the particular orientation of the axes used. But by the first formula <xref ref="ch3-eq-14" text="custom">(14)</xref>, <xref ref="ch3-eq-14" text="custom">page 73</xref>, we see that the two members of the equation expressing Stokes' theorem are independent of an axis system, and hence <xref ref="ch4-eq-4"/> holds for any orientation of the axes.
         </p>
         <p>
-            The theorem may now be extended. Let us call surfaces satisfying the conditions imposed on <m>S</m> <em>normal surface elements</em>. Then if a surface can be resolved, by means of a system of curves, into a finite number of normal surface elements, and if senses are assigned to the normals and bounding curves of these elements in according<!-- As printed: "in according to the convention"; "in accordance with" or "according to" is meant. --> to the convention we
+            The theorem may now be extended. Let us call surfaces satisfying the conditions imposed on <m>S</m> <term>normal surface elements</term>. Then if a surface can be resolved, by means of a system of curves, into a finite number of normal surface elements, and if senses are assigned to the normals and bounding curves of these elements in according<!-- As printed: "in according to the convention"; "in accordance with" or "according to" is meant. --> to the convention we
             <!-- page 91 (PDF 105) -->
             have established, the convention for two adjacent elements being such that their common boundaries are described in opposite senses, the sum of the identities <xref ref="ch4-eq-4"/> for the separate normal surface elements will yield the identity <xref ref="ch4-eq-4"/> for the whole surface. It is not necessary that <m>S</m> should have continuously changing normal directions throughout. This direction may break on the common boundary of two of the normal surface elements. The connection between the sense of the normal and the bounding curve permits us to decide on how the convention as to the positive side of <m>S</m> is to be continued from one element to the next. Only, the surface must be two sided, or a contradiction may be arrived at.
         </p>
@@ -240,68 +240,68 @@
     <section xml:id="ch4-sets-of-points">
         <title>Sets of Points</title>
         <p>
-            We turn now to the discussion of the geometric concepts which underlie any theory of integration, and which are especially important in the cases of line, surface, and volume integrals. Curves, volumes and portions of space are certain specified collections of points. By a <em>set of points</em>, we mean the aggregate of all points which are given by a definite law or condition, and only those points. Some examples of sets of points are given in Exercise <xref ref="ch4-ex-5-1" text="custom">1</xref>, below.
+            We turn now to the discussion of the geometric concepts which underlie any theory of integration, and which are especially important in the cases of line, surface, and volume integrals. Curves, volumes and portions of space are certain specified collections of points. By a <term>set of points</term>, we mean the aggregate of all points which are given by a definite law or condition, and only those points. Some examples of sets of points are given in Exercise <xref ref="ch4-ex-5-1" text="custom">1</xref>, below.
         </p>
         <p>
-            If the points of a set <m>E</m> lie in a plane, <m>E</m> is called a <em>plane</em> set of points, and if the points of <m>E</m> lie on a straight line, <m>E</m> is called a <em>linear</em> set of points. Of course plane and linear sets of points lie in space, and it is sometimes important to know whether such sets are to be regarded as parts of space, or as parts of the planes or lines in which they lie. We shall point out the cases in which such distinctions arise.
+            If the points of a set <m>E</m> lie in a plane, <m>E</m> is called a <term>plane</term> set of points, and if the points of <m>E</m> lie on a straight line, <m>E</m> is called a <term>linear</term> set of points. Of course plane and linear sets of points lie in space, and it is sometimes important to know whether such sets are to be regarded as parts of space, or as parts of the planes or lines in which they lie. We shall point out the cases in which such distinctions arise.
         </p>
         <p>
-            A set of points is said to be <em>finite</em> or <em>infinite</em> according as it contains a finite or an infinite number of distinct points.
+            A set of points is said to be <term>finite</term> or <term>infinite</term> according as it contains a finite or an infinite number of distinct points.
         </p>
         <p>
-            A set of points is said to be <em>bounded</em> if all of its points lie in some sphere.
+            A set of points is said to be <term>bounded</term> if all of its points lie in some sphere.
         </p>
         <p>
-            A point <m>P</m> is said to be a <em>limit point</em> of the set <m>E</m> provided there are points of <m>E</m>, other than <m>P</m>, in every sphere with <m>P</m> as center. A limit point may belong to the set, or it may not. Thus if <m>E</m> consists of all the points within a given sphere, but not on its surface, all the points of the sphere, including its surface, are limit points of <m>E</m>. Thus some of its limit points belong to <m>E</m> and some do not.
+            A point <m>P</m> is said to be a <term>limit point</term> of the set <m>E</m> provided there are points of <m>E</m>, other than <m>P</m>, in every sphere with <m>P</m> as center. A limit point may belong to the set, or it may not. Thus if <m>E</m> consists of all the points within a given sphere, but not on its surface, all the points of the sphere, including its surface, are limit points of <m>E</m>. Thus some of its limit points belong to <m>E</m> and some do not.
         </p>
         <p>
             Finite sets do not have limit points. On the other hand, an impor<!-- page 92 (PDF 106) -->tant theorem known as the <term>Bolzano-Weierstrass Theorem</term> assures us that <em>every bounded infinite set of points has at least one limit point</em><!-- Original: footnote 1, page 92 --><fn>For a proof, see Osgood, <pubtitle>Funktionentheorie</pubtitle>, Leipzig, 1923 4th ed., p. 38, 5th ed. 1928, p. 35.<!-- The "th" of 4th and 5th are set as superscripts. --></fn>.
         </p>
         <p>
-            The set of points consisting of all the limit points of <m>E</m> is called the <em>derivative</em> of <m>E</m>, and is denoted by <m>E'</m>. Thus if <m>E</m> is the set within a sphere, <m>E'</m> consists of the points of the sphere, the boundary included. The derivative of a finite set is <em>empty</em>, that is, it contains no points.
+            The set of points consisting of all the limit points of <m>E</m> is called the <term>derivative</term> of <m>E</m>, and is denoted by <m>E'</m>. Thus if <m>E</m> is the set within a sphere, <m>E'</m> consists of the points of the sphere, the boundary included. The derivative of a finite set is <term>empty</term>, that is, it contains no points.
         </p>
         <p>
-            A point <m>P</m> of <m>E</m> is said to be an <em>interior</em> point of <m>E</m>, provided there is a sphere about <m>P</m> all the points in which belong to <m>E</m>.
+            A point <m>P</m> of <m>E</m> is said to be an <term>interior</term> point of <m>E</m>, provided there is a sphere about <m>P</m> all the points in which belong to <m>E</m>.
         </p>
         <p>
-            A point <m>P</m> of a plane set of points <m>E</m> is said to be an <em>interior</em> point of <m>E</m> <em>with respect to the plane</em> (or, if we are dealing only with a single plane, and misunderstanding is precluded, simply an interior point of <m>E</m>), provided there is a circle in the plane with center at <m>P</m> all the points in which belong to <m>E</m>.
+            A point <m>P</m> of a plane set of points <m>E</m> is said to be an <term>interior</term> point of <m>E</m> <term>with respect to the plane</term> (or, if we are dealing only with a single plane, and misunderstanding is precluded, simply an interior point of <m>E</m>), provided there is a circle in the plane with center at <m>P</m> all the points in which belong to <m>E</m>.
         </p>
         <p>
             Thus, if <m>E</m> consists of the points of the <m>(x, y)</m>-plane for which <m>-a \lt x \lt a</m>, <m>-a \lt y \lt a</m>, any of its points is interior with respect to the plane. But none of its points are interior when it is considered a set of points in space.
         </p>
         <p>
-            A point <m>P</m> of a linear set of points <m>E</m> is said to be an <em>interior</em> point of <m>E</m> <em>with respect to the line</em> (or, if misunderstanding is precluded, simply an interior point of <m>E</m>) provided it is the mid-point of a segment of the line, all the points of the segment belonging to <m>E</m>.
+            A point <m>P</m> of a linear set of points <m>E</m> is said to be an <term>interior</term> point of <m>E</m> <term>with respect to the line</term> (or, if misunderstanding is precluded, simply an interior point of <m>E</m>) provided it is the mid-point of a segment of the line, all the points of the segment belonging to <m>E</m>.
         </p>
         <p>
-            A point <m>P</m> is said to be <em>exterior</em> to a set <m>E</m> provided it is the center of a sphere none of whose points belong to <m>E</m>.
+            A point <m>P</m> is said to be <term>exterior</term> to a set <m>E</m> provided it is the center of a sphere none of whose points belong to <m>E</m>.
         </p>
         <p>
-            The <em>boundary</em> of a set of points <m>E</m> is the set of all limit points of <m>E</m> which are not interior to <m>E</m>. As this definition involves the notion of interior points, we must know in the case of plane and linear sets whether they are being considered as parts of space, or of the planes or lines in which they lie. Thus the set of points in a plane consisting of the surface of a circle, if regarded as a set in the plane, would have as boundary the circumference of the circle. If it is regarded as a set in space, all its points are boundary points, since it has no interior points. Unless explicit statement is made to the contrary, we shall understand that the word interior, when used in connection with a plane set, means interior with respect to the plane, and similarly with respect to linear sets.
+            The <term>boundary</term> of a set of points <m>E</m> is the set of all limit points of <m>E</m> which are not interior to <m>E</m>. As this definition involves the notion of interior points, we must know in the case of plane and linear sets whether they are being considered as parts of space, or of the planes or lines in which they lie. Thus the set of points in a plane consisting of the surface of a circle, if regarded as a set in the plane, would have as boundary the circumference of the circle. If it is regarded as a set in space, all its points are boundary points, since it has no interior points. Unless explicit statement is made to the contrary, we shall understand that the word interior, when used in connection with a plane set, means interior with respect to the plane, and similarly with respect to linear sets.
         </p>
         <p>
-            The <em>frontier</em> of a set <m>E</m> is the set of points which are not exterior to <m>E</m> but are limit points of exterior points. Thus if <m>E</m> consists of the points interior to a circle and not on a given radius, the circumference of the circle belongs both to the boundary and to the frontier. The points of the radius, other than the extremity, belong to the boundary, but not the frontier.
+            The <term>frontier</term> of a set <m>E</m> is the set of points which are not exterior to <m>E</m> but are limit points of exterior points. Thus if <m>E</m> consists of the points interior to a circle and not on a given radius, the circumference of the circle belongs both to the boundary and to the frontier. The points of the radius, other than the extremity, belong to the boundary, but not the frontier.
         </p>
         <p>
             <!-- page 93 (PDF 107) -->
-            A <em>closed</em> set of points is one which contains all its limit points.
+            A <term>closed</term> set of points is one which contains all its limit points.
         </p>
         <p>
-            An <em>open</em> set of points is one all of whose points are interior points. The set <m>x^2 + y^2 + z^2 \leqq a^2</m> is closed. If we suppress the sign of equality, the set becomes open. The set of all points whose coördinates are positive proper rational fractions is neither open nor closed.
+            An <term>open</term> set of points is one all of whose points are interior points. The set <m>x^2 + y^2 + z^2 \leqq a^2</m> is closed. If we suppress the sign of equality, the set becomes open. The set of all points whose coördinates are positive proper rational fractions is neither open nor closed.
         </p>
         <p>
             A function of one or more variables is defined for certain values of the variable or variables, and these values constitute the coördinates of the points of a set. Such sets, in the case of functions occurring in mathematical physics, are of somewhat special character, and the names <em>region</em> and <em>domain</em> are employed for them. The usage is not uniformly established; we shall employ the words as follows.
         </p>
         <p>
-            A <em>domain</em>, or <em>open continuum</em> is an open set, any two of whose points can be joined by a polygonal line, of a finite number of sides, all of whose points belong to the set.
+            A <term>domain</term>, or <term>open continuum</term> is an open set, any two of whose points can be joined by a polygonal line, of a finite number of sides, all of whose points belong to the set.
         </p>
         <p xml:id="ch4-region-def">
-            A <em>region</em> is either a domain, or a domain together with some or all of its boundary points. It is thus a broader term than domain. Usually it will be a domain with <em>all</em> its boundary points, in which case it will be called, as a rule, a <em>closed region</em>.
+            A <term>region</term> is either a domain, or a domain together with some or all of its boundary points. It is thus a broader term than domain. Usually it will be a domain with <em>all</em> its boundary points, in which case it will be called, as a rule, a <term>closed region</term>.
         </p>
         <p>
-            A <em>neighborhood</em> of a point is a domain containing that point.
+            A <term>neighborhood</term> of a point is a domain containing that point.
         </p>
         <p>
-            Any bounded set <m>S</m> of numbers has a <em>least upper bound</em>. This is a number with the properties, that it is exceeded by no number of the set, while in any neighborhood of it, there is at least one number of the set. The existence of the least upper bound may be proved as follows. Let <m>a_0</m> denote a number less than some number of <m>S</m>, and <m>b_0</m> a number which exceeds all the numbers of <m>S</m>. We form the arithmetic mean of <m>a_0</m> and <m>b_0</m>, and define <m>a_1</m> and <m>b_1</m> as follows:
+            Any bounded set <m>S</m> of numbers has a <term>least upper bound</term>. This is a number with the properties, that it is exceeded by no number of the set, while in any neighborhood of it, there is at least one number of the set. The existence of the least upper bound may be proved as follows. Let <m>a_0</m> denote a number less than some number of <m>S</m>, and <m>b_0</m> a number which exceeds all the numbers of <m>S</m>. We form the arithmetic mean of <m>a_0</m> and <m>b_0</m>, and define <m>a_1</m> and <m>b_1</m> as follows:
             <md>
                 a_1 = \frac{a_0 + b_0}{2}, \quad b_1 = b_0, \qquad \text{or} \qquad a_1 = a_0, \quad b_1 = \frac{a_0 + b_0}{2},
             </md>
@@ -413,7 +413,7 @@
     <section xml:id="ch4-heine-borel">
         <title>The Heine-Borel Theorem</title>
         <p>
-            The idea of uniformity is fundamental in analysis, and the reader who has not a clear appreciation of this concept should lose no time in obtaining one<!-- Original: footnote 1, page 94 --><fn>See the first eight sections of Chapter III of Osgood's <pubtitle>Funktionentheorie</pubtitle>, or Courant's <pubtitle>Differential- und Integralrechnung</pubtitle>, under the heading <em>Gleichmäßige Annäherung</em> etc., in the index.<!-- The dots of the a in "Annäherung" are not visible (the page shows "Annaherung"), as the i-dots of this footnote fail to print; written with ä. --></fn>. Generally speaking, a function is said to possess a certain property <em>uniformly</em>, or uniformly with respect to a certain variable, when the inequalities defining that property can be so chosen as to hold independently of that variable. Thus the series
+            The idea of uniformity is fundamental in analysis, and the reader who has not a clear appreciation of this concept should lose no time in obtaining one<!-- Original: footnote 1, page 94 --><fn>See the first eight sections of Chapter III of Osgood's <pubtitle>Funktionentheorie</pubtitle>, or Courant's <pubtitle>Differential- und Integralrechnung</pubtitle>, under the heading <em>Gleichmäßige Annäherung</em> etc., in the index.<!-- The dots of the a in "Annäherung" are not visible (the page shows "Annaherung"), as the i-dots of this footnote fail to print; written with ä. --></fn>. Generally speaking, a function is said to possess a certain property <term>uniformly</term>, or uniformly with respect to a certain variable, when the inequalities defining that property can be so chosen as to hold independently of that variable. Thus the series
             <md>
                 u_1(x) + u_2(x) + u_3(x) + \cdots
             </md>
@@ -425,7 +425,7 @@
             provided <m>n \gt N</m>.
         </p>
         <p>
-            To say that the series converges <em>uniformly</em> in the interval to <m>l(x)</m> means that to any number <m>\varepsilon \gt 0</m>, there corresponds a number <m>N</m> <em>independent of <m>x</m></em>, such that
+            To say that the series converges <term>uniformly</term> in the interval to <m>l(x)</m> means that to any number <m>\varepsilon \gt 0</m>, there corresponds a number <m>N</m> <em>independent of <m>x</m></em>, such that
             <md>
                 |s_n(x) - l(x)| \lt \varepsilon,
             </md>
@@ -439,7 +439,7 @@
             provided <m>Q</m> is in <m>R</m> and the distance <m>\overline{QP}</m> is less than <m>\delta</m>.
         </p>
         <p>
-            To say that the above function is <em>uniformly</em> continuous in <m>R</m> means that to any <m>\varepsilon \gt 0</m> there corresponds a <m>\delta \gt 0</m>, <em>independent of <m>P</m></em>, such that
+            To say that the above function is <term>uniformly</term> continuous in <m>R</m> means that to any <m>\varepsilon \gt 0</m> there corresponds a <m>\delta \gt 0</m>, <em>independent of <m>P</m></em>, such that
             <md>
                 |f(Q) - f(P)| \lt \varepsilon,
             </md>
@@ -493,19 +493,19 @@
             We shall be concerned with one-valued functions, defined for values of variables which are the coördinates of points of domains or regions. In the case of functions of one variable, the domains or regions are intervals, without, or with, their end-points.
         </p>
         <p>
-            Let <m>I</m> denote a closed interval <m>a \leqq x \leqq b</m> of the <m>x</m>-axis. We say that <m>f(x)</m> is <em>continuous in <m>I</m></em><fn xml:id="ch4-corrected-4">The original prints <q>continous</q>, an apparent typo.</fn> if it is continuous at every point of <m>I</m>.
+            Let <m>I</m> denote a closed interval <m>a \leqq x \leqq b</m> of the <m>x</m>-axis. We say that <m>f(x)</m> is <term>continuous in <m>I</m></term><fn xml:id="ch4-corrected-4">The original prints <q>continous</q>, an apparent typo.</fn> if it is continuous at every point of <m>I</m>.
         </p>
         <p>
-            We say that <m>f(x)</m> has a <em>continuous derivative</em>, or is <em>continuously differentiable in <m>I</m></em> provided it is continuous in <m>I</m> and its derivative exists at all interior points of <m>I</m>, and coincides at all such points with a function which is continuous in <m>I</m>.
+            We say that <m>f(x)</m> has a <term>continuous derivative</term>, or is <term>continuously differentiable in <m>I</m></term> provided it is continuous in <m>I</m> and its derivative exists at all interior points of <m>I</m>, and coincides at all such points with a function which is continuous in <m>I</m>.
         </p>
         <p>
             Some such definition is necessary, if we are to speak of the derivative in a <em>closed</em> interval, for the ordinary definition of the derivative is not applicable at the endpoints of an interval in which a function is defined (see Exercise <xref ref="ch4-ex-7-2" text="custom">2</xref>, below).
         </p>
         <p>
-            We say that <m>f(x)</m> is <em>piecewise continuous in <m>I</m></em> provided there is a finite set of points of division, <m>a = a_0 \lt a_1 \lt a_2 \cdots \lt a_n = b</m>, of the interval <m>I</m>, such that in the interior of each of the intervals <m>(a_i, a_{i+1})</m>, <m>f(x)</m> coincides with a function which is continuous in the closed sub-interval.
+            We say that <m>f(x)</m> is <term>piecewise continuous in <m>I</m></term> provided there is a finite set of points of division, <m>a = a_0 \lt a_1 \lt a_2 \cdots \lt a_n = b</m>, of the interval <m>I</m>, such that in the interior of each of the intervals <m>(a_i, a_{i+1})</m>, <m>f(x)</m> coincides with a function which is continuous in the closed sub-interval.
         </p>
         <p>
-            We say that <m>f(x)</m> is <em>piecewise differentiable in <m>I</m></em> provided there is a set of sub-intervals of <m>I</m> of the above sort in each of which it has a continuous derivative (the sub-intervals being regarded as closed).
+            We say that <m>f(x)</m> is <term>piecewise differentiable in <m>I</m></term> provided there is a set of sub-intervals of <m>I</m> of the above sort in each of which it has a continuous derivative (the sub-intervals being regarded as closed).
         </p>
         <!-- Original: Exercise 1, § 7, under the heading "Exercises." (bold italic) that covers Exercises 1 and 2, in small type -->
         <exercise xml:id="ch4-ex-7-1">
@@ -524,12 +524,12 @@
             </statement>
         </exercise>
         <p>
-            A <em>regular arc</em> is a set of points which, for some orientation of the axes, admits a representation
+            A <term>regular arc</term> is a set of points which, for some orientation of the axes, admits a representation
             <md>
                 y = f(x), \qquad z = \varphi(x), \qquad a \leqq x \leqq b \quad (I),
             </md>
             <!-- page 98 (PDF 112) -->
-            where <m>f(x)</m> and <m>\varphi(x)</m> are continuous and have continuous derivatives in <m>I</m>. We call such a representation a <em>standard representation</em> of the arc.
+            where <m>f(x)</m> and <m>\varphi(x)</m> are continuous and have continuous derivatives in <m>I</m>. We call such a representation a <term>standard representation</term> of the arc.
         </p>
         <p>
             We shall need several facts about regular arcs, some of which will be left to the reader as exercises, and some of which we shall prove as theorems.
@@ -554,7 +554,7 @@
         <exercise xml:id="ch4-ex-7-5">
             <statement>
                 <p>
-                    A <em>continuous curve</em> is a set of points given by <m>x = x(t)</m>, <m>y = y(t)</m>, <m>z = z(t)</m>, <m>a \leqq t \leqq b</m>, where <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> are continuous functions of <m>t</m> in the closed interval <m>(a, b)</m>. Show that such a curve is a closed bounded set of points. Show hence that a function which is continuous in a closed interval actually takes on, at points in the interval, its least upper bound, its greatest lower bound, and any intermediate value. Notice that the bounds are not necessarily taken on if the interval is open.
+                    A <term>continuous curve</term> is a set of points given by <m>x = x(t)</m>, <m>y = y(t)</m>, <m>z = z(t)</m>, <m>a \leqq t \leqq b</m>, where <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> are continuous functions of <m>t</m> in the closed interval <m>(a, b)</m>. Show that such a curve is a closed bounded set of points. Show hence that a function which is continuous in a closed interval actually takes on, at points in the interval, its least upper bound, its greatest lower bound, and any intermediate value. Notice that the bounds are not necessarily taken on if the interval is open.
                 </p>
             </statement>
         </exercise>
@@ -616,13 +616,13 @@
             It remains to show that <m>C_1</m> can be divided into a finite number of pieces on each of which the tangent turns by less than a right angle, for corresponding to each such piece there will be an orientation of the axes such that no tangent to the piece is perpendicular to the <m>x</m>-axis. The pieces will then be regular arcs, by Exercise <xref ref="ch4-ex-7-4" text="custom">4</xref>. But the coördinates of <m>C_1</m> expressed as functions of <m>\sigma</m> fulfill the conditions used in the proof of <xref ref="ch4-theorem-1"/>, hence that theorem is applicable to <m>C_1</m>, and <m>C_1</m> has the required property for <m>\alpha = \frac{\pi}{2}</m>.
         </p>
         <p>
-            A <em>regular curve</em> is a set of points consisting of a finite number of regular arcs arranged in order, and such that the terminal point of each arc (other than the last) is the initial point of the next following arc. The arcs have no other points in common, except that the terminal point
+            A <term>regular curve</term> is a set of points consisting of a finite number of regular arcs arranged in order, and such that the terminal point of each arc (other than the last) is the initial point of the next following arc. The arcs have no other points in common, except that the terminal point
             <!-- page 100 (PDF 114) -->
-            of the last arc may be the initial point of the first. In this case, the regular curve is a <em>closed curve</em>. Otherwise it is an <em>open curve</em>. Regular curves have no double points. This means that if <m>x = x(s)</m>, <m>y = y(s)</m>, <m>z = z(s)</m>, <m>0 \leqq s \leqq l</m>, is a parametric representation of the curve in terms of its length of arc, the equations
+            of the last arc may be the initial point of the first. In this case, the regular curve is a <term>closed curve</term>. Otherwise it is an <term>open curve</term>. Regular curves have no double points. This means that if <m>x = x(s)</m>, <m>y = y(s)</m>, <m>z = z(s)</m>, <m>0 \leqq s \leqq l</m>, is a parametric representation of the curve in terms of its length of arc, the equations
             <md>
                 x(s) = x(t), \qquad y(s) = y(t), \qquad z(s) = z(t)
             </md>
-            have no solutions other than <m>s = t</m> for <m>s</m> and <m>t</m> in the closed interval <m>(0, l)</m> if the curve is open, and only the two additional solutions <m>s = 0</m>, <m>t = l</m>, and <m>s = l</m>, <m>t = 0</m>, if the curve is closed. A curve without double points is called a <em>simple</em> curve.
+            have no solutions other than <m>s = t</m> for <m>s</m> and <m>t</m> in the closed interval <m>(0, l)</m> if the curve is open, and only the two additional solutions <m>s = 0</m>, <m>t = l</m>, and <m>s = l</m>, <m>t = 0</m>, if the curve is closed. A curve without double points is called a <term>simple</term> curve.
         </p>
         <exercises xml:id="ch4-exercises-7">
             <title>Exercise</title>
@@ -644,7 +644,7 @@
             Functions of two variables will usually be defined at the points of plane regions. Of primary importance will be regular regions.
         </p>
         <p xml:id="ch4-regular-region-plane">
-            A <em>regular region</em> of the plane is a bounded closed region whose boundary is a closed regular curve.
+            A <term>regular region</term> of the plane is a bounded closed region whose boundary is a closed regular curve.
         </p>
         <!-- Original: Exercise 1, § 8, page 100, under the heading "Exercise." (bold italic), in small type.  § 8 numbers its exercises 1 (page 100), 1, 2 (page 106), 2 (page 112). -->
         <exercise xml:id="ch4-ex-8-100-1">
@@ -655,20 +655,20 @@
             </statement>
         </exercise>
         <p>
-            A regular region <m>R</m> is the <em>sum</em> of the regular regions <m>R_1, R_2, \dots R_n</m>, provided every point of <m>R</m> is in one of the regions <m>R_i</m>, every point of each <m>R_i</m> is in <m>R</m>, and no two of the regions <m>R_i</m> have common points other than as follows: a regular arc of the boundary of one of these regions and a regular arc of the boundary of another may either coincide, or have one or both end points in common.
+            A regular region <m>R</m> is the <term>sum</term> of the regular regions <m>R_1, R_2, \dots R_n</m>, provided every point of <m>R</m> is in one of the regions <m>R_i</m>, every point of each <m>R_i</m> is in <m>R</m>, and no two of the regions <m>R_i</m> have common points other than as follows: a regular arc of the boundary of one of these regions and a regular arc of the boundary of another may either coincide, or have one or both end points in common.
         </p>
         <p>
-            Let <m>R</m> denote a regular region of the <m>(x, y)</m>-plane. We say that <m>f(x, y)</m> is <em>continuous in <m>R</m></em> provided it is continuous at every point of <m>R</m>.
+            Let <m>R</m> denote a regular region of the <m>(x, y)</m>-plane. We say that <m>f(x, y)</m> is <term>continuous in <m>R</m></term> provided it is continuous at every point of <m>R</m>.
         </p>
         <p>
-            We say that <m>f(x, y)</m> is <em>continuously differentiable in <m>R</m></em>, or has <em>continuous partial derivatives of the first order in <m>R</m></em>, provided it is continuous in <m>R</m> and provided its partial derivatives of the first order with respect to <m>x</m> and <m>y</m> exist at all interior points of <m>R</m> and there coincide each with a function which is continuous in <m>R</m>.
+            We say that <m>f(x, y)</m> is <term>continuously differentiable in <m>R</m></term>, or has <term>continuous partial derivatives of the first order in <m>R</m></term>, provided it is continuous in <m>R</m> and provided its partial derivatives of the first order with respect to <m>x</m> and <m>y</m> exist at all interior points of <m>R</m> and there coincide each with a function which is continuous in <m>R</m>.
         </p>
         <p>
             <!-- page 101 (PDF 115) -->
-            We say that <m>f(x, y)</m> is <em>piecewise continuous</em> in <m>R</m>, provided <m>R</m> is the sum of a finite number of regular regions in the interior of each of which <m>f(x, y)</m> coincides with a function which is continuous in that sub-region. It may be noted that on the common boundary of two sub-regions, <m>f(x, y)</m> need not be defined. A function which is 1 for <m>x^2 + y^2 \leqq a^2</m>, <m>y \gt 0</m>, and <m>-1</m> for <m>x^2 + y^2 \leqq a^2</m>, <m>y \lt 0</m>, is piecewise continuous in the circle.
+            We say that <m>f(x, y)</m> is <term>piecewise continuous</term> in <m>R</m>, provided <m>R</m> is the sum of a finite number of regular regions in the interior of each of which <m>f(x, y)</m> coincides with a function which is continuous in that sub-region. It may be noted that on the common boundary of two sub-regions, <m>f(x, y)</m> need not be defined. A function which is 1 for <m>x^2 + y^2 \leqq a^2</m>, <m>y \gt 0</m>, and <m>-1</m> for <m>x^2 + y^2 \leqq a^2</m>, <m>y \lt 0</m>, is piecewise continuous in the circle.
         </p>
         <p>
-            We say that <m>f(x, y)</m> <em>is piecewise differentiable</em>, or <em>has piecewise continuous partial derivatives of the first order</em> in <m>R</m>, provided <m>R</m> is the sum of a finite number of regular regions in each of which <m>f(x, y)</m> is continuously differentiable.
+            We say that <m>f(x, y)</m> <term>is piecewise differentiable</term>, or <term>has piecewise continuous partial derivatives of the first order</term> in <m>R</m>, provided <m>R</m> is the sum of a finite number of regular regions in each of which <m>f(x, y)</m> is continuously differentiable.
         </p>
         <p>
             The above definitions concerning functions depend on a system of axes in the <m>(x, y)</m>-planes, although they deal with functions defined on sets of points whose coördinates may well be measured from other axes. It is important for us to know that a function satisfying any of these definitions continues to do so when the axes undergo a rigid displacement. This is the case. For if we make such a change of axes
@@ -715,9 +715,9 @@
                 </statement>
             </theorem>
             <p>
-                A regular region has a <em>reëntrant vertex</em> at <m>P</m> if, as its boundary is traversed with the region to the left, the forward pointing tangent vector has at <m>P</m> an abrupt change in direction toward the right. The process
+                A regular region has a <term>reëntrant vertex</term> at <m>P</m> if, as its boundary is traversed with the region to the left, the forward pointing tangent vector has at <m>P</m> an abrupt change in direction toward the right. The process
                 <!-- page 102 (PDF 116) -->
-                of resolving <m>R</m> into the sub-regions of the theorem will be referred to as the <em>triangulation</em> of <m>R</m>.
+                of resolving <m>R</m> into the sub-regions of the theorem will be referred to as the <term>triangulation</term> of <m>R</m>.
             </p>
             <p>
                 The triangulation is accomplished by first cutting off triangular regions at the vertices of <m>R</m>, and then cutting out triangular regions along the edges, so that what is left of <m>R</m> is bounded by straight lines. The polygonal region is then easily triangulated.
@@ -860,7 +860,7 @@
                 We now turn to the definition and the consideration of the more important properties of regular surface elements, from which regular surfaces are built as were regular curves from regular arcs.
             </p>
             <p>
-                A <em>regular surface element</em> is a set of points which, for some orientation of the axes, admits a representation
+                A <term>regular surface element</term> is a set of points which, for some orientation of the axes, admits a representation
                 <!-- Original: (7) -->
                 <md xml:id="ch4-eq-7" number="yes">
                     z = f(x, y), \qquad (x, y) \text{ in } R,
@@ -868,7 +868,7 @@
                 where <m>R</m> is a regular region of the <m>(x, y)</m>-plane, and where <m>f(x, y)</m> is continuously differentiable in <m>R</m>.
             </p>
             <p>
-                We call such a representation a <em>standard representation</em>. The <em>boundary</em> of the regular surface element is the set of those of its points <m>(x, y, z)</m> for which <m>(x, y)</m> is on the boundary of <m>R</m>.
+                We call such a representation a <term>standard representation</term>. The <term>boundary</term> of the regular surface element is the set of those of its points <m>(x, y, z)</m> for which <m>(x, y)</m> is on the boundary of <m>R</m>.
             </p>
             <!-- page 106 (PDF 120) -->
             <!-- Original: Exercise 1, § 8, page 106, under the heading "Exercises." (bold italic) that covers Exercises 1, 2, in small type -->
@@ -1121,7 +1121,7 @@
         <paragraphs xml:id="ch4-regular-surfaces">
             <title>Regular Surfaces and Regular Regions of Space</title>
             <p>
-                A <em>regular surface</em> is a set of points consisting of a finite number of regular surface elements, related as follows:
+                A <term>regular surface</term> is a set of points consisting of a finite number of regular surface elements, related as follows:
                 <ol marker="a)">
                     <li>
                         <p>
@@ -1146,10 +1146,10 @@
                 </ol>
             </p>
             <p>
-                Here <em>edge</em> of a regular surface element means one of the finite number of regular arcs of which its boundary is composed. A <em>vertex</em> is a point at which two edges meet. The boundary of a regular surface element need not experience a break in direction at a vertex, but the number of vertices must be finite. One of the regular surface elements is called a <em>face</em> of the regular surface.
+                Here <term>edge</term> of a regular surface element means one of the finite number of regular arcs of which its boundary is composed. A <term>vertex</term> is a point at which two edges meet. The boundary of a regular surface element need not experience a break in direction at a vertex, but the number of vertices must be finite. One of the regular surface elements is called a <term>face</term> of the regular surface.
             </p>
             <p>
-                If all the edges of the regular surface elements of a regular surface belong, each to two of the elements, the surface is said to be <em>closed</em>. Otherwise it is <em>open</em>.
+                If all the edges of the regular surface elements of a regular surface belong, each to two of the elements, the surface is said to be <term>closed</term>. Otherwise it is <term>open</term>.
             </p>
         </paragraphs>
         <exercises xml:id="ch4-exercises-8">
@@ -1170,13 +1170,13 @@
     <section xml:id="ch4-three-variables">
         <title>Functions of Three Variables</title>
         <p>
-            A <em>regular region of space</em> is a bounded closed region whose boundary is a closed regular surface.
+            A <term>regular region of space</term> is a bounded closed region whose boundary is a closed regular surface.
         </p>
         <p>
-            A regular region <m>R</m> of space is the <em>sum</em> of the regular regions <m>R_1</m>, <m>R_2, \dots R_n</m>, provided each point of <m>R</m> is in one of the <m>R_i</m>, and each point of any <m>R_i</m> is in <m>R</m>, and provided no two of the <m>R_i</m> have points in common other than a single point which is a vertex of each, or a single regular arc which is an edge of each, or a single regular surface, which is a face of each.
+            A regular region <m>R</m> of space is the <term>sum</term> of the regular regions <m>R_1</m>, <m>R_2, \dots R_n</m>, provided each point of <m>R</m> is in one of the <m>R_i</m>, and each point of any <m>R_i</m> is in <m>R</m>, and provided no two of the <m>R_i</m> have points in common other than a single point which is a vertex of each, or a single regular arc which is an edge of each, or a single regular surface, which is a face of each.
         </p>
         <p>
-            If <m>R</m> is a regular region of space, and <m>f(x, y, z)</m> is a one-valued function defined at the points of <m>R</m>, then <m>f(x, y, z)</m> is <em>continuous in <m>R</m></em>, is <em>continuously differentiable</em> or <em>has continuous partial derivatives of the first order in <m>R</m></em>, is <em>piecewise continuous in <m>R</m></em>, or has <em>piecewise continuous partial derivatives of the first order</em> or is <em>continuously differentiable in <m>R</m></em><fn xml:id="ch4-reading-1">The original reads <q>or is continuously differentiable in <m>R</m></q> as the alternative name for having piecewise continuous partial derivatives of the first order. This repeats an earlier item of the list. By the definitions of § 8, <q>piecewise differentiable in <m>R</m></q> is probably meant. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn>, according to the definitions of <xref ref="ch4-two-variables"/>. We have merely to substitute <m>x</m>, <m>y</m> and <m>z</m> for <m>x</m> and <m>y</m>.
+            If <m>R</m> is a regular region of space, and <m>f(x, y, z)</m> is a one-valued function defined at the points of <m>R</m>, then <m>f(x, y, z)</m> is <term>continuous in <m>R</m></term>, is <term>continuously differentiable</term> or <term>has continuous partial derivatives of the first order in <m>R</m></term>, is <term>piecewise continuous in <m>R</m></term>, or has <term>piecewise continuous partial derivatives of the first order</term> or is <term>continuously differentiable in <m>R</m></term><fn xml:id="ch4-reading-1">The original reads <q>or is continuously differentiable in <m>R</m></q> as the alternative name for having piecewise continuous partial derivatives of the first order. This repeats an earlier item of the list. By the definitions of § 8, <q>piecewise differentiable in <m>R</m></q> is probably meant. <url href="https://github.com/Porism-library/kellogg-foundations-potential-theory-1929/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn>, according to the definitions of <xref ref="ch4-two-variables"/>. We have merely to substitute <m>x</m>, <m>y</m> and <m>z</m> for <m>x</m> and <m>y</m>.
         </p>
     </section>
 
@@ -1255,7 +1255,7 @@
             <p>
                 We now attack the problem of showing that any regular region can be approximated to, in the sense of the second extension principle. We first divide the regular surface elements of which the surface <m>S</m> of <m>R</m> is
                 <!-- page 115 (PDF 129) -->
-                composed into regular surface elements such that for each no two normals make an angle of more than 15<degree/>, and such that each admits a standard representation with any orientation of the axes such that the <m>z</m>-axis makes with no normal to the surface element an acute angle exceeding 70<degree/>. These requirements can be met, the first because of the uniform continuity of the direction cosines of the normal in the coördinates <m>x</m>, <m>y</m> of the standard representation, and the second by <xref ref="ch4-theorem-7"/>. These smaller elements we call the <em>faces</em> of <m>S</m>, the regular arcs bounding them, the <em>edges</em> of <m>S</m>, and the end-points of these arcs, the <em>vertices</em> of <m>S</m>. Let <m>N</m> denote the sum of the number of faces, edges, and vertices.
+                composed into regular surface elements such that for each no two normals make an angle of more than 15<degree/>, and such that each admits a standard representation with any orientation of the axes such that the <m>z</m>-axis makes with no normal to the surface element an acute angle exceeding 70<degree/>. These requirements can be met, the first because of the uniform continuity of the direction cosines of the normal in the coördinates <m>x</m>, <m>y</m> of the standard representation, and the second by <xref ref="ch4-theorem-7"/>. These smaller elements we call the <term>faces</term> of <m>S</m>, the regular arcs bounding them, the <term>edges</term> of <m>S</m>, and the end-points of these arcs, the <term>vertices</term> of <m>S</m>. Let <m>N</m> denote the sum of the number of faces, edges, and vertices.
             </p>
             <p>
                 We next introduce a system <m>\Sigma_\eta</m> of spheres, not for the purpose of sub-dividing <m>R</m>, but as an aid in establishing the inequalities of the second extension principle. On each edge of <m>S</m>, we mark off points, terminating chords of length <m>\eta</m>, beginning with one end, until we arrive at a point at a distance less than or equal to <m>\eta</m> from the second end. About each of these points, and about the second end point of the edge, we describe a sphere of radius <m>\eta</m>. This is done for every edge, and the resulting system of spheres is <m>\Sigma_\eta</m>. The essential property of <m>\Sigma_\eta</m> is that it encloses all the edges of <m>S</m>. This will be assured, if as a first requirement on <m>\eta</m>, we demand that it be chosen so that no edge, between successive centers of spheres, deviates in direction from its chord by more than 15<degree/>, this being possible by <xref ref="ch4-theorem-2"/>. For no arc can deviate in distance from its chord by more than it would if it constantly made with it the maximum angle permitted, and hence all the points of the arc are distant from the chord not more than <m>\eta \tan 15^{\circ}</m>. But any two successive spheres contain in their interiors all points whose distances from the chord of centers are less than <m>\eta \tan 60^{\circ}</m>. Any point of an edge is thus interior to some sphere of <m>\Sigma_\eta</m>.
@@ -1350,7 +1350,7 @@
             This integral, in fact, may well be improper, for there is no reason why the partial derivatives may not become infinite at points of the boundary of <m>R</m>. In order to say what we mean by the convergence of the integral, let us, for the purposes of this section only, understand that when we use the word region, without qualification, we mean a regular region, or a set of a finite number of regular regions without common interior points, or the difference of two such sets, one containing the other. By the difference, we mean the points of the including set which are not in the included set, plus their limit points. Such a region lacks the property, in general, that its interior is connected, as required by the definition of <xref ref="ch4-sets-of-points"/>, but for the present that is unessential<fn xml:id="ch4-corrected-9">The original prints <q>unecssential</q>, an apparent typo.</fn>.
         </p>
         <p>
-            The integral <xref ref="ch4-eq-14"/> is <em>convergent</em>, then, if when <m>R'</m> is any region interior to <m>R</m>, and containing all the points of <m>R</m> whose distance from the boundary <m>S</m> of <m>R</m> exceeds <m>\delta</m>, the integral extended over <m>R'</m> approaches a limit as <m>\delta</m> approaches 0.
+            The integral <xref ref="ch4-eq-14"/> is <term>convergent</term>, then, if when <m>R'</m> is any region interior to <m>R</m>, and containing all the points of <m>R</m> whose distance from the boundary <m>S</m> of <m>R</m> exceeds <m>\delta</m>, the integral extended over <m>R'</m> approaches a limit as <m>\delta</m> approaches 0.
         </p>
         <p>
             We now indicate the proof that the divergence theorem subsists for a regular region <m>R</m> under the stated conditions on the field.

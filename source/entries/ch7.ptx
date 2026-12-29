@@ -15,7 +15,7 @@
             <em>the force being one of repulsion or attraction according as the charges are of the same or opposite kinds.</em>
         </p>
         <p>
-            The constant of proportionality depends on the units employed. The unit of charge is usually so chosen in electrostatics that <m>c = 1</m>. In determining this unit, however, it is found that the medium present has an effect. Thus if the unit were determined in air at atmospheric pressure, the value of <m>c</m> would be found to rise by a fraction of one percent as the pressure was reduced toward <m>0</m>. It is understood then, that the unit charge is such that two of them, a unit distance apart, repel with a unit force in vacuo. We shall consider in <xref ref="ch7-nonhomogeneous-media" text="custom">§ 9</xref> the effect of the medium or <em>dielectric</em> in which the charges are located. For the present we shall regard the space in which the charged bodies are placed as devoid of other matter. This will serve as a good approximation to actuality when
+            The constant of proportionality depends on the units employed. The unit of charge is usually so chosen in electrostatics that <m>c = 1</m>. In determining this unit, however, it is found that the medium present has an effect. Thus if the unit were determined in air at atmospheric pressure, the value of <m>c</m> would be found to rise by a fraction of one percent as the pressure was reduced toward <m>0</m>. It is understood then, that the unit charge is such that two of them, a unit distance apart, repel with a unit force in vacuo. We shall consider in <xref ref="ch7-nonhomogeneous-media" text="custom">§ 9</xref> the effect of the medium or <term>dielectric</term> in which the charges are located. For the present we shall regard the space in which the charged bodies are placed as devoid of other matter. This will serve as a good approximation to actuality when
             <!-- page 176 (PDF 190) -->
             the charges are situated in air, with all different dielectric media at a considerable distance from the charges compared with their distances from each other.
         </p>
@@ -26,10 +26,10 @@
         <paragraphs xml:id="ch7-conductors">
             <title>Conductors</title>
             <p>
-                Materials differ in the resistance they offer to the motion of charges placed on them. A charge on a <em>non-conductor</em>, such as a piece of glass, will not change in distribution perceptibly, even when subjected to electric forces. On the other hand, charges on conductors, among which are metals, move under any changes in the field of force in which the conductors are placed. A <em>conductor</em> may be defined as a body, a charge on which cannot be in equilibrium, if there is any electric force at any point of the body. The charge will be so distributed as to produce a field exactly neutralizing that in which the conductor is placed.
+                Materials differ in the resistance they offer to the motion of charges placed on them. A charge on a <em>non-conductor</em>, such as a piece of glass, will not change in distribution perceptibly, even when subjected to electric forces. On the other hand, charges on conductors, among which are metals, move under any changes in the field of force in which the conductors are placed. A <term>conductor</term> may be defined as a body, a charge on which cannot be in equilibrium, if there is any electric force at any point of the body. The charge will be so distributed as to produce a field exactly neutralizing that in which the conductor is placed.
             </p>
             <p>
-                If the conductor was initially uncharged, it nevertheless appears to possess charges when introduced into a field of force. This is accounted for by the assumption that the conductor originally had equal and opposite charges, distributed with equal and opposite densities, so that they produced no effect. The production of a field of force in the conductor, by changing its position to one where there are forces, or by bringing charges into the neighborhood of the conductor, separates these charges, and produces the distribution which annihilates the field in the conductor in the manner indicated. The charges which appear because of the field are called <em>induced</em> charges, and their total amount is <m>0</m>. If the conductor was originally charged, the induced charges are superposed, and the total charge remains unchanged by the addition of the induced charges. Since there is no force in a conductor when equilibrium is established, Gauss' theorem (<xref ref="ch2-eq-11" text="custom">p. 43</xref>) indicates that there are no charges in the interior. This is borne out<fn xml:id="ch7-corrected-3">The original prints <q>born out</q>, an apparent typo.</fn> experimentally. We recapitulate:
+                If the conductor was initially uncharged, it nevertheless appears to possess charges when introduced into a field of force. This is accounted for by the assumption that the conductor originally had equal and opposite charges, distributed with equal and opposite densities, so that they produced no effect. The production of a field of force in the conductor, by changing its position to one where there are forces, or by bringing charges into the neighborhood of the conductor, separates these charges, and produces the distribution which annihilates the field in the conductor in the manner indicated. The charges which appear because of the field are called <term>induced</term> charges, and their total amount is <m>0</m>. If the conductor was originally charged, the induced charges are superposed, and the total charge remains unchanged by the addition of the induced charges. Since there is no force in a conductor when equilibrium is established, Gauss' theorem (<xref ref="ch2-eq-11" text="custom">p. 43</xref>) indicates that there are no charges in the interior. This is borne out<fn xml:id="ch7-corrected-3">The original prints <q>born out</q>, an apparent typo.</fn> experimentally. We recapitulate:
             </p>
             <!-- Original: an italic paragraph, without a heading, summing up physical facts; kept as an italic paragraph. -->
             <p>
@@ -204,7 +204,7 @@
             <md>
                 \cos\omega_{23} = \frac{Q_{23}}{\sqrt{Q_2 Q_3}}, \qquad \cos\omega_{31} = \frac{Q_{31}}{\sqrt{Q_3 Q_1}}, \qquad \cos\omega_{12} = \frac{Q_{12}}{\sqrt{Q_1 Q_2}}.
             </md>
-            In spherical and cylindrical coördinates, these quantities vanish <mdash/> that is, the coördinate curves, and hence also the coördinate surfaces, meet at right angles (except at points where the functional determinant vanishes). Such systems of coördinates are called <em>orthogonal systems</em>, and from now on, we shall confine ourselves to orthogonal systems. Accordingly, we shall have <m>Q_{23} = Q_{31} = Q_{12} = 0</m>.
+            In spherical and cylindrical coördinates, these quantities vanish <mdash/> that is, the coördinate curves, and hence also the coördinate surfaces, meet at right angles (except at points where the functional determinant vanishes). Such systems of coördinates are called <term>orthogonal systems</term>, and from now on, we shall confine ourselves to orthogonal systems. Accordingly, we shall have <m>Q_{23} = Q_{31} = Q_{12} = 0</m>.
         </p>
         <!-- Original: bold italic head "Exercises.", Exercises 1 and 2 in small type; the text of the section continues after them. -->
         <!-- Original: Exercise 1, § 3 -->
@@ -428,7 +428,7 @@
             </md>
         </p>
         <p>
-            The equation <m>f(s) = 0</m>, when <m>s</m> has any fixed value not a root of <m>\varphi(s)</m>, represents a central quadric surface, and for various values of <m>s</m>, a family of such surfaces. The sections of these surfaces by each of the coördinate planes are conic sections with the same foci, and the family of surfaces is called a <em>confocal family</em>. When <m>s</m> is very large and positive, the surface is a large ellipsoid of nearly spherical form. As <m>s</m> decreases, the ellipsoid shrinks, the difference in its axes becoming more pronounced. For <m>s = 0</m>, the ellipsoid reduces to the basic ellipsoid <xref ref="ch7-eq-15"/>. The surface continues to be an ellipsoid as long as <m>s \gt -c^2</m>. As <m>s</m> approaches
+            The equation <m>f(s) = 0</m>, when <m>s</m> has any fixed value not a root of <m>\varphi(s)</m>, represents a central quadric surface, and for various values of <m>s</m>, a family of such surfaces. The sections of these surfaces by each of the coördinate planes are conic sections with the same foci, and the family of surfaces is called a <term>confocal family</term>. When <m>s</m> is very large and positive, the surface is a large ellipsoid of nearly spherical form. As <m>s</m> decreases, the ellipsoid shrinks, the difference in its axes becoming more pronounced. For <m>s = 0</m>, the ellipsoid reduces to the basic ellipsoid <xref ref="ch7-eq-15"/>. The surface continues to be an ellipsoid as long as <m>s \gt -c^2</m>. As <m>s</m> approaches
             <!-- page 185 (PDF 199) -->
             <m>-c^2</m>, the semi-axes of the ellipsoid approach <m>\sqrt{a^2 - c^2}</m>, <m>\sqrt{b^2 - c^2}</m>, <m>0</m>, that is, the ellipsoid approaches the flat elliptical surface
             <!-- Original: (16) -->
@@ -489,7 +489,7 @@
             Each set of values of <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> determines thus, not one, but eight points, symmetrically situated with respect to the <m>(x, y, z)</m>-planes. This difficulty can be avoided by an introduction of new coördinates, like those given by the equations <m>q_1^2 = a^2 + \lambda</m>, <m>q_2^2 = b^2 + \mu</m>, <m>q_3^2 = c^2 + \nu</m><fn xml:id="ch7-corrected-5">The original prints <m>q_3^2 = c_2 + \nu</m>, an apparent misprint. The companion equations are <m>q_1^2 = a^2 + \lambda</m>, <m>q_2^2 = b^2 + \mu</m>, and <m>c^2 + \nu</m> is the factor of <m>\varphi</m> belonging to <m>\nu</m>.</fn>, with the understanding that <m>q_1</m> shall have the same sign as <m>x</m>, etc., or also by the introduction of elliptic functions. However, we shall not do this at this point, for our application will deal only with functions which are symmetric in the <m>(x, y, z)</m> planes, and it will not be necessary to distinguish between symmetric points.
         </p>
         <p>
-            The coördinates <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> are known as <em>ellipsoidal</em> coördinates. We shall now show that the system is orthogonal. The components of the gradient of <m>\lambda</m> are its partial derivatives with respect to <m>x</m>, <m>y</m> and <m>z</m>. We find these by differentiating the equation defining <m>\lambda</m>, <m>f(\lambda) = 0</m>:
+            The coördinates <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> are known as <term>ellipsoidal</term> coördinates. We shall now show that the system is orthogonal. The components of the gradient of <m>\lambda</m> are its partial derivatives with respect to <m>x</m>, <m>y</m> and <m>z</m>. We find these by differentiating the equation defining <m>\lambda</m>, <m>f(\lambda) = 0</m>:
             <md>
                 f'(\lambda)\frac{\partial\lambda}{\partial x} + \frac{2x}{a^2 + \lambda} = 0,
             </md>
@@ -1032,7 +1032,7 @@
                 </md>
             </p>
             <p>
-                We follow a method used by Daniel Bernoulli<fn xml:id="ch7-corrected-13">The original prints <q>Bernouilli</q>, an apparent typo.</fn><!-- Original: footnote 1, page 198 --><fn><pubtitle>Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae</pubtitle>, Vol. 19, (1775), p. 239.</fn> in a discussion of the vibrating string, and called by Euler <em>Bernoulli's principle</em><fn xml:id="ch7-corrected-14">The original prints <q>Bernouilli's</q>, an apparent typo.</fn>. It consists in finding particular solutions of the differential equation, and building up the desired solution as a linear combination of the particular solutions with constant coefficients, a process here rendered feasible by the linear homogeneous character of Laplace's equation. For, because of this character, a constant times a solution is a solution, and a sum of solutions is a solution.
+                We follow a method used by Daniel Bernoulli<fn xml:id="ch7-corrected-13">The original prints <q>Bernouilli</q>, an apparent typo.</fn><!-- Original: footnote 1, page 198 --><fn><pubtitle>Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae</pubtitle>, Vol. 19, (1775), p. 239.</fn> in a discussion of the vibrating string, and called by Euler <term>Bernoulli's principle</term><fn xml:id="ch7-corrected-14">The original prints <q>Bernouilli's</q>, an apparent typo.</fn>. It consists in finding particular solutions of the differential equation, and building up the desired solution as a linear combination of the particular solutions with constant coefficients, a process here rendered feasible by the linear homogeneous character of Laplace's equation. For, because of this character, a constant times a solution is a solution, and a sum of solutions is a solution.
             </p>
             <!-- page 199 (PDF 213) -->
             <p>
@@ -1171,7 +1171,7 @@
                     <mrow xml:id="ch7-eq-39" number="yes">\frac{d^2 R}{dx^2} + \frac{1}{x}\frac{dR}{dx} + \left(1 - \frac{n^2}{x^2}\right)R = 0.</mrow>
                 </md>
                 <!-- page 202 (PDF 216) -->
-                This is known as <em>Bessel's equation</em>, and its solutions, as <em>Bessel functions</em><!-- Original: footnote 1, page 202 --><fn>Bessel, <articletitle>Untersuchungen des Theils der planetarischen Störungen, welcher aus der Bewegung der Sonne entsteht</articletitle>, <pubtitle>Abhandlungen der Königlichen Akademie der Wissenschaften zu Berlin</pubtitle>, mathematische Klasse, 1824, pp. 1<ndash/>52. Special cases of Bessel functions had been considered by D. Bernoulli and by Euler. See Watson, <pubtitle>Treatise on the Theory of Bessel Functions</pubtitle>, Cambridge, 1922, Chapter I.<!-- The word "der" before "Bewegung" is blotted on the page; read as "der", the word the title requires. --></fn><fn xml:id="ch7-corrected-15">The original prints <q>Bernouilli</q>, an apparent typo.</fn>.
+                This is known as <term>Bessel's equation</term>, and its solutions, as <term>Bessel functions</term><!-- Original: footnote 1, page 202 --><fn>Bessel, <articletitle>Untersuchungen des Theils der planetarischen Störungen, welcher aus der Bewegung der Sonne entsteht</articletitle>, <pubtitle>Abhandlungen der Königlichen Akademie der Wissenschaften zu Berlin</pubtitle>, mathematische Klasse, 1824, pp. 1<ndash/>52. Special cases of Bessel functions had been considered by D. Bernoulli and by Euler. See Watson, <pubtitle>Treatise on the Theory of Bessel Functions</pubtitle>, Cambridge, 1922, Chapter I.<!-- The word "der" before "Bewegung" is blotted on the page; read as "der", the word the title requires. --></fn><fn xml:id="ch7-corrected-15">The original prints <q>Bernouilli</q>, an apparent typo.</fn>.
             </p>
             <p>
                 By the power series method, a solution of this differential equation may be found:
@@ -1180,7 +1180,7 @@
                     <mrow xml:id="ch7-eq-40" number="yes">R = J_n(x) \amp = \sum_0^\infty \frac{(-1)^k\left(\frac{x}{2}\right)^{n + 2k}}{k!\,(n + k)!}</mrow>
                     <mrow>\amp = \frac{x^n}{2^n\cdot n!}\left[1 - \frac{x^2}{2(2n + 2)} + \frac{x^4}{2\cdot 4(2n + 2)(2n + 4)} - \cdots\right].</mrow>
                 </md>
-                The series is always convergent, and represents <em>Bessel's function of the first kind of order <m>n</m></em>. No solution of the differential equation other than a constant times <m>J_n(x)</m> remains finite at the origin.
+                The series is always convergent, and represents <term>Bessel's function of the first kind of order <m>n</m></term>. No solution of the differential equation other than a constant times <m>J_n(x)</m> remains finite at the origin.
             </p>
             <p>
                 When we know a particular solution of an ordinary homogeneous linear differential equation of the second order, we may reduce the problem of finding the general solution to a quadrature. Thus if we substitute in the differential equation
@@ -1191,7 +1191,7 @@
                 <md>
                     R = cJ_n(x)\int\frac{dx}{xJ_n^2(x)} + c'J_n(x).
                 </md>
-                The second term of this solution is the Bessel function of the first kind. The first term, with the constant of integration properly fixed, is <em>Bessel's function of the second kind of order <m>n</m></em>.
+                The second term of this solution is the Bessel function of the first kind. The first term, with the constant of integration properly fixed, is <term>Bessel's function of the second kind of order <m>n</m></term>.
             </p>
             <p>
                 If the problem is to find the stationary distribution of temperatures in an infinite homogeneous cylinder
@@ -1279,7 +1279,7 @@
             </p>
             <!-- page 205 (PDF 219) -->
             <p>
-                The above special surface spherical harmonics vanish on equally spaced meridians, and on parallel circles, dividing the surface of the sphere into curvilinear<fn xml:id="ch7-corrected-17">The original prints <q>curvelinear</q>, an apparent typo.</fn> rectangles. They are sometimes called <em>Tesseral Harmonics</em>. These, and related functions in which <m>n</m> and <m>m</m> are not both integers are adapted for use in problems connected with regions bounded by spherical surfaces, meridian planes, and cones through parallel circles.
+                The above special surface spherical harmonics vanish on equally spaced meridians, and on parallel circles, dividing the surface of the sphere into curvilinear<fn xml:id="ch7-corrected-17">The original prints <q>curvelinear</q>, an apparent typo.</fn> rectangles. They are sometimes called <term>Tesseral Harmonics</term>. These, and related functions in which <m>n</m> and <m>m</m> are not both integers are adapted for use in problems connected with regions bounded by spherical surfaces, meridian planes, and cones through parallel circles.
             </p>
         </paragraphs>
         <!-- Original: italic run-in head "Lamé Functions." -->
@@ -1299,7 +1299,7 @@
                 <md>
                     \sqrt{\varphi(s)}\frac{d}{ds}\sqrt{\varphi(s)}\frac{dL}{ds} + (as + b)L = 0,
                 </md>
-                belonging to the same values of the parameters <m>a</m> and <m>b</m>. The solutions of this differential equation are known as <em>Lamé functions</em>. They are suited to the treatment of problems connected with regions bounded by ellipsoids, or by parts of any surfaces belonging to a system of confocal quadrics.
+                belonging to the same values of the parameters <m>a</m> and <m>b</m>. The solutions of this differential equation are known as <term>Lamé functions</term>. They are suited to the treatment of problems connected with regions bounded by ellipsoids, or by parts of any surfaces belonging to a system of confocal quadrics.
             </p>
             <p>
                 It thus appears that each region gives rise to functions more or less characteristic of the region, and also to a problem of developing an arbitrary function as an infinite series in the characteristic functions with constant coefficients. The treatment of such questions cannot be taken up here, as it would take us too far from the study of the fundamental properties of Newtonian potentials. The above indications have merely the purpose of suggesting the methods that are available for the actual solution of problems connected with Laplace's equation, and for the attaining of numerical results; and at the same time they may give some idea of the extent to which analysis is enriched by a great variety of interesting functions, which are useful in treating the most diverse problems. The reader who wishes to pursue the subject farther will find ample material. From the standpoint of actual application to problems, without much concern as to questions of convergence, he will find stimu<!-- page 206 (PDF 220) -->lating and rich in material Byerly's <pubtitle>Fourier Series and Spherical Harmonics</pubtitle>, Boston, 1902. He will also find interesting the chapters devoted to the subject in the book of Riemann-Weber (l. c. <xref ref="ch7-fn-fourier-integral" text="custom">footnote p. 200</xref>), and Courant-Hilbert, <pubtitle>Methoden der Mathematischen Physik</pubtitle>, Berlin, 1924. A more extensive study of the properties of the various functions may be made with the help of Whittaker and Watson, <pubtitle>A Course in Modern Analysis</pubtitle>, Cambridge, 1927; Bôcher, <pubtitle>Die Reihenentwickelungen der Potentialtheorie</pubtitle>, Leipzig, 1894. See also Carslaw (l. c. <xref ref="ch7-fn-fourier-integral" text="custom">footnote p. 200</xref>). References to further material may be found in the <pubtitle>Encyklopädie der mathematischen Wissenschaften</pubtitle>, Vol. II, especially II, A. 10, <articletitle>Kugelfunktionen</articletitle> etc., A. Wangerin; II, C, 11, <articletitle>Allgemeine Reihenentwickelungen</articletitle>, E. Hilb u. O. Szász.
@@ -1357,7 +1357,7 @@
             <md>
                 \varepsilon = \frac{1}{1 - 4\pi Nk}
             </md>
-            is known as the <em>dielectric constant</em>, or the <em>inductive capacity of the medium</em>. The formula would indicate that its value is never less than 1, and no substance has been found which is not in harmony with this result.
+            is known as the <term>dielectric constant</term>, or the <term>inductive capacity of the medium</term>. The formula would indicate that its value is never less than 1, and no substance has been found which is not in harmony with this result.
         </p>
         <p>
             We remark that if the dielectric had been different outside a neighborhood at <m>P</m>, the effect on the potential would simply have been to add to it the potential of distant distributions of charges. We are thus led to the first of the physical assumptions with respect to the effects of dielectrics:
@@ -1408,7 +1408,7 @@
             <md>
                 \nabla^2 U = -4\pi\varkappa' \quad\text{and}\quad \frac{\partial U}{\partial n_+} - \frac{\partial U}{\partial n_-} = -4\pi\sigma'.
             </md>
-            In accordance with the modern electronic theory of the atom, however, these old terms are inappropriate, for the <q>free</q> charge is just as actual as the <q>true</q> charge. The above equations, as a matter of fact, give exactly the total charge present. It would be better to call this total charge the <em>true charge</em>, and to call the charges introduced by the experimenter, rather than those induced in the dielectric, the <em>free charges</em>, for they are free to move on the conductors on which they are placed, while the charges induced in the dielectric are bound, each to its molecule.
+            In accordance with the modern electronic theory of the atom, however, these old terms are inappropriate, for the <q>free</q> charge is just as actual as the <q>true</q> charge. The above equations, as a matter of fact, give exactly the total charge present. It would be better to call this total charge the <term>true charge</term>, and to call the charges introduced by the experimenter, rather than those induced in the dielectric, the <term>free charges</term>, for they are free to move on the conductors on which they are placed, while the charges induced in the dielectric are bound, each to its molecule.
         </p>
         <p xml:id="ch7-assumption-4">
             (IV) <m>\varrho U</m> remains bounded as <m>\varrho</m> becomes infinite, <m>\varrho</m> being the distance from some fixed point.
