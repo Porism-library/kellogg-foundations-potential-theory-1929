@@ -31,7 +31,7 @@
                     <md>
                         I = \iiint_V f(Q)\, dV
                     </md>
-                    is said to be convergent, or to exist, provided
+                    is said to be <term>convergent</term>, or to <term>exist</term>, provided
                     <md>
                         \lim_{\delta \to 0} \iiint_{V - v} f(Q)\, dV
                     </md>
@@ -277,7 +277,7 @@
             <md>
                 |f(Q) - f(P)| \leqq A r^\alpha, \quad r = \overline{PQ},
             </md>
-            for all points <m>Q</m> for which <m>r \leqq c</m>. If there is a region <m>R</m> in which <m>f(Q)</m> satisfies a Hölder condition at every point, <em>with the same <m>c</m>, <m>A</m> and <m>\alpha</m></em>, <m>f(Q)</m> is said to satisfy a <term>uniform</term> Hölder condition, or to satisfy a Hölder condition uniformly, in <m>R</m>.
+            for all points <m>Q</m> for which <m>r \leqq c</m>. If there is a region <m>R</m> in which <m>f(Q)</m> satisfies a Hölder condition at every point, <em>with the same <m>c</m>, <m>A</m> and <m>\alpha</m></em>, <m>f(Q)</m> is said to satisfy a <term>uniform</term> Hölder condition, or to <term>satisfy a Hölder condition uniformly</term>, in <m>R</m>.
         </p>
 
         <!-- page 153 (PDF 167) -->
@@ -710,7 +710,7 @@
                 <md>
                     \left(\frac{\partial U}{\partial z}\right)_+ + 2\pi\sigma(p) = \left(\frac{\partial U}{\partial z}\right)_- - 2\pi\sigma(p) = \iint_S \sigma \left(\frac{\partial}{\partial z}\frac{1}{r}\right)_p dS.
                 </md>
-                The limits are approached uniformly as to <m>p</m> for any closed interior portion of <m>S</m> on which <m>\sigma</m> is continuous. We now express the results in terms free from any system of axes. Let <m>n</m> denote the direction of the normal to <m>S</m>, in the sense agreed upon as positive. By the derivative of <m>\frac{1}{r}</m> with respect to <m>n</m>, we mean the derivative at a point of <m>S</m>, in the direction of the positive normal, the coördinates <m>x</m>, <m>y</m>, <m>z</m> of <m>P</m> being the variables.
+                The limits are approached uniformly as to <m>p</m> for any closed interior portion of <m>S</m> on which <m>\sigma</m> is continuous. We now express the results in terms free from any system of axes. Let <m>n</m> denote the direction of the normal to <m>S</m>, in the sense agreed upon as positive. By the <term>derivative of <m>\frac{1}{r}</m> with respect to <m>n</m></term>, we mean the derivative at a point of <m>S</m>, in the direction of the positive normal, the coördinates <m>x</m>, <m>y</m>, <m>z</m> of <m>P</m> being the variables.
             </p>
         </paragraphs>
         <!-- Original: Theorem VI -->

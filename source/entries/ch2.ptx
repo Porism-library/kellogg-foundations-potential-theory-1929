@@ -179,7 +179,7 @@
             </md>
         </p>
         <p>
-            The right hand members of these equations define the velocity field. It differs from the fields of force we have considered so far, in that it varies, in general, with the time. This is not essential, however, for a field of force may also so vary, as for instance, the field of attraction due to a moving body. But what is the effect of the dependence of the field on the time, on the field lines? By definition, they have the direction of the field. As the field is changing, there will be one set of field lines at one instant and another at another. We mean by the field lines, a family of curves depending on the time, which at any instant have the direction of the field at every point at that instant. In other words, they are<!-- The r of "are" is broken on the page (it prints like "a e"). --> the integrals of the differential equations
+            The right hand members of these equations define the velocity field. It differs from the fields of force we have considered so far, in that it varies, in general, with the time. This is not essential, however, for a field of force may also so vary, as for instance, the field of attraction due to a moving body. But what is the effect of the dependence of the field on the time, on the field lines? By definition, they have the direction of the field. As the field is changing, there will be one set of field lines at one instant and another at another. We mean by the <term>field lines</term>, a family of curves depending on the time, which at any instant have the direction of the field at every point at that instant. In other words, they are<!-- The r of "are" is broken on the page (it prints like "a e"). --> the integrals of the differential equations
             <md>
                 \frac{dx}{X(x, y, z, t)} = \frac{dy}{Y(x, y, z, t)} = \frac{dz}{Z(x, y, z, t)}
             </md>
@@ -293,7 +293,7 @@
             <md>
                 V(t) = \iiint_T dx\, dy\, dz = \iiint_{T_0} J(x_0, y_0, z_0, t)\, dx_0\, dy_0\, dz_0,
             </md>
-            where <m>J</m> denotes the Jacobian, or functional determinant
+            where <m>J</m> denotes the <term>Jacobian</term>, or <term>functional determinant</term>
             <md>
                 J(x_0, y_0, z_0, t) = \begin{vmatrix} \dfrac{\partial x}{\partial x_0}, \amp \dfrac{\partial y}{\partial x_0}, \amp \dfrac{\partial z}{\partial x_0} \\ \dfrac{\partial x}{\partial y_0}, \amp \dfrac{\partial y}{\partial y_0}, \amp \dfrac{\partial z}{\partial y_0} \\ \dfrac{\partial x}{\partial z_0}, \amp \dfrac{\partial y}{\partial z_0}, \amp \dfrac{\partial z}{\partial z_0} \end{vmatrix}
             </md>
@@ -601,7 +601,7 @@
                 \iint_S V_n\, dS = -4\pi M.
             </md>
             <!-- The theorem is stated in the running text, not as a headed block; it is kept as prose. -->
-            The integral giving the flux is known<fn xml:id="ch2-corrected-5">The original prints <q>know</q>, an apparent typo.</fn> as <term>Gauss' integral</term>, and the statement <xref ref="ch2-eq-11"/> is known as <term>Gauss' theorem</term>, or Gauss' integral theorem: <em>the flux outward across the surface bounding a region is equal to <m>-4\pi</m> times the total mass in the region,</em> provided the bounding surface meets no masses.
+            The integral giving the flux is known<fn xml:id="ch2-corrected-5">The original prints <q>know</q>, an apparent typo.</fn> as <term>Gauss' integral</term>, and the statement <xref ref="ch2-eq-11"/> is known as <term>Gauss' theorem</term>, or <term>Gauss' integral theorem</term>: <em>the flux outward across the surface bounding a region is equal to <m>-4\pi</m> times the total mass in the region,</em> provided the bounding surface meets no masses.
         </p>
         <p>
             Gauss' theorem may even be extended, under certain conditions, to the case in which <m>S</m> passes through masses. Let us assume, for instance, that the mass within any closed surface sufficiently near <m>S</m> is arbitrarily close in total amount to that within <m>S</m>, as would be the case if the masses belonged to volume distributions with bounded volume density. Let us also assume that the flux of the field due to the masses within <m>S</m>, across any surface <m>S''</m> enclosing <m>S</m>, varies continuously with the position of <m>S''</m>, and similarly, that the flux of forces due to the masses without <m>S</m>, across any surface <m>S'</m> enclosed by <m>S</m>, varies continuously with <m>S'</m>. Then
@@ -691,7 +691,7 @@
             The rate of change of density is thus in part due to the change at the point <m>(x, y, z)</m>, and in part to the rate at which the fluid at this point is flowing to other parts of the field where the density is different. The process of forming this kind of derivative with respect to the time is known as <term>particle differentiation</term>. The symbol for the total derivative is employed to distinguish this time derivative from the time rate of change at a point fixed in space. The notation <m>\frac{D\varrho}{Dt}</m> is also used.
         </p>
         <p>
-            The definition of incompressibility is now
+            The definition of <term>incompressibility</term> is now
             <md>
                 \frac{d\varrho}{dt} = 0
             </md>

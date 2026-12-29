@@ -413,12 +413,12 @@
     <section xml:id="ch4-heine-borel">
         <title>The Heine-Borel Theorem</title>
         <p>
-            The idea of uniformity is fundamental in analysis, and the reader who has not a clear appreciation of this concept should lose no time in obtaining one<!-- Original: footnote 1, page 94 --><fn>See the first eight sections of Chapter III of Osgood's <pubtitle>Funktionentheorie</pubtitle>, or Courant's <pubtitle>Differential- und Integralrechnung</pubtitle>, under the heading <em>Gleichmäßige Annäherung</em> etc., in the index.<!-- The dots of the a in "Annäherung" are not visible (the page shows "Annaherung"), as the i-dots of this footnote fail to print; written with ä. --></fn>. Generally speaking, a function is said to possess a certain property <term>uniformly</term>, or uniformly with respect to a certain variable, when the inequalities defining that property can be so chosen as to hold independently of that variable. Thus the series
+            The idea of uniformity is fundamental in analysis, and the reader who has not a clear appreciation of this concept should lose no time in obtaining one<!-- Original: footnote 1, page 94 --><fn>See the first eight sections of Chapter III of Osgood's <pubtitle>Funktionentheorie</pubtitle>, or Courant's <pubtitle>Differential- und Integralrechnung</pubtitle>, under the heading <em>Gleichmäßige Annäherung</em> etc., in the index.<!-- The dots of the a in "Annäherung" are not visible (the page shows "Annaherung"), as the i-dots of this footnote fail to print; written with ä. --></fn>. Generally speaking, a function is said to possess a certain property <term>uniformly</term>, or <term>uniformly with respect to a certain variable</term>, when the inequalities defining that property can be so chosen as to hold independently of that variable. Thus the series
             <md>
                 u_1(x) + u_2(x) + u_3(x) + \cdots
             </md>
             <!-- page 95 (PDF 109) -->
-            defines, by means of the sum of its first <m>n</m> terms, a function <m>s_n(x)</m>. To say merely that the series converges, in the interval <m>a \leqq x \leqq b</m>, to <m>l(x)</m>, means that to any <m>x</m> in the interval, and to any <m>\varepsilon \gt 0</m>, there corresponds an <m>N</m> such that for this value of <m>x</m>,
+            defines, by means of the sum of its first <m>n</m> terms, a function <m>s_n(x)</m>. To say merely that the series <term>converges</term>, in the interval <m>a \leqq x \leqq b</m>, to <m>l(x)</m>, means that to any <m>x</m> in the interval, and to any <m>\varepsilon \gt 0</m>, there corresponds an <m>N</m> such that for this value of <m>x</m>,
             <md>
                 |s_n(x) - l(x)| \lt \varepsilon,
             </md>
@@ -432,7 +432,7 @@
             for <em>all</em> <m>x</m> in the interval, provided <m>n \gt N</m>.
         </p>
         <p>
-            To say that a function <m>f(P)</m> of the coördinates of <m>P</m>, defined in a region <m>R</m>, is continuous in the region, means that to any point <m>P</m> of <m>R</m> and any <m>\varepsilon \gt 0</m>, there corresponds a <m>\delta \gt 0</m>, such that
+            To say that a function <m>f(P)</m> of the coördinates of <m>P</m>, defined in a region <m>R</m>, is <term>continuous</term> in the region, means that to any point <m>P</m> of <m>R</m> and any <m>\varepsilon \gt 0</m>, there corresponds a <m>\delta \gt 0</m>, such that
             <md>
                 |f(Q) - f(P)| \lt \varepsilon,
             </md>
@@ -1347,7 +1347,7 @@
             <em>is convergent.</em>
         </p>
         <p>
-            This integral, in fact, may well be improper, for there is no reason why the partial derivatives may not become infinite at points of the boundary of <m>R</m>. In order to say what we mean by the convergence of the integral, let us, for the purposes of this section only, understand that when we use the word region, without qualification, we mean a regular region, or a set of a finite number of regular regions without common interior points, or the difference of two such sets, one containing the other. By the difference, we mean the points of the including set which are not in the included set, plus their limit points. Such a region lacks the property, in general, that its interior is connected, as required by the definition of <xref ref="ch4-sets-of-points"/>, but for the present that is unessential<fn xml:id="ch4-corrected-9">The original prints <q>unecssential</q>, an apparent typo.</fn>.
+            This integral, in fact, may well be improper, for there is no reason why the partial derivatives may not become infinite at points of the boundary of <m>R</m>. In order to say what we mean by the convergence of the integral, let us, for the purposes of this section only, understand that when we use the word <term>region</term>, without qualification, we mean a regular region, or a set of a finite number of regular regions without common interior points, or the difference of two such sets, one containing the other. By the <term>difference</term>, we mean the points of the including set which are not in the included set, plus their limit points. Such a region lacks the property, in general, that its interior is connected, as required by the definition of <xref ref="ch4-sets-of-points"/>, but for the present that is unessential<fn xml:id="ch4-corrected-9">The original prints <q>unecssential</q>, an apparent typo.</fn>.
         </p>
         <p>
             The integral <xref ref="ch4-eq-14"/> is <term>convergent</term>, then, if when <m>R'</m> is any region interior to <m>R</m>, and containing all the points of <m>R</m> whose distance from the boundary <m>S</m> of <m>R</m> exceeds <m>\delta</m>, the integral extended over <m>R'</m> approaches a limit as <m>\delta</m> approaches 0.
