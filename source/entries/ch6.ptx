@@ -21,7 +21,7 @@
         <p>
             We shall confine ourselves, in this chapter, to regular surfaces and regions, and, in general, to densities which are piecewise continuous.
             <!-- page 147 (PDF 161) -->
-            We have already met with improper integrals, in <xref ref="ch1-interior-points" text="custom">Chapter I, § 9</xref> (<xref ref="ch1-interior-points" text="custom">p. 17</xref>) and in <xref ref="ch4" text="custom">Chapter IV</xref>, § 11<!-- XREF: ch4, § 11 --> (p. 119<!-- XREF: ch4, § 11, page 119 (PDF 133), improper integrals -->). At present it will serve if we restrict ourselves to integrands <m>f(Q)</m> which become infinite only at a single point <m>P</m> of the region <m>V</m> of integration. In any region in <m>V</m> which does not contain the point <m>P</m>, we shall suppose that <m>f(Q)</m> is piecewise continuous in the coördinates <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> of <m>Q</m>. It is not an essential restriction to assume that <m>P</m> is an interior point of <m>V</m>, for as we have seen, we may extend <m>V</m>, defining <m>f(Q)</m> as 0 in the region added. We recall the definition of convergence:
+            We have already met with improper integrals, in <xref ref="ch1-interior-points" text="custom">Chapter I, § 9</xref> (<xref ref="ch1-interior-points" text="custom">p. 17</xref>) and in <xref ref="ch4" text="custom">Chapter IV</xref>, <xref ref="ch4-lightening" text="custom">§ 11</xref> (<xref ref="ch4-lightening" text="custom">p. 119</xref>). At present it will serve if we restrict ourselves to integrands <m>f(Q)</m> which become infinite only at a single point <m>P</m> of the region <m>V</m> of integration. In any region in <m>V</m> which does not contain the point <m>P</m>, we shall suppose that <m>f(Q)</m> is piecewise continuous in the coördinates <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> of <m>Q</m>. It is not an essential restriction to assume that <m>P</m> is an interior point of <m>V</m>, for as we have seen, we may extend <m>V</m>, defining <m>f(Q)</m> as 0 in the region added. We recall the definition of convergence:
         </p>
         <!-- Original: the definition is set in italic, without a heading -->
         <definition xml:id="ch6-convergence">
@@ -60,7 +60,7 @@
             </statement>
         </lemma>
         <p>
-            We recall also the Cauchy test for convergence (p. 18<!-- XREF: ch1, § 9, page 18 (PDF 32), the Cauchy test for the existence of a limit -->). An inconvenience inherent in the application of that test is the very general character of the regions <m>v</m> that must be considered. We shall therefore find useful the criterion given by
+            We recall also the Cauchy test for convergence (<xref ref="ch1-interior-points" text="custom">p. 18</xref>). An inconvenience inherent in the application of that test is the very general character of the regions <m>v</m> that must be considered. We shall therefore find useful the criterion given by
         </p>
         <!-- Original: Lemma II -->
         <lemma xml:id="ch6-lemma-2">
@@ -131,7 +131,7 @@
             </statement>
         </lemma>
         <p>
-            That the integrals are convergent is easily proved by means of spherical and polar coördinates, respectively. In the integrals over regions with the infinities cut out, the integrands are continuous, and the multiple integrals are then equal to the iterated integrals with respect to these coördinates. But it is found that the iterated integrals are not improper, and the convergence is readily established (see <xref ref="ch1" text="custom">Chapter I</xref>, page 18<!-- XREF: ch1, § 9, page 18 (PDF 32), the bound of the integral by an iterated integral in spherical coördinates -->).
+            That the integrals are convergent is easily proved by means of spherical and polar coördinates, respectively. In the integrals over regions with the infinities cut out, the integrands are continuous, and the multiple integrals are then equal to the iterated integrals with respect to these coördinates. But it is found that the iterated integrals are not improper, and the convergence is readily established (see <xref ref="ch1" text="custom">Chapter I</xref>, <xref ref="ch1-interior-points" text="custom">page 18</xref>).
         </p>
         <p>
             Suppose now that <m>V</m> is not a sphere about <m>P</m>. Then there will be points of <m>V</m>, outside the sphere <m>\Sigma</m> of equal volume about <m>P</m>, and also points in <m>\Sigma</m> not in <m>V</m><!-- No full stop is visible after "V" on the page. -->
@@ -312,7 +312,7 @@
             We may now study the partial derivatives of <m>U</m> of the second order, at interior points of <m>V</m>. Let <m>P_0</m> be such a point, and let <m>\Sigma</m> be a sphere about <m>P_0</m>, lying in <m>V</m>. Then <m>U = U_1 + U_2</m>, where <m>U_1</m> is the potential of the masses within <m>\Sigma</m>, and <m>U_2</m> the potential of the remaining masses. As <m>P_0</m> is an exterior point for <m>U_2</m>, this potential has continuous derivatives of all orders at <m>P_0</m> and is harmonic there. Thus the problem is reduced to one in which <m>V</m> is a sphere.
         </p>
         <p>
-            If the density of the sphere is constant, we have the following value of <m>Z</m> from <xref ref="ch1-interior-points" text="custom">Chapter I, § 9</xref> (p. 19<!-- XREF: ch1, § 9, page 19 (PDF 33), the attraction Z = -(4/3)πϰz of a homogeneous sphere at an interior point -->):
+            If the density of the sphere is constant, we have the following value of <m>Z</m> from <xref ref="ch1-interior-points" text="custom">Chapter I, § 9</xref> (<xref ref="ch1-interior-points" text="custom">p. 19</xref>):
             <md>
                 Z = -\frac{4}{3}\pi\varkappa z,
             </md>

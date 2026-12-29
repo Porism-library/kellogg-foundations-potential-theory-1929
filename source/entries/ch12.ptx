@@ -10,7 +10,7 @@
     <section xml:id="ch12-relation-newtonian">
         <title>The Relation of Logarithmic to Newtonian Potentials</title>
         <p>
-            We have seen in <xref ref="ch6" text="custom">Chapter VI</xref>, § 7<!-- XREF: ch6, § 7 --> (p. 172<!-- XREF: ch6, § 7, page 172 (PDF 186) -->), that logarithmic potentials are limiting forms of Newtonian potentials. We have seen also that harmonic functions in two dimensions, being special cases of harmonic functions in space, in that they are independent of one coördinate, partake of the properties of harmonic functions in space. The only essential differences arise from a change in the definition of regularity at infinity, and the character of these differences has been amply illustrated in the exercises at the close of <xref ref="ch9" text="custom">Chapter IX</xref> (p. 248<!-- XREF: ch9, the exercises at the close of the chapter, page 248 (PDF 262) -->).
+            We have seen in <xref ref="ch6" text="custom">Chapter VI</xref>, <xref ref="ch6-logarithmic" text="custom">§ 7</xref> (<xref ref="ch6-logarithmic" text="custom">p. 172</xref>), that logarithmic potentials are limiting forms of Newtonian potentials. We have seen also that harmonic functions in two dimensions, being special cases of harmonic functions in space, in that they are independent of one coördinate, partake of the properties of harmonic functions in space. The only essential differences arise from a change in the definition of regularity at infinity, and the character of these differences has been amply illustrated in the exercises at the close of <xref ref="ch9" text="custom">Chapter IX</xref> (p. 248<!-- XREF: ch9, the exercises at the close of the chapter, page 248 (PDF 262) -->).
         </p>
         <p>
             An acquaintance with the theory of Newtonian potentials, and with the exercises on logarithmic potentials in the preceding chapters,
@@ -546,7 +546,7 @@
         <paragraphs xml:id="ch12-infinite-series">
             <title>Infinite Series of Analytic Functions</title>
             <p>
-                In § 2<!-- XREF: ch5, § 2 --> of <xref ref="ch5" text="custom">Chapter V</xref> (p. 125<!-- XREF: ch5, § 2, page 125 (PDF 139) -->), we had need of the fact that a certain infinite series of polynomials could be represented as a power series. This fact is established in
+                In <xref ref="ch5-developments" text="custom">§ 2</xref> of <xref ref="ch5" text="custom">Chapter V</xref> (<xref ref="ch5-developments" text="custom">p. 125</xref>), we had need of the fact that a certain infinite series of polynomials could be represented as a power series. This fact is established in
             </p>
         </paragraphs>
         <!-- Original: Theorem V -->
@@ -1133,7 +1133,7 @@
                         <md>
                             \mu = |f'(\zeta)|^2 = \left(\frac{\partial x}{\partial \xi}\right)^2 + \left(\frac{\partial y}{\partial \xi}\right)^2 = \left(\frac{\partial x}{\partial \xi}\right)^2 + \left(\frac{\partial x}{\partial \eta}\right)^2.
                         </md>
-                        Thus the transformation defined by an analytic function carries harmonic functions in the plane into harmonic functions (see the end of § 2<!-- XREF: ch9, § 2 -->, p<!-- No point is visible after "p". --> 236<!-- XREF: ch9, the end of § 2, page 236 (PDF 250) -->).
+                        Thus the transformation defined by an analytic function carries harmonic functions in the plane into harmonic functions (see the end of <xref ref="ch9-inversion" text="custom">§ 2</xref>, p<!-- No point is visible after "p". --> 236<!-- XREF: ch9, the end of § 2, page 236 (PDF 250) -->).
                     </p>
                 </statement>
             </exercise>
