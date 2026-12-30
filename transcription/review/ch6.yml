@@ -30,7 +30,8 @@ decisions:
     where: "§ 3, text before the display for I with (2ζ - h)"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'using Lemma III (c) and (b)'
     corrected: 'using Lemma IV (c) and (b)'

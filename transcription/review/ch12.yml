@@ -69,7 +69,8 @@ decisions:
     where: "§ 5, last paragraph of the page, 'the domain obtained from I'"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'domain obtained from I'
     corrected: 'domain obtained from <m>T</m>'
