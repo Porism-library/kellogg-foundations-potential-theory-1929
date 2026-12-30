@@ -76,9 +76,8 @@ Printed pages 175-211, PDF 189-225. File: `source/entries/ch7.ptx`.
   ū meant. Also "the ellipsoid u = u" on PDF 206-207 (twice more), and ΔV = (1/u) p̄ ΔS Δu.
   Kept without bars.
 - PDF 208: in the second line of the computation of U_i, dv/√φ(t) (600 dpi) for dv/√φ(v).
-- PDF 210, § 6 Exercise 7: D(λ) = −2F(k, ϑ)/(a² − c²)^{1/2}: the page shows "=" followed by
-  a separate minus sign (500 dpi). D(λ) is a positive integral; probably a misprint, but it
-  could be a broken double rule. Reviewer to check the scan.
+- PDF 210, § 6 Exercise 7: D(λ) = 2F(k, ϑ)/(a² − c²)^{1/2}: the dash after "=" is the left end
+  of the broken fraction bar, not a minus sign. First read as a minus; corrected 2026-12-30.
 - PDF 210, footnote: "B. O. Pierce" for Peirce.
 - PDF 212, § 7 Exercise: λ = (r₁ + r₂)²/2 − a²; the denominator 2 is clear (4 would make
   the dimensions agree). Not marked As printed; listed for the reviewer.

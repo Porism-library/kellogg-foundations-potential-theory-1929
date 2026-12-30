@@ -176,16 +176,9 @@ decisions:
     where: "§ 6, Exercise 7, D(λ)"
     reviewers: [claude]
     severity: meaning
-    verdict: question
-    source: page
-    printed: '= -\frac{2}{(a^2 - c^2)^{\frac{1}{2}}} F(k, \vartheta)'
-    corrected: '= \frac{2}{(a^2 - c^2)^{\frac{1}{2}}} F(k, \vartheta)'
-    prints: '$D(\lambda) = -\frac{2}{(a^2 - c^2)^{1/2}} F(k, \vartheta)$'
-    means: '$D(\lambda) = \frac{2}{(a^2 - c^2)^{1/2}} F(k, \vartheta)$'
-    reason: 'The given substitution turns $D(\lambda) = \int_\lambda^\infty ds/\sqrt{\varphi(s)}$ into $\frac{2}{\sqrt{a^2 - c^2}}\int_0^\vartheta d\varphi/\sqrt{1 - k^2\sin^2\varphi}$, a positive quantity, just as it gives $A(\lambda)$ with the printed positive sign.'
-    note: "the zoom shows '=' then a separate clear minus sign; I worked the substitution through and the sign comes out positive Left as printed: a second reviewer does not read the page so (In the 400-dpi zoom, the dash after '=' starts right above the '(' of the denominator, and the broken fraction bar continues from it to past ')'. So it is the left end of the fraction bar, not a minus sign. The bars of A, B, C are broken in the same way. The mathematics agrees: D(λ) = ∫_λ^∞ ds/√φ(s) > 0. With √(a²+s) = √(a²-c²)/sin φ we get ds/√φ(s) = -2dφ/(√(a²-c²)√(1-k²sin²φ)), and s from λ to ∞ is φ from ϑ to 0, so D = +2F(k,ϑ)/√(a²-c²). The book is right and the transcription's minus should come out. This is a transcription error, not a misprint)."
-    reading: 4
-    reader_note: The original prints $D(\lambda) = -\frac{2}{(a^2 - c^2)^{1/2}} F(k, \vartheta)$, perhaps a misprint for $D(\lambda) = \frac{2}{(a^2 - c^2)^{1/2}} F(k, \vartheta)$. The given substitution turns $D(\lambda) = \int_\lambda^\infty ds/\sqrt{\varphi(s)}$ into $\frac{2}{\sqrt{a^2 - c^2}}\int_0^\vartheta d\varphi/\sqrt{1 - k^2\sin^2\varphi}$, a positive quantity, just as it gives $A(\lambda)$ with the printed positive sign.
+    verdict: fixed
+    cause: misread
+    note: "The dash after = is the left end of the fraction bar, which is broken into pieces here as in A, B and C; it is no minus sign. Our misreading, not a slip of the original: the note that said so is taken out. Checked again on the full-size photograph, 2026-12-30."
   - pdf_page: 212
     where: "§ 7, Exercise, display for λ"
     reviewers: [claude]
