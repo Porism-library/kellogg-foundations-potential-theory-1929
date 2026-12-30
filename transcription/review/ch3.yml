@@ -4,7 +4,9 @@ decisions:
     where: "§ 1, second paragraph, 'a specific field X, Y, Z)'"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Left as printed, with the reader's note: a slip of punctuation."
     source: page
     printed: 'field <m>X, Y, Z)</m>'
     corrected: 'field <m>(X, Y, Z)</m>'
@@ -68,7 +70,8 @@ decisions:
     where: "§ 5, Exercise 8, second paragraph, 'continous throughout the plane'"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'continous throughout'
     corrected: 'continuous throughout'
