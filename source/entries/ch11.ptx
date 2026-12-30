@@ -2074,7 +2074,7 @@
             <md>
                 V_{m,m'} \leqq 1 + \frac{1}{\lambda(1 - \lambda^{k-1})} \sum_{i=m}^{m'} \frac{\gamma_{ki}}{\lambda^{ki}} \lt \frac{1 + \sum\limits_{i=m}^{m'} \frac{\gamma_{ki}}{\lambda^{ki}}}{\lambda(1 - \lambda^{k-1})},
             </md>
-            and hence the function<fn xml:id="ch11-corrected-18">The original prints <m>V_{m,m'} = \dots</m>, an apparent misprint for <m>V_{m,m'}' = \dots</m>. As printed the display defines <m>V_{m,m'}</m> in terms of itself; the next sentence calls this new function <m>V'_{m,m'}</m> (<m>V_\alpha \geqq V'_{m,m'}</m>).</fn>
+            and hence the function<fn xml:id="ch11-corrected-18">The original prints <m>V_{m,m'} = \dots</m>, an apparent misprint for <m>V'_{m,m'} = \dots</m>. As printed the display defines <m>V_{m,m'}</m> in terms of itself; the next sentence calls this new function <m>V'_{m,m'}</m> (<m>V_\alpha \geqq V'_{m,m'}</m>).</fn>
             <md>
                 V_{m,m'}' = \frac{\lambda(1 - \lambda^{k-1}) V_{m,m'}}{1 + \sum\limits_{i=m}^{m'} \frac{\gamma_{ki}}{\lambda^{ki}}}
             </md>

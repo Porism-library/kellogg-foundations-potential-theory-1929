@@ -726,7 +726,7 @@
                         where <m>(0, y_1)</m> and <m>(0, y_2)</m> are the end-points of the segment, and <m>d_1</m> and <m>d_2</m> are the distances of <m>P(x, 0)</m> from them.
                     </p>
                     <p>
-                        Show that the improper integral for the potential at a point of the segment is convergent, and that the potential is continuous<fn xml:id="ch3-corrected-13">The original prints <q>continous</q>, an apparent typo.</fn> throughout the plane. Show that its normal derivative drops by <m>2\pi\lambda</m> as <m>P</m> passes through the segment in the direction of differentiation. Does this result harmonize with that of Exercise <xref ref="ch1-ex-6-4" text="custom">4</xref>, (<xref ref="ch1-ex-6-4" text="custom">p. 12</xref>), when the densities of the four rectangles there considered are the same?
+                        Show that the improper integral for the potential at a point of the segment is convergent, and that the potential is continuous<fn xml:id="ch3-corrected-13">The original prints <q>continous</q>, an apparent typo for <q>continuous</q>.</fn> throughout the plane. Show that its normal derivative drops by <m>2\pi\lambda</m> as <m>P</m> passes through the segment in the direction of differentiation. Does this result harmonize with that of Exercise <xref ref="ch1-ex-6-4" text="custom">4</xref>, (<xref ref="ch1-ex-6-4" text="custom">p. 12</xref>), when the densities of the four rectangles there considered are the same?
                     </p>
                 </statement>
             </exercise>

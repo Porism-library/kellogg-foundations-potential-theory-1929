@@ -344,7 +344,7 @@
             <md>
                 \frac{1}{h}\left(\frac{\zeta - h}{r^3} - \frac{\zeta}{r_0^3}\right) = -\frac{1}{r^3} + \frac{\zeta}{h}\left(\frac{1}{r^3} - \frac{1}{r_0^3}\right),
             </md>
-            and so, using <xref ref="ch6-lemma-4" text="custom">Lemma IV</xref><fn xml:id="ch6-corrected-7">The original prints <q>Lemma III</q>, an apparent misprint. Lemma III has only parts (a) and (b), about convergent integrals; the identities (b) and (c) used here are those of <xref ref="ch6-lemma-4" text="custom">Lemma IV</xref>.</fn> (c) and (b), and the values <m>r_0^2 = \xi^2 + \eta^2 + \zeta^2</m>, <m>r^2 = \xi^2 + \eta^2 + (\zeta - h)^2</m>, we see that
+            and so, using <xref ref="ch6-lemma-4" text="custom">Lemma IV</xref><fn xml:id="ch6-corrected-7">The original prints <q>Lemma III</q>, an apparent misprint for <q>Lemma IV</q>. Lemma III has only parts (a) and (b), about convergent integrals; the identities (b) and (c) used here are those of <xref ref="ch6-lemma-4" text="custom">Lemma IV</xref>.</fn> (c) and (b), and the values <m>r_0^2 = \xi^2 + \eta^2 + \zeta^2</m>, <m>r^2 = \xi^2 + \eta^2 + (\zeta - h)^2</m>, we see that
             <md>
                 I = \iiint_\Sigma \varkappa \left[-\frac{1}{r^3} + \frac{\zeta(2\zeta - h)}{r r_0 (r + r_0)}\left(\frac{1}{r^2} + \frac{1}{r r_0} + \frac{1}{r_0^2}\right) - \frac{3\zeta^2}{r_0^5} + \frac{1}{r_0^3}\right] dV.
             </md>
