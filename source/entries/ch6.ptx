@@ -157,7 +157,7 @@
             contains interior points, since the volumes (that is, the integrals of the function <m>f = 1</m>) of <m>\sigma</m> and <m>v</m> are equal. If neither <m>\sigma</m> or <m>v</m> have interior points, it follows at once that <m>V</m> coincides with <m>\Sigma</m>. Part (a) of the lemma is thus established, and similar reasoning establishes part (b).
         </p>
         <p>
-            Some equations and inequalities are of such frequent occurrence<fn xml:id="ch6-corrected-1">The original prints <q>occurence</q>, an apparent typo.</fn> in what follows that we add them as<fn xml:id="ch6-corrected-2">The original prints <m>\sum_1^4</m>, an apparent misprint. The factorization of <m>\frac{1}{r^5} - \frac{1}{r_0^5}</m> needs the five terms <m>i = 0, \dots, 4</m>; from <m>i = 1</m> the term <m>\frac{1}{r^4}</m> is missing.</fn>
+            Some equations and inequalities are of such frequent occurrence<fn xml:id="ch6-corrected-1">The original prints <q>occurence</q>, an apparent typo for <q>occurrence</q>.</fn> in what follows that we add them as<fn xml:id="ch6-corrected-2">The original prints <m>\sum_1^4</m>, an apparent misprint for <m>\sum_0^4</m>. The factorization of <m>\frac{1}{r^5} - \frac{1}{r_0^5}</m> needs the five terms <m>i = 0, \dots, 4</m>; from <m>i = 1</m> the term <m>\frac{1}{r^4}</m> is missing.</fn>
         </p>
         <!-- Original: Lemma IV (the heading stands alone on its line, the three formulas below it) -->
         <lemma xml:id="ch6-lemma-4">
@@ -399,7 +399,7 @@
         <theorem xml:id="ch6-theorem-3">
             <statement>
                 <p>
-                    Let <m>U</m> be the potential of a distribution with piecewise continuous density <m>\varkappa</m> in a regular region <m>V</m>. Then at any interior point <m>P_0</m> of <m>V</m>, at which <m>\varkappa</m> satisfies a Hölder condition, the derivatives of second order of <m>U</m> exist and satisfy Poisson's<fn xml:id="ch6-corrected-3">The original prints <q>Poissons'</q>, an apparent typo.</fn> equation
+                    Let <m>U</m> be the potential of a distribution with piecewise continuous density <m>\varkappa</m> in a regular region <m>V</m>. Then at any interior point <m>P_0</m> of <m>V</m>, at which <m>\varkappa</m> satisfies a Hölder condition, the derivatives of second order of <m>U</m> exist and satisfy Poisson's<fn xml:id="ch6-corrected-3">The original prints <q>Poissons'</q>, an apparent typo for <q>Poisson's</q>.</fn> equation
                     <md>
                         \nabla^2 U = -4\pi\varkappa.
                     </md>
@@ -548,7 +548,7 @@
     <section xml:id="ch6-surface-potentials">
         <title>The Potentials of Surface Distributions</title>
         <p>
-            Let <m>S</m> denote a surface subject to the restrictions of the last section, and let the density be piecewise continuous on <m>S</m>; that is, let it be a piecewise continuous function of the coördinates <m>x</m> and <m>y</m> of the projection of <m>q</m> on the <m>(x, y)</m>-plane of the standard representation of <m>S</m>, in the region <m>R</m>. We consider the potential<fn xml:id="ch6-corrected-4">The original prints <m>\frac{\sigma}{r^3}</m> and <m>\sigma\sec\gamma\frac{1}{r^3}</m>, an apparent misprint. The potential of a surface distribution is <m>\iint_S \frac{\sigma}{r}\, dS</m>, and its convergence by Lemma III (b) needs an exponent less than 2.</fn>
+            Let <m>S</m> denote a surface subject to the restrictions of the last section, and let the density be piecewise continuous on <m>S</m>; that is, let it be a piecewise continuous function of the coördinates <m>x</m> and <m>y</m> of the projection of <m>q</m> on the <m>(x, y)</m>-plane of the standard representation of <m>S</m>, in the region <m>R</m>. We consider the potential<fn xml:id="ch6-corrected-4">The original prints <m>\frac{\sigma}{r^3}</m> and <m>\sigma\sec\gamma\frac{1}{r^3}</m>, an apparent misprint for <m>\frac{\sigma}{r}</m> and <m>\sigma\sec\gamma\frac{1}{r}</m>. The potential of a surface distribution is <m>\iint_S \frac{\sigma}{r}\, dS</m>, and its convergence by Lemma III (b) needs an exponent less than 2.</fn>
             <md>
                 U = \iint_S \frac{\sigma}{r}\, dS = \iint_{S'} \sigma\sec\gamma \frac{1}{r}\, dS',
             </md>
@@ -706,7 +706,7 @@
                 <md>
                     \iint_{S'} \sigma\sec\gamma \frac{\zeta}{r^3}\, dS' = \iint_S \sigma \frac{\zeta}{r^3}\, dS = \iint_S \sigma \left(\frac{\partial}{\partial z}\frac{1}{r}\right)_p dS,
                 </md>
-                which integral is obviously convergent, since <m>\left|\frac{\zeta}{r^3}\right| \leqq \frac{M}{r'}</m>. Hence we have for the limits of <m>\frac{\partial U}{\partial z}</m><fn xml:id="ch6-corrected-5">The original prints <m>\frac{\partial U'}{\partial z}</m>, an apparent misprint. The display that follows gives the limits of <m>\frac{\partial U}{\partial z}</m> for the curved lamina, those of <m>\frac{\partial U'}{\partial z}</m> having been found before.</fn> as <m>z</m> approaches 0 from above and below respectively,
+                which integral is obviously convergent, since <m>\left|\frac{\zeta}{r^3}\right| \leqq \frac{M}{r'}</m>. Hence we have for the limits of <m>\frac{\partial U}{\partial z}</m><fn xml:id="ch6-corrected-5">The original prints <m>\frac{\partial U'}{\partial z}</m>, an apparent misprint for <m>\frac{\partial U}{\partial z}</m>. The display that follows gives the limits of <m>\frac{\partial U}{\partial z}</m> for the curved lamina, those of <m>\frac{\partial U'}{\partial z}</m> having been found before.</fn> as <m>z</m> approaches 0 from above and below respectively,
                 <md>
                     \left(\frac{\partial U}{\partial z}\right)_+ + 2\pi\sigma(p) = \left(\frac{\partial U}{\partial z}\right)_- - 2\pi\sigma(p) = \iint_S \sigma \left(\frac{\partial}{\partial z}\frac{1}{r}\right)_p dS.
                 </md>
@@ -949,7 +949,7 @@
             <md>
                 X = \mu \frac{\partial}{\partial\xi}\frac{1}{r}, \quad Y = \mu \frac{\partial}{\partial\eta}\frac{1}{r}, \quad Z = \mu \frac{\partial}{\partial\zeta}\frac{1}{r},
             </md>
-            the letters <m>x</m>, <m>y</m>, <m>z</m> entering <m>r</m> being regarded as fixed. The function <m>\mu</m> is regarded as defined in <m>V</m> by means of its values on <m>S</m>, and the con<!-- page 171 (PDF 185) -->vention that it shall be independent of <m>\zeta</m>. It then has continuous partial derivatives of the second order in the closed region <m>V</m>. If <m>P(x, y, z)</m> is in <m>V</m>, <m>\frac{1}{r}</m> becomes infinite in <m>V</m>, and it is necessary to cut it out from the field of integration. We surround <m>P</m> by a small sphere <m>\sigma</m>, with center at <m>P</m>. The divergence theorem then gives, since <m>\frac{1}{r}</m> satisfies Laplace's equation in <m>V - v</m>,<fn xml:id="ch6-corrected-6">The original prints <m>\iint_{V - v}</m>, an apparent misprint. The integral over the region <m>V - v</m> with <m>dV</m> is a volume integral, written with three signs in the display that follows.</fn>
+            the letters <m>x</m>, <m>y</m>, <m>z</m> entering <m>r</m> being regarded as fixed. The function <m>\mu</m> is regarded as defined in <m>V</m> by means of its values on <m>S</m>, and the con<!-- page 171 (PDF 185) -->vention that it shall be independent of <m>\zeta</m>. It then has continuous partial derivatives of the second order in the closed region <m>V</m>. If <m>P(x, y, z)</m> is in <m>V</m>, <m>\frac{1}{r}</m> becomes infinite in <m>V</m>, and it is necessary to cut it out from the field of integration. We surround <m>P</m> by a small sphere <m>\sigma</m>, with center at <m>P</m>. The divergence theorem then gives, since <m>\frac{1}{r}</m> satisfies Laplace's equation in <m>V - v</m>,<fn xml:id="ch6-corrected-6">The original prints <m>\iint_{V - v}</m>, an apparent misprint for <m>\iiint_{V - v}</m>. The integral over the region <m>V - v</m> with <m>dV</m> is a volume integral, written with three signs in the display that follows.</fn>
             <md>
                 <mrow>\iiint_{V - v} \left[\frac{\partial\mu}{\partial\xi}\frac{\partial}{\partial\xi}\frac{1}{r} + \frac{\partial\mu}{\partial\eta}\frac{\partial}{\partial\eta}\frac{1}{r} + \frac{\partial\mu}{\partial\zeta}\frac{\partial}{\partial\zeta}\frac{1}{r}\right] dV</mrow>
                 <mrow>\qquad = \iint_S \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS + \iint_\sigma \mu \frac{\partial}{\partial\nu}\frac{1}{r}\, dS,</mrow>
