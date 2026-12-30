@@ -221,7 +221,8 @@ decisions:
     where: "§ 8, 'The first does not vanish for x = 0.'"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'The first does not vanish'
     corrected: 'The second does not vanish'
